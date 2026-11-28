@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:47:02-05:00",
+ "updated": "2026-11-28T16:06:29-05:00",
  "today": "2026-11-28",
  "range": [
   "2026-11-25",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -364,14 +364,13 @@
    "home_away": "H",
    "opponent": "Brock Badgers",
    "location": "Toldo Lancer Centre",
-   "status": "live",
+   "status": "final",
    "our_score": 0,
-   "opp_score": 2,
-   "result": null,
-   "note": "Set 3",
+   "opp_score": 3,
+   "result": "L",
+   "note": "",
    "links": {
-    "gamecentre": "https://sidearmstats.com/uwindsor/mvball/",
-    "watch": "https://oua.tv/?school=Windsor"
+    "boxscore": "https://sidearmstats.com/uwindsor/mvball/"
    }
   },
   {
@@ -387,10 +386,11 @@
    "our_score": null,
    "opp_score": null,
    "result": null,
-   "note": "",
+   "note": "In progress",
    "links": {
-    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=173",
-    "watch": "https://oua.tv/?school=Windsor"
+    "gamecentre": "https://men.oua.hockeytech.com/stats/daily-schedule/2026-11-28?league=5&season=193&division=-1",
+    "watch": "https://oua.tv/?school=Windsor",
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=173"
    }
   },
   {
@@ -2586,19 +2586,6 @@
  ],
  "more_news": [
   {
-   "league": "other",
-   "headline": "Canadian women’s soccer team clinches spot in World Cup, Olympics",
-   "summary": "",
-   "published": "2026-11-28T14:56-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/cwnt.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/soccer/article/canadian-womens-soccer-team-clinches-spot-in-world-cup-olympics/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "mlb",
    "headline": "Blue Jays remain active as Adrian Morejon ponders next move",
    "summary": "The market for left-handed relief is moving quickly — and the Blue Jays are squarely in the mix to land Adrian Morejon. Sportsnet’s Ben Nicholson-Smith has the latest on the free-agency picture.",
@@ -2611,6 +2598,19 @@
    "sn_team_count": 1,
    "sport": "Baseball",
    "url": "https://www.sportsnet.ca/mlb/article/blue-jays-remain-active-as-adrian-morejon-ponders-next-move/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canadian women’s soccer team clinches spot in World Cup, Olympics",
+   "summary": "",
+   "published": "2026-11-28T14:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/cwnt.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/soccer/article/canadian-womens-soccer-team-clinches-spot-in-world-cup-olympics/",
    "source": "Sportsnet"
   },
   {
@@ -3055,19 +3055,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/soccer/article/european-roundup-bayern-stay-unbeaten-in-bundesliga/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Alcaraz, Spain through to Davis Cup final after win over Britain",
-   "summary": "Carlos Alcaraz powered Spain to the Davis Cup final on Saturday and it will play Italy for the title.",
-   "published": "2026-11-28T10:15-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/carlos.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Tennis",
-   "url": "https://www.sportsnet.ca/tennis/article/alcaraz-spain-through-to-davis-cup-final-after-win-over-britain/",
    "source": "Sportsnet"
   },
   {
