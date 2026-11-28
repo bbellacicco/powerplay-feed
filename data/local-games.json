@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:36:30-05:00",
+ "updated": "2026-11-28T18:47:03-05:00",
  "today": "2026-11-28",
  "range": [
   "2026-11-25",
@@ -382,15 +382,13 @@
    "home_away": "H",
    "opponent": "Laurier Golden Hawks",
    "location": "Adie Knox Arena",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 1,
+   "opp_score": 5,
+   "result": "L",
+   "note": "",
    "links": {
-    "gamecentre": "https://men.oua.hockeytech.com/stats/daily-schedule/2026-11-28?league=5&season=193&division=-1",
-    "watch": "https://oua.tv/?school=Windsor",
-    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=173"
+    "boxscore": "https://golancers.ca/boxscore.aspx?id=6351"
    }
   },
   {
@@ -4109,6 +4107,18 @@
     "group": "Midwest Division",
     "teams": [
      {
+      "name": "Kitchener Rangers",
+      "abbr": "KIT",
+      "gp": 28,
+      "w": 19,
+      "l": 6,
+      "otl": 3,
+      "pts": 41,
+      "gf": 104,
+      "ga": 74,
+      "strk": "W11"
+     },
+     {
       "name": "Guelph Storm",
       "abbr": "GUE",
       "gp": 25,
@@ -4121,28 +4131,16 @@
       "strk": "W1"
      },
      {
-      "name": "Kitchener Rangers",
-      "abbr": "KIT",
-      "gp": 27,
-      "w": 18,
-      "l": 6,
-      "otl": 3,
-      "pts": 39,
-      "gf": 104,
-      "ga": 74,
-      "strk": "W10"
-     },
-     {
       "name": "London Knights",
       "abbr": "LDN",
-      "gp": 25,
+      "gp": 26,
       "w": 14,
-      "l": 8,
+      "l": 9,
       "otl": 3,
       "pts": 31,
       "gf": 96,
       "ga": 95,
-      "strk": "W2"
+      "strk": "L1"
      },
      {
       "name": "Erie Otters",
