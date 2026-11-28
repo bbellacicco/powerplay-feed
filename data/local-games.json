@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:17:02-05:00",
+ "updated": "2026-11-28T15:32:03-05:00",
  "today": "2026-11-28",
  "range": [
   "2026-11-25",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 36
   },
   "club_news": {
    "ok": true,
@@ -195,11 +195,11 @@
    "home_away": "A",
    "opponent": "Walpole Island Wild",
    "location": "Walpole Island Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Score not posted yet",
+   "status": "final",
+   "our_score": 5,
+   "opp_score": 1,
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960720?configuration=45"
    },
@@ -366,9 +366,9 @@
    "location": "Toldo Lancer Centre",
    "status": "live",
    "our_score": 0,
-   "opp_score": 1,
+   "opp_score": 2,
    "result": null,
-   "note": "Set 2",
+   "note": "Set 3",
    "links": {
     "gamecentre": "https://sidearmstats.com/uwindsor/mvball/",
     "watch": "https://oua.tv/?school=Windsor"
@@ -2789,6 +2789,19 @@
   },
   {
    "league": "mlb",
+   "headline": "Braves, Dubon agree to three-year, $30 million deal",
+   "summary": "As if re-signing starter Tyler Mahle wasn’t enough, the Atlanta Braves also locked up one of their core bats for the future.",
+   "published": "2026-11-28T15:13-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-9-6.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/braves-dubon-agree-to-three-year-30-million-deal/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "mlb",
    "headline": "Right-hander Tyler Mahle signs two-year, $40M deal with Braves",
    "summary": "",
    "published": "2026-11-28T12:03-05:00",
@@ -2798,6 +2811,21 @@
    "sn_team_count": 1,
    "sport": "Baseball",
    "url": "https://www.sportsnet.ca/mlb/article/right-hander-tyler-mahle-signs-two-year-40m-deal-with-braves/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "mlb",
+   "headline": "Blue Jays in agreement on deal with Jazz Chisholm Jr.",
+   "summary": "The Blue Jays are in agreement on a deal with Jazz Chisholm Jr., and on the field, he offers power and speed to help the team rebound. Ben Nicholson-Smith dives into Toronto’s latest free agent signing.",
+   "published": "2026-11-27T16:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/chisholm_jazz1280.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-in-agreement-on-deal-with-jazz-chisholm-jr/",
    "source": "Sportsnet"
   },
   {
@@ -3040,19 +3068,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/mls/article/whitecaps-sweep-salt-lake-advance-to-western-conference-semifinals/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Aaron Rodgers says Steelers barred him from facility",
-   "summary": "",
-   "published": "2026-11-27T18:41-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/Untitled-design-copy-9.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/aaron-rodgers-says-steelers-barred-him-from-facility/",
    "source": "Sportsnet"
   },
   {
@@ -4972,14 +4987,14 @@
      {
       "name": "Wheatley Sharks",
       "abbr": "WHE",
-      "gp": 22,
-      "w": 7,
+      "gp": 23,
+      "w": 8,
       "l": 13,
       "otl": 2,
-      "pts": 16,
-      "gf": 66,
-      "ga": 94,
-      "strk": "L3"
+      "pts": 18,
+      "gf": 71,
+      "ga": 95,
+      "strk": "W1"
      },
      {
       "name": "Amherstburg Admirals",
@@ -4996,14 +5011,14 @@
      {
       "name": "Walpole Island Wild",
       "abbr": "WAL",
-      "gp": 19,
+      "gp": 20,
       "w": 0,
-      "l": 19,
+      "l": 20,
       "otl": 0,
       "pts": 0,
-      "gf": 18,
-      "ga": 134,
-      "strk": "L19"
+      "gf": 19,
+      "ga": 139,
+      "strk": "L20"
      }
     ]
    }
