@@ -787,12 +787,25 @@ document.addEventListener('load', function (e) {
     for (k in PJHL_LOGOS) if (n.indexOf(k) >= 0) return 'https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/' + PJHL_LOGOS[k] + '/256';
     return '';
   }
+  // Buddy's rule: a story in the big box (or the box beside it) never shows again in Headlines.
+  // Matched by link (a video by its id, whatever page it links to) and by headline
+  function sameKeys(u, h) {
+    var k = [], s = String(u || ''), m = s.match(/[?&]v=(vimeo-\d+|[\w-]{11})(?![\w-])/) || s.match(/(?:youtu\.be\/|\/shorts\/)([\w-]{11})/);
+    if (m) k.push(/^vimeo-/.test(m[1]) ? 'vm:' + m[1].slice(6) : 'yt:' + m[1]);
+    else if ((m = s.match(/vimeo\.com\/(?:video\/)?(\d+)/))) k.push('vm:' + m[1]);
+    else if (s) k.push('u:' + s.toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, ''));
+    var t = String(h || '').toLowerCase().replace(/^(highlights|game day snaps|community snaps):\s*/, '').replace(/[^a-z0-9]+/g, '');
+    if (t.length > 12) k.push('h:' + t);
+    return k;
+  }
+  function markUsed(used, u, h) { sameKeys(u, h).forEach(function (k) { used[k] = 1; }); }
+  function isUsed(used, u, h) { return !!used && sameKeys(u, h).some(function (k) { return used[k]; }); }
   var PIN_HEADS = [];   // featured.txt "headline:" lines: pinned first in the pro Headlines until their time
   function pickHeads(stories, lg, used, drop) {
     var out = [], seenTeam = {}, recent = Date.now() - 4 * 86400e3;
     // local: newest written stories, two different teams.
     // Lancers: men's hockey comes first when there's a men's hockey story from the last two days
-    var cand = stories.filter(function (s) { return !used[s.url] && !s.archive && ((!isVid(s) && !s.video) || s.team === 'powerplay') && s.team !== 'highschool'; });   // Powerplay's own videos count; team videos (the UWindsor student ones too) stay in their strips
+    var cand = stories.filter(function (s) { return !isUsed(used, s.url, s.headline) && !s.archive && ((!isVid(s) && !s.video) || s.team === 'powerplay') && s.team !== 'highschool'; });   // Powerplay's own videos count; team videos (the UWindsor student ones too) stay in their strips
     var isMensHockey = function (s) { var t = (s.sport || '') + ' ' + s.headline; return /hockey/i.test(t) && !/women/i.test(t); };
     var lanMen = cand.filter(function (s) { return s.team === 'lancers' && isMensHockey(s) && Date.now() - new Date(s.published).getTime() < 2 * 86400e3; })[0];
     if (lanMen) cand = cand.map(function (s) { return s.team === 'lancers' && s !== lanMen && !seenTeam.lanSwap ? (seenTeam.lanSwap = 1, lanMen) : s; })
@@ -821,14 +834,14 @@ document.addEventListener('load', function (e) {
     // the story that just dropped out of the big box falls into Headlines (second slot) for its first 3 hours there
     var ppHead = function (pp) { if (pp.outside) return { url: pp.url, headline: pp.headline, tag: pp.kick || 'Pro', col: LEAGUE_COL.nfl, local: false, logo: ESPN_TEAM[(pp.kick || '').split(' \u00b7 ').pop()] ? 'https://a.espncdn.com/i/teamlogos/' + ESPN_TEAM[(pp.kick || '').split(' \u00b7 ').pop()] + '.png' : '', abbr: (pp.kick || 'Pro').split(' \u00b7 ').pop(), published: pp.published };
       return { url: pp.url, headline: pp.snaps ? pp.snaps.title : pp.headline, tag: (pp.snaps ? snapsName(pp.snaps) : storyCat(pp, 'Local')) + ' \u00b7 Powerplay', col: '#e8b021', local: true, logo: headLogo('powerplay'), abbr: 'Powerplay', published: pp.published }; };
-    var dropped = drop && Date.now() - drop.at < 3 * 3600e3 && !used[drop.story.url] ? drop.story : null;
+    var dropped = drop && Date.now() - drop.at < 3 * 3600e3 && !isUsed(used, drop.story.url, drop.story.snaps ? drop.story.snaps.title : drop.story.headline) ? drop.story : null;
     if (dropped && out.some(function (o) { return o.url === dropped.url; })) dropped = null;   // already up there
     if (dropped && out.length) { out.splice(1); out.push(ppHead(dropped)); }
     // the second slot is simply the next-newest local story from a different team: no rotating older
     // Powerplay stories, which brought back previews of games and events that had already happened
     // pro: our teams first (newest, two different teams), then the biggest league news
     var pro = (lg.pro_news || []).concat(lg.more_news || []).filter(function (x) {
-      return x.headline && x.url && !x.video && /^(nhl|nfl|mlb|nba|pwhl)$/.test(x.league) && new Date(x.published).getTime() > recent;
+      return x.headline && x.url && !x.video && !isUsed(used, x.url, x.headline) && /^(nhl|nfl|mlb|nba|pwhl)$/.test(x.league) && new Date(x.published).getTime() > recent;
     }).sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
     // slot 1: the newest story about one of our teams (last day and a half);
     // slot 2: the newest big-league story (NHL, NFL, MLB, NBA) — it changes through the day as news breaks
@@ -1332,8 +1345,8 @@ document.addEventListener('load', function (e) {
       else if (schedTop) top.splice(1, 0, schedTop);
       top = top.slice(0, 3);
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
-      var usedTop = {}; top.slice(0, 2).forEach(function (s) { if (!s.isVideo) usedTop[s.url] = 1; });
-      PIN_HEADS = ((r[8] && r[8].heads) || []).filter(function (h) { return h.url && h.headline && new Date(h.until).getTime() > Date.now() && !usedTop[h.url]; });
+      var usedTop = {}; top.slice(0, 2).forEach(function (s) { markUsed(usedTop, s.url, s.headline); });   // videos too
+      PIN_HEADS = ((r[8] && r[8].heads) || []).filter(function (h) { return h.url && h.headline && new Date(h.until).getTime() > Date.now() && !isUsed(usedTop, h.url, h.headline); });
       var heads = pickHeads(stories, lg, usedTop, drop);
       // a slideshow marked "box: no" goes straight to the top of Headlines for its first two days
       var noBox = ((r[7] && r[7].slideshows) || []).filter(function (sh) { return sh.nobox && sh.posted && Date.now() - new Date(sh.posted).getTime() < 48 * 3600e3; })[0];
@@ -1349,6 +1362,7 @@ document.addEventListener('load', function (e) {
         heads.unshift({ url: SITE + 'scores-standings?tab=network&v=' + encodeURIComponent(vkey(spBumped.url).replace(':', '-')), headline: 'Highlights: ' + spBumped.headline,
           tag: 'Spitfires highlights \u00b7 OHL', col: '#d4202a', local: true, logo: headLogo('spitfires'), abbr: 'Spits', published: spBumped.published });
       }
+      heads = heads.filter(function (h) { return !isUsed(usedTop, h.url, h.headline); });   // last check: nothing from the top boxes repeats in Headlines
       if (top.length) buildFeat(top, heads);
       var featUrls = {}; top.slice(0, heads.length >= 3 ? 2 : 3).forEach(function (s) { if (!s.isVideo) featUrls[s.url] = 1; });
       // local scores
