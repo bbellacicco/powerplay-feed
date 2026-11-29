@@ -141,6 +141,7 @@
   .door svg { width: 15px; height: 15px; fill: var(--pc); flex: none; }
   .door:hover { background: var(--pc); border-color: var(--pc); color: #0b1a33; transform: translateY(-1px); }
   .door:hover svg { fill: #0b1a33; }
+  .door.hot { background: var(--accent); border-color: var(--accent); color: #0b1a33; font-weight: 900; } .door.hot svg { fill: #0b1a33; }
   .door.new::after { content: 'NEW'; font-size: 9px; font-weight: 900; letter-spacing: .06em; background: #ff3b3b; color: #fff; padding: 2px 5px; border-radius: 3px; }
 
   .empty { color: var(--muted); padding: 30px 0; text-align: center; }
@@ -624,12 +625,11 @@ document.addEventListener('load', function (e) {
   if (only !== 'pro' && only !== 'local') document.getElementById('panels').appendChild(document.getElementById('minute'));   // the Sports Minute, between the two panels
   var R = only === 'local' ? null : panel('pro', 'Around the', 'Pros', 'Our teams: Wings, Leafs, Lions, Tigers, Jays, Pistons, Raptors', PAGE.proHub, 'pro');
   // the same strips as the homepage, in the same order
-  if (L) [['What\u2019s New', PAGE.localHub + '?tab=stories', 'stories', 'news'], ['Windsor Spitfires', PAGE.localHub + '?tab=spitfires', 'spitfires', 'star'],
+  if (L) [['Scores', PAGE.localHub + '?tab=allscores', 'allscores', 'score'], ['What\u2019s New', PAGE.localHub + '?tab=stories', 'stories', 'news'], ['Windsor Spitfires', PAGE.localHub + '?tab=spitfires', 'spitfires', 'star'],
           ['High School Huddle', PAGE.localHub + '?tab=hs', 'hs', 'news'], ['Saints Nation', PAGE.localHub + '?tab=saints', 'saints', 'news'],
-          ['Lancers Lounge', PAGE.localHub + '?tab=lancers', 'lancers', 'news'], ['Game Day Snaps', PAGE.snaps, null, 'camera'],
-          ['Athlete Profiles', PAGE.localHub + '?tab=athletes', 'athletes', 'person'], ['Junior Hockey', PAGE.localHub + '?tab=junior', 'junior', 'news'],
-          ['Local Scores', PAGE.localHub + '?tab=scores', 'scores', 'score']]
-    .forEach(function (d) { L.doors.appendChild(door(d[0], d[1], d[2], d[3], d[4])); });
+          ['Lancers Lounge', PAGE.localHub + '?tab=lancers', 'lancers', 'news'], ['Community Snaps', PAGE.snaps, null, 'camera'],
+          ['Athlete Profiles', PAGE.localHub + '?tab=athletes', 'athletes', 'person'], ['Junior Hockey', PAGE.localHub + '?tab=junior', 'junior', 'news']]
+    .forEach(function (d) { var a = door(d[0], d[1], d[2], d[3], d[4]); if (d[2] === 'allscores') a.classList.add('hot'); L.doors.appendChild(a); });   // Scores first, in gold: every score, local and national
   if (R) [['National Sports Guide', PAGE.proHub, 'pro', 'score'], ['NFL Hub', PAGE.proHub, 'pro-nfl', 'news'], ['NHL Hub', PAGE.proHub, 'pro-nhl', 'play'], ['Search the site', PAGE.search, null, 'search']]
     .forEach(function (d) { R.doors.appendChild(door(d[0], d[1], d[2], d[3])); });
 
