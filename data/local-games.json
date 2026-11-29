@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:47:23-05:00",
+ "updated": "2026-11-28T21:08:00-05:00",
  "today": "2026-11-28",
  "range": [
   "2026-11-25",
@@ -440,11 +440,11 @@
    "home_away": "H",
    "opponent": "Essex 73's",
    "location": "Libro Centre",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 5,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960739?configuration=45"
    },
@@ -2657,16 +2657,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Oilers place Hallander on IR, recall Howard",
-   "summary": "The Edmonton Oilers have placed Filip Hallander on injured reserve and recalled Isaac Howard from AHL Bakersfield.",
-   "published": "2026-11-28T20:25-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-27-3.jpg",
+   "league": "other",
+   "headline": "Top seed Nashville SC makes early exit in MLS Cup playoffs",
+   "summary": "",
+   "published": "2026-11-28T21:02-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/nashville-1.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/filip-hallander/article/oilers-place-hallander-on-ir-recall-howard/",
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/mls/article/top-seed-nashville-sc-falls-makes-early-exit-in-mls-cup/",
    "source": "Sportsnet"
   },
   {
@@ -3955,7 +3955,7 @@
       "l": 10,
       "otl": 3,
       "pts": 25,
-      "gf": 75,
+      "gf": 76,
       "ga": 85,
       "strk": "W1"
      },
@@ -3968,7 +3968,7 @@
       "otl": 5,
       "pts": 21,
       "gf": 77,
-      "ga": 99,
+      "ga": 101,
       "strk": "L1"
      }
     ]
@@ -3984,7 +3984,7 @@
       "l": 9,
       "otl": 2,
       "pts": 30,
-      "gf": 90,
+      "gf": 92,
       "ga": 78,
       "strk": "L4"
      },
@@ -4163,7 +4163,7 @@
       "otl": 4,
       "pts": 22,
       "gf": 66,
-      "ga": 101,
+      "ga": 102,
       "strk": "W1"
      }
     ]
@@ -4402,9 +4402,21 @@
       "l": 8,
       "otl": 4,
       "pts": 34,
-      "gf": 106,
-      "ga": 90,
+      "gf": 107,
+      "ga": 91,
       "strk": "W7"
+     },
+     {
+      "name": "Georgetown Raiders",
+      "abbr": "GEO",
+      "gp": 31,
+      "w": 10,
+      "l": 19,
+      "otl": 2,
+      "pts": 22,
+      "gf": 102,
+      "ga": 155,
+      "strk": "W1"
      },
      {
       "name": "Mississauga Chargers",
@@ -4414,20 +4426,8 @@
       "l": 17,
       "otl": 1,
       "pts": 21,
-      "gf": 81,
-      "ga": 140,
-      "strk": "L1"
-     },
-     {
-      "name": "Georgetown Raiders",
-      "abbr": "GEO",
-      "gp": 30,
-      "w": 9,
-      "l": 19,
-      "otl": 2,
-      "pts": 20,
-      "gf": 102,
-      "ga": 155,
+      "gf": 82,
+      "ga": 141,
       "strk": "L1"
      },
      {
@@ -4457,14 +4457,14 @@
      {
       "name": "Caledon Admirals",
       "abbr": "CAL",
-      "gp": 28,
+      "gp": 29,
       "w": 7,
-      "l": 19,
+      "l": 20,
       "otl": 2,
       "pts": 16,
       "gf": 65,
       "ga": 148,
-      "strk": "L9"
+      "strk": "L10"
      }
     ]
    }
@@ -4493,7 +4493,7 @@
       "l": 4,
       "otl": 2,
       "pts": 36,
-      "gf": 98,
+      "gf": 100,
       "ga": 59,
       "strk": "W1"
      },
@@ -4566,7 +4566,7 @@
       "otl": 4,
       "pts": 22,
       "gf": 100,
-      "ga": 93,
+      "ga": 95,
       "strk": "W1"
      },
      {
@@ -4577,7 +4577,7 @@
       "l": 11,
       "otl": 1,
       "pts": 19,
-      "gf": 78,
+      "gf": 80,
       "ga": 89,
       "strk": "L1"
      },
@@ -4602,7 +4602,7 @@
       "otl": 0,
       "pts": 14,
       "gf": 82,
-      "ga": 113,
+      "ga": 115,
       "strk": "L2"
      },
      {
@@ -4630,7 +4630,7 @@
       "l": 3,
       "otl": 1,
       "pts": 41,
-      "gf": 127,
+      "gf": 129,
       "ga": 57,
       "strk": "W1"
      },
@@ -4642,8 +4642,8 @@
       "l": 1,
       "otl": 1,
       "pts": 39,
-      "gf": 118,
-      "ga": 61,
+      "gf": 119,
+      "ga": 62,
       "strk": "W7"
      },
      {
@@ -4654,7 +4654,7 @@
       "l": 4,
       "otl": 1,
       "pts": 37,
-      "gf": 95,
+      "gf": 96,
       "ga": 61,
       "strk": "W2"
      },
@@ -4679,7 +4679,7 @@
       "otl": 3,
       "pts": 29,
       "gf": 79,
-      "ga": 58,
+      "ga": 60,
       "strk": "L1"
      },
      {
@@ -4690,7 +4690,7 @@
       "l": 5,
       "otl": 4,
       "pts": 26,
-      "gf": 78,
+      "gf": 79,
       "ga": 64,
       "strk": "W2"
      },
@@ -4727,7 +4727,7 @@
       "otl": 2,
       "pts": 18,
       "gf": 89,
-      "ga": 110,
+      "ga": 111,
       "strk": "L1"
      },
      {
@@ -4739,7 +4739,7 @@
       "otl": 3,
       "pts": 17,
       "gf": 78,
-      "ga": 109,
+      "ga": 110,
       "strk": "L2"
      },
      {
@@ -4750,8 +4750,8 @@
       "l": 18,
       "otl": 2,
       "pts": 10,
-      "gf": 71,
-      "ga": 136,
+      "gf": 72,
+      "ga": 137,
       "strk": "W1"
      },
      {
@@ -4927,14 +4927,14 @@
      {
       "name": "Essex 73's",
       "abbr": "ESS",
-      "gp": 23,
-      "w": 21,
+      "gp": 24,
+      "w": 22,
       "l": 1,
       "otl": 1,
-      "pts": 43,
-      "gf": 97,
-      "ga": 31,
-      "strk": "W2"
+      "pts": 45,
+      "gf": 102,
+      "ga": 34,
+      "strk": "W3"
      },
      {
       "name": "Lakeshore Canadiens",
@@ -4999,14 +4999,14 @@
      {
       "name": "Amherstburg Admirals",
       "abbr": "AMH",
-      "gp": 21,
+      "gp": 22,
       "w": 7,
-      "l": 14,
+      "l": 15,
       "otl": 0,
       "pts": 14,
-      "gf": 72,
-      "ga": 74,
-      "strk": "L4"
+      "gf": 75,
+      "ga": 79,
+      "strk": "L5"
      },
      {
       "name": "Walpole Island Wild",
