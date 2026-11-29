@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:06:27-05:00",
+ "updated": "2026-11-29T03:32:05-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -58,8 +58,8 @@
    "count": 0
   },
   "cfl": {
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "cfl_news": {
    "ok": true,
@@ -1650,6 +1650,36 @@
   }
  ],
  "pro_games": [
+  {
+   "league": "pwhl",
+   "start": "2026-11-29T20:00:00-05:00",
+   "status": "upcoming",
+   "home": "San Jose Sea Lions",
+   "away": "Seattle Torrent",
+   "home_abbr": "SJ",
+   "away_abbr": "SEA",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Tech CU Arena | San Jose",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/363"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-11-30T16:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "San Jose Sea Lions",
+   "home_abbr": "SEA",
+   "away_abbr": "SJ",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Tech CU Arena | San Jose",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/364"
+  },
   {
    "league": "pwhl",
    "start": "2026-11-29T20:00:00-05:00",
