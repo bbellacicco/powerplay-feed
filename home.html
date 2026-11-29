@@ -543,7 +543,6 @@ document.addEventListener('load', function (e) {
     { key: 'athletes', title: 'Athlete profiles', by: null, all: LINK.athletes, tab: 'athletes' },
     { key: 'junior', title: 'Junior Hockey', gold: 'Hockey', by: null, all: SITE + 'scores-standings?tab=junior', tab: 'junior', share: SITE + 'scores-standings?strip=junior' },
     { key: 'local', title: 'Local scores', by: ['Unifor Local 444', 'logos/unifor-444.png'], all: LINK.scores, tab: 'scores' },
-    { key: 'pro', title: 'National scores', gold: 'scores', by: ['Unifor Local 2458', 'logos/unifor-2458.png'], all: LINK.pro, tab: 'pro' },
     { key: 'prohead', title: 'National headlines', gold: 'headlines', by: ['The D’Amore Group', 'logos/damore-group.png'], all: LINK.pro, tab: 'pro' }
   ];
   var SHARE_TEXT = { network: 'Watch the latest local highlights and interviews', local: 'Local scores', stories: 'The latest Windsor-Essex sports stories',
@@ -610,7 +609,7 @@ document.addEventListener('load', function (e) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeads);
   // rows run in ROWS order, below the search bar: stories, the Network, Game Day Snaps, athlete profiles, then Lancers Lounge, Saints Nation and High School Huddle, then the scores
   function fill(key, nodes, emptyText) {
-    var row = rowEl[key]; row.innerHTML = '';
+    var row = rowEl[key]; if (!row) return; row.innerHTML = '';
     if (!nodes.length) { row.appendChild(el('div', 'empty', emptyText)); return; }
     nodes.forEach(function (n) { row.appendChild(n); });
   }
@@ -1489,7 +1488,7 @@ document.addEventListener('load', function (e) {
         return b;
       }), 'Profiles are on the way.');
     });
-    proGames().then(function (g) { fill('pro', g.map(proCard), 'No pro games in the next few days.'); });
+    // (the National scores strip is gone: every score lives on the Scores page, from the logo bar and the ticker)
   }
   load();
   setInterval(function () { if (!vp.classList.contains('on')) load(); }, 3 * 60000);
