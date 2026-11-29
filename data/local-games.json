@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:02:08-05:00",
+ "updated": "2026-11-29T16:17:27-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -441,11 +441,11 @@
    "home_away": "H",
    "opponent": "London Nationals",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "live",
-   "our_score": 3,
-   "opp_score": 0,
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
    "result": null,
-   "note": "02:25 2nd",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15741"
    },
@@ -464,7 +464,7 @@
    "our_score": 2,
    "opp_score": 3,
    "result": null,
-   "note": "14:18 2nd",
+   "note": "04:21 2nd",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16729"
    },
@@ -2669,6 +2669,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "World Aquatics pulls two events from Canada over Russia, Belarus restrictions",
+   "summary": "",
+   "published": "2026-11-29T16:05-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-10-17.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "More Sports",
+   "url": "https://www.sportsnet.ca/more/article/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Texans’ Will Anderson Jr. leaves game against Ravens with injury",
    "summary": "",
@@ -2718,19 +2731,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/report-longtime-minor-leaguer-chase-wouters-set-for-nhl-debut-with-canucks/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Marlies sign veteran C Luke Kunin to PTO contract",
-   "summary": "",
-   "published": "2026-11-29T10:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Luke-Kunin.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/marlies-sign-veteran-c-luke-kunin-to-pto-contract/",
    "source": "Sportsnet"
   },
   {
@@ -2839,6 +2839,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-finish-the-job-for-bobrovsky-lose-to-penguins-in-ot/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Marlies sign veteran C Luke Kunin to PTO contract",
+   "summary": "",
+   "published": "2026-11-29T10:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Luke-Kunin.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/marlies-sign-veteran-c-luke-kunin-to-pto-contract/",
    "source": "Sportsnet"
   },
   {
@@ -3026,19 +3039,6 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/senators-drop-playoff-rematch-to-hurricanes/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Ducks’ Cutter Gauthier ties NHL record for most goals in a month",
-   "summary": "",
-   "published": "2026-11-28T21:34-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/gauthier.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/ducks-cutter-gauthier-ties-nhl-record-for-most-goals-in-a-month/",
    "source": "Sportsnet"
   },
   {
@@ -3953,7 +3953,7 @@
       "otl": 3,
       "pts": 27,
       "gf": 77,
-      "ga": 91,
+      "ga": 92,
       "strk": "W2"
      },
      {
@@ -4005,7 +4005,7 @@
       "l": 11,
       "otl": 3,
       "pts": 25,
-      "gf": 95,
+      "gf": 96,
       "ga": 92,
       "strk": "W4"
      },
@@ -4030,7 +4030,7 @@
       "otl": 3,
       "pts": 15,
       "gf": 68,
-      "ga": 108,
+      "ga": 109,
       "strk": "L2"
      }
     ]
@@ -4123,7 +4123,7 @@
       "l": 5,
       "otl": 0,
       "pts": 40,
-      "gf": 116,
+      "gf": 117,
       "ga": 73,
       "strk": "W1"
      },
@@ -4275,7 +4275,7 @@
       "otl": 3,
       "pts": 19,
       "gf": 76,
-      "ga": 132,
+      "ga": 133,
       "strk": "L4"
      },
      {
@@ -4327,7 +4327,7 @@
       "l": 5,
       "otl": 0,
       "pts": 50,
-      "gf": 167,
+      "gf": 168,
       "ga": 71,
       "strk": "W1"
      },
@@ -4375,7 +4375,7 @@
       "l": 5,
       "otl": 2,
       "pts": 42,
-      "gf": 136,
+      "gf": 137,
       "ga": 58,
       "strk": "L1"
      },
@@ -4460,7 +4460,7 @@
       "otl": 2,
       "pts": 16,
       "gf": 65,
-      "ga": 150,
+      "ga": 151,
       "strk": "L10"
      }
     ]
@@ -4550,8 +4550,8 @@
       "l": 10,
       "otl": 0,
       "pts": 26,
-      "gf": 73,
-      "ga": 84,
+      "gf": 74,
+      "ga": 85,
       "strk": "W6"
      },
      {
@@ -4586,8 +4586,8 @@
       "l": 14,
       "otl": 1,
       "pts": 17,
-      "gf": 77,
-      "ga": 108,
+      "gf": 78,
+      "ga": 109,
       "strk": "L3"
      },
      {
