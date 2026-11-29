@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T23:46:58-05:00",
- "today": "2026-11-28",
+ "updated": "2026-11-29T00:07:47-05:00",
+ "today": "2026-11-29",
  "range": [
-  "2026-11-25",
-  "2026-12-01"
+  "2026-11-26",
+  "2026-12-02"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "cfl_standings": {
    "ok": true,
@@ -111,62 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "junior-gojhl15725",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-11-25T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Stratford Warriors",
-   "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "final",
-   "our_score": 5,
-   "opp_score": 3,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15725"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
-   "id": "spitfires-ohl29238",
-   "team": "spitfires",
-   "sport": "Hockey",
-   "start": "2026-11-25T19:05:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Kitchener Rangers",
-   "location": "WFCU Centre, Windsor",
-   "status": "final",
-   "our_score": 4,
-   "opp_score": 7,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29238/"
-   }
-  },
-  {
-   "id": "junior-gs2960712",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-11-25T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Essex 73's",
-   "location": "Wheatley Area Arena",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 8,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960712?configuration=45"
-   },
-   "club": "Wheatley Sharks"
-  },
   {
    "id": "junior-ojhl16715",
    "team": "junior",
@@ -579,9 +523,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960765?configuration=45"
    },
    "club": "Essex 73's"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "junior-gojhl15747",
    "team": "junior",
@@ -619,7 +561,9 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960769?configuration=45"
    },
    "club": "Wheatley Sharks"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "junior-ojhl16736",
    "team": "junior",
@@ -1112,6 +1056,63 @@
    "club": "Wheatley Sharks"
   },
   {
+   "id": "spitfires-ohl29309",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2026-12-13T18:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Oshawa Generals",
+   "location": "Tribute Communities Centre, Oshawa",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://www.ticketmaster.ca/oshawa-generals-vs-windsor-spitfires-oshawa-ontario-12-13-2026/event/1000650CE9DD4423?refArtist=K8vZ9171IP7&f_simplified_filter=true&f_enable_merch_slot=true",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29309/"
+   }
+  },
+  {
+   "id": "junior-gojhl15789",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-13T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Hamilton Steel",
+   "location": "Chatham Memorial Arena, Chatham, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-gs2960884",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-12-13T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Blenheim Blades",
+   "location": "Blenheim Memorial Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960884?configuration=45"
+   },
+   "club": "Essex 73's"
+  },
+  {
    "id": "lancers-6372",
    "team": "lancers",
    "sport": "Women's Basketball",
@@ -1217,6 +1218,62 @@
  ],
  "last": [
   {
+   "id": "junior-gs2960712",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-11-25T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Essex 73's",
+   "location": "Wheatley Area Arena",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 8,
+   "result": "L",
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960712?configuration=45"
+   },
+   "club": "Wheatley Sharks"
+  },
+  {
+   "id": "spitfires-ohl29238",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2026-11-25T19:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Kitchener Rangers",
+   "location": "WFCU Centre, Windsor",
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 7,
+   "result": "L",
+   "note": "",
+   "links": {
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29238/"
+   }
+  },
+  {
+   "id": "junior-gojhl15725",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-11-25T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Stratford Warriors",
+   "location": "Vollmer Culture R.C., LaSalle, ON",
+   "status": "final",
+   "our_score": 5,
+   "opp_score": 3,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15725"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
    "id": "junior-gojhl15722",
    "team": "junior",
    "sport": "GOHL (Jr. B)",
@@ -1234,25 +1291,6 @@
     "gamecentre": "https://www.gohl.ca/stats/game-center/15722"
    },
    "club": "Chatham Maroons"
-  },
-  {
-   "id": "junior-gs2960705",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-11-22T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Blenheim Blades",
-   "location": "Blenheim Memorial Arena",
-   "status": "final",
-   "our_score": 4,
-   "opp_score": 2,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960705?configuration=45"
-   },
-   "club": "Essex 73's"
   },
   {
    "id": "junior-ojhl16707",
@@ -1293,24 +1331,6 @@
    "club": "Amherstburg Admirals"
   },
   {
-   "id": "spitfires-ohl29227",
-   "team": "spitfires",
-   "sport": "Hockey",
-   "start": "2026-11-21T19:05:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Peterborough Petes",
-   "location": "WFCU Centre, Windsor",
-   "status": "final",
-   "our_score": 6,
-   "opp_score": 4,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29227/"
-   }
-  },
-  {
    "id": "lancers-6230",
    "team": "lancers",
    "sport": "Men's Basketball",
@@ -1328,25 +1348,6 @@
     "boxscore": "https://golancers.ca/boxscore.aspx?id=6230",
     "recap": "https://golancers.ca/news/2026/11/22/mens-basketball-lancers-edged-by-visiting-thunderbirds.aspx"
    }
-  },
-  {
-   "id": "junior-gs2960681",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-11-21T18:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Blenheim Blades",
-   "location": "Blenheim Memorial Arena",
-   "status": "final",
-   "our_score": 4,
-   "opp_score": 6,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960681?configuration=45"
-   },
-   "club": "Wheatley Sharks"
   },
   {
    "id": "lancers-6208",
@@ -1423,25 +1424,6 @@
     "boxscore": "https://golancers.ca/boxscore.aspx?id=6249",
     "recap": "https://golancers.ca/news/2026/11/21/womens-volleyball-lancers-split-weekend-in-waterloo.aspx"
    }
-  },
-  {
-   "id": "junior-gojhl15710",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-11-20T19:45:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Woodstock Navy Vets",
-   "location": "Reeves C.C., Woodstock, ON",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15710"
-   },
-   "club": "LaSalle Vipers"
   },
   {
    "id": "junior-gs2960661",
@@ -1668,21 +1650,6 @@
   }
  ],
  "pro_games": [
-  {
-   "league": "pwhl",
-   "start": "2026-11-25T13:00:00-05:00",
-   "status": "final",
-   "home": "Montréal Victoire",
-   "away": "Boston Fleet",
-   "home_abbr": "MTL",
-   "away_abbr": "BOS",
-   "our_score": 3,
-   "opp_score": 5,
-   "location": "Boston Sports Institute | Wellesley",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/358"
-  },
   {
    "league": "pwhl",
    "start": "2026-11-29T20:00:00-05:00",
@@ -1924,6 +1891,36 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-13T14:00:00-05:00",
+   "status": "upcoming",
+   "home": "Hamilton Havoc",
+   "away": "Ottawa Charge",
+   "home_abbr": "HAM",
+   "away_abbr": "OTT",
+   "our_score": null,
+   "opp_score": null,
+   "location": "TD Coliseum | Hamilton",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/374"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-13T14:00:00-05:00",
+   "status": "upcoming",
+   "home": "Minnesota Frost",
+   "away": "Seattle Torrent",
+   "home_abbr": "MIN",
+   "away_abbr": "SEA",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Grand Casino Arena | St. Paul",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/375"
   }
  ],
  "pro_news": [
