@@ -697,7 +697,7 @@
     if (t.logo) { var im = new Image(); im.src = t.logo; im.alt = ''; im.loading = 'lazy'; im.className = 'pt-lg'; im.onerror = function () { im.replaceWith(badge()); }; r.appendChild(im); }
     else r.appendChild(badge());
     r.appendChild(el('b', 'pt-ab', g.local ? t.name : (t.abbr || nick(t.full || t.name).slice(0, 3).toUpperCase())));
-    if (showScore) r.appendChild(el('span', 'pt-sc', t.score == null ? '' : String(t.score)));
+    r.appendChild(el('span', 'pt-sc', showScore && t.score != null ? String(t.score) : ''));   // always three cells, so both rows line up
     return r;
   }
   function tkCard(g, target, o) {
@@ -1085,5 +1085,12 @@
     '.pt-allh + .pt-scores .pt-grid .pt-st{order:-1;display:flex;justify-content:flex-start;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}' +
     '.pt-allh + .pt-scores .pt-grid .pt-st .pt-lgn{margin-left:auto}.pt-allh + .pt-scores .pt-grid .pt-s2{max-width:none}' +
     '.pt-allh + .pt-scores .pt-grid .pt-r{grid-template-columns:22px minmax(0,1fr) 32px}';
+  // score cards: full team names, never cut off. Both teams share one grid (logo | name | score), so the scores
+  // line up and the name column is as wide as the longer name; in score grids a long name wraps to a second line
+  PRO_CSS += '.pt-rows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:7px;row-gap:5px;align-items:center}' +
+    '.pt-r{display:contents}.pt-r > *{min-width:0}.pt-sc{text-align:right;min-width:22px}' +
+    '.pt-loc .pt-ab{overflow:visible;text-overflow:clip;white-space:nowrap}' +
+    '.pt-grid .pt-ab,.pt-grid .pt-loc .pt-ab{white-space:normal;line-height:1.15;overflow-wrap:anywhere}' +
+    '.pt-grid .pt-card .pt-rows{grid-template-columns:auto minmax(0,1fr) auto}';
   window.PPGuide = { render: render, allScores: allScores };
 })();
