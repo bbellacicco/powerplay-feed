@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:46:56-05:00",
+ "updated": "2026-11-29T06:32:22-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   "highschool": {
    "ok": false,
@@ -1609,24 +1609,6 @@
    "note": "W - 6th, M - 13th",
    "links": {
     "recap": "https://golancers.ca/news/2026/10/19/lancer-golf-closes-out-season-at-oua-championships.aspx"
-   }
-  },
-  {
-   "id": "saints-cjfl45932111",
-   "team": "saints",
-   "sport": "Football",
-   "start": "2026-10-10T00:00:00-04:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "London Beefeaters",
-   "location": "Acumen Stadium, Windsor, ON, Canada",
-   "status": "final",
-   "our_score": 19,
-   "opp_score": 26,
-   "result": "L",
-   "note": "CJFL",
-   "links": {
-    "gamecentre": "https://www.cjfl.org/game/show/45932111"
    }
   },
   {
