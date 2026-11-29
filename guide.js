@@ -435,7 +435,8 @@
   var PRO_RANK = { nhl: 0, nfl: 1, nba: 2, mlb: 3, cfl: 4, pwhl: 5, ncaaf: 6, ncaam: 7 };
   var PRO_LOCAL = { cfl: /argonauts|tiger-cats/i, pwhl: /sceptres/i };
   var PPICK = { lg: '', team: '', more1: false, more2: false };
-  var proNews = [], proVids = [];   // the National Hub's top: news, the scores bar's league and where it was scrolled   // the league and team picked, and "show all"
+  var proNews = [], proVids = [], collNews = {};   // collNews: U.S. college stories straight from ESPN (the scrapers don't collect them)
+  function newsPool() { return proNews.concat(collNews.ncaaf || [], collNews.ncaam || []); }   // the National Hub's top: news, the scores bar's league and where it was scrolled   // the league and team picked, and "show all"
   function proHubLink(tab) { return PRO_HUB + '?tab=' + tab; }
   function nick(n) { n = String(n || ''); var w = n.split(' '), two = w.length > 2 && /^(red|maple|blue|golden|white|trail|black|tiger)$/i.test(w[w.length - 2]); return w.slice(two ? -2 : -1).join(' ') || n; }
   function espnGame(lg, e) {
@@ -462,6 +463,13 @@
       });
     });
     jobs.push(getJSON('network.json').then(function (j) { proVids = (j && j.pro) || []; return []; }));
+    // the NCAA FB / NCAA BB tabs: their news comes from ESPN (written stories only; ESPN's video clips are left out)
+    if (only && PRO_GROUP[only]) jobs.push(fetch('https://site.api.espn.com/apis/site/v2/sports/' + PRO_PATH[only] + '/news?limit=40')
+      .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
+        collNews[only] = ((j && j.articles) || []).filter(function (a) { return a.headline && a.links && a.links.web && a.links.web.href && a.type !== 'Media'; })
+          .map(function (a) { return { league: only, headline: a.headline, url: a.links.web.href, image: (a.images && a.images[0] && a.images[0].url) || '', published: a.published || a.lastModified || '', source: 'ESPN' }; });
+        return [];
+      }));
     jobs.push(getJSON('local-games.json').then(function (j) {
       proNews = ((j && j.pro_news) || []).concat((j && j.more_news) || []);
       return ((j && j.pro_games) || []).concat((j && j.pro_ahead) || []).map(function (g) {
@@ -806,7 +814,7 @@
     var dd = Math.round(h / 24); return dd + (dd === 1 ? ' day ago' : ' days ago');
   }
   function proTop(o) {
-    var seen = {}, items = proNews.filter(function (x) { if (!x || !x.headline || !x.url || seen[x.url] || !PRO_NAME[x.league] || (o.league && x.league !== o.league)) return false; /* the hub's leagues only */ seen[x.url] = 1; return true; })
+    var seen = {}, items = newsPool().filter(function (x) { if (!x || !x.headline || !x.url || seen[x.url] || !PRO_NAME[x.league] || (o.league && x.league !== o.league)) return false; /* the hub's leagues only */ seen[x.url] = 1; return true; })
       .sort(function (a, b) { return a.published < b.published ? 1 : -1; });
     if (!items.length) return null;
     // the big box (Scores tab): the big leagues only, never a PWHL item or a roster / training-camp notice
@@ -924,7 +932,7 @@
   }
   // Top stories: the stories with pictures after the big one and the headlines
   function proStoryStrip(o, box) {
-    var seen = {}, items = proNews.filter(function (x) { if (!x || !x.headline || !x.url || !x.image || seen[x.url] || !PRO_NAME[x.league] || (o.league && x.league !== o.league)) return false; seen[x.url] = 1; return true; })
+    var seen = {}, items = newsPool().filter(function (x) { if (!x || !x.headline || !x.url || !x.image || seen[x.url] || !PRO_NAME[x.league] || (o.league && x.league !== o.league)) return false; seen[x.url] = 1; return true; })
       .sort(function (a, b) { return a.published < b.published ? 1 : -1; });
     var used = {}; [].forEach.call(box.querySelectorAll('.pt-top a'), function (a) { used[a.href] = 1; });
     var MINOR2 = /\b(roster|training camp|transactions?|waivers)\b/i;
