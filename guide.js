@@ -1090,7 +1090,8 @@
   PRO_CSS += '.pt-rows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:7px;row-gap:5px;align-items:center}' +
     '.pt-r{display:contents}.pt-r > *{min-width:0}.pt-sc{text-align:right;min-width:22px}' +
     '.pt-loc .pt-ab{overflow:visible;text-overflow:clip;white-space:nowrap}' +
-    '.pt-grid .pt-ab,.pt-grid .pt-loc .pt-ab{white-space:normal;line-height:1.15;overflow-wrap:anywhere}' +
-    '.pt-grid .pt-card .pt-rows{grid-template-columns:auto minmax(0,1fr) auto}';
+    '.pt-grid .pt-ab,.pt-grid .pt-loc .pt-ab{white-space:normal;line-height:1.15;overflow-wrap:normal;word-break:keep-all;hyphens:none}' +   /* wrap between words only, never inside one */
+    '@media (max-width:760px){.pt-grid .pt-ab,.pt-grid .pt-loc .pt-ab{font-size:clamp(11.5px,3.4vw,13.5px)}.pt-grid .pt-card .pt-rows{column-gap:5px}}' +
+    '.pt-grid .pt-card .pt-rows{grid-template-columns:auto minmax(min-content,1fr) auto}';
   window.PPGuide = { render: render, allScores: allScores };
 })();
