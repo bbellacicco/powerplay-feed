@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:02:13-05:00",
+ "updated": "2026-11-29T15:17:13-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 37
+   "count": 38
   },
   "club_news": {
    "ok": true,
@@ -441,11 +441,11 @@
    "home_away": "H",
    "opponent": "London Nationals",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "live",
-   "our_score": 1,
-   "opp_score": 0,
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
    "result": null,
-   "note": "04:39 1st",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15741"
    },
@@ -461,10 +461,10 @@
    "opponent": "King Rebellion",
    "location": "Zancor Centre",
    "status": "live",
-   "our_score": 0,
-   "opp_score": 0,
+   "our_score": 1,
+   "opp_score": 1,
    "result": null,
-   "note": "20:00 1st",
+   "note": "12:43 1st",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16729"
    },
@@ -2745,6 +2745,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "NFL Week 12 preview: Purdy-less 49ers host Seahawks",
+   "summary": "Mac Jones is being thrust into the spotlight Sunday as the 49ers host the Seahawks. Kellen Forrest breaks down how Jones might fare in the big NFC West clash and more in his Week 12 preview.",
+   "published": "2026-11-28T13:22-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/10/SN-TEMPLATE-5.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-12-preview-purdy-less-49ers-host-seahawks/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "mlb",
    "headline": "MLB off-season transaction tracker: The top free-agent signings and trades",
    "summary": "",
@@ -3628,6 +3641,19 @@
   },
   {
    "league": "mlb",
+   "headline": "Watch Taira (11 a.m. ET) & Jazz (1 p.m.) press conferences Monday",
+   "summary": "",
+   "published": "2026-11-29T14:57-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/jwhmnufssq5khudozqdw",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "url": "https://www.mlb.com/bluejays/news/watch-mlb-press-conferences-on-monday-nov-30",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
    "headline": "Here's how Chisholm can find the sweet spot in Toronto",
    "summary": "",
    "published": "2026-11-27T20:09-05:00",
@@ -3654,19 +3680,6 @@
   },
   {
    "league": "mlb",
-   "headline": "Blue Jays bring in Japanese ERA leader Taira on five-year deal",
-   "summary": "",
-   "published": "2026-11-27T14:32-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/eqt27li9nvxuwwd9i3g7",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "url": "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
    "headline": "Solve today's Blue Jays trivia puzzle",
    "summary": "",
    "published": "2026-02-03T10:22-05:00",
@@ -3680,15 +3693,15 @@
   },
   {
    "league": "mlb",
-   "headline": "Each team's best single-game performance of '26",
+   "headline": "Blue Jays bring in Japanese ERA leader Taira on five-year deal",
    "summary": "",
-   "published": "2026-11-27T22:06-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cncokwcun6grj2syt2ac",
+   "published": "2026-11-27T14:32-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/eqt27li9nvxuwwd9i3g7",
    "video": false,
    "teams": [
     "Toronto Blue Jays"
    ],
-   "url": "https://www.mlb.com/bluejays/news/each-team-s-best-single-game-performance-in-2026",
+   "url": "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract",
    "source": "Team site"
   },
   {
@@ -3715,6 +3728,19 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/milb/prospects/bluejays/",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Each team's best single-game performance of '26",
+   "summary": "",
+   "published": "2026-11-27T22:06-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cncokwcun6grj2syt2ac",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "url": "https://www.mlb.com/bluejays/news/each-team-s-best-single-game-performance-in-2026",
    "source": "Team site"
   },
   {
@@ -3780,19 +3806,6 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/bluejays/news/kaima-taira-bringing-unique-fastball-to-mlb",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Why the 2026 rookie class might have been the best ever",
-   "summary": "",
-   "published": "2026-11-23T19:26-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cw9p4lhtusd8l1yhi58k",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "url": "https://www.mlb.com/bluejays/news/analyzing-success-of-2026-mlb-rookie-class",
    "source": "Team site"
   }
  ],
@@ -3942,7 +3955,7 @@
       "otl": 1,
       "pts": 33,
       "gf": 109,
-      "ga": 95,
+      "ga": 96,
       "strk": "L1"
      },
      {
@@ -4019,7 +4032,7 @@
       "otl": 3,
       "pts": 25,
       "gf": 95,
-      "ga": 90,
+      "ga": 91,
       "strk": "W4"
      },
      {
@@ -4042,7 +4055,7 @@
       "l": 16,
       "otl": 3,
       "pts": 15,
-      "gf": 66,
+      "gf": 67,
       "ga": 108,
       "strk": "L2"
      }
@@ -4172,7 +4185,7 @@
       "l": 13,
       "otl": 4,
       "pts": 22,
-      "gf": 68,
+      "gf": 69,
       "ga": 103,
       "strk": "L1"
      }
@@ -4228,7 +4241,7 @@
       "otl": 5,
       "pts": 33,
       "gf": 103,
-      "ga": 84,
+      "ga": 85,
       "strk": "W5"
      },
      {
@@ -4239,7 +4252,7 @@
       "l": 10,
       "otl": 3,
       "pts": 31,
-      "gf": 87,
+      "gf": 88,
       "ga": 80,
       "strk": "L1"
      },
@@ -4364,8 +4377,8 @@
       "l": 4,
       "otl": 3,
       "pts": 47,
-      "gf": 120,
-      "ga": 61,
+      "gf": 121,
+      "ga": 62,
       "strk": "L1"
      },
      {
@@ -4376,8 +4389,8 @@
       "l": 8,
       "otl": 2,
       "pts": 42,
-      "gf": 151,
-      "ga": 98,
+      "gf": 152,
+      "ga": 99,
       "strk": "L1"
      },
      {
@@ -4388,7 +4401,7 @@
       "l": 5,
       "otl": 2,
       "pts": 42,
-      "gf": 135,
+      "gf": 136,
       "ga": 58,
       "strk": "L1"
      },
@@ -4400,8 +4413,8 @@
       "l": 6,
       "otl": 1,
       "pts": 39,
-      "gf": 102,
-      "ga": 55,
+      "gf": 103,
+      "ga": 56,
       "strk": "W6"
      },
      {
@@ -4448,8 +4461,8 @@
       "l": 21,
       "otl": 2,
       "pts": 18,
-      "gf": 80,
-      "ga": 141,
+      "gf": 81,
+      "ga": 142,
       "strk": "L3"
      },
      {
@@ -4473,7 +4486,7 @@
       "otl": 2,
       "pts": 16,
       "gf": 65,
-      "ga": 149,
+      "ga": 150,
       "strk": "L10"
      }
     ]
@@ -4712,8 +4725,8 @@
       "l": 11,
       "otl": 3,
       "pts": 25,
-      "gf": 82,
-      "ga": 94,
+      "gf": 83,
+      "ga": 96,
       "strk": "L1"
      },
      {
@@ -4724,8 +4737,8 @@
       "l": 13,
       "otl": 1,
       "pts": 19,
-      "gf": 91,
-      "ga": 121,
+      "gf": 93,
+      "ga": 122,
       "strk": "L2"
      },
      {
