@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:47:31-05:00",
+ "updated": "2026-11-29T23:02:08-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -1656,7 +1656,7 @@
   {
    "league": "pwhl",
    "start": "2026-11-29T20:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "San Jose Sea Lions",
    "away": "Seattle Torrent",
    "home_abbr": "SJ",
@@ -1664,7 +1664,7 @@
    "our_score": 1,
    "opp_score": 3,
    "location": "Tech CU Arena | San Jose",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/363"
   },
@@ -4778,6 +4778,18 @@
       "strk": "2W"
      },
      {
+      "name": "San Jose Sea Lions",
+      "abbr": "SJ",
+      "gp": 1,
+      "w": 1,
+      "l": 0,
+      "otl": 0,
+      "pts": 3,
+      "gf": 3,
+      "ga": 1,
+      "strk": "1W"
+     },
+     {
       "name": "Toronto Sceptres",
       "abbr": "TOR",
       "gp": 2,
@@ -4828,26 +4840,14 @@
      {
       "name": "Seattle Torrent",
       "abbr": "SEA",
-      "gp": 0,
+      "gp": 1,
       "w": 0,
-      "l": 0,
+      "l": 1,
       "otl": 0,
       "pts": 0,
       "gf": 1,
       "ga": 3,
-      "strk": ""
-     },
-     {
-      "name": "San Jose Sea Lions",
-      "abbr": "SJ",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "otl": 0,
-      "pts": 0,
-      "gf": 3,
-      "ga": 1,
-      "strk": ""
+      "strk": "1L"
      },
      {
       "name": "Detroit Clutch",
