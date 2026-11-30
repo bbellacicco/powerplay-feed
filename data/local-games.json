@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:02:12-05:00",
+ "updated": "2026-11-29T20:08:17-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -483,7 +483,7 @@
    "our_score": 1,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 2nd",
+   "note": "18:34 2nd",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15743"
    },
@@ -1656,15 +1656,15 @@
   {
    "league": "pwhl",
    "start": "2026-11-29T20:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "San Jose Sea Lions",
    "away": "Seattle Torrent",
    "home_abbr": "SJ",
    "away_abbr": "SEA",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Tech CU Arena | San Jose",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/363"
   },
@@ -2776,6 +2776,21 @@
   },
   {
    "league": "mlb",
+   "headline": "Blue Jays, Adrian Morejon agree to historic five-year, $115M contract",
+   "summary": "By agreeing to a record contract with reliever Adrian Morejon on Saturday, the Blue Jays bolstered their pitching staff with their third major free-agent signing in five days.",
+   "published": "2026-11-28T17:00-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/morejon.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "sn_team_count": 2,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/report-blue-jays-adrian-morejon-agree-to-historic-five-year-115m-contract/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "mlb",
    "headline": "MLB off-season transaction tracker: The top free-agent signings and trades",
    "summary": "",
    "published": "2026-11-19T19:57-05:00",
@@ -2827,21 +2842,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "mlb",
-   "headline": "Blue Jays, Adrian Morejon agree to historic five-year, $115M contract",
-   "summary": "By agreeing to a record contract with reliever Adrian Morejon on Saturday, the Blue Jays bolstered their pitching staff with their third major free-agent signing in five days.",
-   "published": "2026-11-28T17:00-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/morejon.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 2,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/report-blue-jays-adrian-morejon-agree-to-historic-five-year-115m-contract/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Doncic keys fourth-quarter burst as Lakers hold off Grizzlies",
    "summary": "",
@@ -2865,6 +2865,32 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/wembanyama-has-40-points-seven-blocks-to-power-spurs-past-celtics/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Avdija departs Trail Blazers’ game against Pelicans with injury",
+   "summary": "",
+   "published": "2026-11-29T20:02-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/02/Untitled-design-61.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/avdija-departs-trail-blazers-game-against-pelicans-with-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada’s Avery Howell scores 26, No. 16 Washington crushes UMass",
+   "summary": "",
+   "published": "2026-11-29T19:57-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/03/howell.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/basketball/article/canadas-avery-howell-scores-26-no-16-washington-crushes-umass/",
    "source": "Sportsnet"
   },
   {
@@ -2999,63 +3025,6 @@
    "sn_team_count": 0,
    "sport": "Auto Racing",
    "url": "https://www.sportsnet.ca/formula-1/article/mercedes-driver-kimi-antonelli-wins-qatar-grand-prix/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canadian teen golfer Anna Huang wins fifth European tour title",
-   "summary": "",
-   "published": "2026-11-29T11:36-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/08/Huang-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/golf/article/canadian-teen-golfer-anna-huang-wins-fifth-european-tour-title/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Maple Leafs haven’t asked Nylander for a trade list",
-   "summary": "",
-   "published": "2026-11-28T21:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177072280.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-havent-asked-nylander-for-a-trade-list/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Which teams are in on Simon Edvinsson as deadline nears?",
-   "summary": "",
-   "published": "2026-11-28T21:31-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Simon-Edvinsson.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Red Wings",
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 8,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/which-teams-are-in-on-simon-edvinsson-as-deadline-nears/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Flyers’ Matvei Michkov out vs. Islanders with illness",
-   "summary": "",
-   "published": "2026-11-28T19:12-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177105883.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-out-vs-islanders-with-illness/",
    "source": "Sportsnet"
   },
   {
@@ -4541,7 +4510,7 @@
       "l": 11,
       "otl": 1,
       "pts": 27,
-      "gf": 103,
+      "gf": 104,
       "ga": 100,
       "strk": "W3"
      },
@@ -4666,7 +4635,7 @@
       "l": 7,
       "otl": 3,
       "pts": 29,
-      "gf": 81,
+      "gf": 82,
       "ga": 60,
       "strk": "L2"
      },
@@ -4679,7 +4648,7 @@
       "otl": 4,
       "pts": 28,
       "gf": 82,
-      "ga": 66,
+      "ga": 67,
       "strk": "W3"
      },
      {
@@ -4727,7 +4696,7 @@
       "otl": 3,
       "pts": 17,
       "gf": 78,
-      "ga": 113,
+      "ga": 114,
       "strk": "L3"
      },
      {
