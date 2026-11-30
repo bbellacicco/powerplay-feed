@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:16:59-05:00",
+ "updated": "2026-11-29T19:37:20-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -62,8 +62,8 @@
    "count": 0
   },
   "cfl_news": {
-   "ok": false,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "count": 30
   },
   "standings_ohl": {
    "ok": true,
@@ -483,7 +483,7 @@
    "our_score": 0,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 1st",
+   "note": "09:17 1st",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15743"
    },
@@ -2629,6 +2629,19 @@
   },
   {
    "league": "nhl",
+   "headline": "Canucks D Elias Pettersson exits vs. Bruins with apparent injury",
+   "summary": "Canucks blue liner Elias Pettersson exited Sunday’s game in the second period and did not return at the start of the third after suffering an apparent injury.",
+   "published": "2026-11-29T19:20-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/dpetey.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/canucks-d-elias-pettersson-exits-vs-bruins-with-apparent-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Bruins’ Elias Lindholm exits against Canucks with upper-body injury",
    "summary": "Centre Elias Lindholm exited Sunday’s game after suffering an upper-body injury in the first period and the team announced that he would not return.",
    "published": "2026-11-29T18:13-05:00",
@@ -2651,19 +2664,6 @@
    "sn_team_count": 0,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/basketball/article/canada-with-spot-secured-falls-to-argentina-at-fiba-americas-world-cup-qualifying/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Fairbairn drills overtime winner as Texans rally to beat Ravens",
-   "summary": "C.J. Stroud threw for 346 yards and two touchdowns, and Ka’imi Fairbairn’s 57-yard field goal in overtime lifted the Houston Texans to a 26-23 win over the Baltimore Ravens on Sunday.",
-   "published": "2026-11-29T16:54-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-1-8.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/fairbairn-drills-overtime-winner-as-texans-rally-to-beat-ravens/",
    "source": "Sportsnet"
   },
   {
@@ -2814,6 +2814,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "Fairbairn drills overtime winner as Texans rally to beat Ravens",
+   "summary": "C.J. Stroud threw for 346 yards and two touchdowns, and Ka’imi Fairbairn’s 57-yard field goal in overtime lifted the Houston Texans to a 26-23 win over the Baltimore Ravens on Sunday.",
+   "published": "2026-11-29T16:54-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-1-8.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/fairbairn-drills-overtime-winner-as-texans-rally-to-beat-ravens/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "Doncic keys fourth-quarter burst as Lakers hold off Grizzlies",
    "summary": "",
@@ -2958,19 +2971,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/report-longtime-minor-leaguer-chase-wouters-set-for-nhl-debut-with-canucks/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 12 preview: Mendoza looks to shine in primetime",
-   "summary": "Mac Jones is being thrust into the spotlight Sunday as the 49ers host the Seahawks. Kellen Forrest breaks down how Jones might fare in the big NFC West clash and more in his Week 12 preview.",
-   "published": "2026-11-28T13:22-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-16.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-12-preview-purdy-less-49ers-host-seahawks/",
    "source": "Sportsnet"
   },
   {
@@ -3578,9 +3578,9 @@
   },
   {
    "league": "mlb",
-   "headline": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal (source)",
+   "headline": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal",
    "summary": "",
-   "published": "2026-11-28T22:50-05:00",
+   "published": "2026-11-29T19:33-05:00",
    "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/adjgtnr36qcfnfvswupd",
    "video": false,
    "teams": [
@@ -4540,7 +4540,7 @@
       "otl": 1,
       "pts": 27,
       "gf": 102,
-      "ga": 97,
+      "ga": 99,
       "strk": "W3"
      },
      {
@@ -4664,7 +4664,7 @@
       "l": 7,
       "otl": 3,
       "pts": 29,
-      "gf": 79,
+      "gf": 81,
       "ga": 60,
       "strk": "L2"
      },
@@ -4676,7 +4676,7 @@
       "l": 5,
       "otl": 4,
       "pts": 28,
-      "gf": 79,
+      "gf": 81,
       "ga": 65,
       "strk": "W3"
      },
@@ -4725,7 +4725,7 @@
       "otl": 3,
       "pts": 17,
       "gf": 78,
-      "ga": 111,
+      "ga": 113,
       "strk": "L3"
      },
      {
