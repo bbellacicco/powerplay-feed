@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:17:10-05:00",
+ "updated": "2026-11-29T21:32:05-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -479,11 +479,11 @@
    "home_away": "H",
    "opponent": "Stratford Warriors",
    "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 2,
    "opp_score": 0,
-   "result": null,
-   "note": "02:23 3rd",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15743"
    },
@@ -1664,7 +1664,7 @@
    "our_score": 1,
    "opp_score": 0,
    "location": "Tech CU Arena | San Jose",
-   "note": "08:56 2nd",
+   "note": "02:06 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/363"
   },
@@ -2629,6 +2629,19 @@
   },
   {
    "league": "mlb",
+   "headline": "Reports: Seiya Suzuki, Michael King sign with Padres",
+   "summary": "Seiya Suzuki agreed to a deal with the San Diego Padres, Ken Rosenthal of The Athletic reported on Sunday.",
+   "published": "2026-11-29T21:20-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/10/seiya-suzuki.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/reports-seiya-suzuki-michael-king-sign-with-padres/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "mlb",
    "headline": "Blue Jays make Adrian Morejon signing official",
    "summary": "The Toronto Blue Jays announced that lefty reliever Adrian Morejon has agreed to a five-year, $115 million contract with the team, setting in stone their third major signing of the off-season.",
    "published": "2026-11-29T19:39-05:00",
@@ -2707,19 +2720,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/bruins-elias-lindholm-exits-against-canucks-with-upper-body-injury/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Kaiser’s late goal lifts Blackhawks past Wild for fifth straight win",
-   "summary": "",
-   "published": "2026-11-29T17:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-10-21.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/article/kaisers-late-goal-lifts-blackhawks-past-wild-for-fifth-straight-win/",
    "source": "Sportsnet"
   },
   {
@@ -2809,7 +2809,7 @@
    "headline": "MLB off-season transaction tracker: The top free-agent signings and trades",
    "summary": "",
    "published": "2026-11-19T19:57-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/08/Kevin-Gausman.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/03/Chicago-Cubs-Seiya-Suzuki.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
@@ -2897,6 +2897,19 @@
   },
   {
    "league": "other",
+   "headline": "Kaiser’s late goal lifts Blackhawks past Wild for fifth straight win",
+   "summary": "",
+   "published": "2026-11-29T17:14-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-10-21.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/article/kaisers-late-goal-lifts-blackhawks-past-wild-for-fifth-straight-win/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
    "headline": "Canada’s Avery Howell scores 26, No. 16 Washington crushes UMass",
    "summary": "",
    "published": "2026-11-29T19:57-05:00",
@@ -2971,21 +2984,6 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-remain-overly-reliant-on-stars-despite-comeback-over-kraken/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Maple Leafs can’t finish the job for Bobrovsky, lose to Penguins in OT",
-   "summary": "Instead of celebrating a winning return in the midst of a challenging season, Sergei Bobrovsky let out a scream of frustration. The Maple Leafs gave up a late lead in Pittsburgh, denying their goaltender a victory.",
-   "published": "2026-11-29T00:44-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/newbob.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-cant-finish-the-job-for-bobrovsky-lose-to-penguins-in-ot/",
    "source": "Sportsnet"
   },
   {
@@ -4170,14 +4168,14 @@
      {
       "name": "Wellington Dukes",
       "abbr": "WEL",
-      "gp": 28,
-      "w": 17,
+      "gp": 29,
+      "w": 18,
       "l": 7,
       "otl": 4,
-      "pts": 38,
+      "pts": 40,
       "gf": 124,
       "ga": 89,
-      "strk": "W3"
+      "strk": "W4"
      },
      {
       "name": "Newmarket Hurricanes",
@@ -4266,14 +4264,14 @@
      {
       "name": "Lindsay Muskies",
       "abbr": "LIN",
-      "gp": 26,
+      "gp": 27,
       "w": 7,
-      "l": 17,
+      "l": 18,
       "otl": 2,
       "pts": 16,
       "gf": 87,
       "ga": 131,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Toronto Warriors",
@@ -4470,26 +4468,38 @@
      {
       "name": "Chatham Maroons",
       "abbr": "CHA",
-      "gp": 22,
-      "w": 17,
+      "gp": 23,
+      "w": 18,
       "l": 5,
       "otl": 0,
-      "pts": 34,
+      "pts": 36,
       "gf": 109,
       "ga": 63,
-      "strk": "W6"
+      "strk": "W7"
      },
      {
       "name": "Listowel Cyclones",
       "abbr": "LIS",
-      "gp": 24,
-      "w": 13,
+      "gp": 25,
+      "w": 14,
       "l": 8,
       "otl": 3,
-      "pts": 29,
-      "gf": 94,
+      "pts": 31,
+      "gf": 95,
       "ga": 84,
-      "strk": "L1"
+      "strk": "W1"
+     },
+     {
+      "name": "Elmira Sugar Kings",
+      "abbr": "ELM",
+      "gp": 26,
+      "w": 14,
+      "l": 11,
+      "otl": 1,
+      "pts": 29,
+      "gf": 106,
+      "ga": 101,
+      "strk": "W4"
      },
      {
       "name": "LaSalle Vipers",
@@ -4506,26 +4516,14 @@
      {
       "name": "Stratford Warriors",
       "abbr": "SFD",
-      "gp": 21,
+      "gp": 22,
       "w": 13,
-      "l": 7,
+      "l": 8,
       "otl": 1,
       "pts": 27,
       "gf": 78,
       "ga": 70,
-      "strk": "W1"
-     },
-     {
-      "name": "Elmira Sugar Kings",
-      "abbr": "ELM",
-      "gp": 25,
-      "w": 13,
-      "l": 11,
-      "otl": 1,
-      "pts": 27,
-      "gf": 106,
-      "ga": 100,
-      "strk": "W3"
+      "strk": "L1"
      },
      {
       "name": "Strathroy Rockets",
@@ -4655,14 +4653,14 @@
      {
       "name": "Ayr Centennials",
       "abbr": "AYR",
-      "gp": 21,
+      "gp": 22,
       "w": 12,
-      "l": 5,
+      "l": 6,
       "otl": 4,
       "pts": 28,
-      "gf": 82,
+      "gf": 83,
       "ga": 69,
-      "strk": "W3"
+      "strk": "L1"
      },
      {
       "name": "Pelham Panthers",
@@ -4727,14 +4725,14 @@
      {
       "name": "Welland Canadians",
       "abbr": "WEL",
-      "gp": 25,
+      "gp": 26,
       "w": 3,
-      "l": 21,
+      "l": 22,
       "otl": 1,
       "pts": 7,
       "gf": 52,
-      "ga": 140,
-      "strk": "L5"
+      "ga": 141,
+      "strk": "L6"
      }
     ]
    }
