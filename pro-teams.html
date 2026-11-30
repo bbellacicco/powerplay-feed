@@ -141,6 +141,12 @@
     th:first-child, td:first-child { width: 34%; } th, .sgrid th { font-size: 9.5px; letter-spacing: 0; white-space: normal; overflow: visible; overflow-wrap: anywhere; line-height: 1.15; vertical-align: bottom; } }
   /* phones: the team page's tab strip (News, Schedule, Standings, Stats) never runs into the next box */
   @media (max-width: 560px) { .ttabs button { font-size: clamp(9px, 2.7vw, 11px); letter-spacing: 0; padding: 9px 1px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+  /* playoff picture (NHL wild card, NFL / NBA seeding) */
+  .sd { display: inline-block; min-width: 30px; margin-right: 4px; font-size: 11px; font-weight: 900; color: var(--accent); }
+  tr.cut td { border-top: 2px solid var(--accent); }
+  tr.out td { opacity: .55; }
+  .ponote { color: var(--muted); font-size: 12px; margin-top: 6px; line-height: 1.35; }
+  @media (max-width: 480px) { .sd { min-width: 22px; font-size: 10px; margin-right: 2px; } }
 </style>
 </head>
 <body>
@@ -534,6 +540,54 @@
       if (rest.length) sh.appendChild(storyStrip(rest)); else sb.remove();
     });
   }
+  // ---------- the playoff picture: NHL wild card, NFL and NBA playoff seeding (from ESPN; every team treated the same) ----------
+  var PO_TAB = { nhl: 'Wild Card', nfl: 'Playoffs', nba: 'Playoffs' };
+  function stv(e) { var o = {}; (e.stats || []).forEach(function (x) { o[x.name] = { v: Number(x.value), d: x.displayValue }; }); return o; }
+  function poTable(title, cols, rows, note) {
+    var w = el('div'); w.appendChild(el('h3', null, title));
+    var sc = el('div', 'tscroll'), tb = el('table'), hr = el('tr'); hr.appendChild(el('th', null, 'Team')); cols.forEach(function (c) { hr.appendChild(el('th', null, c[0])); }); tb.appendChild(hr);
+    rows.forEach(function (r) {
+      var s = stv(r.e), tr = el('tr', r.cls || null), td = el('td');
+      td.appendChild(el('span', 'sd', r.tag)); td.appendChild(document.createTextNode(r.e.team.shortDisplayName || r.e.team.displayName)); tr.appendChild(td);
+      cols.forEach(function (c) { tr.appendChild(el('td', null, s[c[1]] && s[c[1]].d != null ? String(s[c[1]].d) : '')); });
+      tb.appendChild(tr);
+    });
+    sc.appendChild(tb); w.appendChild(sc);
+    if (note) w.appendChild(el('div', 'ponote', note));
+    return w;
+  }
+  function playoffPicture() {
+    var base = 'https://site.api.espn.com/apis/v2/sports/' + L.path + '/standings';
+    if (LG === 'nhl') return getJ(base + '?level=3').then(function (j) {
+      // the top three in each division, then the two wild cards (points, then fewer games played, then regulation wins)
+      var cols = [['GP', 'gamesPlayed'], ['W', 'wins'], ['L', 'losses'], ['OTL', 'otLosses'], ['PTS', 'points']];
+      var rank = function (a, b) { var x = stv(a), y = stv(b); return (y.points ? y.points.v : 0) - (x.points ? x.points.v : 0) || (x.gamesPlayed ? x.gamesPlayed.v : 0) - (y.gamesPlayed ? y.gamesPlayed.v : 0) || (y.regWins ? y.regWins.v : 0) - (x.regWins ? x.regWins.v : 0); };
+      return ((j && j.children) || []).map(function (conf) {
+        var rows = [], rest = [];
+        (conf.children || []).forEach(function (dv) {
+          var list = ((dv.standings && dv.standings.entries) || []).slice().sort(rank), ab = String(dv.name || '').charAt(0).toUpperCase();
+          list.slice(0, 3).forEach(function (e, i) { rows.push({ e: e, tag: ab + (i + 1), cls: rows.length && i === 0 ? 'cut' : '' }); });
+          rest = rest.concat(list.slice(3));
+        });
+        rest.sort(rank).forEach(function (e, i) { rows.push({ e: e, tag: i < 2 ? 'WC' + (i + 1) : '', cls: (i === 0 || i === 2 ? 'cut' : '') + (i >= 2 ? ' out' : '') }); });
+        return poTable(conf.name, cols, rows, 'Top three in each division make the playoffs, plus two wild cards. Below the second line: out for now.');
+      });
+    });
+    return getJ(base + '?level=2').then(function (j) {
+      var nfl = LG === 'nfl';
+      var cols = nfl ? [['W', 'wins'], ['L', 'losses'], ['T', 'ties'], ['PCT', 'winPercent']] : [['W', 'wins'], ['L', 'losses'], ['PCT', 'winPercent'], ['GB', 'gamesBehind']];
+      return ((j && j.children) || []).map(function (conf) {
+        var list = ((conf.standings && conf.standings.entries) || []).slice().sort(function (a, b) { return (stv(a).playoffSeed || { v: 99 }).v - (stv(b).playoffSeed || { v: 99 }).v; });
+        var rows = list.map(function (e, i) {
+          var n = i + 1;
+          if (nfl) return { e: e, tag: n <= 7 ? String(n) : '', cls: n === 8 ? 'cut out' : n > 8 ? 'out' : '' };
+          return { e: e, tag: n <= 6 ? String(n) : n <= 10 ? 'PI' : '', cls: (n === 7 || n === 11 ? 'cut' : '') + (n > 10 ? ' out' : '') };
+        });
+        return poTable(conf.name, cols, rows, nfl ? 'Seeds 1 to 4 are the division leaders, 5 to 7 the wild cards. Below the line: out for now.'
+          : 'Seeds 1 to 6 are in. PI: the play-in tournament (7 to 10). Below the second line: out for now.');
+      });
+    });
+  }
   // Standings | Stats for the whole league (the team pages have their own)
   function leagueTabs() {
     var box = el('div', 'box lgtabs'), bar = el('div', 'ttabs'), panes = el('div');
@@ -555,6 +609,13 @@
         if (!gs || !gs.length) { p.appendChild(el('div', 'none', 'Standings aren’t available right now.')); return; }
         var none = { id: '\u0000', info: {}, rx: /(?!)/ };   // no team marked: every team is treated the same here
         var grid = el('div', 'stgrid'); gs.forEach(function (g) { grid.appendChild(stdTable(g, none)); }); p.appendChild(grid);
+      });
+    });
+    if (PO_TAB[LG]) add(PO_TAB[LG], function (p) {
+      playoffPicture().then(function (ts) {
+        p.innerHTML = '';
+        if (!ts || !ts.length) { p.appendChild(el('div', 'none', 'The playoff picture isn’t available right now.')); return; }
+        var grid = el('div', 'stgrid'); ts.forEach(function (t) { grid.appendChild(t); }); p.appendChild(grid);
       });
     });
     add('Stats', function (p) {
