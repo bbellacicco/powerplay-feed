@@ -904,9 +904,9 @@ document.addEventListener('load', function (e) {
     // share buttons on the top boxes: through a powerplaywindsor.com address (story landing, slideshow page or the video in the Network)
     function feedShare(f) {
       if (!window.PPShare) return null;
-      // a story from another site (a featured.txt pick like a former Spitfire's news): shared through the homepage,
-      // where it sits in the big box, so the link is always a powerplaywindsor.com address
-      if (f.outside) { var ob = PPShare.button({ title: f.headline, url: SITE, text: f.headline + ' | Powerplay Windsor', image: f.image || '' });
+      // a story from another site (a featured.txt pick like a former Spitfire's news): a powerplaywindsor.com link that
+      // gives Facebook the story's own picture and headline, then takes the visitor to the homepage (the Wix page's ?feat=)
+      if (f.outside) { var ob = PPShare.button({ title: f.headline, url: SITE + 'scores-standings?feat=' + skey(f.url), text: f.headline + ' | Powerplay Windsor', image: f.image || '' });
         ob.classList.add('mini', 'topshare'); ob.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); return ob; }
       var vk = f.isVideo ? vkey(f.url).replace(':', '-') : '';
       var b = f.isVideo ? PPShare.button({ title: f.headline, url: SITE + 'scores-standings?tab=network&v=' + encodeURIComponent(vk), text: f.headline + ' | Powerplay Network', image: f.image || '' })
@@ -1381,7 +1381,9 @@ document.addEventListener('load', function (e) {
       // Spitfires goes to the Windsor Spitfires strip instead.
       var SPITS_RX = /spitfires|\bspits\b/i;
       // the story itself mentions them (flagged by the PC), its blog category, or the headline and summary
-      var aboutSpits = function (x) { return x.team === 'spitfires' || x.spits || SPITS_RX.test(' ' + x.headline + ' ' + (x.summary || '') + ' ' + (x.cats || '') + ' '); };
+      // Powerplay's roundups (Powerplay Weekly, Powerplay Update) mention everyone: they're never a Spitfires story
+      var ROUNDUP_RX = /^\s*powerplay (weekly|update)\b/i;
+      var aboutSpits = function (x) { if (ROUNDUP_RX.test(x.headline || '')) return false; return x.team === 'spitfires' || x.spits || SPITS_RX.test(' ' + x.headline + ' ' + (x.summary || '') + ' ' + (x.cats || '') + ' '); };
       var rowStories = stories.filter(function (s) { return s.team === 'powerplay' && !s.archive && !isVid(s) && !aboutSpits(s) && !featUrls[s.url] && (!lastTop || s.url !== lastTop.url); });
       var leadStory = lastTop && lastTop.team === 'powerplay' && !aboutSpits(lastTop) ? lastTop : null;   // just left the big box: stays up front a while longer
       var storyNode = function (s) { return storyCard(s, { tag: 'Powerplay', sub: (s.club || 'Powerplay') + ' · ' + ago(s.published) }); };
