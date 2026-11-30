@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:02:03-05:00",
+ "updated": "2026-11-29T19:16:59-05:00",
  "today": "2026-11-29",
  "range": [
   "2026-11-26",
@@ -62,8 +62,8 @@
    "count": 0
   },
   "cfl_news": {
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "standings_ohl": {
    "ok": true,
@@ -2600,19 +2600,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "NFL Week 12 roundup: Giants rally to top Colts",
-   "summary": "Xavier Gipson scored two touchdowns Sunday, the second being a go-ahead 67-yard punt return midway through the fourth quarter to fuel the New York Giants’ rally for a 34-30 victory over the Indianapolis Colts.",
-   "published": "2026-11-29T17:09-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/jj.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-12-roundup-giants-rally-to-top-colts/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "mlb",
    "headline": "Report: Luis Arraez, Yankees agree to three-year, $45M contract",
    "summary": "",
@@ -2719,18 +2706,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "mlb",
-   "headline": "Blue Jays make Jazz Chisholm Jr. signing official",
-   "summary": "",
-   "published": "2026-11-29T14:24-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/Untitled-design-2026-07-20T194752.420.jpg",
+   "league": "nfl",
+   "headline": "NFL Week 12 roundup: Giants rally to top Colts",
+   "summary": "Xavier Gipson scored two touchdowns Sunday, the second being a go-ahead 67-yard punt return midway through the fourth quarter to fuel the New York Giants’ rally for a 34-30 victory over the Indianapolis Colts.",
+   "published": "2026-11-29T17:09-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/jj.jpg",
    "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-make-jazz-chisholm-jr-signing-official/",
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-12-roundup-giants-rally-to-top-colts/",
    "source": "Sportsnet"
   },
   {
@@ -2744,6 +2729,21 @@
    "sn_team_count": 3,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-time-for-nhl-to-finally-change-playoff-format/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "mlb",
+   "headline": "Blue Jays make Jazz Chisholm Jr. signing official",
+   "summary": "",
+   "published": "2026-11-29T14:24-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/Untitled-design-2026-07-20T194752.420.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-make-jazz-chisholm-jr-signing-official/",
    "source": "Sportsnet"
   },
   {
@@ -4539,7 +4539,7 @@
       "l": 11,
       "otl": 1,
       "pts": 27,
-      "gf": 101,
+      "gf": 102,
       "ga": 97,
       "strk": "W3"
      },
@@ -4677,7 +4677,7 @@
       "otl": 4,
       "pts": 28,
       "gf": 79,
-      "ga": 64,
+      "ga": 65,
       "strk": "W3"
      },
      {
