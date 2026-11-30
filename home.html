@@ -903,7 +903,11 @@ document.addEventListener('load', function (e) {
     }
     // share buttons on the top boxes: through a powerplaywindsor.com address (story landing, slideshow page or the video in the Network)
     function feedShare(f) {
-      if (!window.PPShare || f.outside) return null;   // a story from another site: no Powerplay share link
+      if (!window.PPShare) return null;
+      // a story from another site (a featured.txt pick like a former Spitfire's news): shared through the homepage,
+      // where it sits in the big box, so the link is always a powerplaywindsor.com address
+      if (f.outside) { var ob = PPShare.button({ title: f.headline, url: SITE, text: f.headline + ' | Powerplay Windsor', image: f.image || '' });
+        ob.classList.add('mini', 'topshare'); ob.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); return ob; }
       var vk = f.isVideo ? vkey(f.url).replace(':', '-') : '';
       var b = f.isVideo ? PPShare.button({ title: f.headline, url: SITE + 'scores-standings?tab=network&v=' + encodeURIComponent(vk), text: f.headline + ' | Powerplay Network', image: f.image || '' })
         : f.snaps ? PPShare.button({ title: f.snaps.title, url: f.snaps.url, text: f.snaps.title + ' | Powerplay Windsor', image: f.snaps.cover })
