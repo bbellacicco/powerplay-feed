@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T23:46:58-05:00",
- "today": "2026-11-29",
+ "updated": "2026-11-30T00:07:22-05:00",
+ "today": "2026-11-30",
  "range": [
-  "2026-11-26",
-  "2026-12-02"
+  "2026-11-27",
+  "2026-12-03"
  ],
  "teams": {
   "spitfires": {
@@ -111,44 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "junior-ojhl16715",
-   "team": "junior",
-   "sport": "OJHL (Jr. A)",
-   "start": "2026-11-26T19:10:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Georgetown Raiders",
-   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "final",
-   "our_score": 6,
-   "opp_score": 4,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.ojhl.ca/stats/game-center/16715"
-   },
-   "club": "Leamington Flyers"
-  },
-  {
-   "id": "junior-gs2960720",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-11-26T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Walpole Island Wild",
-   "location": "Walpole Island Complex",
-   "status": "final",
-   "our_score": 5,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960720?configuration=45"
-   },
-   "club": "Wheatley Sharks"
-  },
   {
    "id": "lancers-6250",
    "team": "lancers",
@@ -564,9 +526,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960769?configuration=45"
    },
    "club": "Wheatley Sharks"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "junior-ojhl16736",
    "team": "junior",
@@ -585,7 +545,9 @@
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16736"
    },
    "club": "Leamington Flyers"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "lancers-6505",
    "team": "lancers",
@@ -1221,23 +1183,42 @@
  ],
  "last": [
   {
-   "id": "junior-gs2960712",
+   "id": "junior-gs2960720",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
-   "start": "2026-11-25T19:30:00-05:00",
+   "start": "2026-11-26T19:30:00-05:00",
    "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Essex 73's",
-   "location": "Wheatley Area Arena",
+   "home_away": "A",
+   "opponent": "Walpole Island Wild",
+   "location": "Walpole Island Complex",
    "status": "final",
-   "our_score": 3,
-   "opp_score": 8,
-   "result": "L",
+   "our_score": 5,
+   "opp_score": 1,
+   "result": "W",
    "note": "",
    "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960712?configuration=45"
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960720?configuration=45"
    },
    "club": "Wheatley Sharks"
+  },
+  {
+   "id": "junior-ojhl16715",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2026-11-26T19:10:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Georgetown Raiders",
+   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
+   "status": "final",
+   "our_score": 6,
+   "opp_score": 4,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16715"
+   },
+   "club": "Leamington Flyers"
   },
   {
    "id": "spitfires-ohl29238",
@@ -1296,23 +1277,23 @@
    "club": "Chatham Maroons"
   },
   {
-   "id": "junior-ojhl16707",
+   "id": "junior-gs2960705",
    "team": "junior",
-   "sport": "OJHL (Jr. A)",
-   "start": "2026-11-22T18:10:00-05:00",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-11-22T19:00:00-05:00",
    "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Niagara Falls Canucks",
-   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
+   "home_away": "A",
+   "opponent": "Blenheim Blades",
+   "location": "Blenheim Memorial Arena",
    "status": "final",
-   "our_score": 6,
-   "opp_score": 4,
+   "our_score": 4,
+   "opp_score": 2,
    "result": "W",
    "note": "",
    "links": {
-    "gamecentre": "https://www.ojhl.ca/stats/game-center/16707"
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960705?configuration=45"
    },
-   "club": "Leamington Flyers"
+   "club": "Essex 73's"
   },
   {
    "id": "junior-gs2960703",
@@ -2597,17 +2578,17 @@
  "more_news": [
   {
    "league": "nba",
-   "headline": "Barnes matches career-high 41 points as undermanned Raptors stun Nuggets",
-   "summary": "Scottie Barnes matched his career-high 41 points as the undermanned Toronto Raptors stunned the Denver Nuggets 118-105 on Sunday.",
-   "published": "2026-11-29T20:46-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/barnes-1.jpg",
+   "headline": "Scottie Barnes finding another gear just as Raptors need it most",
+   "summary": "Scottie Barnes is stepping up. Needing a hero, the sixth-year man has been that and more for the Raptors, and found yet another level in a win over the Nuggets. Michael Grange digs into his breakthrough game and recent s",
+   "published": "2026-11-29T23:57-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/scott-1.jpg",
    "video": false,
    "teams": [
     "Toronto Raptors"
    ],
-   "sn_team_count": 2,
+   "sn_team_count": 1,
    "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/barnes-matches-career-high-41-points-as-undermanned-raptors-stun-nuggets/",
+   "url": "https://www.sportsnet.ca/nba/article/scottie-barnes-finding-another-gear-just-as-raptors-need-it-most/",
    "source": "Sportsnet"
   },
   {
@@ -2681,7 +2662,7 @@
   },
   {
    "league": "nfl",
-   "headline": "Browns’ Deshaun Watson carted off late vs. Raiders with apparent injury",
+   "headline": "Browns’ Deshaun Watson suffers ‘significant’ injury vs. Raiders",
    "summary": "The Cleveland Browns lost their starting quarterback late in Sunday’s primetime loss to the Las Vegas Raiders.",
    "published": "2026-11-29T23:25-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-10-29.jpg",
