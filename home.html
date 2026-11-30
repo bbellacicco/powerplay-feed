@@ -743,7 +743,8 @@ document.addEventListener('load', function (e) {
     box.appendChild(bg); box.appendChild(im); a.appendChild(box);
   }
   // the label over a Powerplay story: the blog category it's posted in (High School, OUA, OCAA...)
-  var CAT_MAP = [[/university of windsor|lancers/i, 'OUA'], [{ test: function (x) { x = String(x); return /st\.?\s*clair/i.test(x) || (/\bsaints\b/i.test(x) && !/st\.?\s*anne|wecssaa|ofsaa|swossa|high school|secondary/i.test(x)); } }, 'OCAA'], [/high school/i, 'High School'],
+  var CAT_MAP = [[/lancers lounge/i, 'Lancers Lounge'], [/university of windsor|lancers/i, 'OUA'],   // a Lancers Lounge post is labelled Lancers Lounge, not OUA
+    [{ test: function (x) { x = String(x); return /st\.?\s*clair/i.test(x) || (/\bsaints\b/i.test(x) && !/st\.?\s*anne|wecssaa|ofsaa|swossa|high school|secondary/i.test(x)); } }, 'OCAA'], [/high school/i, 'High School'],
     [/spitfires|\bohl\b/i, 'OHL'], [/junior/i, 'Junior Hockey'], [/photo dump/i, 'Photo Dump']];
   var CAT_SKIP = /^(powerplay today|all posts|uncategori[sz]ed|news|blog)$/i;
   var GUESS = [[/lancer|uwindsor|university of windsor/i, 'OUA'], [{ test: function (x) { x = String(x); return /st\.?\s*clair/i.test(x) || (/\bsaints\b/i.test(x) && !/st\.?\s*anne|wecssaa|ofsaa|swossa|high school|secondary/i.test(x)); } }, 'OCAA'], [/spitfire|\bohl\b/i, 'OHL'],
