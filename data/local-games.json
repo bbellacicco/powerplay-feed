@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:31:59-05:00",
+ "updated": "2026-11-30T18:46:58-05:00",
  "today": "2026-11-30",
  "range": [
   "2026-11-27",
@@ -1652,7 +1652,7 @@
   {
    "league": "pwhl",
    "start": "2026-11-30T16:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Seattle Torrent",
    "away": "San Jose Sea Lions",
    "home_abbr": "SEA",
@@ -1660,7 +1660,7 @@
    "our_score": 0,
    "opp_score": 3,
    "location": "Tech CU Arena | San Jose",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/364"
   }
@@ -2778,19 +2778,6 @@
   },
   {
    "league": "nhl",
-   "headline": "Flyers navigating tightrope with Matvei Michkov situation",
-   "summary": "With Matvei Michkov, the Flyers face a dangerous balancing act: appease a young forward critical to their rebuild while not sacrificing franchise values. There is no middle ground, writes Sportsnet’s Frank Seravalli.",
-   "published": "2026-11-30T08:52-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/matvei-michkov.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/flyers-navigating-tightrope-with-matvei-michkov-situation/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
    "headline": "Flyers’ Joseph Woll won’t start against Maple Leafs",
    "summary": "",
    "published": "2026-11-30T12:49-05:00",
@@ -2802,6 +2789,19 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/flyers-joseph-woll-wont-start-against-maple-leafs/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Flyers navigating tightrope with Matvei Michkov situation",
+   "summary": "With Matvei Michkov, the Flyers face a dangerous balancing act: appease a young forward critical to their rebuild while not sacrificing franchise values. There is no middle ground, writes Sportsnet’s Frank Seravalli.",
+   "published": "2026-11-30T08:52-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/matvei-michkov.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/flyers-navigating-tightrope-with-matvei-michkov-situation/",
    "source": "Sportsnet"
   },
   {
@@ -2863,7 +2863,7 @@
   },
   {
    "league": "mlb",
-   "headline": "Report: Twins, ace Taj Bradley agree to five-year extension",
+   "headline": "AP Source: Twins, ace Taj Bradley agree to five-year extension",
    "summary": "The Twins and right-hander Taj Bradley have agreed to a five-year, $72 million contract extension, MLB insiders Jon Heyman and Bob Nightengale report.",
    "published": "2026-11-30T17:22-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Minnesota-Twins-starting-pitcher-Taj-Bradley.jpg",
@@ -4800,18 +4800,6 @@
       "strk": "2W"
      },
      {
-      "name": "San Jose Sea Lions",
-      "abbr": "SJ",
-      "gp": 1,
-      "w": 1,
-      "l": 0,
-      "otl": 0,
-      "pts": 3,
-      "gf": 3,
-      "ga": 4,
-      "strk": "1W"
-     },
-     {
       "name": "Toronto Sceptres",
       "abbr": "TOR",
       "gp": 2,
@@ -4824,6 +4812,18 @@
       "strk": "1W"
      },
      {
+      "name": "Seattle Torrent",
+      "abbr": "SEA",
+      "gp": 2,
+      "w": 1,
+      "l": 1,
+      "otl": 0,
+      "pts": 3,
+      "gf": 4,
+      "ga": 3,
+      "strk": "1W"
+     },
+     {
       "name": "New York Sirens",
       "abbr": "NY",
       "gp": 2,
@@ -4833,6 +4833,18 @@
       "pts": 3,
       "gf": 5,
       "ga": 6,
+      "strk": "1L"
+     },
+     {
+      "name": "San Jose Sea Lions",
+      "abbr": "SJ",
+      "gp": 2,
+      "w": 1,
+      "l": 1,
+      "otl": 0,
+      "pts": 3,
+      "gf": 3,
+      "ga": 4,
       "strk": "1L"
      },
      {
@@ -4857,18 +4869,6 @@
       "pts": 3,
       "gf": 2,
       "ga": 5,
-      "strk": "1L"
-     },
-     {
-      "name": "Seattle Torrent",
-      "abbr": "SEA",
-      "gp": 1,
-      "w": 0,
-      "l": 1,
-      "otl": 0,
-      "pts": 0,
-      "gf": 4,
-      "ga": 3,
       "strk": "1L"
      },
      {
