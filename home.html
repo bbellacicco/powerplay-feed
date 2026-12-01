@@ -1300,6 +1300,8 @@ document.addEventListener('load', function (e) {
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
       var sched = ((r[8] && r[8].featured) || []).filter(function (f) { return f.url && new Date(f.from).getTime() <= Date.now(); })
         .sort(function (a, b) { return new Date(b.from) - new Date(a.from); })[0];
+      // featured.txt "<time> until <time> | ...": the story keeps the big box until then, even when something newer is posted
+      var hold = !!(sched && sched.until && new Date(sched.until).getTime() > Date.now());
       var key = function (u) { var y = String(u || '').match(/(?:[?&]v=|youtu\.be\/|\/shorts\/)([\w-]{11})/); return y ? 'yt:' + y[1] : String(u || '').toLowerCase().replace(/[?#].*$/, '').replace(/\/$/, ''); };   // YouTube links: the video's id
       var allFeat = featItems.slice(), drop = null;   // newest first, before any scheduled story is moved up
       if (sched) {
@@ -1307,7 +1309,7 @@ document.addEventListener('load', function (e) {
         // a story from another site (featured.txt line with its own headline and picture, e.g. a Lions recap)
         if (!pick && sched.headline && sched.image) pick = { headline: sched.headline, url: sched.url, image: sched.image, summary: sched.summary || '',
           published: sched.from, team: 'pro', kick: sched.kick || 'Pro', isVideo: !!vidEmbed(sched.url), outside: true };
-        var newer = featItems.some(function (s) { return new Date(s.published) > new Date(sched.from) && key(s.url) !== key(sched.url); });
+        var newer = !hold && featItems.some(function (s) { return new Date(s.published) > new Date(sched.from) && key(s.url) !== key(sched.url); });
         if (pick && !newer) {
           featItems = [pick].concat(featItems.filter(function (s) { return key(s.url) !== key(sched.url); }));
           // it bumped whatever was in the big box at its start time
@@ -1344,9 +1346,9 @@ document.addEventListener('load', function (e) {
       var spBumped = ppVids.filter(function (v) { return v.isSp && v.image && boxBlocked(v); }).sort(byNew)[0] || null;
       var topVids = ppVids.filter(function (v) { return v.image && !boxBlocked(v); }).sort(byNew).slice(0, 2).map(wide);
       featItems = featItems.filter(function (s) { return !boxBlocked(s); });
-      var schedTop = sched && featItems[0] && key(featItems[0].url) === key(sched.url) && !featItems.slice(1).some(function (s) { return new Date(s.published) > new Date(featItems[0].published); }) ? featItems[0] : null;
+      var schedTop = sched && featItems[0] && key(featItems[0].url) === key(sched.url) && (hold || !featItems.slice(1).some(function (s) { return new Date(s.published) > new Date(featItems[0].published); })) ? featItems[0] : null;
       var top = featItems.filter(function (s) { return s !== schedTop; }).concat(topVids).sort(byNew);
-      if (schedTop && !topVids.some(function (v) { return new Date(v.published) > new Date(sched.from); })) top.unshift(schedTop);   // a scheduled story keeps the big box until something newer is posted
+      if (schedTop && (hold || !topVids.some(function (v) { return new Date(v.published) > new Date(sched.from); }))) top.unshift(schedTop);   // a scheduled story keeps the big box until something newer is posted (or, with "until", until that time)
       else if (schedTop) top.splice(1, 0, schedTop);
       top = top.slice(0, 3);
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
