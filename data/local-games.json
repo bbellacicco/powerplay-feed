@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:02:05-05:00",
+ "updated": "2026-12-01T21:36:35-05:00",
  "today": "2026-12-01",
  "range": [
   "2026-11-28",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -347,11 +347,11 @@
    "home_away": "H",
    "opponent": "Blenheim Blades",
    "location": "Essex Centre Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 6,
+   "opp_score": 2,
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960765?configuration=45"
    },
@@ -2510,19 +2510,6 @@
  "more_news": [
   {
    "league": "mlb",
-   "headline": "Watch Live: MLB commissioner Rob Manfred speaks ahead of player lockout",
-   "summary": "Major League Baseball is headed toward a work stoppage.",
-   "published": "2026-12-01T20:38-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/06/manfred1280.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/watch-live-mlb-commissioner-rob-manfred-speaks-ahead-of-player-lockout/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
    "headline": "Rob Manfred confirms in letter that MLB will initiate player lockout",
    "summary": "",
    "published": "2026-12-01T19:14-05:00",
@@ -2547,6 +2534,19 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/how-the-simon-edvinsson-saga-ended-with-an-offer-sheet-and-what-comes-next/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "cfl",
+   "headline": "Blue Bombers hire Anthony Calvillo as 31st head coach",
+   "summary": "The Winnipeg Blue Bombers have found their next head coach.",
+   "published": "2026-12-01T21:13-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2022/01/ACCC.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/cfl/article/blue-bombers-hire-anthony-calvillo-as-31st-head-coach/",
    "source": "Sportsnet"
   },
   {
@@ -2634,19 +2634,6 @@
    "sn_team_count": 2,
    "sport": "Baseball",
    "url": "https://www.sportsnet.ca/mlb/article/report-padres-acquiring-of-jarren-duran-in-trade-with-red-sox/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Report: Canada’s Michael Soroka agrees to one-year, $16.5M deal with Brewers",
-   "summary": "",
-   "published": "2026-12-01T18:58-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP176259030.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/report-canadas-michael-soroka-agrees-to-one-year-16-5m-deal-with-brewers/",
    "source": "Sportsnet"
   },
   {
@@ -2879,6 +2866,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "mlb",
+   "headline": "Report: Canada’s Michael Soroka agrees to one-year, $16.5M deal with Brewers",
+   "summary": "",
+   "published": "2026-12-01T18:58-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP176259030.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/report-canadas-michael-soroka-agrees-to-one-year-16-5m-deal-with-brewers/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "cfl",
    "headline": "Report: Alouettes WR Tyson Philpot, Stampeders WR Jalen Philpot work out for Jets",
    "summary": "",
@@ -2956,19 +2956,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/poll-canadians-overwhelmingly-support-russias-exclusion-from-world-juniors/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Toronto Sceptres name Renata Fast captain",
-   "summary": "For the first time in franchise history, the Toronto Sceptres have a new captain.",
-   "published": "2026-12-01T16:00-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/05/fast_renata1280.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/womens-hockey-3/article/toronto-sceptres-name-renata-fast-captain/",
    "source": "Sportsnet"
   },
   {
@@ -4833,14 +4820,14 @@
      {
       "name": "Essex 73's",
       "abbr": "ESS",
-      "gp": 24,
-      "w": 22,
+      "gp": 25,
+      "w": 23,
       "l": 1,
       "otl": 1,
-      "pts": 45,
-      "gf": 102,
-      "ga": 34,
-      "strk": "W3"
+      "pts": 47,
+      "gf": 108,
+      "ga": 36,
+      "strk": "W4"
      },
      {
       "name": "Lakeshore Canadiens",
@@ -4857,14 +4844,14 @@
      {
       "name": "Blenheim Blades",
       "abbr": "BLE",
-      "gp": 23,
+      "gp": 24,
       "w": 13,
-      "l": 10,
+      "l": 11,
       "otl": 0,
       "pts": 26,
-      "gf": 88,
-      "ga": 73,
-      "strk": "W1"
+      "gf": 90,
+      "ga": 79,
+      "strk": "L1"
      },
      {
       "name": "Dresden Kings",
