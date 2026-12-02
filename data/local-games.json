@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:18:09-05:00",
+ "updated": "2026-12-02T14:33:22-05:00",
  "today": "2026-12-02",
  "range": [
   "2026-11-29",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   "pwhl": {
    "ok": true,
@@ -1367,24 +1367,6 @@
    }
   },
   {
-   "id": "saints-cjfl45932111",
-   "team": "saints",
-   "sport": "Football",
-   "start": "2026-10-10T00:00:00-04:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "London Beefeaters",
-   "location": "Acumen Stadium, Windsor, ON, Canada",
-   "status": "final",
-   "our_score": 19,
-   "opp_score": 26,
-   "result": "L",
-   "note": "CJFL",
-   "links": {
-    "gamecentre": "https://www.cjfl.org/game/show/45932111"
-   }
-  },
-  {
    "id": "lancers-6407",
    "team": "lancers",
    "sport": "Baseball",
@@ -2390,6 +2372,21 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "Maple Leafs notebook: Bobrovsky to face Panthers, Cowan talks Edvinsson rumours",
+   "summary": "It’s only appropriate, writes Luke Fox, that Sergei Bobrovsky be between the pipes Thursday as the Leafs face his old team, the Florida Panthers, even if he’s yet to find his groove.",
+   "published": "2026-12-02T14:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-51.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-bobrovsky-to-face-panthers-cowan-talks-edvinsson-rumours/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Why difficult start to 2026-27 season means end of Penguins era",
    "summary": "Eight months after a surprise playoff berth, it seems the end of this Penguins era has finally arrived. So, what’s next? Sonny Sachdeva takes a look.",
    "published": "2026-12-02T11:54-05:00",
@@ -2417,6 +2414,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Senators’ Ullmark celebrates mental-health journey with custom jacket",
+   "summary": "When Linus Ullmark walked through the bowels of the Canadian Tire Centre before Ottawa’s game last week vs. the Calgary Flames, he made a strong fashion choice. Adam Stanley explains what it was and why it was important.",
+   "published": "2026-12-02T09:07-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/senators-ullmark-celebrates-mental-health-journey-with-custom-jacket/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "mlb",
    "headline": "What you need to know about MLB lockout",
    "summary": "Major League Baseball has officially locked out its players, formally starting what could be a lengthy labour battle. But what does that truly mean? Nick Ashbourne breaks it down.",
@@ -2432,19 +2442,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Senators’ Ullmark celebrates mental-health journey with custom jacket",
-   "summary": "When Linus Ullmark walked through the bowels of the Canadian Tire Centre before Ottawa’s game last week vs. the Calgary Flames, he made a strong fashion choice. Adam Stanley explains what it was and why it was important.",
-   "published": "2026-12-02T09:07-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-2.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/senators-ullmark-celebrates-mental-health-journey-with-custom-jacket/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Raptors’ Rajakovic stands up for Barnes amidst foul disparity",
    "summary": "Scottie Barnes racked up 39 points on Tuesday, but only managed to get to the free-throw line three times in a loss to the Rockets.",
@@ -2457,21 +2454,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nba/article/raptors-rajakovic-stands-up-for-barnes-amidst-foul-disparity/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Blue Jays swap pitchers with Giants as MLB grinds to halt",
-   "summary": "The Blue Jays got involved in the trade market on Tuesday, acquiring right-hander Carson Seymour from the Giants as the lockout approaches.",
-   "published": "2026-12-01T21:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP176987686.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-swap-pitchers-with-giants-as-mlb-grinds-to-halt/",
    "source": "Sportsnet"
   },
   {
@@ -2498,6 +2480,19 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/cfl/article/cfl-unveils-2027-schedule-with-victoria-day-weekend-start/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Senators’ Johansson clears waivers after contract termination agreement",
+   "summary": "The goaltender cleared waivers, meaning that he and the Ottawa Senators can mutually agree to terminate his contract, Sportsnet’s Elliotte Friedman reported Wednesday.",
+   "published": "2026-12-02T14:17-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Jonas.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/senators-johansson-clears-waivers-after-contract-termination-agreement/",
    "source": "Sportsnet"
   },
   {
@@ -2567,19 +2562,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/former-nfl-star-warren-sapp-arrested-accused-of-shoving-officer/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Senators’ William Eklund skates for first time since injury",
-   "summary": "",
-   "published": "2026-12-02T13:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/eklund1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/senators-william-eklund-skates-for-first-time-since-injury/",
    "source": "Sportsnet"
   },
   {
@@ -2675,15 +2657,15 @@
   },
   {
    "league": "nhl",
-   "headline": "‘All the potential’: Devon Levi continues to make his case for Oilers",
-   "summary": "What if Stan Bowman stumbled upon a goalie in Levi who can be a legit No. 1?",
-   "published": "2026-12-02T00:36-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Oilers-vs-Sabres-3.jpg",
+   "headline": "Senators’ William Eklund skates for first time since injury",
+   "summary": "",
+   "published": "2026-12-02T13:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/eklund1.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/all-the-potential-devon-levi-continues-to-make-his-case-for-oilers/",
+   "url": "https://www.sportsnet.ca/nhl/article/senators-william-eklund-skates-for-first-time-since-injury/",
    "source": "Sportsnet"
   },
   {
