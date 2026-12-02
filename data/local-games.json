@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:02:15-05:00",
+ "updated": "2026-12-02T18:38:56-05:00",
  "today": "2026-12-02",
  "range": [
   "2026-11-29",
@@ -99,7 +99,7 @@
   },
   "pwhl_news": {
    "ok": true,
-   "count": 24
+   "count": 25
   },
   "sportsnet": {
    "ok": true,
@@ -215,11 +215,11 @@
    "home_away": "A",
    "opponent": "London Nationals",
    "location": "Western Fair S.C., London, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 0,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 1st",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15747"
    },
@@ -2133,6 +2133,19 @@
   },
   {
    "league": "pwhl",
+   "headline": "MontréAl Victoire Unveil Special Jersey Commemorating Walter Cup Championship",
+   "summary": "",
+   "published": "2026-12-02T15:33:15+00:00",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/Visuel-Jersey-Championnes2026",
+   "video": false,
+   "teams": [
+    "Montreal Victoire"
+   ],
+   "url": "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/02/montreal-victoire-unveil-special-jersey-commemorating-walter-cup-championship",
+   "source": "thepwhl.com"
+  },
+  {
+   "league": "pwhl",
    "headline": "Ottawa Charge Sign Camp Invites Mashuga and Wong, Add Mathea Fischer",
    "summary": "",
    "published": "2026-12-02T15:15:00+00:00",
@@ -2455,6 +2468,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Raptors coach Darko Rajakovic fined $25K for criticizing officials",
+   "summary": "",
+   "published": "2026-12-02T18:24-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177295202.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-coach-darko-rajakovic-fined-25k-for-criticizing-officials/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "cfl",
    "headline": "CFL unveils 2027 schedule with Victoria Day weekend start",
    "summary": "The league kicks off its season Victoria Day weekend, about two weeks earlier than usual, with the Grey Cup game going Nov. 7 in Regina. The league announced the schedule Wednesday.",
@@ -2536,19 +2564,6 @@
   },
   {
    "league": "nfl",
-   "headline": "Report: Broncos, Dobbins in process of parting ways",
-   "summary": "With the emergence of rookie phenom Jonah Coleman, there have been significantly less opportunities for their other running backs, and one is heading out the door.",
-   "published": "2026-12-02T15:31-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/Untitled-design-41-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-broncos-dobbins-in-process-of-parting-ways/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
    "headline": "Week 13 NFL playoff scenarios: 49ers could clinch first spot",
    "summary": "",
    "published": "2026-12-02T12:56-05:00",
@@ -2558,6 +2573,19 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/week-13-nfl-playoff-scenarios-49ers-could-clinch-first-spot/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Broncos cut RB J.K. Dobbins after his conduct suspension",
+   "summary": "With the emergence of rookie phenom Jonah Coleman, there have been significantly less opportunities for their other running backs, and one is heading out the door.",
+   "published": "2026-12-02T15:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/Untitled-design-41-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-broncos-dobbins-in-process-of-parting-ways/",
    "source": "Sportsnet"
   },
   {
@@ -2709,6 +2737,19 @@
   },
   {
    "league": "nba",
+   "headline": "Grizzlies’ Cam Spencer fined $25K for kicking bottle into stands",
+   "summary": "",
+   "published": "2026-12-02T18:17-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Untitled-design-1-copy-3-3.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/grizzlies-cam-spencer-fined-25k-for-kicking-bottle-into-stands/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
    "headline": "Pistons’ Jalen Duren sprains ankle in practice, delaying return",
    "summary": "The Detroit Pistons centre suffered a sprained ankle in a practice with the Motor City Cruise, the team’s G League affiliate, and will be reevaluated in a week, it was announced Wednesday.",
    "published": "2026-12-02T15:07-05:00",
@@ -2720,6 +2761,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/pistons-jalen-duren-sprains-ankle-in-practice-delaying-return/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Kings’ Zach LaVine out approximately two weeks with knee injury",
+   "summary": "The Sacramento Kings will be without a veteran presence for the foreseeable future.",
+   "published": "2026-12-02T18:00-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/lavine.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/kings-zach-lavine-out-approximately-two-weeks-with-knee-injury/",
    "source": "Sportsnet"
   },
   {
@@ -2746,6 +2800,19 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/la-liga/article/european-roundup-real-madrid-scores-four-in-second-half-to-rout-real-sociedad/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "49ers QBs Purdy, Jones limited at practice",
+   "summary": "",
+   "published": "2026-12-02T18:33-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-13-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/49ers-qbs-purdy-jones-limited-at-practive/",
    "source": "Sportsnet"
   },
   {
@@ -2815,62 +2882,6 @@
    "sn_team_count": 1,
    "sport": "More Sports",
    "url": "https://www.sportsnet.ca/more/article/rocky-turns-50-and-his-blue-collar-symbol-of-spirit-still-resides-in-philly/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Why more risk from Quickley could lead to more reward for Raptors",
-   "summary": "As Immanuel Quickley is getting deserved recognition for his recent playmaking breakout, he wonders if more risk might create more opportunities for his Raptors teammates. Michael Grange explains.",
-   "published": "2026-12-01T09:36-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/IQ.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/why-more-risk-from-quickley-could-lead-to-more-reward-for-raptors/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "CBA negotiation watch: The latest proposals between MLB, MLBPA",
-   "summary": "",
-   "published": "2026-11-26T19:01-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/CP175453033-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/cba-negotiation-watch-the-latest-proposals-between-mlb-mlbpa/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "MLB locks out its players in salary cap fight that risks 2027 season",
-   "summary": "",
-   "published": "2026-12-01T19:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/07/Rob-Manfred.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/rob-manfred-confirms-in-letter-that-mlb-will-initiate-player-lockout/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Blue Jays swap pitchers with Giants as MLB grinds to halt",
-   "summary": "The Blue Jays got involved in the trade market on Tuesday, acquiring right-hander Carson Seymour from the Giants as the lockout approaches.",
-   "published": "2026-12-01T21:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP176987686.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-swap-pitchers-with-giants-as-mlb-grinds-to-halt/",
    "source": "Sportsnet"
   },
   {
