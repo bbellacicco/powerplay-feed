@@ -234,10 +234,12 @@
   });
   // share button: shares whichever section is showing (its own link opens the page on that section)
   var NAMES = { scores: 'Local Scores', upcoming: 'Coming Up: local games', stories: 'What\u2019s New', spotlight: 'The Local Sports Spotlight', athletes: 'Athlete Profiles', network: 'the Powerplay Network',
-    spitfires: 'the Windsor Spitfires', hs: 'High School Huddle', saints: 'Saints Nation', lancers: 'Lancers Lounge', junior: 'Junior Hockey' };
+        spitfires: 'the Windsor Spitfires', hs: 'High School Huddle', saints: 'Saints Nation', lancers: 'Lancers Lounge', junior: 'Junior Hockey',
+    allscores: 'All Local Scores', wavl: 'WAVL Volleyball', shout: 'Shout Outs', photos: 'Community Snaps' };
   var current = 'scores';
   if (window.PPShare) {
-    var sb = PPShare.button(function () { return { title: NAMES[current].replace(/^the /, 'The '), url: PPShare.link(current), text: 'Check out ' + NAMES[current] + ' on Powerplay Windsor' }; });
+    // a section without a name above still shares (as the Local Hub) instead of the button doing nothing
+    var sb = PPShare.button(function () { var n = NAMES[current] || 'the Local Hub'; return { title: n.replace(/^the /, 'The '), url: PPShare.link(current), text: 'Check out ' + n + ' on Powerplay Windsor' }; });
     sb.classList.add('sharebtn'); document.getElementById('top').appendChild(sb);
   }
   [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.onclick = function () { show(b.getAttribute('data-tab')); }; });
