@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:02:41-05:00",
+ "updated": "2026-12-03T10:18:08-05:00",
  "today": "2026-12-03",
  "range": [
   "2026-11-30",
@@ -106,8 +106,11 @@
    "count": 32
   },
   "club_news": {
-   "ok": true,
-   "count": 47
+   "ok": false,
+   "count": 47,
+   "errors": {
+    "Montreal Canadiens": "The read operation timed out"
+   }
   }
  },
  "games": [
