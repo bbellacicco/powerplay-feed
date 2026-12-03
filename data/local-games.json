@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:17:24-05:00",
+ "updated": "2026-12-02T20:32:35-05:00",
  "today": "2026-12-02",
  "range": [
   "2026-11-29",
@@ -215,11 +215,11 @@
    "home_away": "A",
    "opponent": "London Nationals",
    "location": "Western Fair S.C., London, ON",
-   "status": "live",
-   "our_score": 2,
-   "opp_score": 2,
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
    "result": null,
-   "note": "05:38 2nd",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15747"
    },
@@ -2455,6 +2455,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Penguins’ Crosby, Malkin and Letang tie record for most games played by trio",
+   "summary": "",
+   "published": "2026-12-02T20:28-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177026301.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/penguins-crosby-malkin-and-letang-tie-record-for-most-games-played-by-trio/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "cfl",
    "headline": "CFL unveils 2027 schedule with Victoria Day weekend start",
    "summary": "The league kicks off its season Victoria Day weekend, about two weeks earlier than usual, with the Grey Cup game going Nov. 7 in Regina. The league announced the schedule Wednesday.",
@@ -2478,21 +2491,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/mls/article/report-sacramento-now-frontrunner-as-potential-relocation-spot-for-whitecaps/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ Barnes, Quickley, Murray-Boyles out vs. Spurs",
-   "summary": "The injury bug has left the Toronto Raptors with nasty bites ahead of their match against the defending Western Conference champions on Wednesday.",
-   "published": "2026-12-02T13:32-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177143355.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-barnes-questionable-quickley-murray-boyles-out-vs-spurs/",
    "source": "Sportsnet"
   },
   {
@@ -2563,6 +2561,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Raptors’ Barnes, Quickley, Murray-Boyles out vs. Spurs",
+   "summary": "The injury bug has left the Toronto Raptors with nasty bites ahead of their match against the defending Western Conference champions on Wednesday.",
+   "published": "2026-12-02T13:32-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177143355.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-barnes-questionable-quickley-murray-boyles-out-vs-spurs/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Week 13 NFL playoff scenarios: 49ers could clinch first spot",
    "summary": "",
@@ -2577,7 +2590,7 @@
   },
   {
    "league": "nfl",
-   "headline": "Saints’ Tyler Shough doesn’t know if he’ll play again in 2026",
+   "headline": "Saints’ Tyler Shough avoids injured reserve, still intends to play this season",
    "summary": "The New Orleans Saints could be without their starting quarterback for the rest of the 2026 campaign.",
    "published": "2026-12-02T16:59-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/Tyler-Shough.jpg",
@@ -2826,19 +2839,6 @@
    "sn_team_count": 0,
    "sport": "Baseball",
    "url": "https://www.sportsnet.ca/mlb/article/cba-negotiation-watch-the-latest-proposals-between-mlb-mlbpa/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "MLB locks out its players in salary cap fight that risks 2027 season",
-   "summary": "",
-   "published": "2026-12-01T19:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/07/Rob-Manfred.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/rob-manfred-confirms-in-letter-that-mlb-will-initiate-player-lockout/",
    "source": "Sportsnet"
   },
   {
@@ -3909,7 +3909,7 @@
       "otl": 0,
       "pts": 30,
       "gf": 94,
-      "ga": 92,
+      "ga": 93,
       "strk": "W3"
      },
      {
@@ -3920,7 +3920,7 @@
       "l": 13,
       "otl": 5,
       "pts": 25,
-      "gf": 106,
+      "gf": 107,
       "ga": 111,
       "strk": "L1"
      },
