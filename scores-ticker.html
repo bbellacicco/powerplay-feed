@@ -224,7 +224,15 @@ function order(items, max){
   // fill the rest (soonest first), so a lone score doesn't just repeat across the bar
   var top = live.concat(fin).sort(byPrio).slice(0, max);
   var soon = up.sort(function(a, b){ return a.start < b.start ? -1 : a.start > b.start ? 1 : (a.prio || 5) - (b.prio || 5); });
-  return top.concat(soon.slice(0, max - top.length));
+  var out = top.concat(soon.slice(0, max - top.length));
+  // the ticker never opens on high school: junior hockey leads instead (or, with none, the first other game)
+  if (out.length > 1 && out[0].hs) {
+    var ji = -1, ni = -1;
+    for (var i = 1; i < out.length; i++) { if (ji < 0 && out[i].prio === 4) ji = i; if (ni < 0 && !out[i].hs) ni = i; }
+    var pick = ji > 0 ? ji : ni;
+    if (pick > 0) out.unshift(out.splice(pick, 1)[0]);
+  }
+  return out;
 }
 
 // ---------- drawing (same seamless loop as ticker.html)

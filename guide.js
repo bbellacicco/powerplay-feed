@@ -744,6 +744,11 @@
       // the busiest league goes first: live games, then today's games (a big NFL Sunday, a full NBA night)
       return { lg: lg, cards: live.concat(upToday, fins, later.slice(0, o.league ? 20 : 8)).slice(0, o.league ? 40 : 18), w: live.length * 100 + todayN * 10 + (fins.length ? 1 : 0) };
     }).filter(function (x) { return x.cards.length; }).sort(function (a, b) { return b.w - a.w || lgRank(a.lg) - lgRank(b.lg); });
+    // the bar never opens on high school: junior hockey leads instead (or, with no junior games, the next league)
+    if (!o.league && lgs.length > 1 && lgs[0].lg === 'highschool') {
+      var ji = 1; for (var q = 1; q < lgs.length; q++) if (lgs[q].lg === 'junior') { ji = q; break; }
+      lgs.unshift(lgs.splice(ji, 1)[0]);
+    }
     var row = el('div', 'pt-row'), track = el('div', 'pt-track');
     if (!lgs.length) track.appendChild(el('div', 'pt-none', 'No games on the schedule right now.'));
     lgs.forEach(function (x) {
