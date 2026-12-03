@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:32:35-05:00",
+ "updated": "2026-12-03T10:52:08-05:00",
  "today": "2026-12-03",
  "range": [
   "2026-11-30",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 9
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 6
   },
   "pwhl": {
    "ok": true,
@@ -1307,6 +1307,24 @@
    "note": "W - 6th, M - 13th",
    "links": {
     "recap": "https://golancers.ca/news/2026/10/19/lancer-golf-closes-out-season-at-oua-championships.aspx"
+   }
+  },
+  {
+   "id": "saints-cjfl45932111",
+   "team": "saints",
+   "sport": "Football",
+   "start": "2026-10-10T00:00:00-04:00",
+   "time_tbd": true,
+   "home_away": "H",
+   "opponent": "London Beefeaters",
+   "location": "Acumen Stadium, Windsor, ON, Canada",
+   "status": "final",
+   "our_score": 19,
+   "opp_score": 26,
+   "result": "L",
+   "note": "CJFL",
+   "links": {
+    "gamecentre": "https://www.cjfl.org/game/show/45932111"
    }
   },
   {
@@ -2754,6 +2772,19 @@
   },
   {
    "league": "nfl",
+   "headline": "LIONS DAILY: Detroit starting practice clock for running back Isiah Pacheco",
+   "summary": "",
+   "published": "2026-12-03T10:30-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/bylynqcwzoptti8j21tb.jpg",
+   "video": false,
+   "teams": [
+    "Detroit Lions"
+   ],
+   "url": "https://www.detroitlions.com/news/lions-daily-detroit-starting-practice-clock-for-running-back-isiah-pacheco",
+   "source": "Team site"
+  },
+  {
+   "league": "nfl",
    "headline": "Week 13 opponent: What the Falcons are saying",
    "summary": "Find out what the Atlanta Falcons are saying as they prepare for their Week 13 matchup vs. the Detroit Lions.",
    "published": "2026-12-03T07:00-05:00",
@@ -2932,19 +2963,6 @@
     "Detroit Lions"
    ],
    "url": "https://www.detroitlions.com/news/lions-daily-hall-of-fame-coach-brings-dan-campbell-to-tears-with-powerful-message",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "5 things to watch: Lions vs. Bears",
-   "summary": "Tim Twentyman takes a look at five things to watch in Thursday's Lions-Bears matchup.",
-   "published": "2026-11-26T07:00-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/gyigwryrvjm7um46wunb.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Lions"
-   ],
-   "url": "https://www.detroitlions.com/news/5-things-to-watch-lions-vs-bears-gibbs-williams-simmons",
    "source": "Team site"
   },
   {
