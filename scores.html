@@ -137,6 +137,8 @@
     junior:    [['teams.html', 900, 1300, '&only=junior'], ['home.html', 430, 430, '&view=strip&strip=junior']],
     // WAVL (Windsor Adult Volleyball League): its gym schedule and tier standings
     wavl:      [['local-games_3_3.html', 1100, 1500, '&team=wavl&other=none']],   // local-games.html goes up under this name
+    // High school standings (no tab of its own): ?tab=standings&hs=ghockey opens that sport (a link in a story)
+    standings: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=hs&other=none']],
     // All scores (no tab of its own): where a tap on the scores ticker goes
     allscores: [['scores-all.html', 1500, 2200, '']],
     // Shout Outs (no tab of its own): a shared strip link opens it here
@@ -154,6 +156,7 @@
   var PROFILE = (new URLSearchParams(location.search).get('profile') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // a shared athlete profile
   var TEAM = (new URLSearchParams(location.search).get('team') || '').replace(/[^a-z]/g, '');   // the shared story's team
   var POST = (new URLSearchParams(location.search).get('post') || '').replace(/[^0-9a-f]/g, '');   // a shared quick post (photo + a few words)
+  var HSQ = (new URLSearchParams(location.search).get('hs') || '').replace(/[^a-z]/g, '');   // the high school sport for Standings
   var FIND = (new URLSearchParams(location.search).get('find') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // a team's own link (Find a team)
   // the Find a team bar across the top: Spitfires, Lancers, Saints, junior hockey, high school; a team opens right under it
   // the sports guide (today's games, latest scores, Coming Up, the Pro Hub line) leads the Local Hub.
@@ -192,7 +195,7 @@
       if (tab === 'stories' && STORY) parts.sort(function (a, b) { return (b[0] === 'local-news.html') - (a[0] === 'local-news.html'); });   // a shared team story: team news first
       parts.forEach(function (w) {
         var f = document.createElement('iframe');
-        f.src = REPO + w[0] + V + w[3] + ((tab === 'network' || tab === 'spotlight') && PLAY ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
+        f.src = REPO + w[0] + V + w[3] + ((tab === 'network' || tab === 'spotlight') && PLAY ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + (tab === 'standings' && HSQ ? '&hs=' + HSQ : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
         var isFocal = DEEP && (DEEP === w[0] || (DEEP === 'play' && (w[0] === 'network.html' || w[0] === 'spotlight.html')));
         if (isFocal) { f.classList.add('focal'); f.src += '&focus=1'; }
         f.scrolling = 'no';
@@ -235,7 +238,7 @@
   // share button: shares whichever section is showing (its own link opens the page on that section)
   var NAMES = { scores: 'Local Scores', upcoming: 'Coming Up: local games', stories: 'What\u2019s New', spotlight: 'The Local Sports Spotlight', athletes: 'Athlete Profiles', network: 'the Powerplay Network',
     spitfires: 'the Windsor Spitfires', hs: 'High School Huddle', saints: 'Saints Nation', lancers: 'Lancers Lounge', junior: 'Junior Hockey',
-    allscores: 'All Local Scores', wavl: 'WAVL Volleyball', shout: 'Shout Outs', photos: 'Community Snaps' };
+    allscores: 'All Local Scores', standings: 'High School Standings', wavl: 'WAVL Volleyball', shout: 'Shout Outs', photos: 'Community Snaps' };
   // the picture on the phone's share card for a section (more can be added the same way)
   var PICS = { allscores: 'https://bbellacicco.github.io/powerplay-feed/logos/allscores-share.jpg', wavl: 'https://bbellacicco.github.io/powerplay-feed/logos/wavl-share.jpg' };
   var current = 'scores';
