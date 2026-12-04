@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:06:36-05:00",
+ "updated": "2026-12-04T18:17:10-05:00",
  "today": "2026-12-04",
  "range": [
   "2026-12-01",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   "pwhl": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 38
+   "count": 37
   },
   "club_news": {
    "ok": true,
@@ -1366,24 +1366,6 @@
    "note": "W - 6th, M - 13th",
    "links": {
     "recap": "https://golancers.ca/news/2026/10/19/lancer-golf-closes-out-season-at-oua-championships.aspx"
-   }
-  },
-  {
-   "id": "saints-cjfl45932111",
-   "team": "saints",
-   "sport": "Football",
-   "start": "2026-10-10T00:00:00-04:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "London Beefeaters",
-   "location": "Acumen Stadium, Windsor, ON, Canada",
-   "status": "final",
-   "our_score": 19,
-   "opp_score": 26,
-   "result": "L",
-   "note": "CJFL",
-   "links": {
-    "gamecentre": "https://www.cjfl.org/game/show/45932111"
    }
   },
   {
@@ -2839,19 +2821,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/prospects-report-why-senators-pick-hensler-feels-like-a-kid-again-at-wisconsin/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Sportsnet’s Eric Francis to be inducted into Alberta Sports Hall of Fame",
-   "summary": "",
-   "published": "2026-12-03T19:50-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6198820991001.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/sportsnets-eric-francis-to-be-inducted-into-alberta-sports-hall-of-fame/",
    "source": "Sportsnet"
   },
   {
