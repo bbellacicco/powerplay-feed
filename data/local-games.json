@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:17:00-05:00",
+ "updated": "2026-12-04T17:32:01-05:00",
  "today": "2026-12-04",
  "range": [
   "2026-12-01",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "pwhl": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 37
   },
   "club_news": {
    "ok": true,
@@ -1366,24 +1366,6 @@
    "note": "W - 6th, M - 13th",
    "links": {
     "recap": "https://golancers.ca/news/2026/10/19/lancer-golf-closes-out-season-at-oua-championships.aspx"
-   }
-  },
-  {
-   "id": "saints-cjfl45932111",
-   "team": "saints",
-   "sport": "Football",
-   "start": "2026-10-10T00:00:00-04:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "London Beefeaters",
-   "location": "Acumen Stadium, Windsor, ON, Canada",
-   "status": "final",
-   "our_score": 19,
-   "opp_score": 26,
-   "result": "L",
-   "note": "CJFL",
-   "links": {
-    "gamecentre": "https://www.cjfl.org/game/show/45932111"
    }
   },
   {
@@ -2653,6 +2635,32 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/graves-emergence-among-positives-as-raptors-hit-the-quarter-mark/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Warriors’ Stephen Curry returns to practice, goes through scrimmage to test torn abdominal",
+   "summary": "",
+   "published": "2026-12-04T17:18-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Golden-State-Warriors-guard-Stephen-Curry.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/warriors-stephen-curry-returns-to-practice-goes-through-scrimmage-to-test-torn-abdominal/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Ohio State opts out of bowl due to lack of players available at certain spots",
+   "summary": "No. 20 Ohio State won’t play in a bowl game following a four-loss season that will keep the Buckeyes out of the College Football Playoff.",
+   "published": "2026-12-04T17:16-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-66.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ohio-state-opts-out-of-bowl-due-to-lack-of-players-available-at-certain-spots/",
    "source": "Sportsnet"
   },
   {
