@@ -215,7 +215,7 @@
   };
   var lockTeam = !!qs.get('team');
   var view = qs.get('view') === 'standings' ? 'standings' : qs.get('view') === 'stats' ? 'stats' : 'games';
-  var standLeague = 'ohl';
+  var standLeague = (qs.get('stand') || 'ohl').replace(/[^a-z]/g, '');   // ?stand=hs: opens on the high school standings
   var statsData = null, statTeam = '', statClub = '';   // team leaders (data/stats.json); the Stats tab appears once it exists
   var data = null;
   var todayKey = '';
@@ -402,8 +402,10 @@
     return out;
   }
   // high school: football, girls basketball, boys volleyball (WECSSAA regular season)
-  var hsStand = null, hsSport = 'football', hsLeague = 0;
-  var HS_SPORTS = [['football', 'Football'], ['gbb', 'Girls Basketball'], ['bvb', 'Boys Volleyball']];
+  // ?hs=ghockey opens that sport (a link in a story: ...?tab=standings&hs=ghockey); winter sports first while they're on
+  var hsStand = null, hsSport = (qs.get('hs') || 'ghockey').replace(/[^a-z]/g, ''), hsLeague = 0;
+  var HS_SPORTS = [['ghockey', 'Girls Hockey'], ['bhockey', 'Boys Hockey'], ['bbb', 'Boys Basketball'], ['gvb', 'Girls Volleyball'],
+                   ['football', 'Football'], ['gbb', 'Girls Basketball'], ['bvb', 'Boys Volleyball']];
   var HOCKEY = { ohl: 1, ojhl: 1, gohl: 1, pjhl: 1 };
   var OFFICIAL = {
     pjhl: ['PJHL', 'https://gamesheetstats.com/seasons/15133/standings?configuration=45'],
@@ -737,8 +739,9 @@
       var go = el('button', 'pill hsgo', 'High school standings \u2192');
       go.onclick = function () {
         view = 'standings'; standLeague = 'hs';
-        var m = { Football: 'football', Basketball: 'gbb', Volleyball: 'bvb' }, k = Object.keys(m).filter(function (x) { return (state.sport || '').indexOf(x) >= 0; })[0];
-        if (k) { hsSport = m[k]; hsLeague = 0; }
+        var sp = state.sport || '', boys = /boys/i.test(sp);
+        var k = /football/i.test(sp) ? 'football' : /hockey/i.test(sp) ? (boys ? 'bhockey' : 'ghockey') : /basketball/i.test(sp) ? (boys ? 'bbb' : 'gbb') : /volleyball/i.test(sp) ? (boys ? 'bvb' : 'gvb') : '';
+        if (k) { hsSport = k; hsLeague = 0; }
         render();
       };
       list.appendChild(go);
