@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:17:10-05:00",
+ "updated": "2026-12-04T18:24:32-05:00",
  "today": "2026-12-04",
  "range": [
   "2026-12-01",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 9
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 6
   },
   "pwhl": {
    "ok": true,
@@ -1369,6 +1369,24 @@
    }
   },
   {
+   "id": "saints-cjfl45932111",
+   "team": "saints",
+   "sport": "Football",
+   "start": "2026-10-10T00:00:00-04:00",
+   "time_tbd": true,
+   "home_away": "H",
+   "opponent": "London Beefeaters",
+   "location": "Acumen Stadium, Windsor, ON, Canada",
+   "status": "final",
+   "our_score": 19,
+   "opp_score": 26,
+   "result": "L",
+   "note": "CJFL",
+   "links": {
+    "gamecentre": "https://www.cjfl.org/game/show/45932111"
+   }
+  },
+  {
    "id": "lancers-6407",
    "team": "lancers",
    "sport": "Baseball",
@@ -2448,6 +2466,32 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Jets acquire Lyubushkin from Predators for Niederreiter",
+   "summary": "",
+   "published": "2026-12-04T18:17-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/03/jets-stars.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/jets-acquire-lyubushkin-from-predators-for-niederreiter/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Vladimir Tarasenko joins Rangers on one-year deal",
+   "summary": "",
+   "published": "2026-12-04T17:38-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/tarasenko.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/vladimir-tarasenko-joins-rangers-on-one-year-deal/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "pwhl",
    "headline": "Victoire say Marie-Philip Poulin out for season after knee surgery",
    "summary": "",
@@ -2471,19 +2515,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-goalie-frederik-andersen-returns-to-practice/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Vladimir Tarasenko joins Rangers on one-year deal",
-   "summary": "",
-   "published": "2026-12-04T17:38-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/tarasenko.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/vladimir-tarasenko-joins-rangers-on-one-year-deal/",
    "source": "Sportsnet"
   },
   {
@@ -2512,19 +2543,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gavin-mckenna-absent-from-practice/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Oilers’ Zach Hyman will not travel with team on road trip",
-   "summary": "",
-   "published": "2026-12-04T15:06-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/hyman.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-zach-hyman-will-not-travel-with-team-on-road-trip/",
    "source": "Sportsnet"
   },
   {
@@ -2583,15 +2601,15 @@
   },
   {
    "league": "nhl",
-   "headline": "Bruins’ David Pastrnak could return to lineup Saturday",
+   "headline": "Oilers’ Zach Hyman will not travel with team on road trip",
    "summary": "",
-   "published": "2026-12-04T14:18-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/david-pastrnak.jpg",
+   "published": "2026-12-04T15:06-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/hyman.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/bruins-david-pastrnak-could-return-to-lineup-saturday/",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-zach-hyman-will-not-travel-with-team-on-road-trip/",
    "source": "Sportsnet"
   },
   {
