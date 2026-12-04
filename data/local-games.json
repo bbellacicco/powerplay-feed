@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:32:38-05:00",
+ "updated": "2026-12-03T21:47:08-05:00",
  "today": "2026-12-03",
  "range": [
   "2026-11-30",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -178,10 +178,10 @@
    "opponent": "Burlington Cougars",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
    "status": "live",
-   "our_score": 6,
+   "our_score": 7,
    "opp_score": 3,
    "result": null,
-   "note": "05:10 3rd",
+   "note": "Unofficial Final",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16736"
    },
@@ -2788,19 +2788,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Shapovalov, Andreescu lead Toronto into World Team Tennis home matches",
-   "summary": "",
-   "published": "2026-12-03T11:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/07/Andreescu.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Tennis",
-   "url": "https://www.sportsnet.ca/tennis/article/shapovalov-andreescu-lead-toronto-into-world-team-tennis-home-matches/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "NOTEBOOK: Why Detroit was the right fit for Wagner",
    "summary": "Tim Twentyman covers all the Detroit Lions news of the day including why linebacker Bobby Wagner wanted to sign in Detroit, running back Jahmyr Gibbs named NFC Offensive Player of the Month and more.",
@@ -3460,14 +3447,14 @@
      {
       "name": "Peterborough Petes",
       "abbr": "PBO",
-      "gp": 27,
+      "gp": 28,
       "w": 15,
-      "l": 12,
+      "l": 13,
       "otl": 0,
       "pts": 30,
       "gf": 103,
       "ga": 94,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Ottawa 67's",
@@ -3525,11 +3512,11 @@
      {
       "name": "Niagara IceDogs",
       "abbr": "NIAG",
-      "gp": 25,
+      "gp": 26,
       "w": 11,
       "l": 10,
-      "otl": 4,
-      "pts": 26,
+      "otl": 5,
+      "pts": 27,
       "gf": 81,
       "ga": 104,
       "strk": "W1"
@@ -3537,32 +3524,44 @@
      {
       "name": "Barrie Colts",
       "abbr": "BAR",
-      "gp": 28,
-      "w": 7,
+      "gp": 29,
+      "w": 8,
       "l": 18,
       "otl": 3,
-      "pts": 17,
+      "pts": 19,
       "gf": 70,
       "ga": 107,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Brampton Steelheads",
       "abbr": "BRAM",
-      "gp": 26,
-      "w": 6,
+      "gp": 27,
+      "w": 7,
       "l": 17,
       "otl": 3,
-      "pts": 15,
+      "pts": 17,
       "gf": 70,
       "ga": 110,
-      "strk": "L3"
+      "strk": "W1"
      }
     ]
    },
    {
     "group": "West Division",
     "teams": [
+     {
+      "name": "Flint Firebirds",
+      "abbr": "FLNT",
+      "gp": 26,
+      "w": 16,
+      "l": 8,
+      "otl": 2,
+      "pts": 34,
+      "gf": 106,
+      "ga": 81,
+      "strk": "W2"
+     },
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
@@ -3576,28 +3575,16 @@
       "strk": "L3"
      },
      {
-      "name": "Flint Firebirds",
-      "abbr": "FLNT",
-      "gp": 25,
-      "w": 15,
-      "l": 8,
-      "otl": 2,
-      "pts": 32,
-      "gf": 106,
-      "ga": 81,
-      "strk": "W1"
-     },
-     {
       "name": "Soo Greyhounds",
       "abbr": "SOO",
-      "gp": 28,
+      "gp": 29,
       "w": 15,
-      "l": 11,
+      "l": 12,
       "otl": 2,
       "pts": 32,
       "gf": 98,
       "ga": 102,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Sarnia Sting",
@@ -3889,7 +3876,7 @@
       "otl": 2,
       "pts": 44,
       "gf": 157,
-      "ga": 105,
+      "ga": 106,
       "strk": "W1"
      },
      {
@@ -3912,7 +3899,7 @@
       "l": 7,
       "otl": 1,
       "pts": 39,
-      "gf": 111,
+      "gf": 112,
       "ga": 62,
       "strk": "L1"
      },
