@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:32:01-05:00",
+ "updated": "2026-12-04T17:47:01-05:00",
  "today": "2026-12-04",
  "range": [
   "2026-12-01",
@@ -46,8 +46,8 @@
    "count": 329
   },
   "saints": {
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 9
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 6
   },
   "pwhl": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 37
+   "count": 38
   },
   "club_news": {
    "ok": true,
@@ -1369,6 +1369,24 @@
    }
   },
   {
+   "id": "saints-cjfl45932111",
+   "team": "saints",
+   "sport": "Football",
+   "start": "2026-10-10T00:00:00-04:00",
+   "time_tbd": true,
+   "home_away": "H",
+   "opponent": "London Beefeaters",
+   "location": "Acumen Stadium, Windsor, ON, Canada",
+   "status": "final",
+   "our_score": 19,
+   "opp_score": 26,
+   "result": "L",
+   "note": "CJFL",
+   "links": {
+    "gamecentre": "https://www.cjfl.org/game/show/45932111"
+   }
+  },
+  {
    "id": "lancers-6407",
    "team": "lancers",
    "sport": "Baseball",
@@ -2393,6 +2411,19 @@
   },
   {
    "league": "nhl",
+   "headline": "Oilers’ depth aiming to defend, defer as top guns drive offence",
+   "summary": "Of late, the Oilers’ plan has been to defend and defer until the big boys come to the rescue. But when your big boys are named Connor McDavid and Leon Draisaitl, maybe that’s a feasible strategy.",
+   "published": "2026-12-04T17:37-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/oilers-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-depth-aiming-to-defend-defer-as-top-guns-drive-offence/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Red Wings GM Horcoff on Edvinsson’s future: ‘We have 12 months to change his mind’",
    "summary": "",
    "published": "2026-12-04T11:52-05:00",
@@ -2422,6 +2453,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "pwhl",
+   "headline": "PWHL pre-season power rankings: A question for every team",
+   "summary": "The off-season brought a world of change to the PWHL. With the season-opening weekend here, Emily Sadler and Sarah Maat rank all the teams, offering up a pressing question for each.",
+   "published": "2026-12-04T13:11-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-53.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/pwhl-pre-season-power-rankings-a-question-for-every-team/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Friday Four: How significant UFA signings are performing",
    "summary": "Adding talent in free agency isn’t an exact science, but it offers the chance to add critical pieces to contend for a championship. Michael Amato looks at how four teams have fared with their off-season splashes so far t",
@@ -2434,32 +2478,6 @@
    "sn_team_count": 4,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/friday-four-how-significant-ufa-signings-are-performing/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Prospects Report: Why Senators pick Hensler feels like ‘a kid again’ at Wisconsin",
-   "summary": "Wisconsin defenceman Logan Hensler has every reason to savour being a big part of a heavyweight NCAA hockey battle this weekend. The Senators prospect has battled back from three ugly injuries suffered on one brutal play",
-   "published": "2026-12-04T08:51-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/hensler.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/prospects-report-why-senators-pick-hensler-feels-like-a-kid-again-at-wisconsin/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "pwhl",
-   "headline": "PWHL pre-season power rankings: A question for every team",
-   "summary": "The off-season brought a world of change to the PWHL. With the season-opening weekend here, Emily Sadler and Sarah Maat rank all the teams, offering up a pressing question for each.",
-   "published": "2026-12-04T13:11-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-53.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/pwhl/article/pwhl-pre-season-power-rankings-a-question-for-every-team/",
    "source": "Sportsnet"
   },
   {
@@ -2486,6 +2504,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-goalie-frederik-andersen-returns-to-practice/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Vladimir Tarasenko joins Rangers on one-year deal",
+   "summary": "",
+   "published": "2026-12-04T17:38-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/tarasenko.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/vladimir-tarasenko-joins-rangers-on-one-year-deal/",
    "source": "Sportsnet"
   },
   {
@@ -2557,19 +2588,6 @@
   },
   {
    "league": "other",
-   "headline": "Three Jets prospects named to Sweden’s world-juniors roster",
-   "summary": "Sweden has announced the roster that will look to repeat as gold medalists at the 2027 World Junior Championship in Edmonton and Red Deer later this month.",
-   "published": "2026-12-04T09:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/4e422bcac6e1f13b5e284f1198f299f4248a671cd85bacc289b7e776bbfe014f.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/world-juniors/article/three-jets-prospects-named-to-swedens-world-juniors-roster/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
    "headline": "Scout’s Analysis: Key takeaways from the CHL-USA Prospects Challenge",
    "summary": "Team CHL swept the two-game series against the USNTDP this year. Sam Cosentino and Jason Bukala were on-site for both games, and wrote about their takeaways and the players who stood out most.",
    "published": "2026-12-04T14:24-05:00",
@@ -2620,6 +2638,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/ducks-leo-carlsson-to-return-vs-kraken/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Three Jets prospects named to Sweden’s world-juniors roster",
+   "summary": "Sweden has announced the roster that will look to repeat as gold medalists at the 2027 World Junior Championship in Edmonton and Red Deer later this month.",
+   "published": "2026-12-04T09:40-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/4e422bcac6e1f13b5e284f1198f299f4248a671cd85bacc289b7e776bbfe014f.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/three-jets-prospects-named-to-swedens-world-juniors-roster/",
    "source": "Sportsnet"
   },
   {
@@ -2813,16 +2844,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Oilers finding ways to win without their best game",
-   "summary": "There’s something to be said about a team that is piling up points while still working out the kinks.",
-   "published": "2026-12-04T00:17-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Oilers-2.jpg",
+   "league": "other",
+   "headline": "Prospects Report: Why Senators pick Hensler feels like ‘a kid again’ at Wisconsin",
+   "summary": "Wisconsin defenceman Logan Hensler has every reason to savour being a big part of a heavyweight NCAA hockey battle this weekend. The Senators prospect has battled back from three ugly injuries suffered on one brutal play",
+   "published": "2026-12-04T08:51-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/hensler.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-finding-ways-to-win-without-their-best-game/",
+   "url": "https://www.sportsnet.ca/nhl/article/prospects-report-why-senators-pick-hensler-feels-like-a-kid-again-at-wisconsin/",
    "source": "Sportsnet"
   },
   {
