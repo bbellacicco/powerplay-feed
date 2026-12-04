@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:47:08-05:00",
+ "updated": "2026-12-03T22:06:47-05:00",
  "today": "2026-12-03",
  "range": [
   "2026-11-30",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -177,11 +177,11 @@
    "home_away": "H",
    "opponent": "Burlington Cougars",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 7,
    "opp_score": 3,
-   "result": null,
-   "note": "Unofficial Final",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16736"
    },
@@ -2380,6 +2380,21 @@
   },
   {
    "league": "nhl",
+   "headline": "Maple Leafs fall to Panthers in Bobrovsky’s first game against old team",
+   "summary": "Seth Jones scored the winner as Florida topped former Panthers goaltender Sergei Bobrovsky and the Toronto Maple Leafs 2-1 on Thursday night.",
+   "published": "2026-12-03T21:49-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177384811.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-panthers-in-bobrovskys-first-game-against-old-team/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "‘Wild stuff’: Hockey world reacts to Red Wings matching Edvinsson’s offer sheet",
    "summary": "Simon Edvinsson is sticking with the Detroit Red Wings.",
    "published": "2026-12-03T20:47-05:00",
@@ -3870,14 +3885,14 @@
      {
       "name": "Burlington Cougars",
       "abbr": "BUR",
-      "gp": 31,
+      "gp": 32,
       "w": 21,
-      "l": 8,
+      "l": 9,
       "otl": 2,
       "pts": 44,
       "gf": 157,
       "ga": 106,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Toronto Patriots",
@@ -3894,14 +3909,14 @@
      {
       "name": "Leamington Flyers",
       "abbr": "LEA",
-      "gp": 27,
-      "w": 19,
+      "gp": 28,
+      "w": 20,
       "l": 7,
       "otl": 1,
-      "pts": 39,
+      "pts": 41,
       "gf": 112,
       "ga": 62,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Oakville Blades",
