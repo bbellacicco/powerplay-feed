@@ -1031,7 +1031,7 @@ document.addEventListener('load', function (e) {
     document.documentElement.classList.add('vpopen');
     try { vp.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { vp.scrollIntoView(false); }   // only moves if part of it is off screen
   }
-  function closePlayer() { vp.classList.remove('on'); document.documentElement.classList.remove('vpopen'); var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic'); }
+  function closePlayer() { try { if (/[?&]in=sports\b/.test(location.search)) parent.postMessage({ pp: 'unfocus' }, '*'); } catch (e) {} vp.classList.remove('on'); document.documentElement.classList.remove('vpopen'); var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic'); }
   document.getElementById('vclose').onclick = closePlayer;
   document.getElementById('vx').onclick = closePlayer;
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.documentElement.classList.contains('vpopen')) closePlayer(); });
