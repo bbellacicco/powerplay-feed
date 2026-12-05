@@ -227,6 +227,13 @@ var PPFocus = (function () {
     if (tell) try { parent.postMessage({ pp: 'unfocus' }, '*'); } catch (e) {}
   }
   window.addEventListener('message', function (e) { if (e.data && e.data.pp === 'unfocus') clear(false); });
+  // the shared item was closed (the player shut, the story or profile put away): the blur clears right away,
+  // here and in the Local Hub around this box, so nobody is left looking at a blurred page
+  setInterval(function () {
+    if (!H.classList.contains('ppfocus')) return;
+    var f = document.querySelector('.ppfocal');
+    if (!f || !f.isConnected || f.offsetParent === null || f.hidden || getComputedStyle(f).display === 'none' || f.getBoundingClientRect().height < 2) clear(true);
+  }, 400);
   document.addEventListener('click', function (e) {
     if (H.classList.contains('ppfocus') && !(e.target.closest && e.target.closest('.ppfocal'))) { e.preventDefault(); e.stopPropagation(); clear(true); }
   }, true);
