@@ -867,6 +867,7 @@
     if (p) { barPick = p; drawDrop(); markBar(); }
   }
   function closeTeam() {
+    try { if (window.parent !== window) parent.postMessage({ pp: 'unfocus' }, '*'); } catch (e) {}   // a shared team closed: the Local Hub's blur clears
     fromPick = '';
     document.getElementById('team').hidden = true; document.getElementById('team').dataset.id = '';
     if (BAR) { markBar(); return; }
