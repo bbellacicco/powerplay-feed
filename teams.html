@@ -248,6 +248,20 @@
     th:first-child, td:first-child { width: 34%; } th, .sgrid th { font-size: 9.5px; letter-spacing: 0; white-space: normal; overflow: visible; overflow-wrap: anywhere; line-height: 1.15; vertical-align: bottom; } }
   /* phones: the team page's tab strip (News, Schedule, Standings, Stats) never runs into the next box */
   @media (max-width: 560px) { .ttabs button { font-size: clamp(9px, 2.7vw, 11px); letter-spacing: 0; padding: 9px 1px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+  /* standings never cut a number or a header short: the numbers take what they need, the team name wraps in what's left
+     (phones with bigger text, or a narrow box) */
+  table.std { table-layout: auto !important; }
+  table.std th, table.std td { overflow: visible !important; text-overflow: clip !important; }
+  table.std th:not(:first-child), table.std td:not(:first-child) { white-space: nowrap !important; width: 1%; }
+  table.std td:first-child, table.std th:first-child { width: auto !important; white-space: normal; overflow-wrap: break-word; }
+  /* a team page's tabs: when the labels don't fit in one row they go two by two (never "SCHEDU...") */
+  .ttabs.two { display: grid !important; grid-auto-flow: row !important; grid-template-columns: 1fr 1fr !important; }
+  .ttabs.two button { white-space: nowrap; overflow: visible; text-overflow: clip; padding: 9px 4px !important; }
+  /* schedule and score rows: when a name doesn't fit beside the Tickets / Box score link, the link drops under it */
+  .gstack .g { grid-template-columns: 84px minmax(0, 1fr) !important; row-gap: 3px; }
+  .gstack .g .s { grid-column: 2; text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .gstack .g .s a { display: inline-block; }
+  .ttabs.two button:nth-child(odd) { border-left: 0; } .ttabs.two button:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.18); }
 </style>
 </head>
 <body>
@@ -995,7 +1009,7 @@
   }
   function stdTable(g, re, head) {
     var b = el('div', 'box'); b.appendChild(el('h3', null, head));
-    var wrap = el('div', 'tscroll'), tb = el('table'), hr = el('tr');
+    var wrap = el('div', 'tscroll'), tb = el('table', 'std'), hr = el('tr');
     var cols = g.cols || ['GP', 'W', 'L', 'OTL', 'PTS'];
     hr.appendChild(el('th', null, 'Team')); cols.forEach(function (c) { hr.appendChild(el('th', null, c)); }); tb.appendChild(hr);
     g.teams.forEach(function (r) {
@@ -1006,6 +1020,29 @@
     wrap.appendChild(tb); b.appendChild(wrap); return b;
   }
 
+  // tabs that don't fit go two rows (checked as pages open and when the screen turns)
+  function fitTabs() {
+    [].forEach.call(document.querySelectorAll('.ttabs'), function (t) {
+      t.classList.remove('two');
+      var cut = [].some.call(t.children, function (b) { return b.scrollWidth > b.clientWidth + 1; });
+      if (cut && t.children.length === 4) t.classList.add('two');
+    });
+    // a schedule row whose opponent runs into the Tickets link: that box's rows stack the link under the name
+    [].forEach.call(document.querySelectorAll('.g'), function (g) { if (g.parentNode) g.parentNode.classList.remove('gstack'); });
+    [].forEach.call(document.querySelectorAll('.g .o'), function (o) {
+      var g = o.parentNode, box = g && g.parentNode;
+      if (box && !box.classList.contains('gstack') && (o.scrollWidth > o.clientWidth + 1 || [].some.call(o.querySelectorAll('*'), function (x) { return x.scrollWidth > o.clientWidth + 1; }))) box.classList.add('gstack');
+    });
+    // a standings table wider than its box (big phone text): its numbers step down until it fits, never cut off
+    [].forEach.call(document.querySelectorAll('table.std'), function (tb) {
+      var box = tb.parentNode; if (!box || !box.clientWidth) return;
+      tb.style.fontSize = '';
+      var f = parseFloat(getComputedStyle(tb).fontSize), n = 0;
+      while (tb.scrollWidth > box.clientWidth + 1 && f > 9 && n++ < 12) { f -= 0.5; tb.style.fontSize = f + 'px'; }
+    });
+  }
+  if (window.MutationObserver) new MutationObserver(function () { clearTimeout(fitTabs.t); fitTabs.t = setTimeout(fitTabs, 60); }).observe(document.body, { childList: true, subtree: true });
+  window.addEventListener('resize', fitTabs);
   load(); setInterval(function () { var open = !document.getElementById('team').hidden ? document.getElementById('team').dataset.id : ''; load().then(function () { if (open && BYID[open]) openTeam(BYID[open], true); }); }, 5 * 60000);
 
   // the homepage asks to close (someone tapped the blurred page behind the box)
