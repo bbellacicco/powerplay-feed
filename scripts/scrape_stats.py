@@ -58,8 +58,8 @@ TEAMS = [
     ("junior", "Chatham Maroons", "GOHL (Jr. B)", "gojhl", "34b10d4d34d7b59a", 20,
      "https://www.gohl.ca/stats"),
 ]
-SKATERS_SHOWN = 5
-GOALIES_SHOWN = 3
+SKATERS_SHOWN = 99     # the whole team (Buddy: full team stats, not a top five)
+GOALIES_SHOWN = 99
 REQUEST_LIMIT = 500     # ask for plenty; we keep only this team's players
 MAX_ROSTER_ROWS = 60    # a team-filtered list is about this size; anything bigger is league-wide
 
@@ -283,7 +283,7 @@ def scrape_league(entry, now):
 # We add up Windsor's rows from every box score dated this calendar year.
 LANCERS_BASE = "https://golancers.ca"
 TZ = ZoneInfo("America/Toronto")
-FB_PASS_SHOWN, FB_RUSH_SHOWN, FB_REC_SHOWN, FB_TKL_SHOWN = 3, 5, 5, 5
+FB_PASS_SHOWN, FB_RUSH_SHOWN, FB_REC_SHOWN, FB_TKL_SHOWN = 99, 99, 99, 99   # every player with a stat
 FB_LINK = "https://golancers.ca/sports/football/stats"
 
 
@@ -571,7 +571,7 @@ LANCERS_STATS = [   # (sport as on the site's schedule, page slug)
     ("Men's Basketball", "mens-basketball"), ("Women's Basketball", "womens-basketball"),
     ("Men's Volleyball", "mens-volleyball"), ("Women's Volleyball", "womens-volleyball"),
 ]
-LANCERS_PER_RUN, LANCERS_DELAY, LANCERS_SHOWN = 2, 30, 8
+LANCERS_PER_RUN, LANCERS_DELAY, LANCERS_SHOWN = 2, 30, 99
 
 
 class _LabelTables(HTMLParser):
@@ -961,13 +961,27 @@ PRO_TABLES = {
 def scrape_pro_league(lg, now):
     base = ("https://site.web.api.espn.com/apis/common/v3/sports/" + PRO_PATHS[lg] +
             "/statistics/byathlete?region=us&lang=en&contentorigin=espn&isqualified=false&limit=1000&page=")
-    athletes, cats, page, pages = [], None, 1, 1
-    while page <= pages and page <= 5:
-        j = parse_json(fetch(base + str(page), f"espn-{lg}-{page}.json"))
-        cats = cats or [(c["name"], c.get("names") or []) for c in j.get("categories") or []]
-        athletes += j.get("athletes") or []
-        pages = int((j.get("pagination") or {}).get("pages") or 1)
-        page += 1
+    athletes, cats = [], None
+    merged = {}   # athlete id -> its entry; a later pass adds the categories the first one left empty
+    # ESPN fills a category's numbers only when the list is asked for it: baseball's pitchers need a pass of their own
+    for extra in ([""] + (["&category=pitching"] if lg == "mlb" else [])):
+        page, pages = 1, 1
+        while page <= pages and page <= 5:
+            j = parse_json(fetch(base.replace("&page=", extra + "&page=") + str(page), f"espn-{lg}{extra.replace('&category=', '-')}-{page}.json"))
+            cats = cats or [(c["name"], c.get("names") or []) for c in j.get("categories") or []]
+            for a in j.get("athletes") or []:
+                aid = str((a.get("athlete") or {}).get("id") or id(a))
+                if aid not in merged:
+                    merged[aid] = a
+                    athletes.append(a)
+                else:
+                    have = {c.get("name"): c for c in merged[aid].get("categories") or []}
+                    for c in a.get("categories") or []:
+                        if any(v not in (None, "", "-") for v in (c.get("totals") or [])):
+                            have[c.get("name")] = c
+                    merged[aid]["categories"] = list(have.values())
+            pages = int((j.get("pagination") or {}).get("pages") or 1)
+            page += 1
     if not athletes or not cats:
         raise RuntimeError(f"no {lg} players")
     where = {}   # (category, stat) -> (category index, stat index)
@@ -1004,7 +1018,7 @@ def scrape_pro_league(lg, now):
     for tid, groups in teams.items():
         gl = []
         for title, cols, need, sort, key, cap in PRO_TABLES[lg]:
-            rows = sorted(groups.get(title, []), key=lambda r: (-(r["_s"] or 0), r["name"]))[:cap]
+            rows = sorted(groups.get(title, []), key=lambda r: (-(r["_s"] or 0), r["name"]))   # the whole roster (no top-N cap)
             if rows:
                 gl.append({"title": title, "cols": [c[0] for c in cols], "key": key,
                            "rows": [{"name": r["name"], "vals": r["vals"]} for r in rows]})
