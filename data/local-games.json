@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:47:31-05:00",
+ "updated": "2026-12-04T22:07:01-05:00",
  "today": "2026-12-04",
  "range": [
   "2026-12-01",
@@ -2548,19 +2548,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Hawks’ Dort exits vs. 76ers with left shoulder contusion",
-   "summary": "",
-   "published": "2026-12-04T20:25-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-2.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/hawks-dort-exits-vs-76ers-with-left-shoulder-contusion/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Scout’s Analysis: Key takeaways from the CHL-USA Prospects Challenge",
    "summary": "Team CHL swept the two-game series against the USNTDP this year. Sam Cosentino and Jason Bukala were on-site for both games, and wrote about their takeaways and the players who stood out most.",
@@ -2571,6 +2558,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-key-takeaways-from-the-chl-usa-prospects-challenge/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Hawks’ Dort exits vs. 76ers with left shoulder contusion",
+   "summary": "",
+   "published": "2026-12-04T20:25-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/hawks-dort-exits-vs-76ers-with-left-shoulder-contusion/",
    "source": "Sportsnet"
   },
   {
@@ -3530,14 +3530,14 @@
      {
       "name": "Kingston Frontenacs",
       "abbr": "KGN",
-      "gp": 28,
-      "w": 16,
+      "gp": 29,
+      "w": 17,
       "l": 11,
       "otl": 1,
-      "pts": 33,
+      "pts": 35,
       "gf": 119,
       "ga": 102,
-      "strk": "L2"
+      "strk": "W1"
      },
      {
       "name": "Peterborough Petes",
@@ -3566,14 +3566,14 @@
      {
       "name": "Oshawa Generals",
       "abbr": "OSH",
-      "gp": 26,
+      "gp": 27,
       "w": 8,
-      "l": 13,
+      "l": 14,
       "otl": 5,
       "pts": 21,
       "gf": 79,
       "ga": 107,
-      "strk": "L2"
+      "strk": "L3"
      }
     ]
    },
@@ -3648,14 +3648,26 @@
      {
       "name": "Flint Firebirds",
       "abbr": "FLNT",
-      "gp": 26,
+      "gp": 27,
       "w": 16,
-      "l": 8,
+      "l": 9,
       "otl": 2,
       "pts": 34,
       "gf": 109,
       "ga": 88,
-      "strk": "W2"
+      "strk": "L1"
+     },
+     {
+      "name": "Soo Greyhounds",
+      "abbr": "SOO",
+      "gp": 30,
+      "w": 16,
+      "l": 12,
+      "otl": 2,
+      "pts": 34,
+      "gf": 104,
+      "ga": 104,
+      "strk": "W1"
      },
      {
       "name": "Windsor Spitfires",
@@ -3668,18 +3680,6 @@
       "gf": 98,
       "ga": 87,
       "strk": "L3"
-     },
-     {
-      "name": "Soo Greyhounds",
-      "abbr": "SOO",
-      "gp": 29,
-      "w": 15,
-      "l": 12,
-      "otl": 2,
-      "pts": 32,
-      "gf": 104,
-      "ga": 104,
-      "strk": "L2"
      },
      {
       "name": "Sarnia Sting",
@@ -3711,6 +3711,18 @@
     "group": "Midwest Division",
     "teams": [
      {
+      "name": "Kitchener Rangers",
+      "abbr": "KIT",
+      "gp": 29,
+      "w": 20,
+      "l": 6,
+      "otl": 3,
+      "pts": 43,
+      "gf": 110,
+      "ga": 76,
+      "strk": "W12"
+     },
+     {
       "name": "Guelph Storm",
       "abbr": "GUE",
       "gp": 26,
@@ -3721,18 +3733,6 @@
       "gf": 123,
       "ga": 77,
       "strk": "W2"
-     },
-     {
-      "name": "Kitchener Rangers",
-      "abbr": "KIT",
-      "gp": 28,
-      "w": 19,
-      "l": 6,
-      "otl": 3,
-      "pts": 41,
-      "gf": 110,
-      "ga": 76,
-      "strk": "W11"
      },
      {
       "name": "London Knights",
@@ -3761,14 +3761,14 @@
      {
       "name": "Owen Sound Attack",
       "abbr": "OS",
-      "gp": 27,
+      "gp": 28,
       "w": 10,
-      "l": 13,
+      "l": 14,
       "otl": 4,
       "pts": 24,
       "gf": 74,
       "ga": 112,
-      "strk": "W1"
+      "strk": "L1"
      }
     ]
    }
@@ -3804,14 +3804,14 @@
      {
       "name": "Wellington Dukes",
       "abbr": "WEL",
-      "gp": 29,
-      "w": 18,
+      "gp": 30,
+      "w": 19,
       "l": 7,
       "otl": 4,
-      "pts": 40,
+      "pts": 42,
       "gf": 128,
       "ga": 91,
-      "strk": "W4"
+      "strk": "W5"
      },
      {
       "name": "Newmarket Hurricanes",
@@ -3828,14 +3828,14 @@
      {
       "name": "Stouffville Spirit",
       "abbr": "STO",
-      "gp": 28,
+      "gp": 29,
       "w": 14,
-      "l": 9,
+      "l": 10,
       "otl": 5,
       "pts": 33,
       "gf": 105,
       "ga": 91,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Aurora Tigers",
@@ -3852,14 +3852,14 @@
      {
       "name": "Trenton Golden Hawks",
       "abbr": "TRN",
-      "gp": 29,
+      "gp": 30,
       "w": 11,
-      "l": 13,
+      "l": 14,
       "otl": 5,
       "pts": 27,
       "gf": 110,
-      "ga": 117,
-      "strk": "W1"
+      "ga": 118,
+      "strk": "L1"
      },
      {
       "name": "Pickering Panthers",
@@ -3874,6 +3874,18 @@
       "strk": "W1"
      },
      {
+      "name": "North York Rangers",
+      "abbr": "NYR",
+      "gp": 26,
+      "w": 9,
+      "l": 15,
+      "otl": 2,
+      "pts": 20,
+      "gf": 76,
+      "ga": 106,
+      "strk": "W3"
+     },
+     {
       "name": "St. Michaels Buzzers",
       "abbr": "STM",
       "gp": 30,
@@ -3884,18 +3896,6 @@
       "gf": 80,
       "ga": 137,
       "strk": "L6"
-     },
-     {
-      "name": "North York Rangers",
-      "abbr": "NYR",
-      "gp": 25,
-      "w": 8,
-      "l": 15,
-      "otl": 2,
-      "pts": 18,
-      "gf": 75,
-      "ga": 106,
-      "strk": "W2"
      },
      {
       "name": "Lindsay Muskies",
@@ -3946,8 +3946,8 @@
       "l": 4,
       "otl": 3,
       "pts": 51,
-      "gf": 129,
-      "ga": 66,
+      "gf": 130,
+      "ga": 67,
       "strk": "W2"
      },
      {
@@ -3958,7 +3958,7 @@
       "l": 4,
       "otl": 2,
       "pts": 50,
-      "gf": 127,
+      "gf": 128,
       "ga": 62,
       "strk": "W5"
      },
@@ -3971,7 +3971,7 @@
       "otl": 2,
       "pts": 44,
       "gf": 159,
-      "ga": 109,
+      "ga": 110,
       "strk": "L1"
      },
      {
@@ -3982,7 +3982,7 @@
       "l": 5,
       "otl": 2,
       "pts": 44,
-      "gf": 142,
+      "gf": 143,
       "ga": 61,
       "strk": "W1"
      },
@@ -4031,7 +4031,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 83,
-      "ga": 149,
+      "ga": 150,
       "strk": "L1"
      },
      {
@@ -4066,8 +4066,8 @@
       "l": 21,
       "otl": 2,
       "pts": 16,
-      "gf": 66,
-      "ga": 154,
+      "gf": 67,
+      "ga": 155,
       "strk": "L11"
      }
     ]
@@ -4090,6 +4090,18 @@
       "strk": "W4"
      },
      {
+      "name": "Chatham Maroons",
+      "abbr": "CHA",
+      "gp": 24,
+      "w": 19,
+      "l": 5,
+      "otl": 0,
+      "pts": 38,
+      "gf": 111,
+      "ga": 64,
+      "strk": "W8"
+     },
+     {
       "name": "St. Thomas Stars",
       "abbr": "STT",
       "gp": 24,
@@ -4097,33 +4109,21 @@
       "l": 4,
       "otl": 2,
       "pts": 38,
-      "gf": 109,
+      "gf": 110,
       "ga": 66,
       "strk": "W2"
      },
      {
-      "name": "Chatham Maroons",
-      "abbr": "CHA",
-      "gp": 23,
-      "w": 18,
-      "l": 5,
-      "otl": 0,
-      "pts": 36,
-      "gf": 111,
-      "ga": 64,
-      "strk": "W7"
-     },
-     {
       "name": "Listowel Cyclones",
       "abbr": "LIS",
-      "gp": 25,
+      "gp": 26,
       "w": 14,
-      "l": 8,
+      "l": 9,
       "otl": 3,
       "pts": 31,
       "gf": 96,
       "ga": 86,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "LaSalle Vipers",
@@ -4138,27 +4138,27 @@
       "strk": "W8"
      },
      {
+      "name": "Stratford Warriors",
+      "abbr": "SFD",
+      "gp": 23,
+      "w": 14,
+      "l": 8,
+      "otl": 1,
+      "pts": 29,
+      "gf": 82,
+      "ga": 72,
+      "strk": "W1"
+     },
+     {
       "name": "Elmira Sugar Kings",
       "abbr": "ELM",
-      "gp": 26,
+      "gp": 27,
       "w": 14,
-      "l": 11,
+      "l": 12,
       "otl": 1,
       "pts": 29,
       "gf": 108,
       "ga": 105,
-      "strk": "W4"
-     },
-     {
-      "name": "Stratford Warriors",
-      "abbr": "SFD",
-      "gp": 22,
-      "w": 13,
-      "l": 8,
-      "otl": 1,
-      "pts": 27,
-      "gf": 82,
-      "ga": 72,
       "strk": "L1"
      },
      {
@@ -4182,7 +4182,7 @@
       "otl": 1,
       "pts": 21,
       "gf": 90,
-      "ga": 100,
+      "ga": 101,
       "strk": "L1"
      },
      {
