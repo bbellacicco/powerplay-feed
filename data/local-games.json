@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:21:56-05:00",
+ "updated": "2026-12-06T15:32:03-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -270,11 +270,11 @@
    "home_away": "H",
    "opponent": "London Nationals",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 1,
+   "opp_score": 1,
    "result": null,
-   "note": "",
+   "note": "15:19 2nd",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15764"
    },
@@ -291,9 +291,9 @@
    "location": "Mayfield Recreation Complex, Caledon, ON",
    "status": "live",
    "our_score": 4,
-   "opp_score": 0,
+   "opp_score": 1,
    "result": null,
-   "note": "00:00 1st",
+   "note": "13:39 2nd",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16752"
    },
@@ -1519,7 +1519,7 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "Canadian Tire Centre | Ottawa",
-   "note": "12:16 2nd",
+   "note": "08:27 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/368"
   },
@@ -1532,9 +1532,9 @@
    "home_abbr": "NY",
    "away_abbr": "BOS",
    "our_score": 1,
-   "opp_score": 0,
+   "opp_score": 2,
    "location": "Prudential Center | Newark",
-   "note": "16:46 1st",
+   "note": "09:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/369"
   },
@@ -2689,7 +2689,7 @@
    "headline": "Canada’s Dunstone tops Scotland’s Hardie to win second Slam of season",
    "summary": "",
    "published": "2026-12-06T14:33-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/2026GSOCGoldlineOpen-ThunderBay-502-copy.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/matt-dunstone.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
@@ -2728,7 +2728,7 @@
   {
    "league": "other",
    "headline": "European Roundup: Real Madrid drops more points in Spain",
-   "summary": "",
+   "summary": "Real Madrid fell further behind Barcelona in the Spanish title race after drawing 1-1 at Athletic Bilbao on Sunday in a match it played without Kylian Mbappé at the start and with 10 men for nearly an hour, while Serie A",
    "published": "2026-12-06T15:10-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/mbappe_kylian1280-1.jpg",
    "video": false,
@@ -3191,6 +3191,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Buffalo Bills at New England Patriots | Where to watch, stream and listen | Week 13",
+   "summary": "TV Channel, Streaming and Radio for Bills at Patriots",
+   "published": "2026-12-06T15:00-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/o2gf9jv5tedfqh2coxef.png",
+   "video": false,
+   "teams": [
+    "Buffalo Bills"
+   ],
+   "url": "https://www.buffalobills.com/news/buffalo-bills-at-new-england-patriots-where-to-watch-stream-and-listen-week-13",
+   "source": "Team site"
+  },
+  {
+   "league": "nfl",
    "headline": "Buffalo Bills inactives vs. Patriots | Week 13",
    "summary": "Keon Coleman among Bills inactives. Christian Benford is active.",
    "published": "2026-12-06T14:54-05:00",
@@ -3265,19 +3278,6 @@
     "Buffalo Bills"
    ],
    "url": "https://www.buffalobills.com/news/one-of-the-best-stories-out-there-tyrell-shavers-nominated-for-2026-ed-block-courage-award",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "Buffalo Bills at New England Patriots | Where to watch, stream and listen | Week 13",
-   "summary": "TV Channel, Streaming and Radio for Bills at Patriots",
-   "published": "2026-12-04T08:00-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/o2gf9jv5tedfqh2coxef.png",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "url": "https://www.buffalobills.com/news/buffalo-bills-at-new-england-patriots-where-to-watch-stream-and-listen-week-13",
    "source": "Team site"
   },
   {
@@ -3698,7 +3698,7 @@
       "otl": 3,
       "pts": 29,
       "gf": 85,
-      "ga": 99,
+      "ga": 100,
       "strk": "W1"
      },
      {
@@ -3751,7 +3751,7 @@
       "otl": 3,
       "pts": 27,
       "gf": 102,
-      "ga": 96,
+      "ga": 97,
       "strk": "L1"
      },
      {
@@ -3868,7 +3868,7 @@
       "l": 9,
       "otl": 2,
       "pts": 34,
-      "gf": 109,
+      "gf": 110,
       "ga": 89,
       "strk": "L1"
      },
@@ -3880,7 +3880,7 @@
       "l": 12,
       "otl": 2,
       "pts": 34,
-      "gf": 104,
+      "gf": 105,
       "ga": 108,
       "strk": "W1"
      },
@@ -3948,7 +3948,7 @@
       "otl": 4,
       "pts": 42,
       "gf": 129,
-      "ga": 91,
+      "ga": 92,
       "strk": "W5"
      },
      {
@@ -4019,7 +4019,7 @@
       "l": 15,
       "otl": 2,
       "pts": 20,
-      "gf": 76,
+      "gf": 77,
       "ga": 107,
       "strk": "W3"
      },
@@ -4084,7 +4084,7 @@
       "l": 4,
       "otl": 3,
       "pts": 53,
-      "gf": 130,
+      "gf": 131,
       "ga": 67,
       "strk": "W3"
      },
@@ -4133,7 +4133,7 @@
       "otl": 1,
       "pts": 43,
       "gf": 118,
-      "ga": 63,
+      "ga": 64,
       "strk": "W2"
      },
      {
@@ -4157,7 +4157,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 102,
-      "ga": 161,
+      "ga": 162,
       "strk": "L1"
      },
      {
@@ -4192,7 +4192,7 @@
       "l": 21,
       "otl": 3,
       "pts": 17,
-      "gf": 67,
+      "gf": 68,
       "ga": 159,
       "strk": "L11"
      },
@@ -4535,8 +4535,8 @@
       "l": 0,
       "otl": 0,
       "pts": 0,
-      "gf": 0,
-      "ga": 0,
+      "gf": 1,
+      "ga": 2,
       "strk": ""
      },
      {
@@ -4547,8 +4547,8 @@
       "l": 0,
       "otl": 0,
       "pts": 0,
-      "gf": 0,
-      "ga": 0,
+      "gf": 2,
+      "ga": 1,
       "strk": ""
      },
      {
