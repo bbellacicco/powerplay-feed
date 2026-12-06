@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:32:39-05:00",
+ "updated": "2026-12-06T18:46:59-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 29
+   "count": 28
   },
   "club_news": {
    "ok": true,
@@ -327,11 +327,11 @@
    "home_away": "H",
    "opponent": "Brantford Bulldogs",
    "location": "WFCU Centre, Windsor",
-   "status": "live",
+   "status": "final",
    "our_score": 5,
    "opp_score": 2,
-   "result": null,
-   "note": "End of Game",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29284/"
    }
@@ -2552,16 +2552,18 @@
  ],
  "more_news": [
   {
-   "league": "nfl",
-   "headline": "NFL Week 13 roundup: Brock Purdy leads 49ers past Giants",
-   "summary": "Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the verge of clinching a playoff spot by defeating the New York Giants 33-23 on Sunday.",
-   "published": "2026-12-06T16:53-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/brock.jpg",
+   "league": "nba",
+   "headline": "Raptors Notebook: Leonard’s, Barrett’s injury status; Graves impressing",
+   "summary": "Kawhi Leonard’s return remains a mystery while RJ Barrett inches closer to getting back on the floor or the Raptors. Michael Grange explores that and how rookie Allen Graves is making a strong impression in Toronto.",
+   "published": "2026-12-06T16:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Leonard.jpg",
    "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-roundup-brock-purdy-leads-49ers-past-giants/",
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-notebook-leonards-barretts-injury-status-graves-impressing/",
    "source": "Sportsnet"
   },
   {
@@ -2577,6 +2579,19 @@
    "sn_team_count": 5,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-how-red-wings-mishandled-edvinsson-situation/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "NFL Week 13 roundup: Brock Purdy leads 49ers past Giants",
+   "summary": "Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the verge of clinching a playoff spot by defeating the New York Giants 33-23 on Sunday.",
+   "published": "2026-12-06T16:53-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/brock.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-roundup-brock-purdy-leads-49ers-past-giants/",
    "source": "Sportsnet"
   },
   {
@@ -2658,22 +2673,9 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Scottie Scheffler ends year with another win at Hero World Challenge",
-   "summary": "The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Ba",
-   "published": "2026-12-06T17:18-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/scottie-2.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/pga/article/scottie-scheffler-ends-year-with-another-win-at-hero-world-challenge/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "Browns’ Carson Schwesinger out for season with tibia, fibula fracture",
-   "summary": "",
+   "summary": "Browns linebacker Carson Schwesinger suffered a broken right tibia and fibula late in the third quarter of Sunday’s 27-10 win over the Cincinnati Bengals.",
    "published": "2026-12-06T15:49-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Carson-3.jpg",
    "video": false,
@@ -2684,18 +2686,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Raptors Notebook: Leonard’s, Barrett’s injury status; Graves impressing",
-   "summary": "Kawhi Leonard’s return remains a mystery while RJ Barrett inches closer to getting back on the floor or the Raptors. Michael Grange explores that and how rookie Allen Graves is making a strong impression in Toronto.",
-   "published": "2026-12-06T16:48-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Leonard.jpg",
+   "league": "other",
+   "headline": "Scottie Scheffler ends year with another win at Hero World Challenge",
+   "summary": "The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Ba",
+   "published": "2026-12-06T17:18-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/scottie-2.jpg",
    "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-notebook-leonards-barretts-injury-status-graves-impressing/",
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Golf",
+   "url": "https://www.sportsnet.ca/pga/article/scottie-scheffler-ends-year-with-another-win-at-hero-world-challenge/",
    "source": "Sportsnet"
   },
   {
@@ -2869,6 +2869,19 @@
   },
   {
    "league": "nhl",
+   "headline": "Canadiens’ Xhekaj leading by example, plays huge role in slump-busting win",
+   "summary": "Canadiens defenceman Arber Xhekaj played a career-high 22:28 and was named the first star in his team’s slump-busting win over the Panthers. Eric Engels highlights how Xhekaj has been leading by example to help Montreal ",
+   "published": "2026-12-05T17:47-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/04/Xhekaj.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/canadiens-xhekaj-leading-by-example-plays-huge-role-in-slump-busting-win/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
    "summary": "One more point in the bank, one more left on the table. The Maple Leafs are settling in. They’re playing well. Unfortunately, they need to find some outstanding as soon as possible.",
    "published": "2026-12-06T00:03-05:00",
@@ -2880,19 +2893,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Canadiens’ Xhekaj leading by example, plays huge role in slump-busting win",
-   "summary": "Canadiens defenceman Arber Xhekaj played a career-high 22:28 and was named the first star in his team’s slump-busting win over the Panthers. Eric Engels highlights how Xhekaj has been leading by example to help Montreal ",
-   "published": "2026-12-05T17:47-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/04/Xhekaj.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/canadiens-xhekaj-leading-by-example-plays-huge-role-in-slump-busting-win/",
    "source": "Sportsnet"
   },
   {
@@ -2919,19 +2919,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/carbery-ejection-unlikely-headline-of-substantial-flames-loss/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Jets suffer narrow loss to Golden Knights on Hertl’s late winner",
-   "summary": "Tomas Hertl scored on a power play with 4:29 remaining and the Vegas Golden Knights overcame a two-goal deficit to beat the Winnipeg Jets 3-2 on Saturday night.",
-   "published": "2026-12-05T22:19-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-11.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/jets-suffer-narrow-loss-to-golden-knights-on-hertls-late-winner/",
    "source": "Sportsnet"
   },
   {
@@ -3596,14 +3583,14 @@
      {
       "name": "Brantford Bulldogs",
       "abbr": "BFD",
-      "gp": 28,
+      "gp": 29,
       "w": 18,
-      "l": 8,
+      "l": 9,
       "otl": 2,
       "pts": 38,
       "gf": 114,
       "ga": 85,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Kingston Frontenacs",
@@ -3791,14 +3778,14 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 29,
-      "w": 16,
+      "gp": 30,
+      "w": 17,
       "l": 10,
       "otl": 3,
-      "pts": 35,
+      "pts": 37,
       "gf": 107,
       "ga": 92,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Flint Firebirds",
@@ -4036,8 +4023,8 @@
       "l": 4,
       "otl": 2,
       "pts": 52,
-      "gf": 130,
-      "ga": 62,
+      "gf": 131,
+      "ga": 63,
       "strk": "W6"
      },
      {
@@ -4144,8 +4131,8 @@
       "l": 21,
       "otl": 2,
       "pts": 16,
-      "gf": 75,
-      "ga": 116,
+      "gf": 76,
+      "ga": 117,
       "strk": "L1"
      }
     ]
@@ -4247,7 +4234,7 @@
       "l": 11,
       "otl": 5,
       "pts": 23,
-      "gf": 113,
+      "gf": 114,
       "ga": 106,
       "strk": "L1"
      },
@@ -4284,7 +4271,7 @@
       "otl": 0,
       "pts": 16,
       "gf": 91,
-      "ga": 126,
+      "ga": 127,
       "strk": "W1"
      },
      {
