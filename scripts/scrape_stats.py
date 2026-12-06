@@ -154,12 +154,12 @@ def team_rows(rows, team_id):
     return rows
 
 
-def api_url(client, key, view_type, team_id):
+def api_url(client, key, view_type, team_id, limit=None):
     q = {
         "feed": "modulekit", "view": "statviewtype", "type": view_type,
         "key": key, "fmt": "json", "client_code": client, "lang": "en",
         "league_id": "", "season_id": "", "team_id": team_id,
-        "first": 0, "limit": REQUEST_LIMIT,
+        "first": 0, "limit": limit or REQUEST_LIMIT,
     }
     return "https://lscluster.hockeytech.com/feed/?" + urllib.parse.urlencode(q)
 
@@ -242,11 +242,15 @@ LEAGUES = [
     ("pwhl", "PWHL", "pwhl", "446521baf8c38984", "https://www.thepwhl.com/en/stats/player-stats"),   # the Pro Hub's PWHL section
 ]
 LEAGUE_SHOWN = 10
+LEAGUE_FULL = {"ohl"}       # Buddy: the full OHL stats (every skater and goalie), not a top ten
+FULL_LIMIT = 2000
 
 
 def scrape_league(entry, now):
     key, label, client, api_key, link = entry
-    sk = parse_json(fetch(api_url(client, api_key, "topscorers", ""), f"{client}-league-skaters.json"))
+    full = key in LEAGUE_FULL
+    shown = 100000 if full else LEAGUE_SHOWN
+    sk = parse_json(fetch(api_url(client, api_key, "topscorers", "", FULL_LIMIT if full else None), f"{client}-league-skaters.json"))
     rows = []
     for r in records(sk):
         name, pts = player_name(r), whole(pick(r, "points"))
@@ -258,9 +262,9 @@ def scrape_league(entry, now):
     if not rows:
         raise RuntimeError(f"no league scorers for {label}")
     groups = [{"title": "Scoring leaders", "cols": ["Team", "GP", "G", "A", "PTS"], "key": 4,
-               "rows": [{"name": n, "team": tn, "vals": [t] + v} for n, t, tn, v in rows[:LEAGUE_SHOWN]]}]
+               "rows": [{"name": n, "team": tn, "vals": [t] + v} for n, t, tn, v in rows[:shown]]}]
     try:
-        go = parse_json(fetch(api_url(client, api_key, "topgoalies", ""), f"{client}-league-goalies.json"))
+        go = parse_json(fetch(api_url(client, api_key, "topgoalies", "", FULL_LIMIT if full else None), f"{client}-league-goalies.json"))
         gl = []
         for r in records(go):
             gp, name = whole(pick(r, "games_played", "gp")), player_name(r)
@@ -269,7 +273,7 @@ def scrape_league(entry, now):
             gaa = num(pick(r, "goals_against_average", "gaa"))
             gl.append((name, str(pick(r, "team_code", "team_name") or ""), str(pick(r, "team_name") or ""), whole(pick(r, "wins")) or 0, gp,
                        "" if gaa is None else "%.2f" % gaa, save_pct(pick(r, "save_percentage", "savepct", "sv_pct"))))
-        gl = gl[:5]      # the league's own order (it applies its minimum-games rule)
+        gl = gl if full else gl[:5]      # the league's own order (it applies its minimum-games rule); the full list for the OHL
         if gl:
             groups.append({"title": "Goalies", "cols": ["Team", "GP", "W", "GAA", "SV%"], "key": 2,
                            "rows": [{"name": n, "team": tn, "vals": [t, gp, w, gaa, sv]} for n, t, tn, w, gp, gaa, sv in gl]})
