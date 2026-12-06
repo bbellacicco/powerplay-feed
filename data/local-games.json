@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:47:00-05:00",
+ "updated": "2026-12-05T19:02:04-05:00",
  "today": "2026-12-05",
  "range": [
   "2026-12-02",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -271,13 +271,12 @@
    "home_away": "H",
    "opponent": "Kitchener Rangers",
    "location": "WFCU Centre, Windsor",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 0,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 1st",
    "links": {
-    "tickets": "https://wfcucentre.evenue.net/event/S27/G15",
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29278/"
    }
   },
@@ -2539,6 +2538,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Maple Leafs’ McKenna to miss first game of season vs. Hurricanes",
+   "summary": "",
+   "published": "2026-12-05T18:52-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/mck.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-mckenna-to-miss-first-game-of-season-vs-hurricanes/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Roman Kopylov sinks Israel Adesanya at UFC Saudi Arabia",
    "summary": "",
@@ -2635,19 +2649,6 @@
   },
   {
    "league": "nfl",
-   "headline": "Report: Chargers’ Justin Herbert to start against Buccaneers",
-   "summary": "The Los Angeles Chargers quarterback will return from a concussion to start against the Tampa Bay Buccaneers on Sunday, ESPN’s Adam Schefter reported on Saturday.",
-   "published": "2026-12-05T13:22-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177288096.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-chargers-justin-herbert-to-start-against-buccaneers/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
    "headline": "NFL Week 13 Pick ‘Ems: Bills aim for revenge against Patriots",
    "summary": "We are officially entering the Witching Hour of the 2026-27 NFL season. As the playoff picture takes shape and the MVP race heats up, the margin for error only becomes thinner. Zac Phillips breaks down this week’s slate.",
    "published": "2026-12-03T12:29-05:00",
@@ -2691,6 +2692,22 @@
   },
   {
    "league": "nhl",
+   "headline": "Quick Shifts: What Simon Edvinsson pursuit tells us about Maple Leafs",
+   "summary": "The Maple Leafs’ offer sheet for Simon Edvinsson was always unlikely to end with the blue-liner in Toronto. But the attempt is telling about the team’s need for defencemen. Sportsnet’s Luke Fox explains in his latest Qui",
+   "published": "2026-12-05T10:17-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-45-2.jpg",
+   "video": false,
+   "teams": [
+    "Detroit Red Wings",
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 5,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-what-simon-edvinsson-pursuit-tells-us-about-maple-leafs/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Nino Niederreiter thanks Jets fans after trade back to Nashville",
    "summary": "Nino Niederreiter may have just been traded from the Winnipeg Jets back to the Nashville Predators, but still has lots of love for his now-former club.",
    "published": "2026-12-05T10:35-05:00",
@@ -2713,6 +2730,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-place-zach-hyman-on-ir-recall-viljami-marjala/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Report: Chargers’ Justin Herbert to start against Buccaneers",
+   "summary": "The Los Angeles Chargers quarterback will return from a concussion to start against the Tampa Bay Buccaneers on Sunday, ESPN’s Adam Schefter reported on Saturday.",
+   "published": "2026-12-05T13:22-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177288096.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-chargers-justin-herbert-to-start-against-buccaneers/",
    "source": "Sportsnet"
   },
   {
@@ -2927,21 +2957,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/womens-world-cup/article/iceland-punches-ticket-to-womens-world-cup-for-first-time/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Davis Schneider reflects on Blue Jays tenure, World Series run",
-   "summary": "",
-   "published": "2026-12-04T12:26-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/07/Jays-2-1.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/davis-schneider-reflects-on-blue-jays-tenure-world-series-run/",
    "source": "Sportsnet"
   },
   {
