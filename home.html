@@ -1184,10 +1184,29 @@ document.addEventListener('load', function (e) {
     }
     return '';
   }
+  // a tap on a local game opens that team's page in the Local Hub, with the standings; a high school game opens its
+  // sport's page (every school's games and the standings). The game rides along (?g=, and handed over for 2 minutes)
+  var PPT = (function () {
+    var HUBU = 'https://www.powerplaywindsor.com/scores-standings';
+    function slug(s) { return String(s || '').toLowerCase().replace(/&/g, 'and').replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+    function id(g) {
+      if (!g) return '';
+      if (g.team === 'spitfires') return 'spitfires';
+      if (g.team === 'lancers' || g.team === 'saints') return g.sport ? g.team + '-' + slug(g.sport) : '';
+      if (g.team === 'junior') return g.club ? slug(g.club) : '';
+      if (g.team === 'highschool') return g.sport ? 'hs-' + slug(g.sport) : '';
+      return '';
+    }
+    function link(g) { var t = id(g); return t ? HUBU + '?find=' + t + (g.id ? '&g=' + encodeURIComponent(g.id) : '') : ''; }
+    function remember(g) { try { localStorage.setItem('pp-game', JSON.stringify({ team: id(g), g: g.id || '', t: Date.now() })); } catch (e) {} }
+    function go(g) { var u = link(g); if (!u) return false; remember(g); window.open(u, '_top'); return true; }
+    return { id: id, link: link, remember: remember, go: go };
+  })();
   function localCard(g, teams) {
     var t = teams[g.team] || {}, c = el('a', 'game');
-    c.href = (g.links && (g.links.powerplay || g.links.gamecentre || g.links.boxscore || g.links.recap || g.links.standings)) || LINK.scores;
+    c.href = PPT.link(g) || (g.links && (g.links.powerplay || g.links.gamecentre || g.links.boxscore || g.links.recap || g.links.standings)) || LINK.scores;
     if (c.href.indexOf(SITE) === 0) c.target = '_top'; else { c.target = '_blank'; c.rel = 'noopener'; }
+    if (PPT.id(g)) c.addEventListener('click', function () { PPT.remember(g); });
     var away, home, col = TCOL[g.team] || '#23407a', grey = '#1b2f55';
     if (g.home && g.away) { away = { n: g.away, s: g.our_score, c: grey, logo: hsLogo(g.away), hs: 1 }; home = { n: g.home, s: g.opp_score, c: col, logo: hsLogo(g.home), hs: 1 }; }
     else {
