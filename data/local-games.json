@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:21:10-05:00",
+ "updated": "2026-12-05T19:32:03-05:00",
  "today": "2026-12-05",
  "range": [
   "2026-12-02",
@@ -275,7 +275,7 @@
    "our_score": 0,
    "opp_score": 0,
    "result": null,
-   "note": "11:05 1st",
+   "note": "05:08 1st",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29278/"
    }
@@ -293,7 +293,7 @@
    "our_score": null,
    "opp_score": null,
    "result": null,
-   "note": "",
+   "note": "In progress",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960804?configuration=45"
    },
@@ -1467,6 +1467,21 @@
    "league": "pwhl",
    "start": "2026-12-05T19:00:00-05:00",
    "status": "live",
+   "home": "Montréal Victoire",
+   "away": "Hamilton Havoc",
+   "home_abbr": "MTL",
+   "away_abbr": "HAM",
+   "our_score": 0,
+   "opp_score": 0,
+   "location": "Place Bell | Laval",
+   "note": "17:48 1st",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/366"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-05T19:00:00-05:00",
+   "status": "live",
    "home": "San Jose Sea Lions",
    "away": "Minnesota Frost",
    "home_abbr": "SJ",
@@ -1474,24 +1489,9 @@
    "our_score": 0,
    "opp_score": 0,
    "location": "SAP Center | San Jose",
-   "note": "18:12 1st",
+   "note": "12:04 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/367"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-05T19:00:00-05:00",
-   "status": "upcoming",
-   "home": "Montréal Victoire",
-   "away": "Hamilton Havoc",
-   "home_abbr": "MTL",
-   "away_abbr": "HAM",
-   "our_score": null,
-   "opp_score": null,
-   "location": "Place Bell | Laval",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/366"
   },
   {
    "league": "pwhl",
@@ -2592,6 +2592,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "QB Brock Purdy rejoins 49ers, will start vs. Giants",
+   "summary": "",
+   "published": "2026-12-05T19:18-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/Untitled-design-26-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/qb-brock-purdy-rejoins-49ers-and-will-start-vs-giants/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "Raptors’ RJ Barrett ‘coming closer’ to return, trio to return vs. Hornets",
    "summary": "After missing the last three weeks with a hamstring strain, Raptors head coach Darko Rajakovic told reporters on Saturday that RJ Barrett only “has a couple of more steps to go through” and is “coming closer” to a return",
@@ -2604,19 +2617,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/raptors-rj-barrett-coming-closer-to-return-trio-to-return-vs-hornets/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Report: Warriors’ Stephen Curry expected to return against Pelicans",
-   "summary": "Stephen Curry is expected to return to the Warriors’ lineup for Monday night’s matchup against the New Orleans Pelicans, after missing nearly a month.",
-   "published": "2026-12-05T16:35-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-40.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/report-warriors-stephen-curry-expected-to-return-against-pelicans/",
    "source": "Sportsnet"
   },
   {
@@ -2787,6 +2787,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Report: Warriors’ Stephen Curry expected to return against Pelicans",
+   "summary": "Stephen Curry is expected to return to the Warriors’ lineup for Monday night’s matchup against the New Orleans Pelicans, after missing nearly a month.",
+   "published": "2026-12-05T16:35-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-40.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/report-warriors-stephen-curry-expected-to-return-against-pelicans/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Premier League roundup: Chelsea downs 10-man Liverpool, Man U wins despite protest",
    "summary": "",
@@ -2916,19 +2929,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/report-jaguars-sign-safety-jessie-bates-iii-to-three-year-extension/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Iceland punches ticket to Women’s World Cup for first time",
-   "summary": "",
-   "published": "2026-12-05T12:34-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2018/06/iceland-worldcup-2018_1080.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/womens-world-cup/article/iceland-punches-ticket-to-womens-world-cup-for-first-time/",
    "source": "Sportsnet"
   },
   {
@@ -3675,8 +3675,8 @@
       "l": 10,
       "otl": 6,
       "pts": 28,
-      "gf": 86,
-      "ga": 109,
+      "gf": 87,
+      "ga": 110,
       "strk": "W1"
      },
      {
@@ -3764,7 +3764,7 @@
       "l": 15,
       "otl": 2,
       "pts": 26,
-      "gf": 108,
+      "gf": 109,
       "ga": 121,
       "strk": "L1"
      },
@@ -3777,7 +3777,7 @@
       "otl": 4,
       "pts": 26,
       "gf": 100,
-      "ga": 101,
+      "ga": 102,
       "strk": "L1"
      }
     ]
@@ -3841,8 +3841,8 @@
       "l": 14,
       "otl": 4,
       "pts": 24,
-      "gf": 74,
-      "ga": 113,
+      "gf": 75,
+      "ga": 114,
       "strk": "L1"
      }
     ]
@@ -3921,7 +3921,7 @@
       "otl": 0,
       "pts": 32,
       "gf": 101,
-      "ga": 100,
+      "ga": 101,
       "strk": "W1"
      },
      {
@@ -3980,7 +3980,7 @@
       "l": 19,
       "otl": 2,
       "pts": 16,
-      "gf": 89,
+      "gf": 90,
       "ga": 133,
       "strk": "L2"
      },
@@ -4257,7 +4257,7 @@
       "otl": 1,
       "pts": 21,
       "gf": 90,
-      "ga": 101,
+      "ga": 102,
       "strk": "L2"
      },
      {
@@ -4269,7 +4269,7 @@
       "otl": 1,
       "pts": 17,
       "gf": 80,
-      "ga": 116,
+      "ga": 117,
       "strk": "L5"
      },
      {
@@ -4280,7 +4280,7 @@
       "l": 18,
       "otl": 0,
       "pts": 14,
-      "gf": 83,
+      "gf": 84,
       "ga": 117,
       "strk": "L3"
      },
@@ -4309,8 +4309,8 @@
       "l": 1,
       "otl": 1,
       "pts": 43,
-      "gf": 125,
-      "ga": 66,
+      "gf": 128,
+      "ga": 67,
       "strk": "W9"
      },
      {
@@ -4321,7 +4321,7 @@
       "l": 3,
       "otl": 1,
       "pts": 43,
-      "gf": 129,
+      "gf": 130,
       "ga": 57,
       "strk": "W2"
      },
@@ -4381,7 +4381,7 @@
       "l": 12,
       "otl": 3,
       "pts": 25,
-      "gf": 83,
+      "gf": 84,
       "ga": 97,
       "strk": "L2"
      },
@@ -4406,7 +4406,7 @@
       "otl": 2,
       "pts": 20,
       "gf": 93,
-      "ga": 113,
+      "ga": 114,
       "strk": "W1"
      },
      {
@@ -4417,8 +4417,8 @@
       "l": 16,
       "otl": 3,
       "pts": 19,
-      "gf": 88,
-      "ga": 118,
+      "gf": 89,
+      "ga": 121,
       "strk": "W1"
      },
      {
