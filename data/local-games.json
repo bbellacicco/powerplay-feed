@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:32:35-05:00",
+ "updated": "2026-12-05T21:44:56-05:00",
  "today": "2026-12-05",
  "range": [
   "2026-12-02",
@@ -272,10 +272,10 @@
    "opponent": "Kitchener Rangers",
    "location": "WFCU Centre, Windsor",
    "status": "live",
-   "our_score": 3,
+   "our_score": 4,
    "opp_score": 3,
    "result": null,
-   "note": "01:17 OT",
+   "note": "End of Game",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29278/"
    }
@@ -289,11 +289,11 @@
    "home_away": "A",
    "opponent": "Mooretown Flags",
    "location": "Mooretown Sports Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 1,
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960804?configuration=45"
    },
@@ -1474,7 +1474,7 @@
    "our_score": 0,
    "opp_score": 1,
    "location": "Place Bell | Laval",
-   "note": "09:35 3rd",
+   "note": "01:09 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/366"
   },
@@ -1486,10 +1486,10 @@
    "away": "Minnesota Frost",
    "home_abbr": "SJ",
    "away_abbr": "MIN",
-   "our_score": 2,
+   "our_score": 3,
    "opp_score": 1,
    "location": "SAP Center | San Jose",
-   "note": "02:21 3rd",
+   "note": "Unofficial Final",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/367"
   },
@@ -2501,7 +2501,7 @@
    "headline": "Canada beats Jamaica to win Concacaf W Championship",
    "summary": "",
    "published": "2026-12-05T20:30-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Canada.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Canada-1.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
@@ -3698,7 +3698,7 @@
       "otl": 6,
       "pts": 28,
       "gf": 90,
-      "ga": 114,
+      "ga": 115,
       "strk": "W1"
      },
      {
@@ -3774,33 +3774,33 @@
       "l": 10,
       "otl": 3,
       "pts": 33,
-      "gf": 101,
+      "gf": 102,
       "ga": 90,
       "strk": "L3"
      },
      {
+      "name": "Saginaw Spirit",
+      "abbr": "SAG",
+      "gp": 28,
+      "w": 12,
+      "l": 12,
+      "otl": 4,
+      "pts": 28,
+      "gf": 102,
+      "ga": 102,
+      "strk": "W1"
+     },
+     {
       "name": "Sarnia Sting",
       "abbr": "SAR",
-      "gp": 29,
+      "gp": 30,
       "w": 12,
-      "l": 15,
+      "l": 16,
       "otl": 2,
       "pts": 26,
       "gf": 109,
       "ga": 123,
-      "strk": "L1"
-     },
-     {
-      "name": "Saginaw Spirit",
-      "abbr": "SAG",
-      "gp": 27,
-      "w": 11,
-      "l": 12,
-      "otl": 4,
-      "pts": 26,
-      "gf": 102,
-      "ga": 102,
-      "strk": "L1"
+      "strk": "L2"
      }
     ]
    },
@@ -3828,7 +3828,7 @@
       "otl": 3,
       "pts": 43,
       "gf": 113,
-      "ga": 79,
+      "ga": 80,
       "strk": "W12"
      },
      {
@@ -3863,7 +3863,7 @@
       "l": 14,
       "otl": 4,
       "pts": 24,
-      "gf": 79,
+      "gf": 80,
       "ga": 117,
       "strk": "L1"
      }
@@ -4067,8 +4067,8 @@
       "l": 5,
       "otl": 2,
       "pts": 46,
-      "gf": 143,
-      "ga": 63,
+      "gf": 144,
+      "ga": 64,
       "strk": "W2"
      },
      {
@@ -4139,8 +4139,8 @@
       "l": 22,
       "otl": 2,
       "pts": 20,
-      "gf": 88,
-      "ga": 146,
+      "gf": 89,
+      "ga": 147,
       "strk": "W1"
      },
      {
@@ -4183,7 +4183,7 @@
       "otl": 0,
       "pts": 42,
       "gf": 156,
-      "ga": 61,
+      "ga": 62,
       "strk": "W4"
      },
      {
@@ -4266,21 +4266,21 @@
       "l": 11,
       "otl": 4,
       "pts": 22,
-      "gf": 105,
+      "gf": 106,
       "ga": 103,
       "strk": "L1"
      },
      {
       "name": "Woodstock Navy Vets",
       "abbr": "WNV",
-      "gp": 24,
+      "gp": 25,
       "w": 10,
-      "l": 13,
+      "l": 14,
       "otl": 1,
       "pts": 21,
       "gf": 92,
       "ga": 108,
-      "strk": "L2"
+      "strk": "L3"
      },
      {
       "name": "London Nationals",
@@ -4291,20 +4291,20 @@
       "otl": 1,
       "pts": 17,
       "gf": 84,
-      "ga": 119,
+      "ga": 121,
       "strk": "L5"
      },
      {
       "name": "Komoka Kings",
       "abbr": "KOM",
-      "gp": 25,
-      "w": 7,
+      "gp": 26,
+      "w": 8,
       "l": 18,
       "otl": 0,
-      "pts": 14,
+      "pts": 16,
       "gf": 90,
       "ga": 119,
-      "strk": "L3"
+      "strk": "W1"
      },
      {
       "name": "Sarnia Legionnaires",
@@ -4343,7 +4343,7 @@
       "l": 3,
       "otl": 1,
       "pts": 43,
-      "gf": 132,
+      "gf": 134,
       "ga": 61,
       "strk": "W2"
      },
@@ -4571,7 +4571,7 @@
       "l": 0,
       "otl": 0,
       "pts": 0,
-      "gf": 2,
+      "gf": 3,
       "ga": 1,
       "strk": ""
      },
@@ -4608,7 +4608,7 @@
       "otl": 0,
       "pts": 0,
       "gf": 1,
-      "ga": 2,
+      "ga": 3,
       "strk": ""
      },
      {
@@ -4633,14 +4633,14 @@
      {
       "name": "Essex 73's",
       "abbr": "ESS",
-      "gp": 25,
-      "w": 23,
+      "gp": 26,
+      "w": 24,
       "l": 1,
       "otl": 1,
-      "pts": 47,
-      "gf": 108,
-      "ga": 36,
-      "strk": "W4"
+      "pts": 49,
+      "gf": 112,
+      "ga": 37,
+      "strk": "W5"
      },
      {
       "name": "Lakeshore Canadiens",
@@ -4681,14 +4681,14 @@
      {
       "name": "Mooretown Flags",
       "abbr": "MOO",
-      "gp": 26,
+      "gp": 27,
       "w": 12,
-      "l": 12,
+      "l": 13,
       "otl": 2,
       "pts": 26,
-      "gf": 90,
-      "ga": 85,
-      "strk": "L1"
+      "gf": 91,
+      "ga": 89,
+      "strk": "L2"
      },
      {
       "name": "Wheatley Sharks",
