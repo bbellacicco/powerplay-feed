@@ -134,6 +134,7 @@
   .next.livebox { border-color: var(--live); }
   .next.livebox .when { color: var(--live); }
   .glist { display: grid; }
+  .g.tap { box-shadow: inset 3px 0 0 var(--accent); background: rgba(232,176,33,.10); }
   .g { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line); }
   .g:first-child { border-top: 0; }
   .g .d { color: var(--muted); font-size: 12.5px; font-weight: 700; line-height: 1.2; }
@@ -382,6 +383,16 @@
           news: function (s) { return new RegExp('\\b' + sch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(s.headline); } });
       });
     });
+    // high school: one page per sport (every school's games and that sport's standings). A tap on a high school game lands here
+    var hsAll = []; games.forEach(function (g) { if (g.team === 'highschool' && g.sport && hsAll.indexOf(g.sport) < 0) hsAll.push(g.sport); });
+    hsAll.forEach(function (sp) {
+      var base = sp.replace(/^(senior|junior|varsity|midget)\s+/i, '').replace(/^(boys|girls)\s+/i, ''), brx = sportRx(base),
+        gw = /\bgirls\b/i.test(sp) ? /\bgirls\b/i : /\bboys\b/i.test(sp) ? /\bboys\b/i : null;
+      addTeam({ id: 'hs-' + slug(sp), name: sp, full: 'High School ' + sp, league: 'WECSSAA', sec: 'hssport', sport: sp, hsSport: sp, neutral: true,
+        words: sp + ' high school wecssaa standings every school',
+        about: function (x) { return /high school|wecssaa|secondary|huddle/i.test(x) && brx.test(x) && (!gw || gw.test(x)); },
+        match: function (x) { return x.team === 'highschool' && x.sport === sp; }, news: function () { return false; } });
+    });
     T.forEach(function (t) { t.games = games.filter(t.match).sort(function (a, b) { return new Date(a.start) - new Date(b.start); }); });
     if (BAR) drawBar(); else drawDir();
     var want = (qs.get('find') || qs.get('team') || '').toLowerCase();
@@ -392,8 +403,12 @@
   }
 
   // what's next for a team, in a few words
+  // a high school sport's page has no side of its own: 'Kennedy 3, Walkerville 1' / 'Kennedy at Walkerville'
+  function nline(g) { return g.status !== 'upcoming' && g.our_score != null && g.opp_score != null ? g.away + ' ' + g.our_score + ', ' + g.home + ' ' + g.opp_score : g.away + ' at ' + g.home; }
   function status(t) {
     var live = t.games.filter(function (g) { return g.status === 'live'; })[0];
+    if (t.neutral) { var nx0 = t.games.filter(function (g) { return g.status === 'upcoming' && new Date(g.start) > Date.now() - 3 * 3600e3; })[0], l0 = t.games.filter(function (g) { return g.status === 'final'; }).pop();
+      return live ? { live: true, text: 'LIVE ' + nline(live) } : nx0 ? { text: 'Next: ' + when(nx0) } : l0 ? { text: 'Last: ' + nline(l0) } : { text: '' }; }
     if (live) return { live: true, text: 'LIVE ' + score(t, live) };
     var nx = t.games.filter(function (g) { return g.status === 'upcoming' && new Date(g.start) > Date.now() - 3 * 3600e3; })[0];
     if (nx) return { text: 'Next: ' + when(nx) };
@@ -489,6 +504,8 @@
         function hpick(sp) {
           hsPick = sp; sg.innerHTML = ''; drawSports();
           shead.textContent = sp + ' \u00b7 pick a school'; sch.innerHTML = '';
+          var all = BYID['hs-' + slug(sp)];
+          if (all) { var at = tile(iconNode(sp), 'Standings & every game', all); at.classList.add('allsch'); sch.appendChild(at); }
           list.filter(function (t) { return t.sport === sp; }).sort(function (a, b) { return a.school.localeCompare(b.school); })
             .forEach(function (t) { sch.appendChild(tile(logoNode(hsLogo(t.school), sp), t.school, t)); });
         }
@@ -506,6 +523,7 @@
         var sports = []; list.forEach(function (t) { if (sports.indexOf(t.sport) < 0) sports.push(t.sport); }); sports.sort();
         var chips = el('div', 'chips'), schools = el('div', 'tlist hsschools');
         function pick(sp) { hsPick = sp; [].forEach.call(chips.children, function (x) { x.classList.toggle('on', x.textContent === sp); }); schools.innerHTML = '';
+          var all = BYID['hs-' + slug(sp)]; if (all) { var ab = teamBtn(all); ab.querySelector('.nm').textContent = 'Standings & every game'; schools.appendChild(ab); }
           list.filter(function (t) { return t.sport === sp; }).sort(function (a, b) { return a.school.localeCompare(b.school); }).forEach(function (t) { var b = teamBtn(t); b.querySelector('.nm').textContent = t.school; schools.appendChild(b); }); }
         sports.forEach(function (sp) { var ch = el('button', 'chip', sp); ch.type = 'button'; ch.onclick = function () { pick(sp); }; chips.appendChild(ch); });
         c.appendChild(chips); c.appendChild(schools);
@@ -573,7 +591,7 @@
           c.appendChild(scx);
         } else if (g.status !== 'final' && (g.note || g.location)) c.appendChild(el('div', 'gnt', g.note || g.location));
         if (lk) { var a = el('a', 'glk', g.status === 'final' ? (L.recap ? 'Recap ›' : 'Box score ›') : 'Watch live ›'); a.href = lk; a.target = '_blank'; a.rel = 'noopener'; c.appendChild(a); }
-        c.onclick = function (e) { if (e.target.closest('a')) return; openTeam(t); };
+        c.onclick = function (e) { if (e.target.closest('a')) return; var sp = sec === 'hs' && BYID['hs-' + slug(g.sport)]; openTeam(sp || t, false, g.id || ''); };
         st.appendChild(c);
       });
       b.appendChild(swipe(st));
@@ -734,6 +752,7 @@
       sports.forEach(function (sp) { var ch = el('button', 'chip' + (hsPick === sp ? ' on' : ''), sp); ch.type = 'button';
         ch.onclick = function () { hsPick = sp; drawDrop(); }; sc.appendChild(ch); });
       if (!sports.length) d.appendChild(el('div', 'none', 'High school games show up here as they\u2019re scheduled.'));
+      if (hsPick && BYID['hs-' + slug(hsPick)]) schools.appendChild(teamChip(BYID['hs-' + slug(hsPick)], 'Standings & every game'));
       if (hsPick) list.filter(function (t) { return t.sport === hsPick; }).sort(function (a, b) { return a.school.localeCompare(b.school); }).forEach(function (t) { schools.appendChild(teamChip(t, t.school)); });
       return;
     }
@@ -743,7 +762,19 @@
   }
 
   // ---------- one team ----------
-  function openTeam(t, fromLink) {
+  // the game someone tapped to get here (a score anywhere on the site): ?g= on the link, or handed over for 2 minutes
+  var lastTap = { id: '', g: '' };
+  function takeTap(id) {
+    var g = '';
+    if (!takeTap.used && (qs.get('find') || qs.get('team') || '').toLowerCase() === id) { g = qs.get('g') || ''; takeTap.used = true; }
+    try { var h = JSON.parse(localStorage.getItem('pp-game') || 'null');
+      if (h && h.team === id && Date.now() - h.t < 120000) { g = g || h.g || ''; localStorage.removeItem('pp-game'); } } catch (e) {}
+    return g;
+  }
+  function openTeam(t, fromLink, tapId) {
+    tapId = tapId || takeTap(t.id) || (lastTap.id === t.id ? lastTap.g : '');
+    lastTap = { id: t.id, g: tapId };
+    var tapG = tapId ? t.games.filter(function (g) { return g.id === tapId; })[0] : null;
     var box = document.getElementById('team'); box.innerHTML = ''; box.hidden = false; document.getElementById('dir').hidden = true;
     box.dataset.id = t.id;
     if (!BAR) { try { history.replaceState(null, '', '?find=' + t.id); } catch (e) {} }
@@ -765,24 +796,29 @@
     var col = function () { var d = el('div'); d.style.display = 'grid'; d.style.gap = '14px'; d.style.alignContent = 'start'; return d; };
     // the top: scores first. The last result (or the live game) and the games coming up, beside the latest news
     var sb = el('div', 'box next scorebox' + (live ? ' livebox' : ''));
+    if (tapG && tapG.status === 'final') fin = [tapG].concat(fin.filter(function (g) { return g !== tapG; }));   // the game they tapped leads
+    if (tapG && tapG.status === 'live') live = tapG;
     if (live) {
       var ls = side(t, live);
       sb.appendChild(el('div', 'when', 'Live now' + (live.detail ? ' · ' + live.detail : '')));
-      sb.appendChild(el('div', 'vs', ls.us + '–' + ls.them + ' ' + atw(ls) + ' ' + ls.opp));
+      sb.appendChild(el('div', 'vs', t.neutral ? nline(live) : ls.us + '–' + ls.them + ' ' + atw(ls) + ' ' + ls.opp));
       linkRow(sb, live);
+    } else if (fin[0] && t.neutral) {
+      sb.appendChild(el('div', 'when', (tapG === fin[0] ? 'Final · ' : 'Latest score · ') + cpDay(new Date(fin[0].start)) + (fin[0].note ? ' · ' + fin[0].note : '')));
+      sb.appendChild(el('div', 'vs', nline(fin[0])));
     } else if (fin[0]) {
       var lf = side(t, fin[0]), k = wl(lf);
-      sb.appendChild(el('div', 'when', 'Last game · ' + cpDay(new Date(fin[0].start))));
+      sb.appendChild(el('div', 'when', (tapG === fin[0] ? 'Final · ' : 'Last game · ') + cpDay(new Date(fin[0].start))));
       var lv = el('div', 'vs'); lv.appendChild(el('span', k === 'W' ? 'w' : k === 'L' ? 'l' : 't', k + ' ')); lv.appendChild(document.createTextNode(lf.us + '–' + lf.them + ' ' + atw(lf) + ' ' + lf.opp)); sb.appendChild(lv);
       var L = fin[0].links || {}, lk = L.recap || L.boxscore || L.gamecentre;
       if (lk) { var ra = el('a', 'more', L.recap ? 'Recap ›' : 'Box score ›'); ra.href = lk; ra.target = '_blank'; ra.rel = 'noopener'; sb.appendChild(ra); }
     } else { sb.appendChild(el('div', 'when', 'Last game')); sb.appendChild(el('div', 'none', 'No scores in the last few days.')); }
     var nx = el('div', 'upnext'); nx.appendChild(el('div', 'when', 'Coming up'));
-    var upl = up.slice(0, 3);
+    var upl = (tapG && tapG.status === 'upcoming' ? [tapG].concat(up.filter(function (g) { return g !== tapG; })) : up).slice(0, 3);
     if (upl.length) upl.forEach(function (g, n) {
       var s2 = side(t, g), r = el('div', 'un' + (n ? '' : ' first'));
-      var w = el('div', 'unw'); w.appendChild(el('span', 'ud', when(g))); w.appendChild(el('span', 'uo', atw(s2) + ' ' + s2.opp));
-      if (n === 0 && g.location) w.appendChild(el('span', 'uv', g.location));
+      var w = el('div', 'unw'); w.appendChild(el('span', 'ud', when(g))); w.appendChild(el('span', 'uo', t.neutral ? g.away + ' at ' + g.home : atw(s2) + ' ' + s2.opp));
+      if (n === 0 && g.location && !(t.neutral && g.location === g.home)) w.appendChild(el('span', 'uv', g.location));
       r.appendChild(w);
       var L2 = g.links || {}; if (n === 0 && (L2.tickets || L2.watch)) { var ta = el('a', 'more', L2.tickets ? 'Tickets ›' : 'Watch ›'); ta.href = L2.tickets || L2.watch; ta.target = '_blank'; ta.rel = 'noopener'; r.appendChild(ta); }
       nx.appendChild(r);
@@ -804,7 +840,8 @@
     function addPane(name, node) { if (!node) return; var p = el('div', 'tpane'); p.appendChild(node); panes.appendChild(p);
       var b = el('button', null, name); b.type = 'button'; tabs.appendChild(b); paneList.push([b, p]);
       b.onclick = function (ev) { paneList.forEach(function (x) { x[0].classList.toggle('on', x[0] === b); x[1].hidden = x[0] !== b; });
-        if (ev && window.innerWidth < 760) try { p.scrollIntoView({ block: 'start', behavior: 'smooth' }); } catch (er) {} }; }
+        // a tab someone taps opens right under the tabs (the score box and news move below it), so there's no scrolling to find it
+        if (ev && panes.parentNode === box && panes.previousSibling !== head) box.insertBefore(panes, head.nextSibling); }; }
     // News
     var tv = t.about ? vids.filter(function (v) { return v.sp ? t.id === 'spitfires' : t.about(v.t + ' ' + (v.d || '')); }) : [];
     var GEN = /(1920x1080-|game-story|placeholder|leaguestat\.com|\/logos?\/|logo_main)/i;
@@ -842,15 +879,25 @@
     var sch = el('div', 'grid2'), a3 = col(), b3 = col();
     // the next two weeks (or the next game, if there's nothing that soon)
     var two = up.filter(function (g) { return new Date(g.start) < now + 15 * 864e5; });
-    a3.appendChild(gameBox(two.length || !up.length ? 'Next two weeks' : 'Next game', two.length ? two : up.slice(0, 1), t, 'No games in the next two weeks.'));
-    b3.appendChild(gameBox('Recent scores', fin.slice(0, 10), t, 'No scores yet this week.'));
+    a3.appendChild(gameBox(two.length || !up.length ? 'Next two weeks' : 'Next game', two.length ? two : up.slice(0, 1), t, 'No games in the next two weeks.', tapId));
+    b3.appendChild(gameBox('Recent scores', fin.slice().sort(function (a, b) { return new Date(b.start) - new Date(a.start); }).slice(0, t.neutral ? 20 : 10), t, 'No scores yet this week.', tapId));
     sch.appendChild(a3); sch.appendChild(b3);
-    // after picking a team: its games, where it sits, its stats, then the stories
-    addPane('Schedule', sch);
-    addPane('Standings', standings(t));
-    addPane('Stats', teamStats(t));
-    addPane('News', newsPane);
-    if (paneList.length) paneList[0][0].onclick();
+    if (t.neutral) {   // a high school sport: the standings first, then every school's games
+      addPane('Standings', standings(t, tapG));
+      addPane('Schedule', sch);
+      addPane('News', newsPane);
+    } else {
+      // after picking a team: its games, where it sits, its stats, then the stories
+      addPane('Schedule', sch);
+      addPane('Standings', standings(t));
+      addPane('Stats', teamStats(t));
+      addPane('News', newsPane);
+    }
+    // arrived from a tap on a game: open on the standings (the game itself is in the box up top)
+    var firstPane = tapId && paneList.filter(function (x) { return x[0].textContent === 'Standings'; })[0] || paneList[0];
+    if (firstPane) firstPane[0].onclick();
+    // arrived from a game on a phone: the game box, then the standings right under it (the news goes below)
+    if (tapId && window.innerWidth < 760) { var nr = el('div', 'grid2'); nr.appendChild(b1); box.insertBefore(nr, panes.nextSibling); }
     if (BAR) { var cb2 = el('div', 'closebar bottom'); var bk2 = el('button', 'back', fromPick ? '\u2039 Back to the list' : '\u2715 Close'); bk2.type = 'button'; bk2.onclick = backToList; cb2.appendChild(bk2); box._bottom = cb2; }
     if (t.id === 'spitfires') {
       var ct = el('a', 'box contest'); ct.href = 'https://www.powerplaywindsor.com/scores-standings?contest=spitfires'; ct.target = '_top';
@@ -868,7 +915,7 @@
   }
   function closeTeam() {
     try { if (window.parent !== window) parent.postMessage({ pp: 'unfocus' }, '*'); } catch (e) {}   // a shared team closed: the Local Hub's blur clears
-    fromPick = '';
+    fromPick = ''; lastTap = { id: '', g: '' };
     document.getElementById('team').hidden = true; document.getElementById('team').dataset.id = '';
     if (BAR) { markBar(); return; }
     document.getElementById('dir').hidden = false;
@@ -886,17 +933,19 @@
       if (L[k[0]]) { var a = el('a', null, k[1] + ' ›'); a.href = L[k[0]]; a.target = '_blank'; a.rel = 'noopener'; row.appendChild(a); any = true; } });
     if (any) { row.style.marginTop = '8px'; box.appendChild(row); }
   }
-  function gameBox(title, list, t, empty) {
+  function gameBox(title, list, t, empty, tapId) {
     var b = el('div', 'box'); b.appendChild(el('h3', null, title));
     if (!list.length) { b.appendChild(el('div', 'none', empty)); return b; }
     var gl = el('div', 'glist');
     list.forEach(function (g) {
-      var s = side(t, g), r = el('div', 'g'), d = new Date(g.start);
+      var s = side(t, g), r = el('div', 'g' + (tapId && g.id === tapId ? ' tap' : '')), d = new Date(g.start);
       r.appendChild(el('div', 'd', cpDay(d) + (g.status !== 'final' && !g.time_tbd ? '\n' + cpTime(d) : '')));
       r.lastChild.style.whiteSpace = 'pre-line';
-      var o = el('div', 'o', (s.at === '@' ? 'at ' : 'vs. ') + s.opp); if (g.note || g.location) o.appendChild(el('small', null, [g.note, g.location].filter(Boolean).join(' · '))); r.appendChild(o);
+      var o = el('div', 'o', t.neutral ? g.away + ' at ' + g.home : (s.at === '@' ? 'at ' : 'vs. ') + s.opp); var lc = t.neutral && g.location === g.home ? '' : g.location; if (g.note || lc) o.appendChild(el('small', null, [g.note, lc].filter(Boolean).join(' · '))); r.appendChild(o);
       var sc = el('div', 's');
-      if (g.status === 'final') { var k = wl(s); var x = el('span', k === 'W' ? 'w' : k === 'L' ? 'l' : 't', k + ' '); sc.appendChild(x); sc.appendChild(document.createTextNode(s.us + '–' + s.them));
+      if (g.status === 'final' && t.neutral) { if (g.our_score != null) sc.appendChild(document.createTextNode(g.our_score + '–' + g.opp_score)); }
+      else if (g.status === 'live' && t.neutral) { sc.appendChild(el('span', 'l', 'LIVE ')); sc.appendChild(document.createTextNode((g.our_score || 0) + '–' + (g.opp_score || 0))); }
+      else if (g.status === 'final') { var k = wl(s); var x = el('span', k === 'W' ? 'w' : k === 'L' ? 'l' : 't', k + ' '); sc.appendChild(x); sc.appendChild(document.createTextNode(s.us + '–' + s.them));
         var L = g.links || {}; var lk = L.recap || L.boxscore || L.gamecentre; if (lk) { var a = el('a', null, L.recap ? 'Recap ›' : 'Box score ›'); a.href = lk; a.target = '_blank'; a.rel = 'noopener'; sc.appendChild(a); } }
       else if (g.status === 'live') { sc.appendChild(el('span', 'l', 'LIVE ')); sc.appendChild(document.createTextNode(s.us + '–' + s.them)); }
       else { var L2 = g.links || {}; if (L2.tickets || L2.watch) { var a2 = el('a', null, L2.tickets ? 'Tickets ›' : 'Watch ›'); a2.href = L2.tickets || L2.watch; a2.target = '_blank'; a2.rel = 'noopener'; sc.appendChild(a2); } }
@@ -963,14 +1012,35 @@
     return wrap.children.length ? wrap : null;
   }
   // the team's standings: its own group, with its row highlighted
-  function standings(t) {
+  function standings(t, tapG) {
+    if (t.neutral) return sportStandings(t, tapG);
     var f = findStd(t); if (!f) return null;
     var g = f.g, re = f.re, title = f.title;
     var head = t.hs ? title + (g.group && title.toLowerCase().indexOf(g.group.toLowerCase()) < 0 ? ' \u00b7 ' + g.group : '') : (g.group && g.group !== title ? g.group : title);
     return stdTable(g, re, head);
   }
+  // a high school sport's page: every league table for that sport (and level), the tapped game's schools highlighted and their table first
+  function sportStandings(t, tapG) {
+    var hsp = t.hsSport.toLowerCase(), level = /senior/.test(hsp) ? 'senior' : /junior/.test(hsp) ? 'junior' : '', out = [];
+    Object.keys(hsStd).forEach(function (k) { var S = hsStd[k], sw = (S.sport || '').toLowerCase();
+      if (!sw || sw.split(' ').some(function (w) { return hsp.indexOf(w) < 0; })) return;
+      (S.leagues || []).forEach(function (L) { var ln = (L.league || '').toLowerCase();
+        if (level && ln.indexOf(level) < 0) return;
+        (L.groups || []).forEach(function (g) { out.push({ g: g, title: L.league + ' ' + S.sport }); }); }); });
+    if (!out.length) return null;
+    var esc = function (x) { return String(x || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['\u2019]/g, "['\u2019]"); };
+    var re = tapG && tapG.home && tapG.away ? new RegExp('^(' + esc(tapG.away) + '|' + esc(tapG.home) + ')\\b', 'i') : /$^/;
+    var hit = function (x) { return (x.g.teams || []).some(function (r) { return re.test(r.name); }) ? 0 : 1; };
+    out = out.map(function (x, i) { return [x, i]; }).sort(function (a, b) { return hit(a[0]) - hit(b[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
+    var wrap = el('div', 'stdall'); wrap.style.display = 'grid'; wrap.style.gap = '14px';
+    out.forEach(function (x) { var gr = x.g.group, head = x.title + (gr && x.title.toLowerCase().indexOf(gr.toLowerCase()) < 0 ? ' \u00b7 ' + gr : '');
+      wrap.appendChild(stdTable(x.g, re, head)); });
+    wrap.appendChild(el('div', 'note', 'From WECSSAA. (A), (AA), (AAA) are school size classes.'));
+    return wrap;
+  }
   // where the team sits: "3rd in OUA Men's Basketball · West · 6-2"
   function standLine(t) {
+    if (t.neutral) return '';
     var f = findStd(t); if (!f) return '';
     var i = -1; f.g.teams.forEach(function (r, n) { if (i < 0 && f.re.test(r.name)) i = n; });
     if (i < 0) return '';
