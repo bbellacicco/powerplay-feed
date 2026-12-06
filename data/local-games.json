@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:32:01-05:00",
+ "updated": "2026-12-06T17:51:10-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -331,7 +331,7 @@
    "our_score": 4,
    "opp_score": 2,
    "result": null,
-   "note": "01:13 2nd",
+   "note": "00:05 2nd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29284/"
    }
@@ -345,11 +345,11 @@
    "home_away": "H",
    "opponent": "Fort Erie Meteors",
    "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 0,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 1st",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15766"
    },
@@ -1509,21 +1509,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-06T15:00:00-05:00",
-   "status": "live",
-   "home": "New York Sirens",
-   "away": "Boston Fleet",
-   "home_abbr": "NY",
-   "away_abbr": "BOS",
-   "our_score": 1,
-   "opp_score": 2,
-   "location": "Prudential Center | Newark",
-   "note": "04:17 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/369"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-06T20:00:00-05:00",
    "status": "upcoming",
    "home": "Vegas Vanguards",
@@ -1551,6 +1536,21 @@
    "note": "OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/368"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-06T15:00:00-05:00",
+   "status": "final",
+   "home": "New York Sirens",
+   "away": "Boston Fleet",
+   "home_abbr": "NY",
+   "away_abbr": "BOS",
+   "our_score": 1,
+   "opp_score": 3,
+   "location": "Prudential Center | Newark",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/369"
   },
   {
    "league": "pwhl",
@@ -3664,7 +3664,7 @@
       "otl": 3,
       "pts": 29,
       "gf": 86,
-      "ga": 101,
+      "ga": 102,
       "strk": "W1"
      },
      {
@@ -3834,7 +3834,7 @@
       "l": 9,
       "otl": 2,
       "pts": 34,
-      "gf": 111,
+      "gf": 112,
       "ga": 90,
       "strk": "L1"
      },
@@ -4062,7 +4062,7 @@
       "l": 4,
       "otl": 2,
       "pts": 52,
-      "gf": 128,
+      "gf": 129,
       "ga": 62,
       "strk": "W6"
      },
@@ -4171,7 +4171,7 @@
       "otl": 2,
       "pts": 16,
       "gf": 75,
-      "ga": 114,
+      "ga": 115,
       "strk": "L1"
      }
     ]
@@ -4273,7 +4273,7 @@
       "l": 11,
       "otl": 5,
       "pts": 23,
-      "gf": 106,
+      "gf": 108,
       "ga": 106,
       "strk": "L1"
      },
@@ -4310,7 +4310,7 @@
       "otl": 0,
       "pts": 16,
       "gf": 91,
-      "ga": 119,
+      "ga": 121,
       "strk": "W1"
      },
      {
@@ -4482,6 +4482,18 @@
     "group": "Eastern Conference",
     "teams": [
      {
+      "name": "New York Sirens",
+      "abbr": "NY",
+      "gp": 1,
+      "w": 1,
+      "l": 0,
+      "otl": 0,
+      "pts": 3,
+      "gf": 3,
+      "ga": 1,
+      "strk": "1W"
+     },
+     {
       "name": "Montréal Victoire",
       "abbr": "MTL",
       "gp": 1,
@@ -4518,30 +4530,6 @@
       "strk": "1L"
      },
      {
-      "name": "Boston Fleet",
-      "abbr": "BOS",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "otl": 0,
-      "pts": 0,
-      "gf": 1,
-      "ga": 2,
-      "strk": ""
-     },
-     {
-      "name": "New York Sirens",
-      "abbr": "NY",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "otl": 0,
-      "pts": 0,
-      "gf": 2,
-      "ga": 1,
-      "strk": ""
-     },
-     {
       "name": "Hamilton Havoc",
       "abbr": "HAM",
       "gp": 1,
@@ -4551,6 +4539,18 @@
       "pts": 0,
       "gf": 0,
       "ga": 1,
+      "strk": "1L"
+     },
+     {
+      "name": "Boston Fleet",
+      "abbr": "BOS",
+      "gp": 1,
+      "w": 0,
+      "l": 1,
+      "otl": 0,
+      "pts": 0,
+      "gf": 1,
+      "ga": 3,
       "strk": "1L"
      }
     ]
