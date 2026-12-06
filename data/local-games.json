@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:02:04-05:00",
+ "updated": "2026-12-06T17:17:38-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -308,11 +308,11 @@
    "home_away": "A",
    "opponent": "Dresden Kings",
    "location": "Lambton-Kent Memorial Centre",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 0,
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960811?configuration=45"
    },
@@ -328,10 +328,10 @@
    "opponent": "Brantford Bulldogs",
    "location": "WFCU Centre, Windsor",
    "status": "live",
-   "our_score": 2,
-   "opp_score": 0,
+   "our_score": 3,
+   "opp_score": 1,
    "result": null,
-   "note": "20:00 2nd",
+   "note": "10:33 2nd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29284/"
    }
@@ -1518,7 +1518,7 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "Prudential Center | Newark",
-   "note": "00:00 2nd",
+   "note": "12:41 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/369"
   },
@@ -1540,7 +1540,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-06T14:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Ottawa Charge",
    "away": "Toronto Sceptres",
    "home_abbr": "OTT",
@@ -1548,7 +1548,7 @@
    "our_score": 3,
    "opp_score": 2,
    "location": "Canadian Tire Centre | Ottawa",
-   "note": "Unofficial Final",
+   "note": "OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/368"
   },
@@ -2633,7 +2633,7 @@
   },
   {
    "league": "nfl",
-   "headline": "Browns’ Carson Schwesinger carted off against Bengals with ankle injury",
+   "headline": "Browns’ Carson Schwesinger out for season with tibia, fibula fracture",
    "summary": "",
    "published": "2026-12-06T15:49-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Carson-3.jpg",
@@ -3642,8 +3642,8 @@
       "l": 8,
       "otl": 2,
       "pts": 38,
-      "gf": 112,
-      "ga": 82,
+      "gf": 114,
+      "ga": 83,
       "strk": "W1"
      },
      {
@@ -3767,14 +3767,14 @@
      {
       "name": "Guelph Storm",
       "abbr": "GUE",
-      "gp": 27,
-      "w": 22,
+      "gp": 28,
+      "w": 23,
       "l": 5,
       "otl": 0,
-      "pts": 44,
-      "gf": 126,
+      "pts": 46,
+      "gf": 127,
       "ga": 80,
-      "strk": "W3"
+      "strk": "W4"
      },
      {
       "name": "Kitchener Rangers",
@@ -3791,13 +3791,13 @@
      {
       "name": "London Knights",
       "abbr": "LDN",
-      "gp": 27,
+      "gp": 28,
       "w": 15,
       "l": 9,
-      "otl": 3,
-      "pts": 33,
+      "otl": 4,
+      "pts": 34,
       "gf": 104,
-      "ga": 100,
+      "ga": 101,
       "strk": "W1"
      },
      {
@@ -3837,8 +3837,8 @@
       "l": 10,
       "otl": 3,
       "pts": 35,
-      "gf": 104,
-      "ga": 90,
+      "gf": 105,
+      "ga": 92,
       "strk": "W1"
      },
      {
@@ -3923,14 +3923,14 @@
      {
       "name": "Wellington Dukes",
       "abbr": "WEL",
-      "gp": 30,
+      "gp": 31,
       "w": 19,
-      "l": 7,
+      "l": 8,
       "otl": 4,
       "pts": 42,
       "gf": 133,
       "ga": 97,
-      "strk": "W5"
+      "strk": "L1"
      },
      {
       "name": "Newmarket Hurricanes",
@@ -3993,6 +3993,18 @@
       "strk": "W1"
      },
      {
+      "name": "North York Rangers",
+      "abbr": "NYR",
+      "gp": 27,
+      "w": 10,
+      "l": 15,
+      "otl": 2,
+      "pts": 22,
+      "gf": 82,
+      "ga": 111,
+      "strk": "W4"
+     },
+     {
       "name": "St. Michaels Buzzers",
       "abbr": "STM",
       "gp": 31,
@@ -4003,18 +4015,6 @@
       "gf": 86,
       "ga": 142,
       "strk": "W1"
-     },
-     {
-      "name": "North York Rangers",
-      "abbr": "NYR",
-      "gp": 26,
-      "w": 9,
-      "l": 15,
-      "otl": 2,
-      "pts": 20,
-      "gf": 82,
-      "ga": 111,
-      "strk": "W3"
      },
      {
       "name": "Lindsay Muskies",
@@ -4065,7 +4065,7 @@
       "l": 4,
       "otl": 3,
       "pts": 53,
-      "gf": 136,
+      "gf": 137,
       "ga": 68,
       "strk": "W3"
      },
@@ -4138,7 +4138,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 103,
-      "ga": 167,
+      "ga": 168,
       "strk": "L1"
      },
      {
@@ -4289,7 +4289,7 @@
       "otl": 5,
       "pts": 23,
       "gf": 106,
-      "ga": 105,
+      "ga": 106,
       "strk": "L1"
      },
      {
@@ -4324,7 +4324,7 @@
       "l": 18,
       "otl": 0,
       "pts": 16,
-      "gf": 90,
+      "gf": 91,
       "ga": 119,
       "strk": "W1"
      },
@@ -4509,6 +4509,30 @@
       "strk": "1W"
      },
      {
+      "name": "Toronto Sceptres",
+      "abbr": "TOR",
+      "gp": 1,
+      "w": 1,
+      "l": 0,
+      "otl": 0,
+      "pts": 2,
+      "gf": 3,
+      "ga": 2,
+      "strk": "1W"
+     },
+     {
+      "name": "Ottawa Charge",
+      "abbr": "OTT",
+      "gp": 1,
+      "w": 0,
+      "l": 0,
+      "otl": 1,
+      "pts": 1,
+      "gf": 2,
+      "ga": 3,
+      "strk": "1L"
+     },
+     {
       "name": "Boston Fleet",
       "abbr": "BOS",
       "gp": 0,
@@ -4530,30 +4554,6 @@
       "pts": 0,
       "gf": 2,
       "ga": 1,
-      "strk": ""
-     },
-     {
-      "name": "Ottawa Charge",
-      "abbr": "OTT",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "otl": 0,
-      "pts": 0,
-      "gf": 2,
-      "ga": 3,
-      "strk": ""
-     },
-     {
-      "name": "Toronto Sceptres",
-      "abbr": "TOR",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "otl": 0,
-      "pts": 0,
-      "gf": 3,
-      "ga": 2,
       "strk": ""
      },
      {
@@ -4667,14 +4667,14 @@
      {
       "name": "Lakeshore Canadiens",
       "abbr": "LAK",
-      "gp": 24,
-      "w": 19,
+      "gp": 25,
+      "w": 20,
       "l": 3,
       "otl": 2,
-      "pts": 40,
-      "gf": 108,
+      "pts": 42,
+      "gf": 110,
       "ga": 52,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Blenheim Blades",
@@ -4691,14 +4691,14 @@
      {
       "name": "Dresden Kings",
       "abbr": "DRE",
-      "gp": 24,
+      "gp": 25,
       "w": 13,
-      "l": 9,
+      "l": 10,
       "otl": 2,
       "pts": 28,
       "gf": 104,
-      "ga": 90,
-      "strk": "W2"
+      "ga": 92,
+      "strk": "L1"
      },
      {
       "name": "Mooretown Flags",
