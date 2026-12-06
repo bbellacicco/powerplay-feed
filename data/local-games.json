@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:02:04-05:00",
+ "updated": "2026-12-05T19:21:10-05:00",
  "today": "2026-12-05",
  "range": [
   "2026-12-02",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 32
   },
   "club_news": {
    "ok": true,
@@ -275,7 +275,7 @@
    "our_score": 0,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 1st",
+   "note": "11:05 1st",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29278/"
    }
@@ -1466,6 +1466,21 @@
   {
    "league": "pwhl",
    "start": "2026-12-05T19:00:00-05:00",
+   "status": "live",
+   "home": "San Jose Sea Lions",
+   "away": "Minnesota Frost",
+   "home_abbr": "SJ",
+   "away_abbr": "MIN",
+   "our_score": 0,
+   "opp_score": 0,
+   "location": "SAP Center | San Jose",
+   "note": "18:12 1st",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/367"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-05T19:00:00-05:00",
    "status": "upcoming",
    "home": "Montréal Victoire",
    "away": "Hamilton Havoc",
@@ -1477,21 +1492,6 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/366"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-05T19:00:00-05:00",
-   "status": "upcoming",
-   "home": "San Jose Sea Lions",
-   "away": "Minnesota Frost",
-   "home_abbr": "SJ",
-   "away_abbr": "MIN",
-   "our_score": null,
-   "opp_score": null,
-   "location": "SAP Center | San Jose",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/367"
   },
   {
    "league": "pwhl",
@@ -2500,19 +2500,6 @@
  "more_news": [
   {
    "league": "nhl",
-   "headline": "Saturday Night Hockey on Sportsnet: Maple Leafs vs. Hurricanes",
-   "summary": "The Toronto Maple Leafs have a tough test as they look to rebound, squaring off against the reigning Cup champ, the Carolina Hurricanes. Catch the action on Sportsnet and Sportsnet+ at 7 p.m. ET / 5 p.m. PCT.",
-   "published": "2026-12-05T18:43-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/cow.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/saturday-night-hockey-on-sportsnet-maple-leafs-vs-hurricanes/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
    "headline": "Capitals rout Flames as Ovechkin snaps scoring drought",
    "summary": "Alex Ovechkin snapped a 21-game goalless drought with his second goal of the season to lead the Washington Capitals in a 10-3 rout of the Calgary Flames on Saturday.",
    "published": "2026-12-05T18:33-05:00",
@@ -2605,21 +2592,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Maple Leafs’ Gavin McKenna a game-time decision against Hurricanes",
-   "summary": "Gavin McKenna is a game-time decision to suit up against the Carolina Hurricanes (Sportsnet, Sportsnet+, 7 p.m. ET / 5 p.m. PCT), head coach Jim Hiller told reporters.",
-   "published": "2026-12-05T12:06-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-8.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gavin-mckenna-a-game-time-decision-against-hurricanes/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Raptors’ RJ Barrett ‘coming closer’ to return, trio to return vs. Hornets",
    "summary": "After missing the last three weeks with a hamstring strain, Raptors head coach Darko Rajakovic told reporters on Saturday that RJ Barrett only “has a couple of more steps to go through” and is “coming closer” to a return",
@@ -2645,6 +2617,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/report-warriors-stephen-curry-expected-to-return-against-pelicans/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Nino Niederreiter thanks Jets fans after trade back to Nashville",
+   "summary": "Nino Niederreiter may have just been traded from the Winnipeg Jets back to the Nashville Predators, but still has lots of love for his now-former club.",
+   "published": "2026-12-05T10:35-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-38.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/nino-niederreiter-thanks-jets-fans-after-trade-back-to-nashville/",
    "source": "Sportsnet"
   },
   {
@@ -2704,19 +2689,6 @@
    "sn_team_count": 5,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-what-simon-edvinsson-pursuit-tells-us-about-maple-leafs/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Nino Niederreiter thanks Jets fans after trade back to Nashville",
-   "summary": "Nino Niederreiter may have just been traded from the Winnipeg Jets back to the Nashville Predators, but still has lots of love for his now-former club.",
-   "published": "2026-12-05T10:35-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-38.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/nino-niederreiter-thanks-jets-fans-after-trade-back-to-nashville/",
    "source": "Sportsnet"
   },
   {
@@ -3657,14 +3629,14 @@
      {
       "name": "Ottawa 67's",
       "abbr": "OTT",
-      "gp": 26,
-      "w": 12,
+      "gp": 27,
+      "w": 13,
       "l": 11,
       "otl": 3,
-      "pts": 27,
+      "pts": 29,
       "gf": 84,
       "ga": 99,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Oshawa Generals",
@@ -3703,7 +3675,7 @@
       "l": 10,
       "otl": 6,
       "pts": 28,
-      "gf": 85,
+      "gf": 86,
       "ga": 109,
       "strk": "W1"
      },
@@ -3722,11 +3694,11 @@
      {
       "name": "Barrie Colts",
       "abbr": "BAR",
-      "gp": 29,
+      "gp": 30,
       "w": 8,
       "l": 18,
-      "otl": 3,
-      "pts": 19,
+      "otl": 4,
+      "pts": 20,
       "gf": 76,
       "ga": 114,
       "strk": "W3"
@@ -3870,7 +3842,7 @@
       "otl": 4,
       "pts": 24,
       "gf": 74,
-      "ga": 112,
+      "ga": 113,
       "strk": "L1"
      }
     ]
@@ -3949,7 +3921,7 @@
       "otl": 0,
       "pts": 32,
       "gf": 101,
-      "ga": 99,
+      "ga": 100,
       "strk": "W1"
      },
      {
@@ -4008,7 +3980,7 @@
       "l": 19,
       "otl": 2,
       "pts": 16,
-      "gf": 88,
+      "gf": 89,
       "ga": 133,
       "strk": "L2"
      },
@@ -4049,7 +4021,7 @@
       "l": 6,
       "otl": 0,
       "pts": 52,
-      "gf": 169,
+      "gf": 172,
       "ga": 74,
       "strk": "L1"
      },
@@ -4134,7 +4106,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 83,
-      "ga": 150,
+      "ga": 153,
       "strk": "L2"
      },
      {
