@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:36:04-05:00",
+ "updated": "2026-12-06T16:47:00-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -274,7 +274,7 @@
    "our_score": 1,
    "opp_score": 1,
    "result": null,
-   "note": "05:37 3rd",
+   "note": "06:03 1st OT",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15764"
    },
@@ -289,11 +289,11 @@
    "home_away": "A",
    "opponent": "Caledon Admirals",
    "location": "Mayfield Recreation Complex, Caledon, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 6,
    "opp_score": 1,
-   "result": null,
-   "note": "03:41 3rd",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16752"
    },
@@ -331,7 +331,7 @@
    "our_score": 2,
    "opp_score": 0,
    "result": null,
-   "note": "04:51 1st",
+   "note": "00:26 1st",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29284/"
    }
@@ -1515,10 +1515,10 @@
    "away": "Toronto Sceptres",
    "home_abbr": "OTT",
    "away_abbr": "TOR",
-   "our_score": 2,
+   "our_score": 3,
    "opp_score": 2,
    "location": "Canadian Tire Centre | Ottawa",
-   "note": "01:25 3rd",
+   "note": "04:10 1st OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/368"
   },
@@ -1533,7 +1533,7 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "Prudential Center | Newark",
-   "note": "07:33 2nd",
+   "note": "00:00 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/369"
   },
@@ -2980,6 +2980,19 @@
   },
   {
    "league": "nfl",
+   "headline": "RECAP: Lions at Falcons",
+   "summary": "Tim Twentyman recaps the Detroit Lions’ 20-12 victory over the Atlanta Falcons.",
+   "published": "2026-12-06T16:43-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/kyid0szlr29hjjobyvyc.jpg",
+   "video": false,
+   "teams": [
+    "Detroit Lions"
+   ],
+   "url": "https://www.detroitlions.com/news/recap-lions-at-falcons-goff-gibbs-joseph",
+   "source": "Team site"
+  },
+  {
+   "league": "nfl",
    "headline": "INACTIVES: Lions at Falcons",
    "summary": "Tim Twentyman reports on inactives for Sunday’s Lions-Falcons matchup.",
    "published": "2026-12-06T11:30-05:00",
@@ -3158,19 +3171,6 @@
     "Detroit Lions"
    ],
    "url": "https://www.detroitlions.com/news/herb-brogan-of-jackson-christi-high-school-named-the-2026-detroit-lions-high-school-football-coach-of-the-year",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "LIONS DAILY: Detroit starting practice clock for running back Isiah Pacheco",
-   "summary": "",
-   "published": "2026-12-03T10:30-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/bylynqcwzoptti8j21tb.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Lions"
-   ],
-   "url": "https://www.detroitlions.com/news/lions-daily-detroit-starting-practice-clock-for-running-back-isiah-pacheco",
    "source": "Team site"
   },
   {
@@ -3652,14 +3652,14 @@
      {
       "name": "Kingston Frontenacs",
       "abbr": "KGN",
-      "gp": 29,
-      "w": 17,
+      "gp": 30,
+      "w": 18,
       "l": 11,
       "otl": 1,
-      "pts": 35,
+      "pts": 37,
       "gf": 123,
       "ga": 102,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Peterborough Petes",
@@ -3715,6 +3715,18 @@
       "strk": "W3"
      },
      {
+      "name": "North Bay Battalion",
+      "abbr": "NB",
+      "gp": 28,
+      "w": 13,
+      "l": 12,
+      "otl": 3,
+      "pts": 29,
+      "gf": 104,
+      "ga": 98,
+      "strk": "W1"
+     },
+     {
       "name": "Niagara IceDogs",
       "abbr": "NIAG",
       "gp": 28,
@@ -3727,28 +3739,16 @@
       "strk": "W1"
      },
      {
-      "name": "North Bay Battalion",
-      "abbr": "NB",
-      "gp": 27,
-      "w": 12,
-      "l": 12,
-      "otl": 3,
-      "pts": 27,
-      "gf": 104,
-      "ga": 98,
-      "strk": "L1"
-     },
-     {
       "name": "Barrie Colts",
       "abbr": "BAR",
-      "gp": 30,
+      "gp": 31,
       "w": 8,
-      "l": 18,
+      "l": 19,
       "otl": 4,
       "pts": 20,
       "gf": 76,
       "ga": 118,
-      "strk": "W3"
+      "strk": "L1"
      },
      {
       "name": "Brampton Steelheads",
@@ -3859,14 +3859,14 @@
      {
       "name": "Soo Greyhounds",
       "abbr": "SOO",
-      "gp": 30,
+      "gp": 31,
       "w": 16,
-      "l": 12,
+      "l": 13,
       "otl": 2,
       "pts": 34,
       "gf": 106,
       "ga": 110,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Saginaw Spirit",
@@ -3931,7 +3931,7 @@
       "l": 7,
       "otl": 4,
       "pts": 42,
-      "gf": 131,
+      "gf": 132,
       "ga": 96,
       "strk": "W5"
      },
@@ -4016,7 +4016,7 @@
       "otl": 2,
       "pts": 20,
       "gf": 81,
-      "ga": 109,
+      "ga": 110,
       "strk": "W3"
      },
      {
@@ -4544,7 +4544,7 @@
       "otl": 0,
       "pts": 0,
       "gf": 2,
-      "ga": 2,
+      "ga": 3,
       "strk": ""
      },
      {
@@ -4555,7 +4555,7 @@
       "l": 0,
       "otl": 0,
       "pts": 0,
-      "gf": 2,
+      "gf": 3,
       "ga": 2,
       "strk": ""
      },
