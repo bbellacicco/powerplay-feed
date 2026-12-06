@@ -34,6 +34,7 @@
   .grp h2::before { content: ''; width: 10px; height: 10px; border-radius: 2px; background: var(--tc); }
   .grp h2 em { font-style: normal; color: var(--muted); font-weight: 600; letter-spacing: .04em; }
   .sub { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 8px 0 4px; }
+  .g.tap, .c.tap { cursor: pointer; } .g.tap:hover, .c.tap:hover { filter: brightness(1.15); }
   .g { display: grid; grid-template-columns: 74px 1fr auto; gap: 10px; align-items: center; background: var(--row); border-left: 4px solid var(--tc); border-radius: 6px; padding: 8px 10px; margin-bottom: 5px; }
   .g .t { font-weight: 800; font-size: 13px; color: var(--accent); white-space: nowrap; }
   .g .t.live { color: #ff4d4d; }
@@ -233,9 +234,30 @@
     });
   }
 
+  // a tap on a local game opens that team's page in the Local Hub, with the standings; a high school game opens its
+  // sport's page (every school's games and the standings). The game rides along (?g=, and handed over for 2 minutes)
+  var PPT = (function () {
+    var HUBU = 'https://www.powerplaywindsor.com/scores-standings';
+    function slug(s) { return String(s || '').toLowerCase().replace(/&/g, 'and').replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+    function id(g) {
+      if (!g) return '';
+      if (g.team === 'spitfires') return 'spitfires';
+      if (g.team === 'lancers' || g.team === 'saints') return g.sport ? g.team + '-' + slug(g.sport) : '';
+      if (g.team === 'junior') return g.club ? slug(g.club) : '';
+      if (g.team === 'highschool') return g.sport ? 'hs-' + slug(g.sport) : '';
+      return '';
+    }
+    function link(g) { var t = id(g); return t ? HUBU + '?find=' + t + (g.id ? '&g=' + encodeURIComponent(g.id) : '') : ''; }
+    function remember(g) { try { localStorage.setItem('pp-game', JSON.stringify({ team: id(g), g: g.id || '', t: Date.now() })); } catch (e) {} }
+    function go(g) { var u = link(g); if (!u) return false; remember(g); window.open(u, '_top'); return true; }
+    return { id: id, link: link, remember: remember, go: go };
+  })();
+  function tappable(r, g) { if (!PPT.id(g)) return r; r.classList.add('tap'); r.setAttribute('role', 'link'); r.tabIndex = 0;
+    r.onclick = function (e) { if (e.target.closest('a')) return; PPT.go(g); };
+    r.onkeydown = function (e) { if (e.key === 'Enter') PPT.go(g); }; return r; }
   // high school: time, "Away at Home", and the tier or score, on one line
   function compact(g) {
-    var c = el('div', 'c'), d = new Date(g.start);
+    var c = tappable(el('div', 'c'), g), d = new Date(g.start);
     var st = g.status === 'live' ? ['LIVE', 'live'] : g.status === 'final' ? ['Final', 'fin'] : g.status === 'postponed' ? ['PPD', 'fin'] : g.status === 'cancelled' ? ['CAN', 'fin'] : [g.time_tbd ? 'TBA' : cpTime(d), ''];
     c.appendChild(el('div', 't' + (st[1] ? ' ' + st[1] : ''), st[0]));
     var who = el('div', 'who'); who.title = g.away + ' at ' + g.home + (g.note ? ' \u00b7 ' + g.note : '');
@@ -249,7 +271,7 @@
   }
 
   function row(g, noSport) {
-    var r = el('div', 'g'), d = new Date(g.start);
+    var r = tappable(el('div', 'g'), g), d = new Date(g.start);
     var st = g.status === 'live' ? ['LIVE', 'live'] : g.status === 'final' ? ['Final', 'fin'] : g.status === 'postponed' ? ['PPD', 'fin'] : g.status === 'cancelled' ? ['CAN', 'fin'] : [g.time_tbd ? 'TBA' : cpTime(d), ''];
     r.appendChild(el('div', 't' + (st[1] ? ' ' + st[1] : ''), st[0]));
     var m = el('div', 'm'), who = el('div', 'who');
