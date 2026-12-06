@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:47:45-05:00",
+ "updated": "2026-12-06T15:21:56-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -270,11 +270,11 @@
    "home_away": "H",
    "opponent": "London Nationals",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "live",
-   "our_score": 0,
-   "opp_score": 0,
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
    "result": null,
-   "note": "14:33 1st",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15764"
    },
@@ -290,10 +290,10 @@
    "opponent": "Caledon Admirals",
    "location": "Mayfield Recreation Complex, Caledon, ON",
    "status": "live",
-   "our_score": 2,
+   "our_score": 4,
    "opp_score": 0,
    "result": null,
-   "note": "13:02 1st",
+   "note": "00:00 1st",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16752"
    },
@@ -312,7 +312,7 @@
    "our_score": null,
    "opp_score": null,
    "result": null,
-   "note": "",
+   "note": "In progress",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960811?configuration=45"
    },
@@ -1519,22 +1519,22 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "Canadian Tire Centre | Ottawa",
-   "note": "02:56 1st",
+   "note": "12:16 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/368"
   },
   {
    "league": "pwhl",
    "start": "2026-12-06T15:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "New York Sirens",
    "away": "Boston Fleet",
    "home_abbr": "NY",
    "away_abbr": "BOS",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 1,
+   "opp_score": 0,
    "location": "Prudential Center | Newark",
-   "note": "",
+   "note": "16:46 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/369"
   },
@@ -2213,7 +2213,7 @@
    "headline": "Dec. 6: Boston at New York Pregame Primer",
    "summary": "",
    "published": "2026-12-06T16:39:30+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/2627-OW-Matchup-BOS-NY-1200x800_1",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/EBA02855",
    "video": false,
    "teams": [],
    "url": "https://www.thepwhl.com/en/news/2026/december/06/dec-6-boston-at-new-york-pregame-primer",
@@ -2224,7 +2224,7 @@
    "headline": "Dec. 6: Toronto at Ottawa Pregame Primer",
    "summary": "",
    "published": "2026-12-06T14:58:34+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/d015cc9e-9539-443a-ae9a-2d6c523e073eDSC00399",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/_JK14394",
    "video": false,
    "teams": [],
    "url": "https://www.thepwhl.com/en/news/2026/december/06/dec-6-toronto-at-ottawa-pregame-primer",
@@ -2582,17 +2582,15 @@
   },
   {
    "league": "nhl",
-   "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
-   "summary": "One more point in the bank, one more left on the table. The Maple Leafs are settling in. They’re playing well. Unfortunately, they need to find some outstanding as soon as possible.",
-   "published": "2026-12-06T00:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Leafs.jpg",
+   "headline": "Jets defenceman Ilya Lyubushkin clears waivers",
+   "summary": "",
+   "published": "2026-12-06T14:16-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/ilya-lyubushkin.jpg",
    "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
+   "teams": [],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
+   "url": "https://www.sportsnet.ca/nhl/article/jets-defenceman-ilya-lyubushkin-clears-waivers/",
    "source": "Sportsnet"
   },
   {
@@ -2626,7 +2624,7 @@
    "headline": "Commanders QB Jayden Daniels leaves game against Titans with injury",
    "summary": "",
    "published": "2026-12-06T14:42-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/01/Daniels-1.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/daniels_jayden1280.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
@@ -2645,19 +2643,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/falcons-qb-michael-penix-jr-leaves-game-against-lions-with-injury/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Jets defenceman Ilya Lyubushkin clears waivers",
-   "summary": "",
-   "published": "2026-12-06T14:16-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/ilya-lyubushkin.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/jets-defenceman-ilya-lyubushkin-clears-waivers/",
    "source": "Sportsnet"
   },
   {
@@ -2713,6 +2698,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
+   "summary": "One more point in the bank, one more left on the table. The Maple Leafs are settling in. They’re playing well. Unfortunately, they need to find some outstanding as soon as possible.",
+   "published": "2026-12-06T00:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Leafs.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "pwhl",
    "headline": "‘The most iconic’: What hockey legend Hilary Knight brings to Clutch",
    "summary": "Hilary Knight will play for her third PWHL team in four years as she leads the expansion Detroit Clutch into the new season. Sportsnet’s Sarah Maat dives into how the U.S. hockey legend is adapting to her latest franchis",
@@ -2726,8 +2726,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "European Roundup: Real Madrid drops more points in Spain",
+   "summary": "",
+   "published": "2026-12-06T15:10-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/mbappe_kylian1280-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/soccer/article/european-roundup-real-madrid-drops-more-points-in-spain/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "mlb",
-   "headline": "Former World Series champion Eddie Rosario retires after 11 seasons",
+   "headline": "World Series champion Eddie Rosario retires after 11 seasons",
    "summary": "After just over a decade in the MLB, one the most instrumental pieces of the Atlanta Braves’ 2021 World Series roster is set to hang up his cleats.",
    "published": "2026-12-06T14:41-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-8-2.jpg",
@@ -2779,19 +2792,6 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-preview-depleted-jaguars-in-tough-vs-red-hot-bears/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Giants’ Abdul Carter out vs. 49ers with neck injury",
-   "summary": "The New York Giants will be without multiple starters against the San Francisco 49ers on Sunday, with edge rusher Abdul Carter and rookie right guard Francis “Sisi” Mauigoa out because of neck injuries.",
-   "published": "2026-12-06T12:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-5-2.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/giants-abdul-carter-out-vs-49ers-with-neck-injury/",
    "source": "Sportsnet"
   },
   {
@@ -2995,32 +2995,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Flames allow 10 goals for first time in over 30 years",
-   "summary": "Saturday just was not the Calgary Flames’ day.",
-   "published": "2026-12-05T18:06-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-8.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/flames-allow-10-goals-for-first-time-in-over-30-years/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "NHL Roundup: Kadri lifts Avalanche past Rangers for seventh straight win",
-   "summary": "Nazem Kadri scored 3:43 into overtime and the Colorado Avalanche rallied past the New York Rangers 4-3 on Saturday night to extend their winning streak to seven games.",
-   "published": "2026-12-05T23:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/CP175996190.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/kadri-lifts-avalanche-past-rangers-for-seventh-straight-win/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "INACTIVES: Lions at Falcons",
    "summary": "Tim Twentyman reports on inactives for Sunday’s Lions-Falcons matchup.",
@@ -3217,6 +3191,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Buffalo Bills inactives vs. Patriots | Week 13",
+   "summary": "Keon Coleman among Bills inactives. Christian Benford is active.",
+   "published": "2026-12-06T14:54-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/earhrq1mqsffy1w2ylmf.png",
+   "video": false,
+   "teams": [
+    "Buffalo Bills"
+   ],
+   "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-patriots-week-13",
+   "source": "Team site"
+  },
+  {
+   "league": "nfl",
    "headline": "What Bills fans need to know about 2027 NFL Pro Bowl Voting",
    "summary": "Learn about how to vote for your favorite Bills!",
    "published": "2026-12-06T10:13-05:00",
@@ -3330,19 +3317,6 @@
     "Buffalo Bills"
    ],
    "url": "https://www.buffalobills.com/news/just-let-it-ride-how-tyler-bass-rewarded-the-bills-unwavering-belief-in-him",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "Top Storylines for Bills vs. Patriots | Week 13",
-   "summary": "Bills insider Chris Brown highlights the key factors in the upcoming AFC East rivalry matchup",
-   "published": "2026-12-02T12:35-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/co6c70muucextdg8wsyj.png",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-patriots-week-13",
    "source": "Team site"
   },
   {
@@ -3699,7 +3673,7 @@
       "l": 11,
       "otl": 1,
       "pts": 35,
-      "gf": 120,
+      "gf": 122,
       "ga": 102,
       "strk": "W1"
      },
@@ -3723,7 +3697,7 @@
       "l": 11,
       "otl": 3,
       "pts": 29,
-      "gf": 84,
+      "gf": 85,
       "ga": 99,
       "strk": "W1"
      },
@@ -3776,7 +3750,7 @@
       "l": 12,
       "otl": 3,
       "pts": 27,
-      "gf": 101,
+      "gf": 102,
       "ga": 96,
       "strk": "L1"
      },
@@ -3789,7 +3763,7 @@
       "otl": 4,
       "pts": 20,
       "gf": 76,
-      "ga": 115,
+      "ga": 117,
       "strk": "W3"
      },
      {
@@ -3818,7 +3792,7 @@
       "otl": 0,
       "pts": 44,
       "gf": 124,
-      "ga": 78,
+      "ga": 79,
       "strk": "W3"
      },
      {
@@ -3841,7 +3815,7 @@
       "l": 9,
       "otl": 3,
       "pts": 33,
-      "gf": 102,
+      "gf": 103,
       "ga": 98,
       "strk": "W1"
      },
@@ -3895,7 +3869,7 @@
       "otl": 2,
       "pts": 34,
       "gf": 109,
-      "ga": 88,
+      "ga": 89,
       "strk": "L1"
      },
      {
@@ -3907,7 +3881,7 @@
       "otl": 2,
       "pts": 34,
       "gf": 104,
-      "ga": 107,
+      "ga": 108,
       "strk": "W1"
      },
      {
@@ -4057,8 +4031,8 @@
       "l": 19,
       "otl": 3,
       "pts": 19,
-      "gf": 81,
-      "ga": 141,
+      "gf": 85,
+      "ga": 142,
       "strk": "L6"
      },
      {
@@ -4158,7 +4132,7 @@
       "l": 7,
       "otl": 1,
       "pts": 43,
-      "gf": 116,
+      "gf": 118,
       "ga": 63,
       "strk": "W2"
      },
@@ -4170,8 +4144,8 @@
       "l": 8,
       "otl": 4,
       "pts": 40,
-      "gf": 120,
-      "ga": 99,
+      "gf": 121,
+      "ga": 103,
       "strk": "W10"
      },
      {
@@ -4219,7 +4193,7 @@
       "otl": 3,
       "pts": 17,
       "gf": 67,
-      "ga": 157,
+      "ga": 159,
       "strk": "L11"
      },
      {
@@ -4297,8 +4271,8 @@
       "l": 10,
       "otl": 0,
       "pts": 30,
-      "gf": 81,
-      "ga": 87,
+      "gf": 82,
+      "ga": 88,
       "strk": "W8"
      },
      {
@@ -4357,8 +4331,8 @@
       "l": 16,
       "otl": 2,
       "pts": 18,
-      "gf": 84,
-      "ga": 121,
+      "gf": 85,
+      "ga": 122,
       "strk": "L5"
      },
      {
