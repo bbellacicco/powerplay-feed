@@ -100,6 +100,24 @@
   function wd(k) { return DAYS[noon(k).getDay()]; }
   function cpTime(d) { var p = parts(d), h = +p.hour; return (h % 12 || 12) + (p.minute === '00' ? '' : ':' + p.minute) + (h < 12 ? ' a.m.' : ' p.m.'); }
   function hubLink(tab) { return HUB + '?tab=' + tab; }
+  // a tap on a local game opens that team's page in the Local Hub, with the standings; a high school game opens its
+  // sport's page (every school's games and the standings). The game rides along (?g=, and handed over for 2 minutes)
+  var PPT = (function () {
+    var HUBU = 'https://www.powerplaywindsor.com/scores-standings';
+    function slug(s) { return String(s || '').toLowerCase().replace(/&/g, 'and').replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+    function id(g) {
+      if (!g) return '';
+      if (g.team === 'spitfires') return 'spitfires';
+      if (g.team === 'lancers' || g.team === 'saints') return g.sport ? g.team + '-' + slug(g.sport) : '';
+      if (g.team === 'junior') return g.club ? slug(g.club) : '';
+      if (g.team === 'highschool') return g.sport ? 'hs-' + slug(g.sport) : '';
+      return '';
+    }
+    function link(g) { var t = id(g); return t ? HUBU + '?find=' + t + (g.id ? '&g=' + encodeURIComponent(g.id) : '') : ''; }
+    function remember(g) { try { localStorage.setItem('pp-game', JSON.stringify({ team: id(g), g: g.id || '', t: Date.now() })); } catch (e) {} }
+    function go(g) { var u = link(g); if (!u) return false; remember(g); window.open(u, '_top'); return true; }
+    return { id: id, link: link, remember: remember, go: go };
+  })();
 
   function shortSport(s) {
     return String(s || '').replace(/^Senior /, 'Sr. ').replace(/^Junior /, 'Jr. ').replace(/ Boys /, ' boys ').replace(/ Girls /, ' girls ')
@@ -198,7 +216,8 @@
   function gameRow(g, target) {
     var L = g.links || {}, live = g.status === 'live', fin = g.status === 'final';
     var u = live ? (L.gamecentre || L.boxscore || L.powerplay) : fin ? (L.powerplay || L.recap || L.boxscore || L.gamecentre) : (L.gamecentre || L.powerplay);
-    var a = el('a', 'pg-li pg-link');
+    var a = el('a', 'pg-li pg-link'), tl = PPT.link(g);
+    if (tl) { a.href = tl; a.target = target; a.addEventListener('click', function () { PPT.remember(g); }); return a; }
     if (u) { a.href = u; if (u.indexOf('powerplaywindsor.com') >= 0) a.target = target; else { a.target = '_blank'; a.rel = 'noopener'; } }
     else { a.href = live || fin ? hubLink('scores') : hubLink('upcoming') + '&day=' + dayKey(new Date(g.start)); a.target = target; }
     return a;
@@ -327,7 +346,7 @@
         : g.team === 'saints' ? 'Saints ' + String(g.sport || '').toLowerCase() : (g.club || '');
       return { game: true, team: g.team, date: dayKey(new Date(g.start)), start: g.start, headline: who + ' vs. ' + g.opponent,
         when: g.time_tbd ? 'Time TBA' : cpTime(new Date(g.start)), where: g.location || '',
-        url: hubLink('upcoming') + '&day=' + dayKey(new Date(g.start)) };
+        url: PPT.link(g) || hubLink('upcoming') + '&day=' + dayKey(new Date(g.start)), raw: g };
     });
   }
 
@@ -359,6 +378,7 @@
     evs.forEach(function (e) {
       var a = el('a', 'pg-li' + (e.game ? ' pg-game' : '')); a.href = e.url; a.target = target;
       if (e.game) a.style.setProperty('--c', COLOR[e.team] || '#e8b021');
+      if (e.raw) a.addEventListener('click', function () { PPT.remember(e.raw); });
       var dt = el('div', 'pg-dt'), nd = noon(e.date);
       dt.appendChild(el('small', null, e.date === today ? 'Today' : MON[nd.getMonth()].replace('.', '').slice(0, 4)));
       dt.appendChild(el('b', null, String(nd.getDate()))); a.appendChild(dt);
@@ -688,7 +708,7 @@
       return { lg: g.team, start: g.start, state: fin ? 'post' : lv ? 'in' : 'pre', detail: g.note || '', tbd: g.time_tbd, local: true, pending: pending, sport: String(g.sport || '').replace(/^Men's /, 'M. ').replace(/^Women's /, 'W. ').replace(/^Senior /, 'Sr. ').replace(/\s*\(.*\)/, ''),
                away: { name: shortTeam(sd[0]), score: hasSc ? as : null, win: fin && hasSc && +as > +hs, logo: localLogo(sd[0], g.team) },
                home: { name: shortTeam(sd[1]), score: hasSc ? hs : null, win: fin && hasSc && +hs > +as, logo: localLogo(sd[1], g.team) },
-               link: ln.gamecentre || ln.boxscore || ln.recap || g.link || '', hub: HUB + '?tab=' + (LOC_TAB[g.team] || 'scores') };
+               link: PPT.link(g) ? '' : ln.gamecentre || ln.boxscore || ln.recap || g.link || '', hub: PPT.link(g) || HUB + '?tab=' + (LOC_TAB[g.team] || 'scores'), raw: g };
     }).filter(function (g) { return g.start && LOC_NAME[g.lg] && !/postponed|cancel/i.test(g.note || ''); });
   }
   function tkDay(g) {
@@ -713,6 +733,7 @@
     var a = el('a', 'pt-card' + (lv ? ' pt-livec' : '') + (g.ours && !(o && o.league) ? ' pt-ours' : ''));   /* our teams stand out on Scores only */
     a.href = g.link || g.hub || proHubLink(g.lg); a.target = g.link ? '_blank' : target; if (g.link) a.rel = 'noopener';
     if (g.local) a.classList.add('pt-loc');
+    if (g.raw) a.addEventListener('click', function () { PPT.remember(g.raw); });
     var rows = el('div', 'pt-rows');
     rows.appendChild(tkTeam(g.away, g, sc, fin && !g.away.win && g.home.win));
     rows.appendChild(tkTeam(g.home, g, sc, fin && !g.home.win && g.away.win));
@@ -803,7 +824,11 @@
         if (o.all && !!LOC_NAME[a] !== !!LOC_NAME[b]) return LOC_NAME[a] ? -1 : 1;   // the all-scores page: our local teams first
         return lb - la || by[b].length - by[a].length || lgRank(a) - lgRank(b);
       }).forEach(function (lg) {
-        var lb = el('div', 'pt-dl', lgName(lg)); lb.style.setProperty('--c', lgColor(lg)); sec.appendChild(lb);
+        // the league's name opens its page: the National Hub's NFL, NHL... tab, or the local team's Local Hub section
+        var go = PRO_NAME[lg] ? proHubLink(lg) : LOC_TAB[lg] ? HUB + '?tab=' + LOC_TAB[lg] : '';
+        var lb = el(go ? 'a' : 'div', 'pt-dl', lgName(lg) + (go ? ' \u203a' : '')); lb.style.setProperty('--c', lgColor(lg));
+        if (go) { lb.href = go; lb.target = target; lb.title = 'Standings, stats and news'; }
+        sec.appendChild(lb);
         var grid = el('div', 'pt-grid');
         by[lg].sort(order).forEach(function (g) { grid.appendChild(tkCard(g, target, o)); });
         sec.appendChild(grid);
@@ -901,6 +926,7 @@
     '.pt-dbtn b{display:block;font-size:13px}.pt-dbtn small{display:block;font-size:11px;color:#9fb0cf;font-weight:600}' +
     '.pt-dbtn[aria-pressed="true"]{background:#fff;color:#0b1a33;border-color:#fff;box-shadow:inset 0 -3px 0 #e8b021}.pt-dbtn[aria-pressed="true"] small{color:#3a4a6b}' +
     '.pt-dl{margin:10px 0 6px;padding-left:8px;border-left:3px solid var(--c,#e8b021);font-size:12.5px;font-weight:900;letter-spacing:.08em;color:#cfd8ea}' +
+    'a.pt-dl{display:block;text-decoration:none;cursor:pointer}a.pt-dl:hover{color:#e8b021;text-decoration:underline}' +
     '.pt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:8px}.pt-grid .pt-card{min-width:0}' +
     '@media (max-width:760px){.pt-grid{grid-template-columns:1fr 1fr;gap:6px}.pt-grid .pt-card{padding:8px}.pt-grid .pt-r{grid-template-columns:18px 34px 22px;font-size:13px}.pt-grid .pt-lg{width:18px;height:18px}}' +
     '.pt-sec .pt-arr{align-self:center;height:64px}' +
