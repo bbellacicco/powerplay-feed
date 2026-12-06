@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:47:04-05:00",
+ "updated": "2026-12-06T16:03:03-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 32
   },
   "club_news": {
    "ok": true,
@@ -270,11 +270,11 @@
    "home_away": "H",
    "opponent": "London Nationals",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "live",
-   "our_score": 1,
-   "opp_score": 1,
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
    "result": null,
-   "note": "05:06 2nd",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15764"
    },
@@ -293,7 +293,7 @@
    "our_score": 4,
    "opp_score": 1,
    "result": null,
-   "note": "04:55 2nd",
+   "note": "20:00 3rd",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16752"
    },
@@ -327,13 +327,12 @@
    "home_away": "H",
    "opponent": "Brantford Bulldogs",
    "location": "WFCU Centre, Windsor",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 0,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 1st",
    "links": {
-    "tickets": "https://wfcucentre.evenue.net/event/S27/G16",
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29284/"
    }
   },
@@ -1519,7 +1518,7 @@
    "our_score": 2,
    "opp_score": 2,
    "location": "Canadian Tire Centre | Ottawa",
-   "note": "00:00 2nd",
+   "note": "19:35 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/368"
   },
@@ -1534,7 +1533,7 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "Prudential Center | Newark",
-   "note": "04:10 1st",
+   "note": "00:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/369"
   },
@@ -2621,6 +2620,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Browns’ Carson Schwesinger carted off against Bengals with ankle injury",
+   "summary": "",
+   "published": "2026-12-06T15:49-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Carson-3.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/browns-carson-schwesinger-carted-off-against-bengals-with-ankle-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
    "headline": "Commanders QB Jayden Daniels leaves game against Titans with injury",
    "summary": "",
    "published": "2026-12-06T14:42-05:00",
@@ -2659,19 +2671,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Falcons QB Michael Penix Jr. leaves game against Lions with injury",
-   "summary": "",
-   "published": "2026-12-06T13:59-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/michael-penix.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/falcons-qb-michael-penix-jr-leaves-game-against-lions-with-injury/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Michigan fires head coach Kyle Whittingham after just one season",
    "summary": "Michigan fired Kyle Whittingham on Sunday after only one season, the shortest stint for a football coach at the school in more than a century, and owes him about $25 million for the final four years of his contract.",
@@ -2686,7 +2685,7 @@
   },
   {
    "league": "other",
-   "headline": "Canada’s Dunstone tops Scotland’s Hardie to win second Slam of season",
+   "headline": "Team Dunstone outshines Team Hardie entirely to win second Slam of the season",
    "summary": "",
    "published": "2026-12-06T14:33-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/matt-dunstone.jpg",
@@ -2695,21 +2694,6 @@
    "sn_team_count": 0,
    "sport": "",
    "url": "https://www.sportsnet.ca/grand-slam-of-curling/article/canadas-dunstone-tops-scotlands-hardie-to-win-second-slam-of-season/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
-   "summary": "One more point in the bank, one more left on the table. The Maple Leafs are settling in. They’re playing well. Unfortunately, they need to find some outstanding as soon as possible.",
-   "published": "2026-12-06T00:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Leafs.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
    "source": "Sportsnet"
   },
   {
@@ -2723,6 +2707,21 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/the-most-iconic-what-hockey-legend-hilary-knight-brings-to-clutch/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "NFL Week 13 Pick ‘Ems: Bills aim for revenge against Patriots",
+   "summary": "We are officially entering the Witching Hour of the 2026-27 NFL season. As the playoff picture takes shape and the MVP race heats up, the margin for error only becomes thinner. Zac Phillips breaks down this week’s slate.",
+   "published": "2026-12-03T12:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/allen.jpg",
+   "video": false,
+   "teams": [
+    "Buffalo Bills"
+   ],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-pick-ems-bills-aim-for-revenge-against-patriots/",
    "source": "Sportsnet"
   },
   {
@@ -2766,45 +2765,30 @@
   },
   {
    "league": "nfl",
-   "headline": "Lions All-Pro T Penei Sewell exits game vs. Falcons with knee injury",
+   "headline": "Falcons QB Michael Penix Jr. leaves game against Lions with injury",
    "summary": "",
-   "published": "2026-12-06T14:17-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/04/penei-sewell.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Lions"
-   ],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/lions-all-pro-t-penei-sewell-exits-game-vs-falcons-with-knee-injury/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 13 Pick ‘Ems: Bills aim for revenge against Patriots",
-   "summary": "We are officially entering the Witching Hour of the 2026-27 NFL season. As the playoff picture takes shape and the MVP race heats up, the margin for error only becomes thinner. Zac Phillips breaks down this week’s slate.",
-   "published": "2026-12-03T12:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/allen.jpg",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-pick-ems-bills-aim-for-revenge-against-patriots/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 13 preview: Depleted Jaguars in tough vs. surging Bears",
-   "summary": "Down three of their top offensive weapons, the Jaguars will be in tough against the streaking Bears on Sunday. Kellen Forrest has that and other key storylines to watch in Week 13.",
-   "published": "2026-12-05T14:11-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/caleb-williams.jpg",
+   "published": "2026-12-06T13:59-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/michael-penix.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 0,
+   "sn_team_count": 1,
    "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-preview-depleted-jaguars-in-tough-vs-red-hot-bears/",
+   "url": "https://www.sportsnet.ca/nfl/article/falcons-qb-michael-penix-jr-leaves-game-against-lions-with-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
+   "summary": "One more point in the bank, one more left on the table. The Maple Leafs are settling in. They’re playing well. Unfortunately, they need to find some outstanding as soon as possible.",
+   "published": "2026-12-06T00:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Leafs.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
    "source": "Sportsnet"
   },
   {
@@ -3673,7 +3657,7 @@
       "l": 11,
       "otl": 1,
       "pts": 35,
-      "gf": 122,
+      "gf": 123,
       "ga": 102,
       "strk": "W1"
      },
@@ -3751,7 +3735,7 @@
       "otl": 3,
       "pts": 27,
       "gf": 102,
-      "ga": 97,
+      "ga": 98,
       "strk": "L1"
      },
      {
@@ -3763,7 +3747,7 @@
       "otl": 4,
       "pts": 20,
       "gf": 76,
-      "ga": 117,
+      "ga": 118,
       "strk": "W3"
      },
      {
@@ -3791,7 +3775,7 @@
       "l": 5,
       "otl": 0,
       "pts": 44,
-      "gf": 124,
+      "gf": 125,
       "ga": 79,
       "strk": "W3"
      },
@@ -3816,7 +3800,7 @@
       "otl": 3,
       "pts": 33,
       "gf": 103,
-      "ga": 98,
+      "ga": 99,
       "strk": "W1"
      },
      {
@@ -3880,7 +3864,7 @@
       "l": 12,
       "otl": 2,
       "pts": 34,
-      "gf": 105,
+      "gf": 106,
       "ga": 108,
       "strk": "W1"
      },
@@ -3947,8 +3931,8 @@
       "l": 7,
       "otl": 4,
       "pts": 42,
-      "gf": 129,
-      "ga": 94,
+      "gf": 130,
+      "ga": 96,
       "strk": "W5"
      },
      {
@@ -4019,8 +4003,8 @@
       "l": 15,
       "otl": 2,
       "pts": 20,
-      "gf": 79,
-      "ga": 107,
+      "gf": 81,
+      "ga": 108,
       "strk": "W3"
      },
      {
@@ -4084,7 +4068,7 @@
       "l": 4,
       "otl": 3,
       "pts": 53,
-      "gf": 131,
+      "gf": 134,
       "ga": 67,
       "strk": "W3"
      },
@@ -4157,7 +4141,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 102,
-      "ga": 162,
+      "ga": 165,
       "strk": "L1"
      },
      {
