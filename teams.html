@@ -134,6 +134,8 @@
   .next.livebox { border-color: var(--live); }
   .next.livebox .when { color: var(--live); }
   .glist { display: grid; }
+  .sctl { margin: 0 0 8px; } .sctl select { font: inherit; font-size: 14px; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card2); color: var(--text); max-width: 100%; }
+  .sall { background: none; border: 0; padding: 6px 0 0; cursor: pointer; font: inherit; }
   .g.tap { box-shadow: inset 3px 0 0 var(--accent); background: rgba(232,176,33,.10); }
   .g { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line); }
   .g:first-child { border-top: 0; }
@@ -981,8 +983,26 @@
     groups.forEach(function (g) {
       var w = el('div'); w.appendChild(el('h3', null, g.title));
       var sc = el('div', 'tscroll'), tb = el('table'), th = el('tr'); th.appendChild(el('th', null, 'Player')); g.cols.forEach(function (c, i) { var x = el('th', i === g.key ? 'k' : null, c); th.appendChild(x); }); tb.appendChild(th);
-      g.rows.forEach(function (r) { var tr = el('tr', us && r.team && us.test(r.team) ? 'us' : null); tr.appendChild(el('td', null, r.name)); r.vals.forEach(function (v, i) { tr.appendChild(el('td', i === g.key ? 'k' : null, String(v))); }); tb.appendChild(tr); });
-      sc.appendChild(tb); w.appendChild(sc); gr.appendChild(w);
+      // a whole league's list (the OHL: every player): the first 25, a team picker and Show all
+      var long = g.rows.length > 30, team = '', all = false, ctl = null;
+      function rows() {
+        while (tb.rows.length > 1) tb.deleteRow(1);
+        var list = g.rows.filter(function (r) { return !team || r.team === team; }), show = long && !all && !team ? list.slice(0, 25) : list;
+        show.forEach(function (r) { var n = g.rows.indexOf(r) + 1, tr = el('tr', us && r.team && us.test(r.team) ? 'us' : null); tr.appendChild(el('td', null, (long ? n + '. ' : '') + r.name)); r.vals.forEach(function (v, i) { tr.appendChild(el('td', i === g.key ? 'k' : null, String(v))); }); tb.appendChild(tr); });
+        if (ctl) { ctl.btn.hidden = !!team || list.length <= 25; ctl.btn.textContent = all ? 'Show the top 25' : 'Show all ' + list.length + ' \u203a'; }
+      }
+      if (long) {
+        var bar = el('div', 'sctl'), sel = el('select'); sel.setAttribute('aria-label', 'Pick a team');
+        sel.appendChild(new Option('Every team', ''));
+        var tm = {}; g.rows.forEach(function (r) { if (r.team) tm[r.team] = 1; });
+        Object.keys(tm).sort().forEach(function (x) { sel.appendChild(new Option(x, x)); });
+        sel.onchange = function () { team = sel.value; rows(); };
+        var btn = el('button', 'more sall'); btn.type = 'button'; btn.onclick = function () { all = !all; rows(); };
+        bar.appendChild(sel); w.appendChild(bar); ctl = { btn: btn };
+        sc.appendChild(tb); w.appendChild(sc); w.appendChild(btn);
+      } else { sc.appendChild(tb); w.appendChild(sc); }
+      rows();
+      gr.appendChild(w);
     });
     return gr;
   }
@@ -992,7 +1012,8 @@
   function leagueBox(key, us) {
     var L = statLeagues.filter(function (x) { return x.key === key; })[0];
     if (!L || !L.groups || !L.groups.length) return null;
-    var b = el('div', 'box lgstats'); b.appendChild(el('h2', 'lgh', L.league + ' leaders'));
+    var full = L.groups.some(function (g) { return g.rows.length > 30; });
+    var b = el('div', 'box lgstats'); b.appendChild(el('h2', 'lgh', L.league + (full ? ' stats' : ' leaders')));
     b.appendChild(statTables(L.groups, us));
     if (L.link) moreLink(b, L.link, 'All ' + L.league.replace(/\s*\(.*\)/, '') + ' stats \u203a');
     return b;
@@ -1015,6 +1036,12 @@
   function standings(t, tapG) {
     if (t.neutral) return sportStandings(t, tapG);
     var f = findStd(t); if (!f) return null;
+    if (t.std && t.std[0] === 'ohl' && std.ohl && std.ohl.length > 1) {   // the full OHL: all four divisions, the team's own first
+      var wrap = el('div'); wrap.style.display = 'grid'; wrap.style.gap = '14px';
+      [f.g].concat(std.ohl.filter(function (g) { return g !== f.g; })).forEach(function (g) { wrap.appendChild(stdTable(g, f.re, g.group || 'OHL')); });
+      wrap.appendChild(el('div', 'note', 'OTL includes overtime and shootout losses.'));
+      return wrap;
+    }
     var g = f.g, re = f.re, title = f.title;
     var head = t.hs ? title + (g.group && title.toLowerCase().indexOf(g.group.toLowerCase()) < 0 ? ' \u00b7 ' + g.group : '') : (g.group && g.group !== title ? g.group : title);
     return stdTable(g, re, head);
