@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T23:32:09-05:00",
- "today": "2026-12-05",
+ "updated": "2026-12-06T00:08:43-05:00",
+ "today": "2026-12-06",
  "range": [
-  "2026-12-02",
-  "2026-12-08"
+  "2026-12-03",
+  "2026-12-09"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 7
+   "count": 9
   },
   "cfl_standings": {
    "ok": true,
@@ -99,7 +99,7 @@
   },
   "pwhl_news": {
    "ok": true,
-   "count": 27
+   "count": 28
   },
   "sportsnet": {
    "ok": true,
@@ -111,44 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "junior-gojhl15747",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-02T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "London Nationals",
-   "location": "Western Fair S.C., London, ON",
-   "status": "final",
-   "our_score": 4,
-   "opp_score": 2,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15747"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
-   "id": "junior-gs2960769",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-02T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Amherstburg Admirals",
-   "location": "Wheatley Area Arena",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 5,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960769?configuration=45"
-   },
-   "club": "Wheatley Sharks"
-  },
   {
    "id": "junior-ojhl16736",
    "team": "junior",
@@ -431,9 +393,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960820?configuration=45"
    },
    "club": "Essex 73's"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "junior-gojhl15771",
    "team": "junior",
@@ -471,7 +431,9 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960822?configuration=45"
    },
    "club": "Wheatley Sharks"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "spitfires-ohl29294",
    "team": "spitfires",
@@ -907,6 +869,63 @@
    "links": {}
   },
   {
+   "id": "junior-gojhl15813",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-20T14:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Elmira Sugar Kings",
+   "location": "Dan Snyder Memorial Arena, Elmira, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15813"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
+   "id": "junior-gojhl15815",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-20T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "St. Thomas Stars",
+   "location": "Chatham Memorial Arena, Chatham, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15815"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-ojhl16804",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2026-12-20T18:10:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Oakville Blades",
+   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
    "id": "lancers-6372",
    "team": "lancers",
    "sport": "Women's Basketball",
@@ -1012,6 +1031,44 @@
  ],
  "last": [
   {
+   "id": "junior-gs2960769",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-12-02T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Amherstburg Admirals",
+   "location": "Wheatley Area Arena",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 5,
+   "result": "L",
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960769?configuration=45"
+   },
+   "club": "Wheatley Sharks"
+  },
+  {
+   "id": "junior-gojhl15747",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-02T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "London Nationals",
+   "location": "Western Fair S.C., London, ON",
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 2,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15747"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
    "id": "junior-gs2960765",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -1088,25 +1145,6 @@
    "club": "Leamington Flyers"
   },
   {
-   "id": "junior-gojhl15741",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-11-29T14:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "London Nationals",
-   "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "final",
-   "our_score": 6,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15741"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
    "id": "lancers-6231",
    "team": "lancers",
    "sport": "Men's Basketball",
@@ -1143,25 +1181,6 @@
     "boxscore": "https://golancers.ca/boxscore.aspx?id=6296",
     "recap": "https://golancers.ca/news/2026/11/29/womens-hockey-womens-hockey-wins-sixth-straight-home-game.aspx"
    }
-  },
-  {
-   "id": "junior-gs2960739",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-11-28T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Essex 73's",
-   "location": "Libro Centre",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 5,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960739?configuration=45"
-   },
-   "club": "Amherstburg Admirals"
   },
   {
    "id": "spitfires-ohl29251",
@@ -1256,25 +1275,6 @@
     "boxscore": "https://golancers.ca/boxscore.aspx?id=6251",
     "recap": "https://golancers.ca/news/2026/11/28/womens-volleyball-lancers-close-out-2026-with-pair-of-loses-to-brock.aspx"
    }
-  },
-  {
-   "id": "junior-gs2960720",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-11-26T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Walpole Island Wild",
-   "location": "Walpole Island Complex",
-   "status": "final",
-   "our_score": 5,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960720?configuration=45"
-   },
-   "club": "Wheatley Sharks"
   },
   {
    "id": "lancers-6474",
@@ -1567,9 +1567,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/371"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-09T19:00:00-05:00",
@@ -1599,7 +1597,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/377"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-10T22:00:00-05:00",
@@ -1794,6 +1794,51 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/387"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-20T14:00:00-05:00",
+   "status": "upcoming",
+   "home": "Minnesota Frost",
+   "away": "Montréal Victoire",
+   "home_abbr": "MIN",
+   "away_abbr": "MTL",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Grand Casino Arena | St. Paul",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/388"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-20T16:00:00-05:00",
+   "status": "upcoming",
+   "home": "Toronto Sceptres",
+   "away": "San Jose Sea Lions",
+   "home_abbr": "TOR",
+   "away_abbr": "SJ",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Coca-Cola Coliseum | Toronto",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/544"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-20T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "Vegas Vanguards",
+   "home_abbr": "SEA",
+   "away_abbr": "VGS",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/376"
   }
  ],
  "pro_news": [
@@ -2165,6 +2210,17 @@
   },
   {
    "league": "pwhl",
+   "headline": "Minnesota Edges San Jose 3-1 in Front of Record Crowd",
+   "summary": "",
+   "published": "2026-12-06T05:00:00+00:00",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/SJxMIN_Postgame_Recap_Web_Header_Pic",
+   "video": false,
+   "teams": [],
+   "url": "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd",
+   "source": "thepwhl.com"
+  },
+  {
+   "league": "pwhl",
    "headline": "Goldeneyes Open Season With 3-2 Win Over Torrent",
    "summary": "",
    "published": "2026-12-06T00:16:21+00:00",
@@ -2498,17 +2554,17 @@
  "more_news": [
   {
    "league": "nhl",
-   "headline": "Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs",
-   "summary": "",
-   "published": "2026-12-05T22:21-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-18.jpg",
+   "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
+   "summary": "One more point in the bank, one more left on the table. The Maple Leafs are settling in. They’re playing well. Unfortunately, they need to find some outstanding as soon as possible.",
+   "published": "2026-12-06T00:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Leafs.jpg",
    "video": false,
    "teams": [
     "Toronto Maple Leafs"
    ],
-   "sn_team_count": 2,
+   "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/gostisbehere-scores-power-play-winner-in-ot-to-lift-hurricanes-over-maple-leafs/",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
    "source": "Sportsnet"
   },
   {
