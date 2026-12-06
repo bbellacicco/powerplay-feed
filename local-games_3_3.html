@@ -827,6 +827,24 @@
     matchStories(finals, stories).forEach(function (m) { m.game.ref.links = Object.assign({}, m.game.ref.links, { powerplay: m.story.url }); });
   }
 
+  // a tap on a local game opens that team's page in the Local Hub, with the standings; a high school game opens its
+  // sport's page (every school's games and the standings). The game rides along (?g=, and handed over for 2 minutes)
+  var PPT = (function () {
+    var HUBU = 'https://www.powerplaywindsor.com/scores-standings';
+    function slug(s) { return String(s || '').toLowerCase().replace(/&/g, 'and').replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+    function id(g) {
+      if (!g) return '';
+      if (g.team === 'spitfires') return 'spitfires';
+      if (g.team === 'lancers' || g.team === 'saints') return g.sport ? g.team + '-' + slug(g.sport) : '';
+      if (g.team === 'junior') return g.club ? slug(g.club) : '';
+      if (g.team === 'highschool') return g.sport ? 'hs-' + slug(g.sport) : '';
+      return '';
+    }
+    function link(g) { var t = id(g); return t ? HUBU + '?find=' + t + (g.id ? '&g=' + encodeURIComponent(g.id) : '') : ''; }
+    function remember(g) { try { localStorage.setItem('pp-game', JSON.stringify({ team: id(g), g: g.id || '', t: Date.now() })); } catch (e) {} }
+    function go(g) { var u = link(g); if (!u) return false; remember(g); window.open(u, '_top'); return true; }
+    return { id: id, link: link, remember: remember, go: go };
+  })();
   // high school crests (from wecssaa.com, saved in logos/hs/)
   var HS_LOGOS = {"assumption": "acchs", "belle river": "brdhs", "brennan": "fjbhs", "cardinal carter": "ccss", "catholic central": "cchs", "erie migration": "em", "essex": "edhs", "herman": "hss", "holy names": "hnchs", "kennedy": "kci", "l'essor": "lss", "lajeunesse": "ejles", "lamothe-cadillac": "eslc", "leamington": "ldss", "maranatha": "mca", "massey": "vmss", "north star": "nshs", "riverside": "rss", "sandwich": "sss", "st. anne": "sachs", "st. joseph's": "sjchs", "ste. cecile": "ascis", "tecumseh vista academy": "tva", "umei": "umei", "villanova": "vcss", "walkerville": "wci", "westview freedom academy": "wfa", "windsor islamic": "wihs"};
   function hsLogo(name) { var f = HS_LOGOS[String(name || '').toLowerCase().replace(/’/g, "'").trim()]; return f ? 'https://bbellacicco.github.io/powerplay-feed/logos/hs/' + f + '.png' : ''; }
@@ -878,7 +896,10 @@
       sc.appendChild(a);
     }
     var link = g.links && (g.links.powerplay || g.links.recap || g.links.boxscore || g.links.gamecentre || g.links.link);
-    if (link && g.status === 'final') {
+    if (PPT.id(g)) {   // the team's page (a high school game: its sport's page), standings and games
+      r.style.cursor = 'pointer'; r.title = 'Standings and games';
+      r.onclick = function (e) { if (e.target.closest('a')) return; PPT.go(g); };
+    } else if (link && g.status === 'final') {
       r.style.cursor = 'pointer';
       r.title = g.links.powerplay ? 'Read the Powerplay story' : 'Open game details';
       r.onclick = function () { window.open(link, '_blank', 'noopener'); };
