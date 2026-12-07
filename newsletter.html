@@ -35,6 +35,7 @@
   .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .pic iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .card.playing { border-color: var(--accent); }
+  .vclose { align-self: flex-start; margin: 0 0 8px; font: inherit; font-size: 13px; font-weight: 800; color: #0b1a33; background: var(--accent); border: 0; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
   .card.playing p { display: block; }
   .pic .play { position: absolute; left: 50%; top: 50%; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 50%; background: rgba(11,26,51,.78); border: 2px solid var(--accent); }
   .pic .play::after { content: ''; position: absolute; left: 13px; top: 9px; border-left: 12px solid var(--accent); border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
@@ -95,14 +96,28 @@
     if (/^[\w-]{11}$/.test(v)) return 'https://www.youtube-nocookie.com/embed/' + v + '?autoplay=1&rel=0&playsinline=1';
     return '';
   }
+  // one video at a time: Close (or starting another video) puts the card back the way it was
+  function stopVideo(a) {
+    if (!a || !a._pic) return;
+    a.querySelector('.pic').innerHTML = a._pic; a._pic = null;
+    a.classList.remove('playing'); if (!a._wide) a.classList.remove('wide');
+    var go = a.querySelector('.go'); if (go) go.textContent = 'Watch \u203a';
+    var x = a.querySelector('.vclose'); if (x) x.remove();
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a.card[data-vid]'); if (!a) return;
     e.preventDefault();
-    var pic = a.querySelector('.pic'); if (pic.querySelector('iframe')) return;
+    if (e.target.closest('.vclose')) { stopVideo(a); return; }
+    if (e.target.closest('.go') && a._pic) { window.open(a.href, '_blank', 'noopener'); return; }
+    if (a._pic) return;                                   // already playing: taps on the player stay in it
+    [].forEach.call(document.querySelectorAll('a.card.playing'), stopVideo);
+    var pic = a.querySelector('.pic');
+    a._pic = pic.innerHTML; a._wide = a.classList.contains('wide');
     a.classList.add('wide', 'playing');
     pic.innerHTML = '<iframe src="' + a.getAttribute('data-vid') + '" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="Video"></iframe>';
-    var go = a.querySelector('.go'); if (go) go.textContent = 'Playing \u00b7 watch on powerplaywindsor.com \u203a';
-    go && go.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); window.open(a.href, '_blank', 'noopener'); });
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'vclose'; x.textContent = '\u2715 Close video';
+    a.querySelector('.tag').parentNode.insertBefore(x, a.querySelector('.tag'));
+    var go = a.querySelector('.go'); if (go) go.textContent = 'Watch on powerplaywindsor.com \u203a';
   });
   function draw(n) {
     var h = '<div class="mast"><div class="kick">Powerplay Windsor</div><h1>Powerplay <span>Weekly</span></h1><div class="dates">' + esc(n.range) + '</div></div>';
