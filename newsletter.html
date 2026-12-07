@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, indexifembedded">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powerplay Weekly | Powerplay Windsor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Graduate&display=swap" rel="stylesheet">
+<!--
+  Powerplay Weekly, laid out for a Wix blog post (Wix: + Add > Embed > Embed a site / HTML code, address below).
+    https://bbellacicco.github.io/powerplay-feed/newsletter.html?w=2026-12-06
+  Each week's words live in newsletters/<date>.json; publish.bat sends them up. No ?w= = the newest one listed in newsletters/index.json.
+-->
+<style>
+  :root { --bg: #0b1a33; --card: #10244a; --card2: #132b57; --line: rgba(255,255,255,.1); --text: #f2f5fb; --muted: #a9b6d0; --accent: #e8b021; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+  a { color: var(--accent); }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 22px 16px 28px; }
+  .mast { text-align: center; padding: 8px 0 18px; border-bottom: 2px solid var(--accent); }
+  .kick { color: var(--accent); font-size: 12px; font-weight: 900; letter-spacing: .2em; text-transform: uppercase; }
+  .mast h1 { font-family: 'Graduate', Georgia, serif; font-weight: 400; font-size: clamp(30px, 8vw, 46px); line-height: 1.05; margin: 6px 0 4px; letter-spacing: .02em; text-transform: uppercase; -webkit-text-stroke: .6px currentColor; }
+  .mast h1 span { color: var(--accent); }
+  .dates { color: var(--muted); font-weight: 700; font-size: 14px; letter-spacing: .04em; }
+  .lead { font-size: 18px; line-height: 1.5; margin: 18px 0 6px; }
+  h2 { display: flex; align-items: center; gap: 10px; margin: 30px 0 12px; font-size: 14px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  h2::before { content: ''; width: 5px; height: 20px; border-radius: 2px; background: var(--c, var(--accent)); }
+  h2 a { margin-left: auto; font-size: 12px; letter-spacing: .06em; text-decoration: none; color: var(--muted); }
+  h2 a:hover { color: var(--accent); }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; color: var(--text); text-decoration: none; transition: border-color .15s, background .15s; }
+  .card:hover { border-color: var(--accent); background: var(--card2); }
+  .card > div:last-child { padding: 10px 12px 12px; display: flex; flex-direction: column; flex: 1; }
+  .pic { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1b2f55; }
+  .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pic .play { position: absolute; left: 50%; top: 50%; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 50%; background: rgba(11,26,51,.78); border: 2px solid var(--accent); }
+  .pic .play::after { content: ''; position: absolute; left: 13px; top: 9px; border-left: 12px solid var(--accent); border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
+  .tag { display: block; font-size: 10.5px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+  .card b { display: block; font-size: 16px; line-height: 1.25; }
+  .card p { margin: 5px 0 0; color: #d3dbea; font-size: 14px; line-height: 1.4; }
+  .card .go { margin-top: auto; padding-top: 6px; }
+  .card.wide { grid-column: 1 / -1; }
+  .card .go { display: inline-block; color: var(--accent); font-weight: 800; font-size: 13px; }
+  .sec { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .sec p { margin: 0 0 10px; } .sec p:last-child { margin-bottom: 0; }
+  .sec ul { margin: 0 0 10px; padding-left: 20px; } .sec li { margin: 6px 0; }
+  .sec li:last-child { margin-bottom: 0; } .sec ul:last-child { margin-bottom: 0; }
+  .sec a { font-weight: 700; }
+  .scores { display: grid; gap: 6px; margin: 0 0 12px; }
+  .sc { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 10px; background: var(--card2); border-radius: 7px; padding: 9px 12px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .sc .d { color: var(--muted); font-size: 13px; } .sc .n { color: var(--accent); font-size: 12px; letter-spacing: .08em; }
+  .games { display: grid; gap: 6px; }
+  .gm { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; color: var(--text); text-decoration: none; }
+  a.gm:hover { border-color: var(--accent); }
+  .gm .d { color: var(--accent); font-weight: 800; font-size: 13px; line-height: 1.3; }
+  .gm .d small { display: block; color: var(--muted); font-weight: 700; }
+  .gm b { display: block; font-size: 15px; line-height: 1.3; } .gm span { color: var(--muted); font-size: 13px; }
+  .notes { margin-top: 26px; display: grid; gap: 10px; }
+  .note { background: linear-gradient(90deg, rgba(232,176,33,.16), rgba(232,176,33,.04)); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 14px; font-size: 15px; }
+  .sign { margin-top: 26px; font-size: 16px; } .sign b { font-family: 'Graduate', Georgia, serif; font-weight: 400; font-size: 22px; color: var(--accent); display: block; margin-top: 2px; }
+  .foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; }
+  .foot a { flex: 1 1 150px; text-align: center; text-decoration: none; font-weight: 800; font-size: 14px; padding: 10px 12px; border-radius: 999px; border: 1px solid var(--accent); }
+  .foot a.main { background: var(--accent); color: #0b1a33; }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+  @media (max-width: 480px) {
+    .wrap { padding: 16px 12px 22px; }
+    .cards { gap: 9px; }
+    .card > div:last-child { padding: 8px 10px 10px; }
+    .card p { display: none; } .card.wide p { display: block; font-size: 13.5px; } .card b { font-size: 14.5px; }
+    .lead { font-size: 16.5px; }
+    .gm { grid-template-columns: 76px 1fr; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="nl"><div class="empty">Loading Powerplay Weekly&hellip;</div></div>
+<script>
+(function () {
+  var BASE = 'https://bbellacicco.github.io/powerplay-feed/newsletters/';
+  var w = (new URLSearchParams(location.search).get('w') || '').replace(/[^0-9-]/g, '');
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  // **bold** and [words](link): every link opens on the site itself, out of the blog box
+  function md(s) {
+    return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, function (_, t, u) { return '<a href="' + u + '" target="_top">' + t + (/^(read|read it|watch|watch it)$/i.test(t) ? ' ›' : '') + '</a>'; });
+  }
+  function draw(n) {
+    var h = '<div class="mast"><div class="kick">Powerplay Windsor</div><h1>Powerplay <span>Weekly</span></h1><div class="dates">' + esc(n.range) + '</div></div>';
+    if (n.lead) h += '<p class="lead">' + md(n.lead) + '</p>';
+    (n.sections || []).forEach(function (s) {
+      h += '<h2 style="--c:' + esc(s.color || '#e8b021') + '">' + esc(s.head) + (s.link ? '<a href="' + esc(s.link) + '" target="_top">More ›</a>' : '') + '</h2>';
+      if (s.cards) {
+        h += '<div class="cards">';
+        s.cards.forEach(function (c, i) {
+          var tag = c.kind === 'video' ? 'Video' : c.kind === 'photos' ? 'Photos' : 'Story', go = c.kind === 'video' ? 'Watch' : c.kind === 'photos' ? 'See the photos' : 'Read';
+          h += '<a class="card' + (i === 0 || (i === s.cards.length - 1 && s.cards.length % 2 === 0) ? ' wide' : '') + '" href="' + esc(c.link) + '" target="_top"><div class="pic">' + (c.img ? '<img src="' + esc(c.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + (c.kind === 'video' ? '<span class="play"></span>' : '') + '</div>' +
+            '<div><span class="tag">' + tag + '</span><b>' + esc(c.title) + '</b><p>' + md(c.text) + '</p><span class="go">' + go + ' ›</span></div></a>';
+        });
+        h += '</div>';
+        return;
+      }
+      h += '<div class="sec">';
+      if (s.text) h += '<p>' + md(s.text) + '</p>';
+      if (s.scores) { h += '<div class="scores">'; s.scores.forEach(function (x) { h += '<div class="sc"><span class="d">' + esc(x[0]) + '</span><span>' + esc(x[1]) + '</span><span class="n">' + esc(x[2] || '') + '</span></div>'; }); h += '</div>'; }
+      if (s.items) h += '<ul>' + s.items.map(function (x) { return '<li>' + md(x) + '</li>'; }).join('') + '</ul>';
+      if (s.text2) h += '<p>' + md(s.text2) + '</p>';
+      if (s.items2) h += '<ul>' + s.items2.map(function (x) { return '<li>' + md(x) + '</li>'; }).join('') + '</ul>';
+      if (s.after) h += '<p>' + md(s.after) + '</p>';
+      h += '</div>';
+    });
+    if (n.coming && n.coming.length) {
+      h += '<h2>Coming up</h2><div class="games">';
+      n.coming.forEach(function (g) {
+        var inner = '<div class="d">' + esc(g[0]) + (g[2] ? '<small>' + esc(g[2]) + '</small>' : '') + '</div><div><b>' + esc(g[1]) + '</b>' + (g[3] ? '<span>' + esc(g[3]) + '</span>' : '') + '</div>';
+        h += g[4] ? '<a class="gm" href="' + esc(g[4]) + '" target="_top">' + inner + '</a>' : '<div class="gm">' + inner + '</div>';
+      });
+      h += '</div>';
+    }
+    if (n.notes && n.notes.length) h += '<div class="notes">' + n.notes.map(function (x) { return '<div class="note">' + md(x) + '</div>'; }).join('') + '</div>';
+    if (n.signoff) h += '<div class="sign">' + esc(n.signoff[0]) + '<b>' + esc(n.signoff[1] || 'Buddy') + '</b></div>';
+    h += '<div class="foot"><a class="main" href="https://www.powerplaywindsor.com/" target="_top">powerplaywindsor.com</a><a href="https://www.powerplaywindsor.com/scores-standings?tab=allscores" target="_top">Every local score</a></div>';
+    document.getElementById('nl').innerHTML = h;
+  }
+  function fail() { document.getElementById('nl').innerHTML = '<div class="empty">Powerplay Weekly couldn’t load. <a href="https://www.powerplaywindsor.com/" target="_top">Visit powerplaywindsor.com</a></div>'; }
+  var pick = w ? Promise.resolve(w) : fetch(BASE + 'index.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (j) { return j.latest; });
+  pick.then(function (k) { return fetch(BASE + k + '.json?t=' + Math.floor(Date.now() / 6e5)).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }).then(draw).catch(fail);
+  // in a box that listens (the Local Hub), say how tall it is
+  (function () { if (window.parent === window) return; var last = 0;
+    function send() { var h2 = Math.ceil(document.documentElement.scrollHeight); if (Math.abs(h2 - last) > 2) { last = h2; try { parent.postMessage({ pp: 'height', h: h2 }, '*'); } catch (e) {} } }
+    window.addEventListener('load', send); setInterval(send, 1500); })();
+})();
+</script>
+</body>
+</html>
