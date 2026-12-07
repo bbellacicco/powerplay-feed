@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T23:46:58-05:00",
- "today": "2026-12-06",
+ "updated": "2026-12-07T00:11:10-05:00",
+ "today": "2026-12-07",
  "range": [
-  "2026-12-03",
-  "2026-12-09"
+  "2026-12-04",
+  "2026-12-10"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "cfl_standings": {
    "ok": true,
@@ -111,25 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "junior-ojhl16736",
-   "team": "junior",
-   "sport": "OJHL (Jr. A)",
-   "start": "2026-12-03T19:10:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Burlington Cougars",
-   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "final",
-   "our_score": 7,
-   "opp_score": 3,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.ojhl.ca/stats/game-center/16736"
-   },
-   "club": "Leamington Flyers"
-  },
   {
    "id": "lancers-6505",
    "team": "lancers",
@@ -430,9 +411,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960822?configuration=45"
    },
    "club": "Wheatley Sharks"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "spitfires-ohl29294",
    "team": "spitfires",
@@ -489,7 +468,9 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960831?configuration=45"
    },
    "club": "Essex 73's"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "junior-ojhl16770",
    "team": "junior",
@@ -1030,6 +1011,25 @@
  ],
  "last": [
   {
+   "id": "junior-ojhl16736",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2026-12-03T19:10:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Burlington Cougars",
+   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
+   "status": "final",
+   "our_score": 7,
+   "opp_score": 3,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16736"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
    "id": "junior-gs2960769",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -1123,25 +1123,6 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960763?configuration=45"
    },
    "club": "Lakeshore Canadiens"
-  },
-  {
-   "id": "junior-ojhl16729",
-   "team": "junior",
-   "sport": "OJHL (Jr. A)",
-   "start": "2026-11-29T15:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "King Rebellion",
-   "location": "Zancor Centre",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 4,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.ojhl.ca/stats/game-center/16729"
-   },
-   "club": "Leamington Flyers"
   },
   {
    "id": "lancers-6231",
@@ -1596,9 +1577,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/377"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-10T22:00:00-05:00",
@@ -1613,7 +1592,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/378"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-12T12:00:00-05:00",
@@ -2607,6 +2588,32 @@
   },
   {
    "league": "nfl",
+   "headline": "NFL Week 13 roundup: Brock Purdy leads 49ers past Giants",
+   "summary": "Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the verge of clinching a playoff spot by defeating the New York Giants 33-23 on Sunday.",
+   "published": "2026-12-06T16:53-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/brock.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-roundup-brock-purdy-leads-49ers-past-giants/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Malott breaks late tie in the Ducks’ comeback victory over the Jets",
+   "summary": "Jeff Malott scored the last of Anaheim’s three third-period goals with 41 seconds left in the Ducks’ 4-3 comeback victory over the Winnipeg Jets on Sunday night.",
+   "published": "2026-12-06T23:12-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Jets-vs-Ducks.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/malott-breaks-late-tie-in-the-ducks-comeback-victory-over-the-jets/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
    "headline": "Patriots stuff Allen at goal line to preserve upset win over Bills",
    "summary": "",
    "published": "2026-12-06T20:00-05:00",
@@ -2644,6 +2651,19 @@
    "sn_team_count": 0,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/former-raptor-jontay-porter-admits-to-betting-roughly-500m-on-sports/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "mlb",
+   "headline": "Bruce Bochy, Dusty Baker elected to Baseball Hall of Fame by contemporary era committee",
+   "summary": "",
+   "published": "2026-12-06T20:25-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP168755961.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/bruce-bochy-dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-era-committee/",
    "source": "Sportsnet"
   },
   {
@@ -2686,19 +2706,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Defending champion Knicks lose fifth straight game",
-   "summary": "Anthony Davis had 37 points and 16 rebounds, and the Washington Wizards beat the New York Knicks 115-112 on Sunday night, winning for the first time under interim coach Adam Caporn and extending the NBA champions’ losing",
-   "published": "2026-12-06T20:55-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Knicks.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/defending-champion-knicks-lose-fifth-straight-game/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "Giants’ Nabers defends fiery sideline demeanour after loss to 49ers",
    "summary": "",
@@ -2709,32 +2716,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/giants-nabers-defends-fiery-sideline-demeanour-after-loss-to-49ers/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 13 roundup: Brock Purdy leads 49ers past Giants",
-   "summary": "Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the verge of clinching a playoff spot by defeating the New York Giants 33-23 on Sunday.",
-   "published": "2026-12-06T16:53-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/brock.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-13-roundup-brock-purdy-leads-49ers-past-giants/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Malott breaks late tie in the Ducks’ comeback victory over the Jets",
-   "summary": "Jeff Malott scored the last of Anaheim’s three third-period goals with 41 seconds left in the Ducks’ 4-3 comeback victory over the Winnipeg Jets on Sunday night.",
-   "published": "2026-12-06T23:12-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Jets-vs-Ducks.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/malott-breaks-late-tie-in-the-ducks-comeback-victory-over-the-jets/",
    "source": "Sportsnet"
   },
   {
@@ -2779,32 +2760,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "NBA Roundup: Rockets beat Suns to sweep six-game homestand",
-   "summary": "Alperen Sengun scored 35 points and the Houston Rockets beat the Phoenix Suns 121-110 on Sunday to sweep a six-game homestand and improve to an NBA-best 13-1 at home.",
-   "published": "2026-12-06T22:38-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/03/Alpy.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/nba-roundup-rockets-beat-suns-to-sweep-six-game-homestand/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Browns’ Carson Schwesinger out for season with tibia, fibula fracture",
-   "summary": "Browns linebacker Carson Schwesinger suffered a broken right tibia and fibula late in the third quarter of Sunday’s 27-10 win over the Cincinnati Bengals.",
-   "published": "2026-12-06T15:49-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Carson-3.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/browns-carson-schwesinger-carted-off-against-bengals-with-ankle-injury/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Canadiens’ Ivan Demidov day-to-day after missing game vs. Senators",
    "summary": "Montreal Canadiens forward Ivan Demidov missed Sunday night’s game against the Ottawa Senators.",
@@ -2815,19 +2770,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-ivan-demidov-out-vs-senators/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Bruce Bochy, Dusty Baker elected to Baseball Hall of Fame by contemporary era committee",
-   "summary": "",
-   "published": "2026-12-06T20:25-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP168755961.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/bruce-bochy-dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-era-committee/",
    "source": "Sportsnet"
   },
   {
@@ -2844,6 +2786,32 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Defending champion Knicks lose fifth straight game",
+   "summary": "Anthony Davis had 37 points and 16 rebounds, and the Washington Wizards beat the New York Knicks 115-112 on Sunday night, winning for the first time under interim coach Adam Caporn and extending the NBA champions’ losing",
+   "published": "2026-12-06T20:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Knicks.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/defending-champion-knicks-lose-fifth-straight-game/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "NBA Roundup: Rockets beat Suns to sweep six-game homestand",
+   "summary": "Alperen Sengun scored 35 points and the Houston Rockets beat the Phoenix Suns 121-110 on Sunday to sweep a six-game homestand and improve to an NBA-best 13-1 at home.",
+   "published": "2026-12-06T22:38-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/03/Alpy.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/nba-roundup-rockets-beat-suns-to-sweep-six-game-homestand/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Georgia takes No. 1 seed as College Football Playoff bracket revealed",
    "summary": "Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released Sunday.",
@@ -2857,16 +2825,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Tiger Woods finishes 72 holes for first time since 2024 Masters",
-   "summary": "",
-   "published": "2026-12-06T17:10-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-54.jpg",
+   "league": "nfl",
+   "headline": "Browns’ Carson Schwesinger out for season with tibia, fibula fracture",
+   "summary": "Browns linebacker Carson Schwesinger suffered a broken right tibia and fibula late in the third quarter of Sunday’s 27-10 win over the Cincinnati Bengals.",
+   "published": "2026-12-06T15:49-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Carson-3.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/golf/article/tiger-woods-finishes-72-holes-for-first-time-since-2024-masters/",
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/browns-carson-schwesinger-carted-off-against-bengals-with-ankle-injury/",
    "source": "Sportsnet"
   },
   {
@@ -2880,6 +2848,19 @@
    "sn_team_count": 0,
    "sport": "Golf",
    "url": "https://www.sportsnet.ca/pga/article/scottie-scheffler-ends-year-with-another-win-at-hero-world-challenge/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Tiger Woods finishes 72 holes for first time since 2024 Masters",
+   "summary": "",
+   "published": "2026-12-06T17:10-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-54.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/golf/article/tiger-woods-finishes-72-holes-for-first-time-since-2024-masters/",
    "source": "Sportsnet"
   },
   {
