@@ -1313,7 +1313,7 @@ document.addEventListener('load', function (e) {
       ((r[7] && r[7].slideshows) || []).slice(0, 3).forEach(function (sh) {
         if (!sh.posted || !sh.cover || sh.nobox) return;   // "box: no" in captions.txt: Headlines and the Snaps row only
         featItems.push({ headline: sh.title.replace(/^(game day|community) snaps:\s*/i, ''), url: sh.url, image: sh.cover, summary: sh.desc || '',
-          published: sh.posted, team: 'powerplay', snaps: sh, kick: snapsName(sh) + (sh.count ? ' \u00b7 ' + sh.count + ' photos' : '') });
+          published: sh.posted, team: 'powerplay', snaps: sh, box2: !!sh.box2, kick: snapsName(sh) + (sh.count ? ' \u00b7 ' + sh.count + ' photos' : '') });
       });
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
@@ -1369,6 +1369,8 @@ document.addEventListener('load', function (e) {
       var top = featItems.filter(function (s) { return s !== schedTop; }).concat(topVids).sort(byNew);
       if (schedTop && (hold || !topVids.some(function (v) { return new Date(v.published) > new Date(sched.from); }))) top.unshift(schedTop);   // a scheduled story keeps the big box until something newer is posted (or, with "until", until that time)
       else if (schedTop) top.splice(1, 0, schedTop);
+      // "box: second" in captions.txt: that set sits in the box beside the big box, never the big box itself
+      if (top.length > 1 && top[0].box2) { var b2 = top.shift(); top.splice(1, 0, b2); }
       top = top.slice(0, 3);
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
       var usedTop = {}; top.slice(0, 2).forEach(function (s) { markUsed(usedTop, s.url, s.headline); });   // videos too
