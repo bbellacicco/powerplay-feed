@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:02:00-05:00",
+ "updated": "2026-12-06T21:16:59-05:00",
  "today": "2026-12-06",
  "range": [
   "2026-12-03",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 29
+   "count": 28
   },
   "club_news": {
    "ok": true,
@@ -346,10 +346,10 @@
    "opponent": "Fort Erie Meteors",
    "location": "Chatham Memorial Arena, Chatham, ON",
    "status": "live",
-   "our_score": 5,
+   "our_score": 6,
    "opp_score": 4,
    "result": null,
-   "note": "11:40 3rd",
+   "note": "01:38 3rd",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15766"
    },
@@ -1518,7 +1518,7 @@
    "our_score": 2,
    "opp_score": 3,
    "location": "T-Mobile Arena | Las Vegas",
-   "note": "00:00 1st",
+   "note": "15:18 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/370"
   },
@@ -2753,19 +2753,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Tate sparks Titans with 83-yard TD on first play in upset win over Commanders",
-   "summary": "Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating Washington 27-20 Sunday to dent the Commanders’ playoff push.",
-   "published": "2026-12-06T16:31-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-21.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/ward-sparks-titans-with-83-yard-td-on-first-play-in-upset-win-over-commanders/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Georgia takes No. 1 seed as College Football Playoff bracket revealed",
    "summary": "Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released Sunday.",
@@ -3983,7 +3970,7 @@
       "l": 19,
       "otl": 2,
       "pts": 18,
-      "gf": 93,
+      "gf": 94,
       "ga": 136,
       "strk": "W1"
      },
@@ -3996,7 +3983,7 @@
       "otl": 3,
       "pts": 9,
       "gf": 60,
-      "ga": 174,
+      "ga": 175,
       "strk": "L16"
      }
     ]
@@ -4187,7 +4174,7 @@
       "l": 5,
       "otl": 0,
       "pts": 38,
-      "gf": 116,
+      "gf": 117,
       "ga": 68,
       "strk": "W8"
      },
@@ -4206,14 +4193,26 @@
      {
       "name": "Listowel Cyclones",
       "abbr": "LIS",
-      "gp": 26,
+      "gp": 27,
       "w": 14,
-      "l": 9,
+      "l": 10,
       "otl": 3,
       "pts": 31,
       "gf": 97,
       "ga": 89,
-      "strk": "L1"
+      "strk": "L2"
+     },
+     {
+      "name": "Elmira Sugar Kings",
+      "abbr": "ELM",
+      "gp": 28,
+      "w": 15,
+      "l": 12,
+      "otl": 1,
+      "pts": 31,
+      "gf": 111,
+      "ga": 106,
+      "strk": "W1"
      },
      {
       "name": "Stratford Warriors",
@@ -4226,18 +4225,6 @@
       "gf": 84,
       "ga": 73,
       "strk": "W1"
-     },
-     {
-      "name": "Elmira Sugar Kings",
-      "abbr": "ELM",
-      "gp": 27,
-      "w": 14,
-      "l": 12,
-      "otl": 1,
-      "pts": 29,
-      "gf": 111,
-      "ga": 106,
-      "strk": "L1"
      },
      {
       "name": "Strathroy Rockets",
@@ -4305,6 +4292,18 @@
     "group": "Eastern Conference",
     "teams": [
      {
+      "name": "Cambridge Redhawks",
+      "abbr": "CAM",
+      "gp": 27,
+      "w": 23,
+      "l": 3,
+      "otl": 1,
+      "pts": 47,
+      "gf": 143,
+      "ga": 63,
+      "strk": "W4"
+     },
+     {
       "name": "Fort Erie Meteors",
       "abbr": "FEM",
       "gp": 24,
@@ -4313,20 +4312,8 @@
       "otl": 1,
       "pts": 45,
       "gf": 135,
-      "ga": 75,
+      "ga": 76,
       "strk": "W10"
-     },
-     {
-      "name": "Cambridge Redhawks",
-      "abbr": "CAM",
-      "gp": 26,
-      "w": 22,
-      "l": 3,
-      "otl": 1,
-      "pts": 45,
-      "gf": 142,
-      "ga": 63,
-      "strk": "W3"
      },
      {
       "name": "Caledonia Corvairs",
@@ -4439,14 +4426,14 @@
      {
       "name": "Welland Canadians",
       "abbr": "WEL",
-      "gp": 28,
+      "gp": 29,
       "w": 3,
-      "l": 24,
+      "l": 25,
       "otl": 1,
       "pts": 7,
       "gf": 57,
-      "ga": 160,
-      "strk": "L8"
+      "ga": 161,
+      "strk": "L9"
      }
     ]
    }
