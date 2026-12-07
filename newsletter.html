@@ -33,6 +33,9 @@
   .card > div:last-child { padding: 10px 12px 12px; display: flex; flex-direction: column; flex: 1; }
   .pic { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1b2f55; }
   .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pic iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .card.playing { border-color: var(--accent); }
+  .card.playing p { display: block; }
   .pic .play { position: absolute; left: 50%; top: 50%; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 50%; background: rgba(11,26,51,.78); border: 2px solid var(--accent); }
   .pic .play::after { content: ''; position: absolute; left: 13px; top: 9px; border-left: 12px solid var(--accent); border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
   .tag { display: block; font-size: 10.5px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
@@ -82,18 +85,36 @@
   // **bold** and [words](link): every link opens on the site itself, out of the blog box
   function md(s) {
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
-      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, function (_, t, u) { return '<a href="' + u + '" target="_top">' + t + (/^(read|read it|watch|watch it)$/i.test(t) ? ' ›' : '') + '</a>'; });
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, function (_, t, u) { return '<a href="' + u + '" target="_blank" rel="noopener">' + t + (/^(read|read it|watch|watch it)$/i.test(t) ? ' ›' : '') + '</a>'; });
   }
+  // a video plays right here in its card (no leaving the newsletter); stories, photos and pages open in a new tab,
+  // so closing it brings the reader back to the newsletter where they left off
+  function vidSrc(link) {
+    var v = (String(link).match(/[?&]v=([\w-]+)/) || [])[1] || '';
+    if (/^vimeo-\d+$/.test(v)) return 'https://player.vimeo.com/video/' + v.slice(6) + '?autoplay=1&title=0&byline=0&portrait=0';
+    if (/^[\w-]{11}$/.test(v)) return 'https://www.youtube-nocookie.com/embed/' + v + '?autoplay=1&rel=0&playsinline=1';
+    return '';
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a.card[data-vid]'); if (!a) return;
+    e.preventDefault();
+    var pic = a.querySelector('.pic'); if (pic.querySelector('iframe')) return;
+    a.classList.add('wide', 'playing');
+    pic.innerHTML = '<iframe src="' + a.getAttribute('data-vid') + '" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="Video"></iframe>';
+    var go = a.querySelector('.go'); if (go) go.textContent = 'Playing \u00b7 watch on powerplaywindsor.com \u203a';
+    go && go.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); window.open(a.href, '_blank', 'noopener'); });
+  });
   function draw(n) {
     var h = '<div class="mast"><div class="kick">Powerplay Windsor</div><h1>Powerplay <span>Weekly</span></h1><div class="dates">' + esc(n.range) + '</div></div>';
     if (n.lead) h += '<p class="lead">' + md(n.lead) + '</p>';
     (n.sections || []).forEach(function (s) {
-      h += '<h2 style="--c:' + esc(s.color || '#e8b021') + '">' + esc(s.head) + (s.link ? '<a href="' + esc(s.link) + '" target="_top">More ›</a>' : '') + '</h2>';
+      h += '<h2 style="--c:' + esc(s.color || '#e8b021') + '">' + esc(s.head) + (s.link ? '<a href="' + esc(s.link) + '" target="_blank" rel="noopener">More ›</a>' : '') + '</h2>';
       if (s.cards) {
         h += '<div class="cards">';
         s.cards.forEach(function (c, i) {
           var tag = c.kind === 'video' ? 'Video' : c.kind === 'photos' ? 'Photos' : 'Story', go = c.kind === 'video' ? 'Watch' : c.kind === 'photos' ? 'See the photos' : 'Read';
-          h += '<a class="card' + (i === 0 || (i === s.cards.length - 1 && s.cards.length % 2 === 0) ? ' wide' : '') + '" href="' + esc(c.link) + '" target="_top"><div class="pic">' + (c.img ? '<img src="' + esc(c.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + (c.kind === 'video' ? '<span class="play"></span>' : '') + '</div>' +
+          var vs = c.kind === 'video' ? vidSrc(c.link) : '';
+          h += '<a class="card' + (i === 0 || (i === s.cards.length - 1 && s.cards.length % 2 === 0) ? ' wide' : '') + '" href="' + esc(c.link) + '" target="_blank" rel="noopener"' + (vs ? ' data-vid="' + esc(vs) + '"' : '') + '><div class="pic">' + (c.img ? '<img src="' + esc(c.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + (c.kind === 'video' ? '<span class="play"></span>' : '') + '</div>' +
             '<div><span class="tag">' + tag + '</span><b>' + esc(c.title) + '</b><p>' + md(c.text) + '</p><span class="go">' + go + ' ›</span></div></a>';
         });
         h += '</div>';
@@ -112,16 +133,16 @@
       h += '<h2>Coming up</h2><div class="games">';
       n.coming.forEach(function (g) {
         var inner = '<div class="d">' + esc(g[0]) + (g[2] ? '<small>' + esc(g[2]) + '</small>' : '') + '</div><div><b>' + esc(g[1]) + '</b>' + (g[3] ? '<span>' + esc(g[3]) + '</span>' : '') + '</div>';
-        h += g[4] ? '<a class="gm" href="' + esc(g[4]) + '" target="_top">' + inner + '</a>' : '<div class="gm">' + inner + '</div>';
+        h += g[4] ? '<a class="gm" href="' + esc(g[4]) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div class="gm">' + inner + '</div>';
       });
       h += '</div>';
     }
     if (n.notes && n.notes.length) h += '<div class="notes">' + n.notes.map(function (x) { return '<div class="note">' + md(x) + '</div>'; }).join('') + '</div>';
     if (n.signoff) h += '<div class="sign">' + esc(n.signoff[0]) + '<b>' + esc(n.signoff[1] || 'Bob') + '</b></div>';
-    h += '<div class="foot"><a class="main" href="https://www.powerplaywindsor.com/" target="_top">powerplaywindsor.com</a><a href="https://www.powerplaywindsor.com/scores-standings?tab=allscores" target="_top">Every local score</a></div>';
+    h += '<div class="foot"><a class="main" href="https://www.powerplaywindsor.com/" target="_blank" rel="noopener">powerplaywindsor.com</a><a href="https://www.powerplaywindsor.com/scores-standings?tab=allscores" target="_blank" rel="noopener">Every local score</a></div>';
     document.getElementById('nl').innerHTML = h;
   }
-  function fail() { document.getElementById('nl').innerHTML = '<div class="empty">Powerplay Weekly couldn’t load. <a href="https://www.powerplaywindsor.com/" target="_top">Visit powerplaywindsor.com</a></div>'; }
+  function fail() { document.getElementById('nl').innerHTML = '<div class="empty">Powerplay Weekly couldn’t load. <a href="https://www.powerplaywindsor.com/" target="_blank" rel="noopener">Visit powerplaywindsor.com</a></div>'; }
   var pick = w ? Promise.resolve(w) : fetch(BASE + 'index.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (j) { return j.latest; });
   pick.then(function (k) { return fetch(BASE + k + '.json?t=' + Math.floor(Date.now() / 6e5)).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }).then(draw).catch(fail);
   // in a box that listens (the Local Hub), say how tall it is
