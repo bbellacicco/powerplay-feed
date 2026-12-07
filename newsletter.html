@@ -117,7 +117,7 @@
       h += '</div>';
     }
     if (n.notes && n.notes.length) h += '<div class="notes">' + n.notes.map(function (x) { return '<div class="note">' + md(x) + '</div>'; }).join('') + '</div>';
-    if (n.signoff) h += '<div class="sign">' + esc(n.signoff[0]) + '<b>' + esc(n.signoff[1] || 'Buddy') + '</b></div>';
+    if (n.signoff) h += '<div class="sign">' + esc(n.signoff[0]) + '<b>' + esc(n.signoff[1] || 'Bob') + '</b></div>';
     h += '<div class="foot"><a class="main" href="https://www.powerplaywindsor.com/" target="_top">powerplaywindsor.com</a><a href="https://www.powerplaywindsor.com/scores-standings?tab=allscores" target="_top">Every local score</a></div>';
     document.getElementById('nl').innerHTML = h;
   }
