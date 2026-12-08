@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:16:58-05:00",
+ "updated": "2026-12-07T22:37:26-05:00",
  "today": "2026-12-07",
  "range": [
   "2026-12-04",
@@ -106,8 +106,11 @@
    "count": 33
   },
   "club_news": {
-   "ok": true,
-   "count": 43
+   "ok": false,
+   "count": 43,
+   "errors": {
+    "Detroit Tigers": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   }
   }
  },
  "games": [
@@ -2558,6 +2561,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Canadian world junior roster takeaways: College teammates could pair up on defence",
+   "summary": "Does Canada have the team to end a three-year gold drought at the world junior hockey championship? Mike Koreen takes a look at key aspects of the roster heading into the start of training camp next weekend.",
+   "published": "2026-12-07T12:30-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/verhoeff.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/canadian-world-junior-roster-takeaways-college-teammates-could-pair-up-on-defence/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "mlb",
    "headline": "Guardians’ Clase, Ortiz convicted in pitch-rigging scheme",
    "summary": "",
@@ -2954,19 +2970,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Furyk, Harmon, Pepper among six elected to World Golf Hall of Fame",
-   "summary": "Jim Furyk, Butch Harmon and Dottie Pepper were among six people elected for induction into the World Golf Hall of Fame next year.",
-   "published": "2026-12-07T12:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-48-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/golf/article/furyk-harmon-pepper-among-six-elected-to-world-golf-hall-of-fame/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "KEY QUESTIONS: What are the injury updates coming out of Sunday's win over Falcons?",
    "summary": "Tim Twentyman covers all the key questions from Detroit Lions head coach Dan Campbell's Monday press conference.",
@@ -3293,123 +3296,6 @@
   },
   {
    "league": "mlb",
-   "headline": "Tigers' Top 5 catchers: Beck's take",
-   "summary": "Detroit's excellence behind the plate extends from 1930s to 2000s",
-   "published": "2026-12-07T12:02-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/fw3z1iycc9ckatr5jm91",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-catchers-five-all-time-best",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Top free-agent signings in Tigers history",
-   "summary": "",
-   "published": "2026-12-05T15:48-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796499577/mlb/jceabdetqoybvlzmtsna",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-all-time-best-free-agent-signings",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-   "summary": "",
-   "published": "2026-12-02T00:05-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/why-is-there-a-lockout-in-mlb-2026-27",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Best Tigers of all time, by uniform number",
-   "summary": "",
-   "published": "2026-11-06T16:25-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/xrywltdnrtmg5jmmmjr0",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/best-tigers-players-by-uniform-number",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Solve today's Tigers trivia puzzle",
-   "summary": "",
-   "published": "2026-02-03T10:17-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xln5n7nphxi63vdjzw6x",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Top 10 moments in Comerica Park history",
-   "summary": "",
-   "published": "2026-11-06T17:06-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/d9fqh04ramwremi5izck",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/comerica-park-best-moments",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "10 biggest trades in Tigers history",
-   "summary": "",
-   "published": "2019-03-28T12:59-04:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ht7ohdsr7j3qzpn2vcjh",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/10-biggest-trades-in-tigers-history-c301229734",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Tigers' all-time retired numbers",
-   "summary": "",
-   "published": "2026-11-20T16:21-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/h3oset67dfb2vbzs6mtr",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-retired-numbers-c299380966",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "10 players you forgot were once Tigers",
-   "summary": "",
-   "published": "2021-12-01T12:47-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/g763z350uip61pvd60ws",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/10-players-you-forgot-were-tigers-c303629370",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
    "headline": "Blue Jays' Top 5 catchers: Matheson's take",
    "summary": "",
    "published": "2026-12-07T13:36-05:00",
@@ -3523,6 +3409,123 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/bluejays/news/10-players-you-forgot-were-blue-jays-c303528662",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Tigers' Top 5 catchers: Beck's take",
+   "summary": "Detroit's excellence behind the plate extends from 1930s to 2000s",
+   "published": "2026-12-07T12:02-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/fw3z1iycc9ckatr5jm91",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-catchers-five-all-time-best",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Top free-agent signings in Tigers history",
+   "summary": "",
+   "published": "2026-12-05T15:48-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796499577/mlb/jceabdetqoybvlzmtsna",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-all-time-best-free-agent-signings",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "FAQ on CBA negotiations between MLB and MLBPA",
+   "summary": "",
+   "published": "2026-12-02T00:05-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/why-is-there-a-lockout-in-mlb-2026-27",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Best Tigers of all time, by uniform number",
+   "summary": "",
+   "published": "2026-11-06T16:25-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/xrywltdnrtmg5jmmmjr0",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/best-tigers-players-by-uniform-number",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Solve today's Tigers trivia puzzle",
+   "summary": "",
+   "published": "2026-02-03T10:17-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xln5n7nphxi63vdjzw6x",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Top 10 moments in Comerica Park history",
+   "summary": "",
+   "published": "2026-11-06T17:06-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/d9fqh04ramwremi5izck",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/comerica-park-best-moments",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "10 biggest trades in Tigers history",
+   "summary": "",
+   "published": "2019-03-28T12:59-04:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ht7ohdsr7j3qzpn2vcjh",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/10-biggest-trades-in-tigers-history-c301229734",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Tigers' all-time retired numbers",
+   "summary": "",
+   "published": "2026-11-20T16:21-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/h3oset67dfb2vbzs6mtr",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-retired-numbers-c299380966",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "10 players you forgot were once Tigers",
+   "summary": "",
+   "published": "2021-12-01T12:47-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/g763z350uip61pvd60ws",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/10-players-you-forgot-were-tigers-c303629370",
    "source": "Team site"
   }
  ],
