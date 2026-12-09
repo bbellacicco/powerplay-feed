@@ -194,10 +194,12 @@
   .bar .lb.on { background: #fff; color: #0b1a33; border-color: #fff; }
   .bar .lb svg { width: 15px; height: 15px; stroke: currentColor; vertical-align: -3px; }
   /* the homepage's logo bar: seven logos in one row */
-  .bar.logobar { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; padding: 7px 8px; }
+  .bar.logobar { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; padding: 7px 8px; }
+  .bar.logobar .lg[data-k="hs"] { flex-direction: column; gap: 0; padding: 3px 2px; } .bar.logobar .lg[data-k="hs"] svg, .bar.logobar .lg[data-k="hs"] img { height: 26px; width: auto; max-width: 100%; }
   .bar.logobar .lgscores { flex-direction: column; gap: 0; padding: 3px 2px; } .bar.logobar .lgscores svg { height: 26px !important; width: 30px !important; }
   /* phones: two rows of four, so every logo (and Scores) is big enough to read */
-  @media (max-width: 760px) { .bar.logobar { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; } .bar.logobar .lg { height: 44px; } .bar.logobar .lgscores svg { height: 24px !important; width: 30px !important; } .bar.logobar .lgcap { font-size: 10.5px; } }
+  /* (five across with High school: Scores takes the last two spots on the second row) */
+  @media (max-width: 760px) { .bar.logobar { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; } .bar.logobar .lgscores { grid-column: span 2; flex-direction: row; gap: 6px; } .bar.logobar .lg img { max-width: 100%; } .bar.logobar .lg { height: 44px; } .bar.logobar .lgscores svg { height: 24px !important; width: 30px !important; } .bar.logobar .lgcap { font-size: 10.5px; } }
   .bar.logobar .lgcap { font-size: 9.5px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #e8b021; line-height: 1; margin-top: 1px; }
   .bar.logobar .lg { display: flex; align-items: center; justify-content: center; height: 46px; min-width: 0; padding: 5px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 8px; cursor: pointer; font: inherit; color: #fff; text-decoration: none; }
   .bar.logobar .lg:hover, .bar.logobar .lg:focus-visible { border-color: var(--accent); outline: none; }
@@ -635,6 +637,7 @@
     ['saints', 'St. Clair Saints', 'https://bbellacicco.github.io/powerplay-feed/logos/saints-logo.png', 'SC', '#1f9d55'],
     ['lancers', 'Windsor Lancers', 'https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/golancers.ca/images/responsive_2025/logo_main.png', 'LANCERS', '#3b8ee8'],
     ['junior', 'Junior hockey', ''],
+    ['hs', 'High school (WECSSAA): pick a sport, then a school', 'https://bbellacicco.github.io/powerplay-feed/logos/wecssaa.png'],   // logos/wecssaa.png; until it's there, an HS shield
     ['pro:nhl', 'NHL', 'https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png'],
     ['pro:nba', 'NBA', 'https://a.espncdn.com/i/teamlogos/leagues/500/nba.png'],
     ['pro:nfl', 'NFL', 'https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'],
@@ -654,8 +657,11 @@
       }
       var pro = x[0].indexOf('pro:') === 0, b = el(pro ? 'a' : 'button', 'lg' + (barPick === x[0] ? ' on' : ''));
       b.dataset.k = x[0]; b.title = x[1]; b.setAttribute('aria-label', x[1]);
+      var HS_SHIELD = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l17 6v12c0 11-7.5 18.5-17 22C14.5 40.5 7 33 7 22V10z" fill="#8b5cf6" stroke="#e8b021" stroke-width="2.5"/>' +
+        '<text x="24" y="30" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="15" fill="#fff">HS</text></svg>';
       if (!x[2]) b.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true">' + ICONS.hockey + '</svg>';
-      else { var im = new Image(); im.src = x[2]; im.alt = ''; im.onerror = function () { im.replaceWith(Object.assign(el('b', 'lgtxt', x[3] || x[1]), { style: 'color:' + (x[4] || '#fff') })); }; b.appendChild(im); }
+      else { var im = new Image(); im.src = x[2]; im.alt = ''; im.onerror = function () { if (x[0] === 'hs') { var t = document.createElement('span'); t.innerHTML = HS_SHIELD; im.replaceWith(t.firstChild); return; } im.replaceWith(Object.assign(el('b', 'lgtxt', x[3] || x[1]), { style: 'color:' + (x[4] || '#fff') })); }; b.appendChild(im); }
+      if (x[0] === 'hs') b.appendChild(el('span', 'lgcap', 'High school'));
       if (pro) {   // straight to that league on the National Hub
         var lg = x[0].slice(4); b.href = 'https://www.powerplaywindsor.com/local-sports?tab=' + lg; b.target = '_top';
         b.onclick = function () { try { localStorage.setItem('pp-tab', JSON.stringify({ tab: 'pro-' + lg, t: Date.now() })); } catch (e) {} };
@@ -795,7 +801,7 @@
     var live = gs.filter(function (g) { return g.status === 'live'; })[0];
     var up = gs.filter(function (g) { return g.status === 'upcoming' && new Date(g.start) > now - 3 * 3600e3; });
     var fin = gs.filter(function (g) { return g.status === 'final'; }).reverse();
-    var col = function () { var d = el('div'); d.style.display = 'grid'; d.style.gap = '14px'; d.style.alignContent = 'start'; return d; };
+    var col = function () { var d = el('div'); d.style.display = 'grid'; d.style.gap = '14px'; d.style.gridTemplateColumns = 'minmax(0, 1fr)'; d.style.alignContent = 'start'; return d; };
     // the top: scores first. The last result (or the live game) and the games coming up, beside the latest news
     var sb = el('div', 'box next scorebox' + (live ? ' livebox' : ''));
     if (tapG && tapG.status === 'final') fin = [tapG].concat(fin.filter(function (g) { return g !== tapG; }));   // the game they tapped leads
@@ -982,7 +988,7 @@
     var gr = el('div', 'sgrid');
     groups.forEach(function (g) {
       var w = el('div'); w.appendChild(el('h3', null, g.title));
-      var sc = el('div', 'tscroll'), tb = el('table'), th = el('tr'); th.appendChild(el('th', null, 'Player')); g.cols.forEach(function (c, i) { var x = el('th', i === g.key ? 'k' : null, c); th.appendChild(x); }); tb.appendChild(th);
+      var sc = el('div', 'tscroll'), tb = el('table', 'std'), th = el('tr'); th.appendChild(el('th', null, 'Player'));   /* std: names wrap, numbers never cut off */ g.cols.forEach(function (c, i) { var x = el('th', i === g.key ? 'k' : null, c); th.appendChild(x); }); tb.appendChild(th);
       // a whole league's list (the OHL: every player): the first 25, a team picker and Show all
       var long = g.rows.length > 30, team = '', all = false, ctl = null;
       function rows() {
@@ -1037,7 +1043,7 @@
     if (t.neutral) return sportStandings(t, tapG);
     var f = findStd(t); if (!f) return null;
     if (t.std && t.std[0] === 'ohl' && std.ohl && std.ohl.length > 1) {   // the full OHL: all four divisions, the team's own first
-      var wrap = el('div'); wrap.style.display = 'grid'; wrap.style.gap = '14px';
+      var wrap = el('div'); wrap.style.display = 'grid'; wrap.style.gap = '14px'; wrap.style.gridTemplateColumns = 'minmax(0, 1fr)';   // tables shrink to fit, never push past the box
       [f.g].concat(std.ohl.filter(function (g) { return g !== f.g; })).forEach(function (g) { wrap.appendChild(stdTable(g, f.re, g.group || 'OHL')); });
       wrap.appendChild(el('div', 'note', 'OTL includes overtime and shootout losses.'));
       return wrap;
@@ -1059,7 +1065,7 @@
     var re = tapG && tapG.home && tapG.away ? new RegExp('^(' + esc(tapG.away) + '|' + esc(tapG.home) + ')\\b', 'i') : /$^/;
     var hit = function (x) { return (x.g.teams || []).some(function (r) { return re.test(r.name); }) ? 0 : 1; };
     out = out.map(function (x, i) { return [x, i]; }).sort(function (a, b) { return hit(a[0]) - hit(b[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
-    var wrap = el('div', 'stdall'); wrap.style.display = 'grid'; wrap.style.gap = '14px';
+    var wrap = el('div', 'stdall'); wrap.style.display = 'grid'; wrap.style.gap = '14px'; wrap.style.gridTemplateColumns = 'minmax(0, 1fr)';
     out.forEach(function (x) { var gr = x.g.group, head = x.title + (gr && x.title.toLowerCase().indexOf(gr.toLowerCase()) < 0 ? ' \u00b7 ' + gr : '');
       wrap.appendChild(stdTable(x.g, re, head)); });
     wrap.appendChild(el('div', 'note', 'From WECSSAA. (A), (AA), (AAA) are school size classes.'));
@@ -1159,6 +1165,26 @@
     window.addEventListener('load', send); window.addEventListener('resize', send);
     if (window.ResizeObserver) new ResizeObserver(send).observe(document.getElementById('page')); setInterval(send, 1500); send();
   })();
+})();
+</script>
+<script>
+/* Tables never run past their box (big phone text, narrow boxes): long names wrap first, then a table that's still
+   too wide is scaled down until it fits. Every column stays on screen. */
+(function () {
+  var css = document.createElement('style');
+  css.textContent = 'table td:first-child,table th:first-child{white-space:normal!important;overflow-wrap:break-word}';
+  document.head.appendChild(css);
+  function fit() {
+    [].forEach.call(document.querySelectorAll('table'), function (t) {
+      var box = t.parentNode; if (!box || !box.clientWidth || !t.offsetWidth) return;
+      t.style.zoom = '';
+      var w = t.scrollWidth, room = box.clientWidth;
+      if (w > room + 1) t.style.zoom = Math.max(0.6, Math.floor(room / w * 100) / 100);
+    });
+  }
+  var timer = 0; function soon() { clearTimeout(timer); timer = setTimeout(fit, 80); }
+  if (window.MutationObserver) new MutationObserver(soon).observe(document.body, { childList: true, subtree: true });
+  window.addEventListener('resize', soon); window.addEventListener('load', soon); soon();
 })();
 </script>
 </body>
