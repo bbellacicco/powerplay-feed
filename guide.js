@@ -12,7 +12,7 @@
   var MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var COLOR = { spitfires: '#d4202c', lancers: '#0f6bd6', saints: '#1f9d55', junior: '#0ea5a4', highschool: '#8b5cf6' };
-  var RANK = { spitfires: 0, lancers: 1, saints: 2, junior: 3, highschool: 4 };
+  var RANK = { spitfires: 0, junior: 1, highschool: 2, lancers: 3, saints: 4 };   // Buddy: Spitfires, then junior hockey, then high school
   var US = { spitfires: 'Spitfires', lancers: 'Lancers', saints: 'Saints' };
   var TIPS = 'powerplaysportsvideo@gmail.com';   // where fans send events and story ideas
   var SPONSOR = { name: 'St. Clair College Alumni', logo: 'https://bbellacicco.github.io/powerplay-feed/logos/st-clair-alumni.png' };   // "Presented by" in the guide's header
@@ -628,7 +628,7 @@
   // the Local Hub's score bar: our groups instead of leagues
   var LOC_NAME = { spitfires: 'Spitfires', lancers: 'Lancers', saints: 'Saints', junior: 'Junior', highschool: 'High School' };
   var LOC_COLOR = { spitfires: '#d4202a', lancers: '#3b8ee8', saints: '#1f9d55', junior: '#0891b2', highschool: '#8b5cf6' };
-  var LOC_RANK = { spitfires: 0, lancers: 1, saints: 2, junior: 3, highschool: 4 };
+  var LOC_RANK = { spitfires: 0, junior: 1, highschool: 2, lancers: 3, saints: 4 };
   var LOC_TAB = { spitfires: 'spitfires', lancers: 'lancers', saints: 'saints', junior: 'junior', highschool: 'hs' };
   function lgName(lg) { return PRO_NAME[lg] || LOC_NAME[lg] || ''; }
   function lgColor(lg) { return PRO_COLOR[lg] || LOC_COLOR[lg] || '#64748b'; }
@@ -822,6 +822,7 @@
       Object.keys(by).sort(function (a, b) {
         var la = by[a].filter(function (g) { return g.state === 'in'; }).length, lb = by[b].filter(function (g) { return g.state === 'in'; }).length;
         if (o.all && !!LOC_NAME[a] !== !!LOC_NAME[b]) return LOC_NAME[a] ? -1 : 1;   // the all-scores page: our local teams first
+        if (LOC_NAME[a] && LOC_NAME[b]) return LOC_RANK[a] - LOC_RANK[b];              // always Spitfires, junior hockey, then high school
         return lb - la || by[b].length - by[a].length || lgRank(a) - lgRank(b);
       }).forEach(function (lg) {
         // the league's name opens its page: the National Hub's NFL, NHL... tab, or the local team's Local Hub section
