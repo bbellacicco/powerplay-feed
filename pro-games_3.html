@@ -741,5 +741,25 @@
   setInterval(send, 1500); send();
 })();
 </script>
+<script>
+/* Tables never run past their box (big phone text, narrow boxes): long names wrap first, then a table that's still
+   too wide is scaled down until it fits. Every column stays on screen. */
+(function () {
+  var css = document.createElement('style');
+  css.textContent = 'table td:first-child,table th:first-child{white-space:normal!important;overflow-wrap:break-word}';
+  document.head.appendChild(css);
+  function fit() {
+    [].forEach.call(document.querySelectorAll('table'), function (t) {
+      var box = t.parentNode; if (!box || !box.clientWidth || !t.offsetWidth) return;
+      t.style.zoom = '';
+      var w = t.scrollWidth, room = box.clientWidth;
+      if (w > room + 1) t.style.zoom = Math.max(0.6, Math.floor(room / w * 100) / 100);
+    });
+  }
+  var timer = 0; function soon() { clearTimeout(timer); timer = setTimeout(fit, 80); }
+  if (window.MutationObserver) new MutationObserver(soon).observe(document.body, { childList: true, subtree: true });
+  window.addEventListener('resize', soon); window.addEventListener('load', soon); soon();
+})();
+</script>
 </body>
 </html>
