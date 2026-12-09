@@ -195,7 +195,11 @@
   .bar .lb svg { width: 15px; height: 15px; stroke: currentColor; vertical-align: -3px; }
   /* the homepage's logo bar: seven logos in one row */
   .bar.logobar { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; padding: 7px 8px; }
-  .bar.logobar .lgsearch { flex-direction: column; gap: 1px; } .bar.logobar .lgsearch svg { width: 22px; height: 22px; }
+  .bar.logobar .lgsearch { flex-direction: column; gap: 1px; } .bar.logobar .lgsearch svg { width: 24px !important; height: 24px !important; }
+  /* captions (Scores, High school) sized to their tile, so they never spill over the edge, whatever the phone's text size */
+  .bar.logobar .lg { container-type: inline-size; overflow: hidden; }
+  .bar.logobar .lg .lgcap { font-size: min(10.5px, 13.5cqw) !important; letter-spacing: 0 !important; white-space: nowrap; max-width: 100%; }
+  .bar.logobar .lg[data-k="hs"] .lgcap { white-space: normal; text-align: center; line-height: 1.05; font-size: min(9.5px, 13cqw) !important; }
   .bar.logobar .lgsearch.on svg { stroke: #0b1a33; }
   .bar.logobar .lg[data-k="hs"] .lgcap { font-size: 8.5px; letter-spacing: .02em; text-align: center; line-height: 1.05; max-width: 100%; white-space: normal; }
   .bar.logobar .lg[data-k="hs"] { flex-direction: column; gap: 0; padding: 3px 2px; } .bar.logobar .lg[data-k="hs"] svg { height: 26px; width: 26px; } .bar.logobar .lg[data-k="hs"] img { width: 100%; height: auto; max-height: 24px; object-fit: contain; background: #fff; border-radius: 4px; padding: 3px 4px; box-sizing: border-box; margin-bottom: 3px; }
@@ -661,7 +665,7 @@
       }
       if (x[0] === 'search') {   // search for any team: the search box drops down under the bar
         var qb = el('button', 'lg lgsearch' + (barPick === 'search' ? ' on' : '')); qb.type = 'button'; qb.dataset.k = 'search'; qb.title = x[1]; qb.setAttribute('aria-label', x[1]);
-        qb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="lgcap">Search</span>';
+        qb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
         qb.onclick = function () { closeTeam(); barPick = barPick === 'search' ? '' : 'search'; drawDrop(); markBar(); };
         bar.appendChild(qb); return;
       }
