@@ -194,12 +194,15 @@
   .bar .lb.on { background: #fff; color: #0b1a33; border-color: #fff; }
   .bar .lb svg { width: 15px; height: 15px; stroke: currentColor; vertical-align: -3px; }
   /* the homepage's logo bar: seven logos in one row */
-  .bar.logobar { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; padding: 7px 8px; }
-  .bar.logobar .lg[data-k="hs"] { flex-direction: column; gap: 0; padding: 3px 2px; } .bar.logobar .lg[data-k="hs"] svg, .bar.logobar .lg[data-k="hs"] img { height: 26px; width: auto; max-width: 100%; }
+  .bar.logobar { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; padding: 7px 8px; }
+  .bar.logobar .lgsearch { flex-direction: column; gap: 1px; } .bar.logobar .lgsearch svg { width: 22px; height: 22px; }
+  .bar.logobar .lgsearch.on svg { stroke: #0b1a33; }
+  .bar.logobar .lg[data-k="hs"] .lgcap { font-size: 8.5px; letter-spacing: .02em; text-align: center; line-height: 1.05; max-width: 100%; white-space: normal; }
+  .bar.logobar .lg[data-k="hs"] { flex-direction: column; gap: 0; padding: 3px 2px; } .bar.logobar .lg[data-k="hs"] svg { height: 26px; width: 26px; } .bar.logobar .lg[data-k="hs"] img { width: 100%; height: auto; max-height: 24px; object-fit: contain; background: #fff; border-radius: 4px; padding: 3px 4px; box-sizing: border-box; margin-bottom: 3px; }
   .bar.logobar .lgscores { flex-direction: column; gap: 0; padding: 3px 2px; } .bar.logobar .lgscores svg { height: 26px !important; width: 30px !important; }
   /* phones: two rows of four, so every logo (and Scores) is big enough to read */
   /* (five across with High school: Scores takes the last two spots on the second row) */
-  @media (max-width: 760px) { .bar.logobar { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; } .bar.logobar .lgscores { grid-column: span 2; flex-direction: row; gap: 6px; } .bar.logobar .lg img { max-width: 100%; } .bar.logobar .lg { height: 44px; } .bar.logobar .lgscores svg { height: 24px !important; width: 30px !important; } .bar.logobar .lgcap { font-size: 10.5px; } }
+  @media (max-width: 760px) { .bar.logobar { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; } .bar.logobar .lgscores { flex-direction: column; gap: 0; } .bar.logobar .lg img { max-width: 100%; } .bar.logobar .lg { height: 44px; } .bar.logobar .lgscores svg { height: 24px !important; width: 30px !important; } .bar.logobar .lgcap { font-size: 10.5px; } }
   .bar.logobar .lgcap { font-size: 9.5px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #e8b021; line-height: 1; margin-top: 1px; }
   .bar.logobar .lg { display: flex; align-items: center; justify-content: center; height: 46px; min-width: 0; padding: 5px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 8px; cursor: pointer; font: inherit; color: #fff; text-decoration: none; }
   .bar.logobar .lg:hover, .bar.logobar .lg:focus-visible { border-color: var(--accent); outline: none; }
@@ -641,7 +644,8 @@
     ['pro:nhl', 'NHL', 'https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png'],
     ['pro:nba', 'NBA', 'https://a.espncdn.com/i/teamlogos/leagues/500/nba.png'],
     ['pro:nfl', 'NFL', 'https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'],
-    ['scores', 'Scores: every game, local and national', '']];
+    ['scores', 'Scores: every game, local and national', ''],
+    ['search', 'Search for a team', '']];   // in the bar itself, so the bar can run the full width of the phone
   function drawLogoBar(bar) {
     bar.classList.add('logobar');
     BAR_LOGOS.forEach(function (x) {
@@ -654,6 +658,12 @@
           '<text x="32" y="28" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="15" fill="#fff">1</text>' +
           '<path d="M17 35v6M31 35v6" stroke="#e8b021" stroke-width="3" stroke-linecap="round"/></svg><span class="lgcap">Scores</span>';
         bar.appendChild(sb); return;
+      }
+      if (x[0] === 'search') {   // search for any team: the search box drops down under the bar
+        var qb = el('button', 'lg lgsearch' + (barPick === 'search' ? ' on' : '')); qb.type = 'button'; qb.dataset.k = 'search'; qb.title = x[1]; qb.setAttribute('aria-label', x[1]);
+        qb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="lgcap">Search</span>';
+        qb.onclick = function () { closeTeam(); barPick = barPick === 'search' ? '' : 'search'; drawDrop(); markBar(); };
+        bar.appendChild(qb); return;
       }
       var pro = x[0].indexOf('pro:') === 0, b = el(pro ? 'a' : 'button', 'lg' + (barPick === x[0] ? ' on' : ''));
       b.dataset.k = x[0]; b.title = x[1]; b.setAttribute('aria-label', x[1]);
