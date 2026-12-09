@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:32:01-05:00",
+ "updated": "2026-12-08T22:47:22-05:00",
  "today": "2026-12-08",
  "range": [
   "2026-12-05",
@@ -1498,7 +1498,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-08T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Toronto Sceptres",
    "away": "Hamilton Havoc",
    "home_abbr": "TOR",
@@ -1506,7 +1506,7 @@
    "our_score": 2,
    "opp_score": 10,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/371"
   },
@@ -4536,6 +4536,18 @@
     "group": "Eastern Conference",
     "teams": [
      {
+      "name": "Toronto Sceptres",
+      "abbr": "TOR",
+      "gp": 2,
+      "w": 2,
+      "l": 0,
+      "otl": 0,
+      "pts": 5,
+      "gf": 13,
+      "ga": 4,
+      "strk": "2W"
+     },
+     {
       "name": "New York Sirens",
       "abbr": "NY",
       "gp": 1,
@@ -4560,18 +4572,6 @@
       "strk": "1W"
      },
      {
-      "name": "Toronto Sceptres",
-      "abbr": "TOR",
-      "gp": 1,
-      "w": 1,
-      "l": 0,
-      "otl": 0,
-      "pts": 2,
-      "gf": 13,
-      "ga": 4,
-      "strk": "1W"
-     },
-     {
       "name": "Ottawa Charge",
       "abbr": "OTT",
       "gp": 1,
@@ -4581,18 +4581,6 @@
       "pts": 1,
       "gf": 2,
       "ga": 3,
-      "strk": "1L"
-     },
-     {
-      "name": "Hamilton Havoc",
-      "abbr": "HAM",
-      "gp": 1,
-      "w": 0,
-      "l": 1,
-      "otl": 0,
-      "pts": 0,
-      "gf": 2,
-      "ga": 11,
       "strk": "1L"
      },
      {
@@ -4606,6 +4594,18 @@
       "gf": 1,
       "ga": 3,
       "strk": "1L"
+     },
+     {
+      "name": "Hamilton Havoc",
+      "abbr": "HAM",
+      "gp": 2,
+      "w": 0,
+      "l": 2,
+      "otl": 0,
+      "pts": 0,
+      "gf": 2,
+      "ga": 11,
+      "strk": "2L"
      }
     ]
    },
