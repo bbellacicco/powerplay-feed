@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:31:59-05:00",
+ "updated": "2026-12-08T21:47:11-05:00",
  "today": "2026-12-08",
  "range": [
   "2026-12-05",
@@ -251,11 +251,11 @@
    "home_away": "A",
    "opponent": "London Knights",
    "location": "Canada Life Place, London, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 8,
    "opp_score": 2,
-   "result": null,
-   "note": "End of Game",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29286/"
    }
@@ -1503,10 +1503,10 @@
    "away": "Hamilton Havoc",
    "home_abbr": "TOR",
    "away_abbr": "HAM",
-   "our_score": 1,
-   "opp_score": 9,
+   "our_score": 2,
+   "opp_score": 10,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "09:21 3rd",
+   "note": "02:51 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/371"
   },
@@ -2528,16 +2528,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "How Lekkerimaki is emerging as bright spot in dismal Canucks season",
-   "summary": "In a dismal season for the Canucks, Jonathan Lekkerimaki is becoming a bright spot. Iain MacIntyre explains why.",
-   "published": "2026-12-08T20:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/lekkerimaki.jpg",
+   "league": "nba",
+   "headline": "Tatum leads Celtics to NBA Cup championship with win over Hawks",
+   "summary": "",
+   "published": "2026-12-08T21:34-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Jayson-Tatum.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/how-lekkerimaki-is-emerging-as-bright-spot-in-dismal-canucks-season/",
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/tatum-leads-celtics-to-nba-cup-championship-with-win-over-hawks/",
    "source": "Sportsnet"
   },
   {
@@ -2644,6 +2644,19 @@
    "sn_team_count": 0,
    "sport": "Baseball",
    "url": "https://www.sportsnet.ca/mlb/article/sportsnets-shi-davidi-wins-canadian-baseball-hall-of-fames-jack-graney-award/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "How Lekkerimaki is emerging as bright spot in dismal Canucks season",
+   "summary": "In a dismal season for the Canucks, Jonathan Lekkerimaki is becoming a bright spot. Iain MacIntyre explains why.",
+   "published": "2026-12-08T20:14-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/lekkerimaki.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/how-lekkerimaki-is-emerging-as-bright-spot-in-dismal-canucks-season/",
    "source": "Sportsnet"
   },
   {
@@ -2921,19 +2934,6 @@
    "sn_team_count": 0,
    "sport": "Golf",
    "url": "https://www.sportsnet.ca/golf/article/rogers-charity-classic-raises-record-29-7-million-in-2026/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Tiger Woods has a long road ahead and is running out of time",
-   "summary": "The return of Tiger Woods was measured by all sorts of numbers in the Bahamas.",
-   "published": "2026-12-08T14:32-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-75.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/pga/article/tiger-woods-has-a-long-road-ahead-and-is-running-out-of-time/",
    "source": "Sportsnet"
   },
   {
@@ -3830,14 +3830,14 @@
      {
       "name": "London Knights",
       "abbr": "LDN",
-      "gp": 28,
+      "gp": 29,
       "w": 15,
-      "l": 9,
+      "l": 10,
       "otl": 4,
       "pts": 34,
       "gf": 106,
       "ga": 109,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Erie Otters",
@@ -3871,14 +3871,14 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 30,
-      "w": 17,
+      "gp": 31,
+      "w": 18,
       "l": 10,
       "otl": 3,
-      "pts": 37,
+      "pts": 39,
       "gf": 115,
       "ga": 94,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Flint Firebirds",
@@ -3974,14 +3974,14 @@
      {
       "name": "Newmarket Hurricanes",
       "abbr": "NMH",
-      "gp": 29,
-      "w": 16,
+      "gp": 30,
+      "w": 17,
       "l": 10,
       "otl": 3,
-      "pts": 35,
-      "gf": 98,
+      "pts": 37,
+      "gf": 99,
       "ga": 82,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Aurora Tigers",
@@ -4104,7 +4104,7 @@
       "l": 6,
       "otl": 0,
       "pts": 54,
-      "gf": 182,
+      "gf": 183,
       "ga": 82,
       "strk": "W1"
      },
@@ -4123,13 +4123,13 @@
      {
       "name": "Toronto Patriots",
       "abbr": "PAT",
-      "gp": 30,
+      "gp": 31,
       "w": 22,
       "l": 6,
-      "otl": 2,
-      "pts": 46,
+      "otl": 3,
+      "pts": 47,
       "gf": 146,
-      "ga": 67,
+      "ga": 68,
       "strk": "L1"
      },
      {
@@ -4152,7 +4152,7 @@
       "l": 10,
       "otl": 2,
       "pts": 44,
-      "gf": 161,
+      "gf": 162,
       "ga": 112,
       "strk": "L2"
      },
@@ -4177,7 +4177,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 107,
-      "ga": 169,
+      "ga": 170,
       "strk": "L2"
      },
      {
@@ -4189,7 +4189,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 92,
-      "ga": 149,
+      "ga": 150,
       "strk": "W2"
      },
      {
@@ -4567,8 +4567,8 @@
       "l": 0,
       "otl": 0,
       "pts": 2,
-      "gf": 12,
-      "ga": 3,
+      "gf": 13,
+      "ga": 4,
       "strk": "1W"
      },
      {
@@ -4591,8 +4591,8 @@
       "l": 1,
       "otl": 0,
       "pts": 0,
-      "gf": 1,
-      "ga": 10,
+      "gf": 2,
+      "ga": 11,
       "strk": "1L"
      },
      {
