@@ -1305,8 +1305,8 @@ document.addEventListener('load', function (e) {
       var news = r[0] || {}, lg = r[1] || {}, hs = r[2], sc = r[3], net = r[4] || {}, pf = r[5] || {};
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
         .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
-      // top stories: Powerplay's three newest written stories with a real photo
-      var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !isVid(s) && !calOnly(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
+      // top stories: Powerplay's three newest written stories with a real photo (Community Calendar write-ups too: Buddy, Dec. 2026)
+      var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
         .filter(function (s) { var k = s.headline.toLowerCase().replace(/[^a-z0-9]+/g, ''); if (seenH[k]) return false; seenH[k] = 1; return true; });
       // Game Day Snaps share the big box's rhythm: a new slideshow takes the box when it's newer than the latest story,
       // until a newer story (or slideshow) is posted. "posted" comes from publish.py (when the slideshow first went up).
