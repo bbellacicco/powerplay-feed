@@ -134,6 +134,8 @@
   .next.livebox { border-color: var(--live); }
   .next.livebox .when { color: var(--live); }
   .glist { display: grid; }
+  .hspick select, .schoolpick select { width: 100%; font-size: 16px !important; font-weight: 700; padding: 11px 12px !important; border-color: var(--accent) !important; }
+  .schoolpick { margin: 4px 0 14px !important; }
   .sctl { margin: 0 0 8px; } .sctl select { font: inherit; font-size: 14px; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card2); color: var(--text); max-width: 100%; }
   .sall { background: none; border: 0; padding: 6px 0 0; cursor: pointer; font: inherit; }
   .g.tap { box-shadow: inset 3px 0 0 var(--accent); background: rgba(232,176,33,.10); }
@@ -771,14 +773,14 @@
       return;
     }
     var list = T.filter(function (t) { return t.sec === barPick; });
-    if (barPick === 'hs') {
-      var sports = []; list.forEach(function (t) { if (sports.indexOf(t.sport) < 0) sports.push(t.sport); }); sports.sort();
-      var sc = el('div', 'chips'), schools = el('div', 'chips'); d.appendChild(sc); d.appendChild(schools);
-      sports.forEach(function (sp) { var ch = el('button', 'chip' + (hsPick === sp ? ' on' : ''), sp); ch.type = 'button';
-        ch.onclick = function () { hsPick = sp; drawDrop(); }; sc.appendChild(ch); });
-      if (!sports.length) d.appendChild(el('div', 'none', 'High school games show up here as they\u2019re scheduled.'));
-      if (hsPick && BYID['hs-' + slug(hsPick)]) schools.appendChild(teamChip(BYID['hs-' + slug(hsPick)], 'Standings & every game'));
-      if (hsPick) list.filter(function (t) { return t.sport === hsPick; }).sort(function (a, b) { return a.school.localeCompare(b.school); }).forEach(function (t) { schools.appendChild(teamChip(t, t.school)); });
+    if (barPick === 'hs') {   // WECSSAA: pick a sport, and its standings and every game open (then a school, from there)
+      var spT = T.filter(function (t) { return t.sec === 'hssport' && !/^(junior|midget)\b/i.test(t.sport); }).sort(function (a, b) { return a.sport.localeCompare(b.sport); });
+      if (!spT.length) { d.appendChild(el('div', 'none', 'High school games show up here as they\u2019re scheduled.')); return; }
+      var pk = el('div', 'sctl hspick'), sel = el('select'); sel.setAttribute('aria-label', 'Pick a sport');
+      sel.appendChild(new Option('Pick a sport\u2026', ''));
+      spT.forEach(function (t) { var o = new Option(t.sport, t.id); if (t.sport === hsPick) o.selected = true; sel.appendChild(o); });
+      sel.onchange = function () { var t = BYID[sel.value]; if (t) { hsPick = t.sport; openTeam(t); } };
+      pk.appendChild(sel); d.appendChild(pk);
       return;
     }
     var row = el('div', 'chips'); d.appendChild(row);
@@ -814,6 +816,17 @@
     var hr = el('div', 'thr'), tabs = el('div', 'ttabs'); hr.appendChild(tabs);
     if (window.PPShare) hr.appendChild(PPShare.button({ title: t.full || t.name, url: SITE + '?find=' + t.id, text: (t.full || t.name) + ': schedule and scores on Powerplay Windsor' }));
     head.appendChild(hr); box.appendChild(head);
+    // high school: a sport's page (standings and every game) has a school picker; a school's page can switch schools or go back to the whole sport
+    if (t.neutral || t.sec === 'hs') {
+      var hsp = t.neutral ? t.hsSport : t.sport, schT = T.filter(function (x) { return x.sec === 'hs' && x.sport === hsp; }).sort(function (a, b) { return a.school.localeCompare(b.school); });
+      if (schT.length) {
+        var sp2 = el('div', 'sctl schoolpick'), ss = el('select'); ss.setAttribute('aria-label', 'Pick a school');
+        ss.appendChild(new Option(t.neutral ? 'Pick a school\u2026' : 'All schools: standings & every game', t.neutral ? '' : 'hs-' + slug(hsp)));
+        schT.forEach(function (x) { var o = new Option(x.school, x.id); if (x.id === t.id) o.selected = true; ss.appendChild(o); });
+        ss.onchange = function () { var nt = BYID[ss.value]; if (nt && nt !== t) openTeam(nt, true); };
+        sp2.appendChild(ss); box.appendChild(sp2);
+      }
+    }
     var gs = t.games, now = Date.now();
     var live = gs.filter(function (g) { return g.status === 'live'; })[0];
     var up = gs.filter(function (g) { return g.status === 'upcoming' && new Date(g.start) > now - 3 * 3600e3; });
@@ -911,6 +924,7 @@
       addPane('Standings', standings(t, tapG));
       addPane('Schedule', sch);
       addPane('News', newsPane);
+      box.insertBefore(panes, row1);   // the standings (and every game) right under the school picker; the score box follows
     } else {
       // after picking a team: its games, where it sits, its stats, then the stories
       addPane('Schedule', sch);
