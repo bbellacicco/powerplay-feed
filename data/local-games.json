@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:06:44-05:00",
+ "updated": "2026-12-09T22:18:03-05:00",
  "today": "2026-12-09",
  "range": [
   "2026-12-06",
@@ -3310,22 +3310,22 @@
   {
    "league": "pwhl",
    "start": "2026-12-09T22:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "San Jose Sea Lions",
    "away": "Seattle Torrent",
    "home_abbr": "SJ",
    "away_abbr": "SEA",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "SAP Center | San Jose",
-   "note": "",
+   "note": "13:29 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/377"
   },
   {
    "league": "pwhl",
    "start": "2026-12-09T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Boston Fleet",
    "away": "Ottawa Charge",
    "home_abbr": "BOS",
@@ -3333,7 +3333,7 @@
    "our_score": 2,
    "opp_score": 4,
    "location": "Agganis Arena | Boston",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/372"
   },
@@ -4557,21 +4557,6 @@
   },
   {
    "league": "nhl",
-   "headline": "Why Maple Leafs still have time to turn their season around",
-   "summary": "The Maple Leafs are eight points out of a playoff spot and face another tough run on the schedule. But, Justin Bourne writes, if they can accumulate enough points by the end of the month, Toronto could get back into the ",
-   "published": "2026-12-09T12:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177067678.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/why-the-leafs-still-have-time-to-turn-their-season-around/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
    "headline": "Senators sign first-round pick Jaxon Cover to three-year, entry-level deal",
    "summary": "The Ottawa Senators have locked down one of their 2026 first-round picks.",
    "published": "2026-12-09T17:08-05:00",
@@ -4689,21 +4674,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/raptors-assign-kawhi-leonard-to-g-league/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ Leonard gives back as ‘frustrating’ recovery continues",
-   "summary": "Kawhi Leonard made 30 lucky kids very happy as the holiday season comes into view.",
-   "published": "2026-12-08T20:38-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/KAwhi.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-leonard-gives-back-as-frustrating-recovery-continues/",
    "source": "Sportsnet"
   },
   {
@@ -4834,6 +4804,32 @@
    "sn_team_count": 0,
    "sport": "Golf",
    "url": "https://www.sportsnet.ca/pga/article/justin-thomas-pulls-out-of-pnc-championship-with-back-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "NHL’s Top 12 UFAs of 2027: Latest rumours, reports",
+   "summary": "Future first-ballot Hall of Famers, Stanley Cup champions, team captains, top-four blue-liners, and game-breaking wingers may all be available to eager GMs this off-season. Luke Fox ranks hockey’s best impending unrestri",
+   "published": "2026-12-08T11:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Quinn-Hughes.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/nhls-top-12-ufas-of-2027-latest-rumours-reports/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "NHL’s top 12 RFAs of 2027: Latest rumours, reports",
+   "summary": "Leading scorers and franchise faces. Bridge candidates and budding superstars. Number 1 goalies, emerging top-four defencemen, and forwards galore. The 2027 class of RFAs offers plenty of variety. Luke Fox looks at the 1",
+   "published": "2026-12-07T10:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/michkov.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/nhls-top-12-rfas-of-2027-latest-rumours-reports/",
    "source": "Sportsnet"
   },
   {
@@ -6498,28 +6494,28 @@
       "strk": "1W"
      },
      {
+      "name": "Boston Fleet",
+      "abbr": "BOS",
+      "gp": 2,
+      "w": 1,
+      "l": 1,
+      "otl": 0,
+      "pts": 3,
+      "gf": 5,
+      "ga": 5,
+      "strk": "1W"
+     },
+     {
       "name": "Ottawa Charge",
       "abbr": "OTT",
-      "gp": 1,
+      "gp": 2,
       "w": 0,
-      "l": 0,
+      "l": 1,
       "otl": 1,
       "pts": 1,
       "gf": 4,
       "ga": 7,
-      "strk": "1L"
-     },
-     {
-      "name": "Boston Fleet",
-      "abbr": "BOS",
-      "gp": 1,
-      "w": 0,
-      "l": 1,
-      "otl": 0,
-      "pts": 0,
-      "gf": 5,
-      "ga": 5,
-      "strk": "1L"
+      "strk": "2L"
      },
      {
       "name": "Hamilton Havoc",
