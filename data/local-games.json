@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:47:11-05:00",
+ "updated": "2026-12-10T10:02:06-05:00",
  "today": "2026-12-10",
  "range": [
   "2026-12-07",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 32
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -3339,21 +3339,6 @@
    "league": "pwhl",
    "start": "2026-12-17T19:00:00-05:00",
    "status": "upcoming",
-   "home": "Hamilton Havoc",
-   "away": "San Jose Sea Lions",
-   "home_abbr": "HAM",
-   "away_abbr": "SJ",
-   "our_score": null,
-   "opp_score": null,
-   "location": "TD Coliseum | Hamilton",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/384"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-17T19:00:00-05:00",
-   "status": "upcoming",
    "home": "Minnesota Frost",
    "away": "Vancouver Goldeneyes",
    "home_abbr": "MIN",
@@ -3364,6 +3349,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/385"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-17T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Hamilton Havoc",
+   "away": "San Jose Sea Lions",
+   "home_abbr": "HAM",
+   "away_abbr": "SJ",
+   "our_score": null,
+   "opp_score": null,
+   "location": "TD Coliseum | Hamilton",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/384"
   },
   {
    "league": "pwhl",
@@ -3502,6 +3502,19 @@
   }
  ],
  "pro_news": [
+  {
+   "league": "cfl",
+   "headline": "Alouettes extend National Marco Dubois, sign National Anthony Vandal",
+   "summary": "",
+   "published": "2026-12-10T00:00:00-05:00",
+   "image": "https://images.ctfassets.net/yfsr4emgn242/5fwIqXJ444z96DTXqd4AYb/148f6775603ebf09393fced4fb898d99/Marco_Dubois_2026.jpg?w=640&fm=jpg&q=70",
+   "video": false,
+   "teams": [
+    "Alouettes"
+   ],
+   "url": "https://www.cfl.ca/article/alouettes-extend-national-marco-dubois-sign-national-anthony-vandal",
+   "source": "CFL.ca"
+  },
   {
    "league": "cfl",
    "headline": "Riders sign American linebacker Daveren Rayner",
@@ -3665,17 +3678,6 @@
   },
   {
    "league": "cfl",
-   "headline": "MMQB: 3 teams making big moves this offseason",
-   "summary": "",
-   "published": "2026-12-07T00:00:00-05:00",
-   "image": "https://images.ctfassets.net/yfsr4emgn242/4UMNXlhYIbhPJxePRBnLsb/9a94ea02b16ebe298a2a9cde84fc4890/Dave_Dickenson_2026_2.jpg?w=640&fm=jpg&q=70",
-   "video": false,
-   "teams": [],
-   "url": "https://www.cfl.ca/article/mmqb-3-teams-making-big-moves-this-offseason",
-   "source": "CFL.ca"
-  },
-  {
-   "league": "cfl",
    "headline": "5 rivalry games to circle on your calendar in 2027",
    "summary": "",
    "published": "2026-12-07T00:00:00-05:00",
@@ -3687,15 +3689,13 @@
   },
   {
    "league": "cfl",
-   "headline": "Blue Bombers extend two Americans, sign three others",
+   "headline": "MMQB: 3 teams making big moves this offseason",
    "summary": "",
    "published": "2026-12-07T00:00:00-05:00",
-   "image": "https://images.ctfassets.net/yfsr4emgn242/3fZucWPtpMshgjDQZZIr0x/5b85e021d1be25b478eb1f3fbf695f6d/WPG_Helmet.jpg?w=640&fm=jpg&q=70",
+   "image": "https://images.ctfassets.net/yfsr4emgn242/4UMNXlhYIbhPJxePRBnLsb/9a94ea02b16ebe298a2a9cde84fc4890/Dave_Dickenson_2026_2.jpg?w=640&fm=jpg&q=70",
    "video": false,
-   "teams": [
-    "Blue Bombers"
-   ],
-   "url": "https://www.cfl.ca/article/blue-bombers-extend-two-americans-sign-three-others",
+   "teams": [],
+   "url": "https://www.cfl.ca/article/mmqb-3-teams-making-big-moves-this-offseason",
    "source": "CFL.ca"
   },
   {
@@ -3856,6 +3856,19 @@
   },
   {
    "league": "pwhl",
+   "headline": "New York Sirens to Make Special Return to Ubs Arena on February 7",
+   "summary": "",
+   "published": "2026-12-10T14:30:00+00:00",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/2627-NY-UBS-Promo-Ads-PMAX-1200x628",
+   "video": false,
+   "teams": [
+    "New York Sirens"
+   ],
+   "url": "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/09/new-york-sirens-to-make-special-return-to-ubs-arena-on-february-7",
+   "source": "thepwhl.com"
+  },
+  {
+   "league": "pwhl",
    "headline": "Serdachny’S Four Points Guide Torrent Over Sea Lions for First Win of Season",
    "summary": "",
    "published": "2026-12-10T07:45:00+00:00",
@@ -3898,17 +3911,6 @@
    "video": false,
    "teams": [],
    "url": "https://www.thepwhl.com/en/news/2026/december/09/dec-9-seattle-at-san-jose-pregame-primer",
-   "source": "thepwhl.com"
-  },
-  {
-   "league": "pwhl",
-   "headline": "Dec. 9: Ottawa at Boston Pregame Primer",
-   "summary": "",
-   "published": "2026-12-09T18:19:08+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/CYW_4509",
-   "video": false,
-   "teams": [],
-   "url": "https://www.thepwhl.com/en/news/2026/december/09/dec-9-ottawa-at-boston-pregame-primer",
    "source": "thepwhl.com"
   },
   {
@@ -4265,6 +4267,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/10-reasons-behind-senators-storybook-surge/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Scout’s Analysis: Analyzing deserving players left off Canada’s WJC team",
+   "summary": "In a country so rich in hockey talent, there will always be quality players left off a final roster. Jason Bukala writes about four deserving players who did not make it on to this year’s WJC team.",
+   "published": "2026-12-10T09:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/Chase-Harrington.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/juniors/article/scouts-analysis-analyzing-deserving-players-left-off-canadas-wjc-team/",
    "source": "Sportsnet"
   },
   {
