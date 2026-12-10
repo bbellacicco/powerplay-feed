@@ -398,12 +398,19 @@
     });
     // high school: one page per sport (every school's games and that sport's standings). A tap on a high school game lands here
     var hsAll = []; games.forEach(function (g) { if (g.team === 'highschool' && g.sport && hsAll.indexOf(g.sport) < 0) hsAll.push(g.sport); });
+    var HS_ANY = new RegExp('high school|wecssaa|ofsaa|swossa|huddle|' + Object.keys(HS_LOGOS).map(function (k) { return '\\b' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace("'", "['\u2019]") + '\\b'; }).join('|'), 'i');
     hsAll.forEach(function (sp) {
       var base = sp.replace(/^(senior|junior|varsity|midget)\s+/i, '').replace(/^(boys|girls)\s+/i, ''), brx = sportRx(base),
-        gw = /\bgirls\b/i.test(sp) ? /\bgirls\b/i : /\bboys\b/i.test(sp) ? /\bboys\b/i : null;
+        gw = /\bgirls\b/i.test(sp) ? 'girls' : /\bboys\b/i.test(sp) ? 'boys' : '',
+        phrase = new RegExp((gw ? '\\b' + gw + "['\u2019]?\\s+(?:[\\w.]+\\s+){0,2}" : '\\b') + base.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
       addTeam({ id: 'hs-' + slug(sp), name: sp, full: 'High School ' + sp, league: 'WECSSAA', sec: 'hssport', sport: sp, hsSport: sp, neutral: true,
         words: sp + ' high school wecssaa standings every school',
-        about: function (x) { return /high school|wecssaa|secondary|huddle/i.test(x) && brx.test(x) && (!gw || gw.test(x)); },
+        // Latest news on a sport's page: any Powerplay high school story from the last three weeks (Buddy: 'anything high school')
+        about: function (x, when, cats) { if (when && Date.now() - new Date(when).getTime() > 21 * 864e5) return false;
+          if (/^\s*powerplay (weekly|update)\b/i.test(x)) return false;                       // the roundups mention everyone
+          if (cats != null && String(cats).trim()) return /high school|wecssaa|ofsaa|swossa/i.test(cats);   // a blog category says it
+          if (/high school|wecssaa|ofsaa|swossa|huddle/i.test(x)) return true;
+          return HS_ANY.test(x) && !/73['\u2019]?s|ravens|vipers|maroons|flyers|admirals|canadiens|sharks|spitfires|lancers|st\.? clair|clutch|express/i.test(x); },   // a school's name, but not a junior, college or pro story
         match: function (x) { return x.team === 'highschool' && x.sport === sp; }, news: function () { return false; } });
     });
     T.forEach(function (t) { t.games = games.filter(t.match).sort(function (a, b) { return new Date(a.start) - new Date(b.start); }); });
@@ -866,7 +873,7 @@
     });
     else nx.appendChild(el('div', 'none', 'Nothing on the schedule yet.'));
     sb.appendChild(nx);
-    var mine = function (n) { return !n.video && !/youtube|vimeo/.test(n.url) && (t.news(n) || (n.team === 'powerplay' && t.about && (n.spits && t.id === 'spitfires' || t.about(n.headline + ' ' + (n.summary || '') + ' ' + (n.cats || ''))))); };
+    var mine = function (n) { return !n.video && !/youtube|vimeo/.test(n.url) && (t.news(n) || (n.team === 'powerplay' && t.about && (n.spits && t.id === 'spitfires' || t.about(n.headline + ' ' + (n.summary || '') + ' ' + (n.cats || ''), n.published, n.cats || '')))); };
     var allNews = news.filter(mine);
     var nw = allNews.slice(0, 4);
     var nbx = el('div', 'box news'); nbx.appendChild(el('h3', null, 'Latest news'));
