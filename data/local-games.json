@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:17:06-05:00",
+ "updated": "2026-12-09T21:32:09-05:00",
  "today": "2026-12-09",
  "range": [
   "2026-12-06",
@@ -107,7 +107,7 @@
   },
   "club_news": {
    "ok": true,
-   "count": 48
+   "count": 49
   }
  },
  "games": [
@@ -1411,11 +1411,11 @@
    "home_away": "H",
    "opponent": "Chatham Maroons",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 2,
-   "opp_score": 2,
-   "result": null,
-   "note": "03:16 1st OT",
+   "opp_score": 3,
+   "result": "OTL",
+   "note": "OT",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15771"
    },
@@ -1430,11 +1430,11 @@
    "home_away": "H",
    "opponent": "Lakeshore Canadiens",
    "location": "Wheatley Area Arena",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 0,
+   "opp_score": 4,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960822?configuration=45"
    },
@@ -3316,9 +3316,9 @@
    "home_abbr": "BOS",
    "away_abbr": "OTT",
    "our_score": 2,
-   "opp_score": 2,
+   "opp_score": 3,
    "location": "Agganis Arena | Boston",
-   "note": "13:42 3rd",
+   "note": "05:53 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/372"
   },
@@ -5356,15 +5356,15 @@
   },
   {
    "league": "mlb",
-   "headline": "What will it take to get Delgado to Cooperstown?",
+   "headline": "Here's the youngest ranked hitting prospect in each farm system",
    "summary": "",
-   "published": "2026-12-08T17:46-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796768424/mlb/xsiftmuemgyc3kitpacb",
+   "published": "2026-12-09T21:00-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796868274/mlb/casmitiuzggh3qsc0dsm",
    "video": false,
    "teams": [
     "Toronto Blue Jays"
    ],
-   "url": "https://www.mlb.com/bluejays/news/carlos-delgado-case-for-hall-of-fame",
+   "url": "https://www.mlb.com/bluejays/news/youngest-ranked-hitting-prospect-on-each-team-2026",
    "source": "Team site"
   },
   {
@@ -5382,15 +5382,15 @@
   },
   {
    "league": "mlb",
-   "headline": "Blue Jays' Top 5 catchers: Matheson's take",
+   "headline": "What will it take to get Delgado to Cooperstown?",
    "summary": "",
-   "published": "2026-12-07T13:36-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/n9vp51rbubozsisossc1",
+   "published": "2026-12-08T17:46-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796768424/mlb/xsiftmuemgyc3kitpacb",
    "video": false,
    "teams": [
     "Toronto Blue Jays"
    ],
-   "url": "https://www.mlb.com/bluejays/news/blue-jays-best-all-time-catchers",
+   "url": "https://www.mlb.com/bluejays/news/carlos-delgado-case-for-hall-of-fame",
    "source": "Team site"
   },
   {
@@ -5404,6 +5404,19 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/app/atbat/bluejays/daily-walkoff",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Blue Jays' Top 5 catchers: Matheson's take",
+   "summary": "",
+   "published": "2026-12-07T13:36-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/n9vp51rbubozsisossc1",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "url": "https://www.mlb.com/bluejays/news/blue-jays-best-all-time-catchers",
    "source": "Team site"
   },
   {
@@ -5678,14 +5691,14 @@
      {
       "name": "Sudbury Wolves",
       "abbr": "SBY",
-      "gp": 28,
+      "gp": 29,
       "w": 17,
-      "l": 9,
+      "l": 10,
       "otl": 2,
       "pts": 36,
       "gf": 104,
-      "ga": 84,
-      "strk": "W3"
+      "ga": 85,
+      "strk": "L1"
      },
      {
       "name": "North Bay Battalion",
@@ -5825,21 +5838,21 @@
       "l": 9,
       "otl": 2,
       "pts": 36,
-      "gf": 114,
+      "gf": 115,
       "ga": 93,
       "strk": "W1"
      },
      {
       "name": "Soo Greyhounds",
       "abbr": "SOO",
-      "gp": 31,
-      "w": 16,
+      "gp": 32,
+      "w": 17,
       "l": 13,
       "otl": 2,
-      "pts": 34,
-      "gf": 108,
+      "pts": 36,
+      "gf": 109,
       "ga": 112,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Saginaw Spirit",
@@ -5850,7 +5863,7 @@
       "otl": 4,
       "pts": 28,
       "gf": 105,
-      "ga": 104,
+      "ga": 105,
       "strk": "W1"
      },
      {
@@ -6185,6 +6198,18 @@
       "strk": "W5"
      },
      {
+      "name": "Chatham Maroons",
+      "abbr": "CHA",
+      "gp": 26,
+      "w": 21,
+      "l": 5,
+      "otl": 0,
+      "pts": 42,
+      "gf": 120,
+      "ga": 70,
+      "strk": "W10"
+     },
+     {
       "name": "St. Thomas Stars",
       "abbr": "STT",
       "gp": 26,
@@ -6197,27 +6222,15 @@
       "strk": "W4"
      },
      {
-      "name": "Chatham Maroons",
-      "abbr": "CHA",
-      "gp": 25,
-      "w": 20,
-      "l": 5,
-      "otl": 0,
-      "pts": 40,
-      "gf": 119,
-      "ga": 70,
-      "strk": "W9"
-     },
-     {
       "name": "LaSalle Vipers",
       "abbr": "LAS",
-      "gp": 26,
+      "gp": 27,
       "w": 16,
       "l": 10,
-      "otl": 0,
-      "pts": 32,
+      "otl": 1,
+      "pts": 33,
       "gf": 85,
-      "ga": 90,
+      "ga": 91,
       "strk": "W9"
      },
      {
@@ -6517,7 +6530,7 @@
       "otl": 1,
       "pts": 1,
       "gf": 4,
-      "ga": 5,
+      "ga": 6,
       "strk": "1L"
      },
      {
@@ -6528,7 +6541,7 @@
       "l": 1,
       "otl": 0,
       "pts": 0,
-      "gf": 3,
+      "gf": 4,
       "ga": 5,
       "strk": "1L"
      },
@@ -6643,14 +6656,14 @@
      {
       "name": "Lakeshore Canadiens",
       "abbr": "LAK",
-      "gp": 25,
-      "w": 20,
+      "gp": 26,
+      "w": 21,
       "l": 3,
       "otl": 2,
-      "pts": 42,
-      "gf": 110,
+      "pts": 44,
+      "gf": 114,
       "ga": 52,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Blenheim Blades",
@@ -6691,14 +6704,14 @@
      {
       "name": "Wheatley Sharks",
       "abbr": "WHE",
-      "gp": 25,
+      "gp": 26,
       "w": 8,
-      "l": 15,
+      "l": 16,
       "otl": 2,
       "pts": 18,
       "gf": 75,
-      "ga": 104,
-      "strk": "L2"
+      "ga": 108,
+      "strk": "L3"
      },
      {
       "name": "Amherstburg Admirals",
