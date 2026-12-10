@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:32:09-05:00",
+ "updated": "2026-12-09T21:47:05-05:00",
  "today": "2026-12-09",
  "range": [
   "2026-12-06",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 38
+   "count": 36
   },
   "club_news": {
    "ok": true,
@@ -3309,21 +3309,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-09T19:00:00-05:00",
-   "status": "live",
-   "home": "Boston Fleet",
-   "away": "Ottawa Charge",
-   "home_abbr": "BOS",
-   "away_abbr": "OTT",
-   "our_score": 2,
-   "opp_score": 3,
-   "location": "Agganis Arena | Boston",
-   "note": "05:53 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/372"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-09T22:00:00-05:00",
    "status": "upcoming",
    "home": "San Jose Sea Lions",
@@ -3336,6 +3321,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/377"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-09T19:00:00-05:00",
+   "status": "live",
+   "home": "Boston Fleet",
+   "away": "Ottawa Charge",
+   "home_abbr": "BOS",
+   "away_abbr": "OTT",
+   "our_score": 2,
+   "opp_score": 4,
+   "location": "Agganis Arena | Boston",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/372"
   },
   {
    "league": "pwhl",
@@ -4608,19 +4608,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Oh, brother: Matthew and Brady Tkachuk on a tear for surging Panthers",
-   "summary": "Matthew Tkachuk seemed genuinely surprised when told that he and his brother had just scored in the same NHL game for the first time.",
-   "published": "2026-12-09T11:42-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Tkachuks.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/oh-brother-matthew-and-brady-tkachuk-on-a-tear-for-surging-panthers/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "mlb",
    "headline": "Blue Jays sign Thomas Pannone, Jacob Amaya to minor-league deals",
    "summary": "The Toronto Blue Jays are beefing up their minor-league system.",
@@ -4633,6 +4620,19 @@
    "sn_team_count": 1,
    "sport": "Baseball",
    "url": "https://www.sportsnet.ca/mlb/article/blue-jays-sign-thomas-pannone-jacob-amaya-to-minor-league-deals/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Hannah Hidalgo powers Notre Dame over UConn",
+   "summary": "",
+   "published": "2026-12-09T21:34-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/03/Notre-Dame-guard-Hannah-Hidalgo.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/basketball/article/hannah-hidalgo-powers-notre-dame-over-uconn/",
    "source": "Sportsnet"
   },
   {
@@ -4832,32 +4832,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/how-lekkerimaki-is-emerging-as-bright-spot-in-dismal-canucks-season/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "NHL’s Top 12 UFAs of 2027: Latest rumours, reports",
-   "summary": "Future first-ballot Hall of Famers, Stanley Cup champions, team captains, top-four blue-liners, and game-breaking wingers may all be available to eager GMs this off-season. Luke Fox ranks hockey’s best impending unrestri",
-   "published": "2026-12-08T11:04-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Quinn-Hughes.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/nhls-top-12-ufas-of-2027-latest-rumours-reports/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "NHL’s top 12 RFAs of 2027: Latest rumours, reports",
-   "summary": "Leading scorers and franchise faces. Bridge candidates and budding superstars. Number 1 goalies, emerging top-four defencemen, and forwards galore. The 2027 class of RFAs offers plenty of variety. Luke Fox looks at the 1",
-   "published": "2026-12-07T10:56-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/michkov.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/nhls-top-12-rfas-of-2027-latest-rumours-reports/",
    "source": "Sportsnet"
   },
   {
@@ -6530,7 +6504,7 @@
       "otl": 1,
       "pts": 1,
       "gf": 4,
-      "ga": 6,
+      "ga": 7,
       "strk": "1L"
      },
      {
@@ -6541,7 +6515,7 @@
       "l": 1,
       "otl": 0,
       "pts": 0,
-      "gf": 4,
+      "gf": 5,
       "ga": 5,
       "strk": "1L"
      },
