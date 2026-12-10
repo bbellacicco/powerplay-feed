@@ -671,7 +671,10 @@
       if (x[0] === 'search') {   // search for any team: the search box drops down under the bar
         var qb = el('button', 'lg lgsearch' + (barPick === 'search' ? ' on' : '')); qb.type = 'button'; qb.dataset.k = 'search'; qb.title = x[1]; qb.setAttribute('aria-label', x[1]);
         qb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
-        qb.onclick = function () { closeTeam(); barPick = barPick === 'search' ? '' : 'search'; drawDrop(); markBar(); };
+        qb.onclick = function () {
+          // on the homepage: the site's own search (stories, videos, teams) opens at the top; elsewhere the team search drops down
+          if (qs.get('pro') === '1' && window.parent !== window) { closeTeam(); barPick = ''; drawDrop(); markBar(); try { parent.postMessage({ pp: 'opensearch' }, '*'); } catch (e) {} return; }
+          closeTeam(); barPick = barPick === 'search' ? '' : 'search'; drawDrop(); markBar(); };
         bar.appendChild(qb); return;
       }
       var pro = x[0].indexOf('pro:') === 0, b = el(pro ? 'a' : 'button', 'lg' + (barPick === x[0] ? ' on' : ''));
