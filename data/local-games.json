@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:32:00-05:00",
+ "updated": "2026-12-11T01:02:01-05:00",
  "today": "2026-12-11",
  "range": [
   "2026-12-08",
@@ -3000,7 +3000,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-10T22:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Vegas Vanguards",
    "away": "Minnesota Frost",
    "home_abbr": "VGS",
@@ -3008,7 +3008,7 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "T-Mobile Arena | Las Vegas",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/378"
   },
@@ -4164,7 +4164,7 @@
   {
    "league": "nba",
    "headline": "Report: Nets acquiring Murphy III, Poole from Pelicans for Porter Jr., Mann, picks",
-   "summary": "",
+   "summary": "The Brooklyn Nets and New Orleans Pelicans are swapping pieces on the wing.",
    "published": "2026-12-11T00:05-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177362667.jpg",
    "video": false,
@@ -4254,6 +4254,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/blues-thomas-exits-vs-mammoth-with-lower-body-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "pwhl",
+   "headline": "Langseth, Cooper score goals as expansion Vanguards beat Frost",
+   "summary": "",
+   "published": "2026-12-11T00:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/07/Hockey-Puck-Generic-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/langseth-cooper-score-goals-as-expansion-vanguards-beat-frost/",
    "source": "Sportsnet"
   },
   {
@@ -4425,19 +4438,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/10-reasons-behind-senators-storybook-surge/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Five things to know about Canada and the 2027 World Cup draw",
-   "summary": "Now that Canada has clinched its spot in the 2027 World Cup in Brazil, it’s time for the national women’s soccer team to learn its potential path to the golden trophy.",
-   "published": "2026-12-10T14:24-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-83.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/womens-world-cup/article/five-things-to-know-about-canada-and-the-2027-world-cup-draw/",
    "source": "Sportsnet"
   },
   {
@@ -6197,16 +6197,16 @@
     "group": "Western Conference",
     "teams": [
      {
-      "name": "Minnesota Frost",
-      "abbr": "MIN",
-      "gp": 1,
-      "w": 1,
+      "name": "Vegas Vanguards",
+      "abbr": "VGS",
+      "gp": 2,
+      "w": 2,
       "l": 0,
       "otl": 0,
-      "pts": 3,
-      "gf": 4,
-      "ga": 3,
-      "strk": "1W"
+      "pts": 5,
+      "gf": 7,
+      "ga": 5,
+      "strk": "2W"
      },
      {
       "name": "Vancouver Goldeneyes",
@@ -6233,16 +6233,16 @@
       "strk": "1W"
      },
      {
-      "name": "Vegas Vanguards",
-      "abbr": "VGS",
-      "gp": 1,
+      "name": "Minnesota Frost",
+      "abbr": "MIN",
+      "gp": 2,
       "w": 1,
-      "l": 0,
+      "l": 1,
       "otl": 0,
-      "pts": 2,
-      "gf": 7,
-      "ga": 5,
-      "strk": "1W"
+      "pts": 3,
+      "gf": 4,
+      "ga": 3,
+      "strk": "1L"
      },
      {
       "name": "Detroit Clutch",
