@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:17:06-05:00",
+ "updated": "2026-12-10T21:32:03-05:00",
  "today": "2026-12-10",
  "range": [
   "2026-12-07",
@@ -2055,11 +2055,11 @@
    "home_away": "H",
    "opponent": "Ottawa 67's",
    "location": "WFCU Centre, Windsor",
-   "status": "live",
+   "status": "final",
    "our_score": 3,
    "opp_score": 0,
-   "result": null,
-   "note": "End of Game",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29294/"
    }
@@ -2074,10 +2074,10 @@
    "opponent": "Toronto Patriots",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
    "status": "live",
-   "our_score": 2,
+   "our_score": 3,
    "opp_score": 1,
    "result": null,
-   "note": "09:41 3rd",
+   "note": "04:28 3rd",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16761"
    },
@@ -4274,6 +4274,19 @@
   },
   {
    "league": "nhl",
+   "headline": "Oilers’ Bouchard joins NHL elite with 50th point of season",
+   "summary": "Through the first two months, the Edmonton Oilers are making their mark in the league and so is their top defenceman.",
+   "published": "2026-12-10T21:14-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-6-5.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-bouchard-joins-nhl-elite-with-50th-point-of-season/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Canucks GM says defenceman Zeev Buium played several games with broken leg",
    "summary": "Vancouver Canucks defenceman Zeev Buium played several games with a broken leg before being sidelined, general manager Ryan Johnson revealed Wednesday.",
    "published": "2026-12-10T12:29-05:00",
@@ -4322,19 +4335,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/soccer/article/torontos-bmo-field-among-2027-gold-cup-venues/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "AP source: Wake Forest coach Jake Dickert agrees to lead Michigan’s football program",
-   "summary": "",
-   "published": "2026-12-10T17:13-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-15.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ap-source-wake-forest-coach-jake-dickert-agrees-to-lead-michigans-football-program/",
    "source": "Sportsnet"
   },
   {
@@ -4617,6 +4617,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "AP source: Wake Forest coach Jake Dickert agrees to lead Michigan’s football program",
+   "summary": "",
+   "published": "2026-12-10T17:13-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-15.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ap-source-wake-forest-coach-jake-dickert-agrees-to-lead-michigans-football-program/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Canada’s Matthew Bergeron among nominees for Walter Payton Award",
    "summary": "Atlanta Falcons offensive lineman Matthew Bergeorn is among the 32 nominees for the Walter Payton Man of the Year Award, the league announced Thursday.",
@@ -4642,19 +4655,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/lions-rb-jahmyr-gibbs-misses-practice-for-second-straight-day/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Commanders’ Daniels returns to full practice, won’t be limited vs. Texans",
-   "summary": "Washington Commanders quarterback Jayden Daniels said Thursday he feels good and will not have any limitations ahead of Sunday’s game against the Houston Texans.",
-   "published": "2026-12-10T17:32-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-3-5.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/commanders-daniels-returns-to-full-practice-wont-be-limited-vs-texans/",
    "source": "Sportsnet"
   },
   {
@@ -5466,7 +5466,7 @@
       "l": 11,
       "otl": 1,
       "pts": 37,
-      "gf": 127,
+      "gf": 128,
       "ga": 104,
       "strk": "W2"
      },
@@ -5485,14 +5485,14 @@
      {
       "name": "Ottawa 67's",
       "abbr": "OTT",
-      "gp": 28,
+      "gp": 29,
       "w": 13,
-      "l": 11,
+      "l": 12,
       "otl": 4,
       "pts": 30,
       "gf": 86,
       "ga": 105,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Oshawa Generals",
@@ -5532,7 +5532,7 @@
       "otl": 3,
       "pts": 29,
       "gf": 106,
-      "ga": 102,
+      "ga": 103,
       "strk": "W1"
      },
      {
@@ -5556,7 +5556,7 @@
       "otl": 4,
       "pts": 20,
       "gf": 79,
-      "ga": 123,
+      "ga": 124,
       "strk": "L1"
      },
      {
@@ -5632,7 +5632,7 @@
       "l": 14,
       "otl": 4,
       "pts": 26,
-      "gf": 85,
+      "gf": 86,
       "ga": 120,
       "strk": "W1"
      }
@@ -5644,14 +5644,14 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 31,
-      "w": 18,
+      "gp": 32,
+      "w": 19,
       "l": 10,
       "otl": 3,
-      "pts": 39,
+      "pts": 41,
       "gf": 118,
       "ga": 94,
-      "strk": "W3"
+      "strk": "W4"
      },
      {
       "name": "Flint Firebirds",
@@ -5795,13 +5795,13 @@
      {
       "name": "Pickering Panthers",
       "abbr": "PIC",
-      "gp": 29,
+      "gp": 30,
       "w": 12,
       "l": 15,
-      "otl": 2,
-      "pts": 26,
+      "otl": 3,
+      "pts": 27,
       "gf": 95,
-      "ga": 106,
+      "ga": 107,
       "strk": "L1"
      },
      {
@@ -5902,7 +5902,7 @@
       "otl": 3,
       "pts": 47,
       "gf": 147,
-      "ga": 70,
+      "ga": 71,
       "strk": "L1"
      },
      {
@@ -5925,21 +5925,21 @@
       "l": 7,
       "otl": 1,
       "pts": 45,
-      "gf": 122,
+      "gf": 123,
       "ga": 65,
       "strk": "W3"
      },
      {
       "name": "Oakville Blades",
       "abbr": "OAK",
-      "gp": 31,
-      "w": 18,
+      "gp": 32,
+      "w": 19,
       "l": 9,
       "otl": 4,
-      "pts": 40,
-      "gf": 122,
+      "pts": 42,
+      "gf": 123,
       "ga": 105,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Georgetown Raiders",
@@ -6016,7 +6016,7 @@
       "l": 4,
       "otl": 0,
       "pts": 44,
-      "gf": 161,
+      "gf": 162,
       "ga": 65,
       "strk": "W5"
      },
@@ -6041,7 +6041,7 @@
       "otl": 2,
       "pts": 42,
       "gf": 117,
-      "ga": 72,
+      "ga": 73,
       "strk": "W4"
      },
      {
@@ -6208,38 +6208,38 @@
      {
       "name": "Ayr Centennials",
       "abbr": "AYR",
-      "gp": 24,
-      "w": 14,
+      "gp": 25,
+      "w": 15,
       "l": 6,
       "otl": 4,
-      "pts": 32,
+      "pts": 34,
       "gf": 103,
       "ga": 75,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Waterloo Siskins",
       "abbr": "WAT",
-      "gp": 26,
+      "gp": 27,
       "w": 14,
-      "l": 8,
+      "l": 9,
       "otl": 4,
       "pts": 32,
       "gf": 92,
       "ga": 75,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Pelham Panthers",
       "abbr": "PEL",
-      "gp": 27,
-      "w": 12,
+      "gp": 28,
+      "w": 13,
       "l": 12,
       "otl": 3,
-      "pts": 27,
-      "gf": 89,
+      "pts": 29,
+      "gf": 90,
       "ga": 100,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Port Colborne Sailors",
@@ -6254,6 +6254,18 @@
       "strk": "L2"
      },
      {
+      "name": "Hamilton Steel",
+      "abbr": "HAM",
+      "gp": 29,
+      "w": 8,
+      "l": 17,
+      "otl": 4,
+      "pts": 20,
+      "gf": 95,
+      "ga": 128,
+      "strk": "L1"
+     },
+     {
       "name": "Stoney Creek Generals",
       "abbr": "SCG",
       "gp": 30,
@@ -6263,18 +6275,6 @@
       "pts": 20,
       "gf": 93,
       "ga": 116,
-      "strk": "L1"
-     },
-     {
-      "name": "Hamilton Steel",
-      "abbr": "HAM",
-      "gp": 28,
-      "w": 8,
-      "l": 17,
-      "otl": 3,
-      "pts": 19,
-      "gf": 95,
-      "ga": 127,
       "strk": "L1"
      },
      {
