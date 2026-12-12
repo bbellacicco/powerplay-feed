@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:31:57-05:00",
+ "updated": "2026-12-12T14:46:58-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -2142,21 +2142,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-12T12:00:00-05:00",
-   "status": "live",
-   "home": "Detroit Clutch",
-   "away": "New York Sirens",
-   "home_abbr": "DET",
-   "away_abbr": "NY",
-   "our_score": 2,
-   "opp_score": 3,
-   "location": "Little Caesars Arena | Detroit",
-   "note": "00:00 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/373"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-12T14:00:00-05:00",
    "status": "live",
    "home": "Montréal Victoire",
@@ -2164,9 +2149,9 @@
    "home_abbr": "MTL",
    "away_abbr": "SJ",
    "our_score": 0,
-   "opp_score": 0,
+   "opp_score": 2,
    "location": "Place Bell | Laval",
-   "note": "12:50 1st",
+   "note": "05:06 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/379"
   },
@@ -2199,6 +2184,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-12T12:00:00-05:00",
+   "status": "live",
+   "home": "Detroit Clutch",
+   "away": "New York Sirens",
+   "home_abbr": "DET",
+   "away_abbr": "NY",
+   "our_score": 2,
+   "opp_score": 3,
+   "location": "Little Caesars Arena | Detroit",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/373"
   },
   {
    "league": "pwhl",
@@ -5342,7 +5342,7 @@
       "l": 0,
       "otl": 0,
       "pts": 3,
-      "gf": 1,
+      "gf": 2,
       "ga": 0,
       "strk": "1W"
      },
@@ -5456,7 +5456,7 @@
       "otl": 0,
       "pts": 0,
       "gf": 2,
-      "ga": 8,
+      "ga": 9,
       "strk": "2L"
      }
     ]
