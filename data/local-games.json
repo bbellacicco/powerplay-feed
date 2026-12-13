@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:47:00-05:00",
+ "updated": "2026-12-12T22:02:04-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -1153,7 +1153,7 @@
    "our_score": 4,
    "opp_score": 1,
    "result": null,
-   "note": "11:36 3rd",
+   "note": "04:16 3rd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29303/"
    }
@@ -3121,21 +3121,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-12T19:00:00-05:00",
-   "status": "live",
-   "home": "Toronto Sceptres",
-   "away": "Boston Fleet",
-   "home_abbr": "TOR",
-   "away_abbr": "BOS",
-   "our_score": 1,
-   "opp_score": 1,
-   "location": "Coca-Cola Coliseum | Toronto",
-   "note": "05:00 1st OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/380"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-12T21:00:00-05:00",
    "status": "live",
    "home": "Vancouver Goldeneyes",
@@ -3145,9 +3130,24 @@
    "our_score": 0,
    "opp_score": 1,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "00:00 1st",
+   "note": "18:50 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-12T19:00:00-05:00",
+   "status": "live",
+   "home": "Toronto Sceptres",
+   "away": "Boston Fleet",
+   "home_abbr": "TOR",
+   "away_abbr": "BOS",
+   "our_score": 2,
+   "opp_score": 1,
+   "location": "Coca-Cola Coliseum | Toronto",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/380"
   },
   {
    "league": "pwhl",
@@ -4175,19 +4175,6 @@
   }
  ],
  "more_news": [
-  {
-   "league": "nhl",
-   "headline": "‘Obviously missing him’: Pettersson’s expected return welcomed by Canucks",
-   "summary": "It looks like the $92.8-million Swede will play for the first time since Nov. 19 as the Canucks try to avoid their second 10-game losing streak in the opening half of the season.",
-   "published": "2026-12-12T16:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-6-5.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/were-missing-him-petterssons-expected-return-welcomed-by-canucks/",
-   "source": "Sportsnet"
-  },
   {
    "league": "nhl",
    "headline": "Original proposal was for this to be Gary Bettman’s final year as commissioner",
@@ -5925,7 +5912,7 @@
       "otl": 2,
       "pts": 48,
       "gf": 168,
-      "ga": 118,
+      "ga": 119,
       "strk": "W2"
      },
      {
@@ -5936,7 +5923,7 @@
       "l": 7,
       "otl": 3,
       "pts": 47,
-      "gf": 152,
+      "gf": 153,
       "ga": 74,
       "strk": "L2"
      },
@@ -6106,14 +6093,14 @@
      {
       "name": "Strathroy Rockets",
       "abbr": "SRY",
-      "gp": 26,
-      "w": 10,
+      "gp": 27,
+      "w": 11,
       "l": 11,
       "otl": 5,
-      "pts": 25,
+      "pts": 27,
       "gf": 120,
       "ga": 110,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Woodstock Navy Vets",
@@ -6219,14 +6206,14 @@
      {
       "name": "Ayr Centennials",
       "abbr": "AYR",
-      "gp": 25,
+      "gp": 26,
       "w": 15,
-      "l": 6,
+      "l": 7,
       "otl": 4,
       "pts": 34,
       "gf": 107,
       "ga": 80,
-      "strk": "W3"
+      "strk": "L1"
      },
      {
       "name": "Waterloo Siskins",
@@ -6253,6 +6240,18 @@
       "strk": "W3"
      },
      {
+      "name": "Port Colborne Sailors",
+      "abbr": "PCS",
+      "gp": 27,
+      "w": 11,
+      "l": 15,
+      "otl": 1,
+      "pts": 23,
+      "gf": 104,
+      "ga": 137,
+      "strk": "W1"
+     },
+     {
       "name": "Hamilton Steel",
       "abbr": "HAM",
       "gp": 30,
@@ -6263,18 +6262,6 @@
       "gf": 102,
       "ga": 131,
       "strk": "W1"
-     },
-     {
-      "name": "Port Colborne Sailors",
-      "abbr": "PCS",
-      "gp": 26,
-      "w": 10,
-      "l": 15,
-      "otl": 1,
-      "pts": 21,
-      "gf": 104,
-      "ga": 137,
-      "strk": "L2"
      },
      {
       "name": "Stoney Creek Generals",
@@ -6291,14 +6278,14 @@
      {
       "name": "Brantford Titans",
       "abbr": "BFD",
-      "gp": 27,
+      "gp": 28,
       "w": 4,
-      "l": 21,
+      "l": 22,
       "otl": 2,
       "pts": 10,
       "gf": 78,
       "ga": 153,
-      "strk": "L3"
+      "strk": "L4"
      },
      {
       "name": "Welland Canadians",
