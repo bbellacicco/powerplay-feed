@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:47:00-05:00",
+ "updated": "2026-12-13T18:02:02-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -50,8 +50,8 @@
    "count": 9
   },
   "highschool": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 185
   },
   "sheet": {
    "ok": true,
@@ -2176,6 +2176,766 @@
  ],
  "ahead": [
   {
+   "id": "highschool-2026-12-17-147",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2026-12-17T01:01:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One · Mayor\\'s Cup",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2026-12-17-148",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2026-12-17T12:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2026-12-17-149",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2026-12-17T12:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2026-12-17-150",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2026-12-17T14:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex Centre Sports Complex (Bowl)",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One · Repko Cup - Special",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2026-12-17-151",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T15:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Westview Freedom Academy",
+   "location": "Westview Freedom Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Windsor Islamic",
+   "home": "Westview Freedom Academy"
+  },
+  {
+   "id": "highschool-2026-12-17-152",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Ste. Cecile",
+   "location": "Ste. Cecile",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "UMEI",
+   "home": "Ste. Cecile"
+  },
+  {
+   "id": "highschool-2026-12-17-153",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Windsor Islamic",
+   "location": "Windsor Islamic",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Westview Freedom Academy",
+   "home": "Windsor Islamic"
+  },
+  {
+   "id": "highschool-2026-12-17-154",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2026-12-17-155",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2026-12-17-156",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2026-12-17-157",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2026-12-17-158",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Massey",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2026-12-17-159",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2026-12-17-160",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2026-12-17-161",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2026-12-17-162",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2026-12-17-163",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2026-12-17-164",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2026-12-17-165",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2026-12-17-166",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2026-12-17-167",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington District Secondary School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2026-12-17-168",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Riverside",
+   "location": "Riverside",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Riverside"
+  },
+  {
+   "id": "highschool-2026-12-17-169",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2026-12-17T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "UMEI",
+   "location": "UMEI",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Ste. Cecile",
+   "home": "UMEI"
+  },
+  {
+   "id": "highschool-2026-12-17-170",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T16:45:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Walkerville",
+   "location": "Walkerville",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Walkerville"
+  },
+  {
+   "id": "highschool-2026-12-17-171",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2026-12-17-172",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2026-12-17-173",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2026-12-17-174",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2026-12-17-175",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2026-12-17-176",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2026-12-17-177",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Massey",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2026-12-17-178",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2026-12-17-179",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2026-12-17T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2026-12-17-180",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Riverside",
+   "location": "Riverside",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Riverside"
+  },
+  {
+   "id": "highschool-2026-12-17-181",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2026-12-17T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2026-12-17-182",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2026-12-17T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Maranatha",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2026-12-17-183",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2026-12-17T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2026-12-17-184",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2026-12-17T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Assumption"
+  },
+  {
    "id": "junior-ojhl16787",
    "team": "junior",
    "sport": "OJHL (Jr. A)",
@@ -3035,21 +3795,6 @@
   {
    "league": "pwhl",
    "start": "2026-12-13T14:00:00-05:00",
-   "status": "live",
-   "home": "Hamilton Havoc",
-   "away": "Ottawa Charge",
-   "home_abbr": "HAM",
-   "away_abbr": "OTT",
-   "our_score": 3,
-   "opp_score": 2,
-   "location": "TD Coliseum | Hamilton",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/374"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-13T14:00:00-05:00",
    "status": "final",
    "home": "Minnesota Frost",
    "away": "Seattle Torrent",
@@ -3061,6 +3806,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/375"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-13T14:00:00-05:00",
+   "status": "final",
+   "home": "Hamilton Havoc",
+   "away": "Ottawa Charge",
+   "home_abbr": "HAM",
+   "away_abbr": "OTT",
+   "our_score": 3,
+   "opp_score": 2,
+   "location": "TD Coliseum | Hamilton",
+   "note": "OT",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/374"
   },
   {
    "league": "pwhl",
@@ -4248,7 +5008,7 @@
   },
   {
    "league": "nfl",
-   "headline": "Lions’ Jahmyr Gibbs out against Titans with ankle sprain",
+   "headline": "Lions’ Jahmyr Gibbs misses game against Titans with ankle sprain",
    "summary": "The Detroit Lions superstar running back is unlikely to suit up for Sunday’s showdown against the Tennessee Titans, ESPN’s Adam Schefter and Adam Rapoport reported Sunday before kickoff.",
    "published": "2026-12-13T10:05-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/jahmyr-gibbs.jpg",
@@ -4717,19 +5477,6 @@
   },
   {
    "league": "nfl",
-   "headline": "Buffalo Bills injury report vs. Packers | Week 14",
-   "summary": "Joe Brady declares Greg Rousseau's game status vs. Packers",
-   "published": "2026-12-11T13:24-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/ohfdjgcllmubwkw5hhzm.png",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
    "headline": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14",
    "summary": "TV Channel, Streaming and Radio for Bills at Packers",
    "published": "2026-12-11T08:00-05:00",
@@ -4739,6 +5486,19 @@
     "Buffalo Bills"
    ],
    "url": "https://www.buffalobills.com/news/buffalo-bills-vs-green-bay-packers-where-to-watch-stream-and-listen-snf-week-14",
+   "source": "Team site"
+  },
+  {
+   "league": "nfl",
+   "headline": "Buffalo Bills injury report vs. Packers | Week 14",
+   "summary": "Joe Brady declares Greg Rousseau's game status vs. Packers",
+   "published": "2026-12-11T13:24-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/ohfdjgcllmubwkw5hhzm.png",
+   "video": false,
+   "teams": [
+    "Buffalo Bills"
+   ],
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
    "source": "Team site"
   },
   {
@@ -5523,7 +6283,7 @@
       "l": 10,
       "otl": 4,
       "pts": 36,
-      "gf": 116,
+      "gf": 117,
       "ga": 111,
       "strk": "W1"
      },
@@ -5536,7 +6296,7 @@
       "otl": 3,
       "pts": 35,
       "gf": 111,
-      "ga": 115,
+      "ga": 116,
       "strk": "W1"
      },
      {
@@ -6274,26 +7034,26 @@
      {
       "name": "Ottawa Charge",
       "abbr": "OTT",
-      "gp": 2,
-      "w": 0,
+      "gp": 3,
+      "w": 1,
       "l": 1,
       "otl": 1,
-      "pts": 1,
-      "gf": 6,
+      "pts": 3,
+      "gf": 7,
       "ga": 9,
-      "strk": "2L"
+      "strk": "1W"
      },
      {
       "name": "Hamilton Havoc",
       "abbr": "HAM",
-      "gp": 2,
+      "gp": 3,
       "w": 0,
       "l": 2,
-      "otl": 0,
-      "pts": 0,
+      "otl": 1,
+      "pts": 1,
       "gf": 4,
-      "ga": 13,
-      "strk": "2L"
+      "ga": 14,
+      "strk": "3L"
      }
     ]
    },
