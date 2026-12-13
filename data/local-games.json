@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:02:05-05:00",
+ "updated": "2026-12-12T21:21:41-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -1111,11 +1111,11 @@
    "home_away": "H",
    "opponent": "Blenheim Blades",
    "location": "Libro Centre",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 6,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960855?configuration=45"
    },
@@ -1153,7 +1153,7 @@
    "our_score": 4,
    "opp_score": 1,
    "result": null,
-   "note": "07:35 2nd",
+   "note": "01:11 2nd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29303/"
    }
@@ -3130,22 +3130,22 @@
    "our_score": 1,
    "opp_score": 0,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "18:44 3rd",
+   "note": "08:44 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/380"
   },
   {
    "league": "pwhl",
    "start": "2026-12-12T21:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Vancouver Goldeneyes",
    "away": "Vegas Vanguards",
    "home_abbr": "VAN",
    "away_abbr": "VGS",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "",
+   "note": "12:01 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
   },
@@ -4190,17 +4190,32 @@
   },
   {
    "league": "nba",
-   "headline": "‘Window shopping’ paying off for Raptors’ Jamison Battle",
-   "summary": "Jamison Battle’s off-ball movement and accurate shooting make him a point guard’s best friend. Michael Grange details how the undrafted sharpshooter has carved out a promising career.",
-   "published": "2026-12-12T08:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Battle.jpg",
+   "headline": "Barrett staying ‘out of Scottie’s way’ as he reintegrates into Raptors lineup",
+   "summary": "RJ Barrett had the best seat in the house as Scottie Barnes blossomed into an MVP candidate, and he came away with an important lesson: “Stay out of Scottie’s way.” Sportsnet’s Kai Gammage has more on how the two Raptors",
+   "published": "2026-12-12T14:50-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/rj-scott.jpg",
    "video": false,
    "teams": [
     "Toronto Raptors"
    ],
    "sn_team_count": 1,
    "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/window-shopping-paying-off-for-raptors-jamison-battle/",
+   "url": "https://www.sportsnet.ca/nba/article/barrett-staying-out-of-scotties-way-as-he-reintegrates-into-raptors-lineup/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Maple Leafs coach Jim Hiller loses challenge after original review of goal",
+   "summary": "",
+   "published": "2026-12-12T21:19-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-44-1.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-coach-jim-hiller-loses-challenge-after-original-review-of-goal/",
    "source": "Sportsnet"
   },
   {
@@ -4243,6 +4258,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Revolution beat Charlotte, advance to MLS Cup final",
+   "summary": "",
+   "published": "2026-12-12T20:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Revolution.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/mls/article/revolution-beat-charlotte-advance-to-mls-cup-final/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Canadiens find confidence in win over Blue Jackets that must be maintained",
    "summary": "The Montreal Canadiens beat a red-hot Columbus Blue Jackets team that had won five straight games and collected points in eight of its last 10.",
@@ -4266,34 +4294,6 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/jets-give-up-three-unanswered-goals-in-loss-to-wild/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Red Wings hold Edvinsson out vs. Panthers",
-   "summary": "",
-   "published": "2026-12-12T18:57-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Detroit-Red-Wings-Simon-Edvinsson.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Red Wings"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/red-wings-hold-edvinsson-out-vs-panthers/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada’s Adam Svensson tied for third at PGA Tour Q-School",
-   "summary": "",
-   "published": "2026-12-12T17:26-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/03/Svensson-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/pga/article/canadas-adam-svensson-tied-for-third-at-pga-tour-q-school/",
    "source": "Sportsnet"
   },
   {
@@ -4348,6 +4348,21 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/flyers-kings-swap-players-picks-in-minor-trade/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Red Wings hold Edvinsson out vs. Panthers",
+   "summary": "",
+   "published": "2026-12-12T18:57-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Detroit-Red-Wings-Simon-Edvinsson.jpg",
+   "video": false,
+   "teams": [
+    "Detroit Red Wings"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/red-wings-hold-edvinsson-out-vs-panthers/",
    "source": "Sportsnet"
   },
   {
@@ -4415,21 +4430,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/detroit-clutch-win-first-ever-home-game-over-new-york-sirens/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Barrett staying ‘out of Scottie’s way’ as he reintegrates into Raptors lineup",
-   "summary": "RJ Barrett had the best seat in the house as Scottie Barnes blossomed into an MVP candidate, and he came away with an important lesson: “Stay out of Scottie’s way.” Sportsnet’s Kai Gammage has more on how the two Raptors",
-   "published": "2026-12-12T14:50-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/rj-scott.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/barrett-staying-out-of-scotties-way-as-he-reintegrates-into-raptors-lineup/",
    "source": "Sportsnet"
   },
   {
@@ -4523,6 +4523,19 @@
    "sn_team_count": 0,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/basketball/article/canadas-skylar-forbes-scores-22-points-west-virginia-beats-villanova/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada’s Adam Svensson tied for third at PGA Tour Q-School",
+   "summary": "",
+   "published": "2026-12-12T17:26-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/03/Svensson-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Golf",
+   "url": "https://www.sportsnet.ca/pga/article/canadas-adam-svensson-tied-for-third-at-pga-tour-q-school/",
    "source": "Sportsnet"
   },
   {
@@ -5543,7 +5556,7 @@
       "otl": 7,
       "pts": 33,
       "gf": 103,
-      "ga": 123,
+      "ga": 124,
       "strk": "W3"
      },
      {
@@ -5554,7 +5567,7 @@
       "l": 13,
       "otl": 3,
       "pts": 29,
-      "gf": 111,
+      "gf": 112,
       "ga": 109,
       "strk": "L1"
      },
@@ -5595,7 +5608,7 @@
       "l": 5,
       "otl": 1,
       "pts": 49,
-      "gf": 139,
+      "gf": 141,
       "ga": 90,
       "strk": "W5"
      },
@@ -5673,7 +5686,7 @@
       "otl": 2,
       "pts": 40,
       "gf": 123,
-      "ga": 97,
+      "ga": 99,
       "strk": "W3"
      },
      {
@@ -5925,7 +5938,7 @@
       "otl": 2,
       "pts": 48,
       "gf": 168,
-      "ga": 116,
+      "ga": 117,
       "strk": "W2"
      },
      {
@@ -5936,7 +5949,7 @@
       "l": 7,
       "otl": 3,
       "pts": 47,
-      "gf": 150,
+      "gf": 151,
       "ga": 74,
       "strk": "L2"
      },
@@ -5972,8 +5985,8 @@
       "l": 23,
       "otl": 3,
       "pts": 23,
-      "gf": 96,
-      "ga": 164,
+      "gf": 98,
+      "ga": 165,
       "strk": "L1"
      },
      {
@@ -5984,8 +5997,8 @@
       "l": 19,
       "otl": 2,
       "pts": 22,
-      "gf": 90,
-      "ga": 165,
+      "gf": 91,
+      "ga": 167,
       "strk": "L3"
      },
      {
@@ -6112,7 +6125,7 @@
       "otl": 5,
       "pts": 25,
       "gf": 119,
-      "ga": 107,
+      "ga": 108,
       "strk": "W1"
      },
      {
@@ -6123,7 +6136,7 @@
       "l": 14,
       "otl": 2,
       "pts": 22,
-      "gf": 99,
+      "gf": 100,
       "ga": 117,
       "strk": "L3"
      },
@@ -6135,7 +6148,7 @@
       "l": 17,
       "otl": 3,
       "pts": 19,
-      "gf": 90,
+      "gf": 91,
       "ga": 138,
       "strk": "L6"
      },
@@ -6148,7 +6161,7 @@
       "otl": 0,
       "pts": 18,
       "gf": 106,
-      "ga": 133,
+      "ga": 134,
       "strk": "W1"
      },
      {
@@ -6160,7 +6173,7 @@
       "otl": 1,
       "pts": 3,
       "gf": 60,
-      "ga": 187,
+      "ga": 188,
       "strk": "L13"
      }
     ]
@@ -6176,7 +6189,7 @@
       "l": 3,
       "otl": 1,
       "pts": 47,
-      "gf": 146,
+      "gf": 147,
       "ga": 66,
       "strk": "W4"
      },
@@ -6189,7 +6202,7 @@
       "otl": 1,
       "pts": 45,
       "gf": 138,
-      "ga": 79,
+      "ga": 80,
       "strk": "L1"
      },
      {
@@ -6200,7 +6213,7 @@
       "l": 4,
       "otl": 1,
       "pts": 43,
-      "gf": 109,
+      "gf": 110,
       "ga": 67,
       "strk": "W5"
      },
@@ -6224,7 +6237,7 @@
       "l": 6,
       "otl": 4,
       "pts": 34,
-      "gf": 104,
+      "gf": 105,
       "ga": 79,
       "strk": "W3"
      },
@@ -6249,8 +6262,20 @@
       "otl": 3,
       "pts": 29,
       "gf": 92,
-      "ga": 101,
+      "ga": 102,
       "strk": "W2"
+     },
+     {
+      "name": "Hamilton Steel",
+      "abbr": "HAM",
+      "gp": 30,
+      "w": 9,
+      "l": 17,
+      "otl": 4,
+      "pts": 22,
+      "gf": 102,
+      "ga": 131,
+      "strk": "W1"
      },
      {
       "name": "Port Colborne Sailors",
@@ -6260,33 +6285,21 @@
       "l": 15,
       "otl": 1,
       "pts": 21,
-      "gf": 101,
+      "gf": 102,
       "ga": 137,
       "strk": "L2"
      },
      {
-      "name": "Hamilton Steel",
-      "abbr": "HAM",
-      "gp": 29,
-      "w": 8,
-      "l": 17,
-      "otl": 4,
-      "pts": 20,
-      "gf": 101,
-      "ga": 131,
-      "strk": "L1"
-     },
-     {
       "name": "Stoney Creek Generals",
       "abbr": "SCG",
-      "gp": 30,
+      "gp": 31,
       "w": 9,
-      "l": 19,
+      "l": 20,
       "otl": 2,
       "pts": 20,
       "gf": 96,
-      "ga": 122,
-      "strk": "L1"
+      "ga": 123,
+      "strk": "L2"
      },
      {
       "name": "Brantford Titans",
@@ -6297,7 +6310,7 @@
       "otl": 2,
       "pts": 10,
       "gf": 78,
-      "ga": 150,
+      "ga": 151,
       "strk": "L3"
      },
      {
@@ -6502,14 +6515,14 @@
      {
       "name": "Blenheim Blades",
       "abbr": "BLE",
-      "gp": 26,
-      "w": 15,
+      "gp": 27,
+      "w": 16,
       "l": 11,
       "otl": 0,
-      "pts": 30,
-      "gf": 98,
-      "ga": 81,
-      "strk": "W2"
+      "pts": 32,
+      "gf": 104,
+      "ga": 85,
+      "strk": "W3"
      },
      {
       "name": "Mooretown Flags",
@@ -6550,14 +6563,14 @@
      {
       "name": "Amherstburg Admirals",
       "abbr": "AMH",
-      "gp": 24,
+      "gp": 25,
       "w": 8,
-      "l": 16,
+      "l": 17,
       "otl": 0,
       "pts": 16,
-      "gf": 83,
-      "ga": 86,
-      "strk": "L1"
+      "gf": 87,
+      "ga": 92,
+      "strk": "L2"
      },
      {
       "name": "Walpole Island Wild",
