@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:02:04-05:00",
+ "updated": "2026-12-12T22:17:07-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -1149,11 +1149,11 @@
    "home_away": "A",
    "opponent": "Barrie Colts",
    "location": "Sadlon Arena, Barrie, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 4,
    "opp_score": 1,
-   "result": null,
-   "note": "04:16 3rd",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29303/"
    }
@@ -3128,9 +3128,9 @@
    "home_abbr": "VAN",
    "away_abbr": "VGS",
    "our_score": 0,
-   "opp_score": 1,
+   "opp_score": 2,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "18:50 2nd",
+   "note": "10:41 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
   },
@@ -4177,6 +4177,19 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "Nugent-Hopkins scores OT winner as Oilers top Senators for 7th straight win",
+   "summary": "",
+   "published": "2026-12-12T22:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Oilers-4.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/nugent-hopkins-scores-ot-winner-as-oilers-top-senators-for-7th-straight-win/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Original proposal was for this to be Gary Bettman’s final year as commissioner",
    "summary": "",
    "published": "2026-12-12T21:25-05:00",
@@ -4186,6 +4199,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/original-proposal-was-for-this-to-be-gary-bettmans-final-year-as-commissioner/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "NFL Week 14 preview: Mahomes vs. Burrow with plenty on the line",
+   "summary": "The stakes always seem to be high when Patrick Mahomes and Joe Burrow go head-to-head, and Sunday will be no different. Sportsnet’s Kellen Forrest looks ahead to the big Chiefs-Bengals game and more in his Week 14 previe",
+   "published": "2026-12-12T12:36-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2022/12/CP25209694.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-14-preview-mahomes-vs-burrow-with-plenty-on-the-line/",
    "source": "Sportsnet"
   },
   {
@@ -4292,19 +4318,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/dubois-desbiens-lift-defending-champion-victoire-past-sea-lions/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 14 preview: Mahomes vs. Burrow with plenty on the line",
-   "summary": "The stakes always seem to be high when Patrick Mahomes and Joe Burrow go head-to-head, and Sunday will be no different. Sportsnet’s Kellen Forrest looks ahead to the big Chiefs-Bengals game and more in his Week 14 previe",
-   "published": "2026-12-12T12:36-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2022/12/CP25209694.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-14-preview-mahomes-vs-burrow-with-plenty-on-the-line/",
    "source": "Sportsnet"
   },
   {
@@ -4601,19 +4614,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/womens-world-cup/article/canada-gets-favourable-draw-for-2027-womens-world-cup/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Joshua beats Fury by decision to become 3-time heavyweight champion",
-   "summary": "",
-   "published": "2026-12-11T22:07-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/joshua-fury.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "More Sports",
-   "url": "https://www.sportsnet.ca/more/article/joshua-beats-fury-by-decision-to-become-3-time-heavyweight-champion/",
    "source": "Sportsnet"
   },
   {
@@ -5560,14 +5560,14 @@
      {
       "name": "Barrie Colts",
       "abbr": "BAR",
-      "gp": 32,
+      "gp": 33,
       "w": 8,
-      "l": 20,
+      "l": 21,
       "otl": 4,
       "pts": 20,
       "gf": 80,
       "ga": 128,
-      "strk": "L2"
+      "strk": "L3"
      }
     ]
    },
@@ -5642,14 +5642,14 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 32,
-      "w": 19,
+      "gp": 33,
+      "w": 20,
       "l": 10,
       "otl": 3,
-      "pts": 41,
+      "pts": 43,
       "gf": 122,
       "ga": 95,
-      "strk": "W4"
+      "strk": "W5"
      },
      {
       "name": "Flint Firebirds",
@@ -6158,23 +6158,23 @@
      {
       "name": "Cambridge Redhawks",
       "abbr": "CAM",
-      "gp": 27,
-      "w": 23,
+      "gp": 28,
+      "w": 24,
       "l": 3,
       "otl": 1,
-      "pts": 47,
+      "pts": 49,
       "gf": 148,
       "ga": 67,
-      "strk": "W4"
+      "strk": "W5"
      },
      {
       "name": "Fort Erie Meteors",
       "abbr": "FEM",
-      "gp": 25,
+      "gp": 26,
       "w": 22,
       "l": 2,
-      "otl": 1,
-      "pts": 45,
+      "otl": 2,
+      "pts": 46,
       "gf": 139,
       "ga": 81,
       "strk": "L1"
@@ -6392,7 +6392,7 @@
       "otl": 0,
       "pts": 5,
       "gf": 7,
-      "ga": 6,
+      "ga": 7,
       "strk": "2W"
      },
      {
@@ -6415,7 +6415,7 @@
       "l": 0,
       "otl": 0,
       "pts": 3,
-      "gf": 4,
+      "gf": 5,
       "ga": 2,
       "strk": "1W"
      },
