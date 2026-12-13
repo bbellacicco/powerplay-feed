@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:32:01-05:00",
+ "updated": "2026-12-13T16:47:09-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -3037,21 +3037,6 @@
    "league": "pwhl",
    "start": "2026-12-13T14:00:00-05:00",
    "status": "live",
-   "home": "Minnesota Frost",
-   "away": "Seattle Torrent",
-   "home_abbr": "MIN",
-   "away_abbr": "SEA",
-   "our_score": 5,
-   "opp_score": 1,
-   "location": "Grand Casino Arena | St. Paul",
-   "note": "04:03 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/375"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-13T14:00:00-05:00",
-   "status": "live",
    "home": "Hamilton Havoc",
    "away": "Ottawa Charge",
    "home_abbr": "HAM",
@@ -3059,9 +3044,24 @@
    "our_score": 2,
    "opp_score": 2,
    "location": "TD Coliseum | Hamilton",
-   "note": "14:27 3rd",
+   "note": "05:06 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/374"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-13T14:00:00-05:00",
+   "status": "final",
+   "home": "Minnesota Frost",
+   "away": "Seattle Torrent",
+   "home_abbr": "MIN",
+   "away_abbr": "SEA",
+   "our_score": 5,
+   "opp_score": 1,
+   "location": "Grand Casino Arena | St. Paul",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/375"
   },
   {
    "league": "pwhl",
@@ -4171,10 +4171,10 @@
   },
   {
    "league": "other",
-   "headline": "Premier League roundup: Arsenal ends winless run, extends table lead",
-   "summary": "",
+   "headline": "Premier League roundup: Man U loses to last-place Palace, Arsenal extends lead",
+   "summary": "Manchester United was beaten 2-1 by last-placed Crystal Palace in the battle at the bottom of the Premier League on Sunday.",
    "published": "2026-12-13T11:36-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/gooneres.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/bruno.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
@@ -5328,11 +5328,11 @@
      {
       "name": "Kingston Frontenacs",
       "abbr": "KGN",
-      "gp": 32,
+      "gp": 33,
       "w": 20,
       "l": 11,
-      "otl": 1,
-      "pts": 41,
+      "otl": 2,
+      "pts": 42,
       "gf": 135,
       "ga": 110,
       "strk": "W4"
@@ -5346,32 +5346,32 @@
       "otl": 2,
       "pts": 40,
       "gf": 122,
-      "ga": 94,
+      "ga": 95,
       "strk": "W1"
      },
      {
       "name": "Peterborough Petes",
       "abbr": "PBO",
-      "gp": 31,
-      "w": 17,
+      "gp": 32,
+      "w": 18,
       "l": 13,
       "otl": 1,
-      "pts": 35,
+      "pts": 37,
       "gf": 118,
       "ga": 105,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Ottawa 67's",
       "abbr": "OTT",
-      "gp": 30,
+      "gp": 31,
       "w": 13,
-      "l": 13,
+      "l": 14,
       "otl": 4,
       "pts": 30,
       "gf": 87,
       "ga": 114,
-      "strk": "L2"
+      "strk": "L3"
      },
      {
       "name": "Oshawa Generals",
@@ -5393,14 +5393,14 @@
      {
       "name": "Sudbury Wolves",
       "abbr": "SBY",
-      "gp": 30,
-      "w": 17,
+      "gp": 31,
+      "w": 18,
       "l": 10,
       "otl": 3,
-      "pts": 37,
+      "pts": 39,
       "gf": 110,
       "ga": 91,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Niagara IceDogs",
@@ -5422,21 +5422,21 @@
       "l": 13,
       "otl": 3,
       "pts": 31,
-      "gf": 115,
+      "gf": 116,
       "ga": 112,
       "strk": "W1"
      },
      {
       "name": "Brampton Steelheads",
       "abbr": "BRAM",
-      "gp": 31,
+      "gp": 32,
       "w": 8,
-      "l": 19,
+      "l": 20,
       "otl": 4,
       "pts": 20,
       "gf": 83,
       "ga": 130,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Barrie Colts",
@@ -5487,7 +5487,7 @@
       "l": 10,
       "otl": 4,
       "pts": 36,
-      "gf": 112,
+      "gf": 113,
       "ga": 110,
       "strk": "W1"
      },
@@ -5500,17 +5500,17 @@
       "otl": 3,
       "pts": 35,
       "gf": 110,
-      "ga": 111,
+      "ga": 112,
       "strk": "W1"
      },
      {
       "name": "Owen Sound Attack",
       "abbr": "OS",
-      "gp": 31,
+      "gp": 32,
       "w": 13,
       "l": 14,
-      "otl": 4,
-      "pts": 30,
+      "otl": 5,
+      "pts": 31,
       "gf": 93,
       "ga": 127,
       "strk": "W3"
@@ -5547,14 +5547,14 @@
      {
       "name": "Soo Greyhounds",
       "abbr": "SOO",
-      "gp": 33,
-      "w": 17,
+      "gp": 34,
+      "w": 18,
       "l": 14,
       "otl": 2,
-      "pts": 36,
+      "pts": 38,
       "gf": 116,
       "ga": 120,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Saginaw Spirit",
@@ -5571,14 +5571,14 @@
      {
       "name": "Sarnia Sting",
       "abbr": "SAR",
-      "gp": 32,
-      "w": 12,
+      "gp": 33,
+      "w": 13,
       "l": 18,
       "otl": 2,
-      "pts": 26,
+      "pts": 28,
       "gf": 113,
       "ga": 132,
-      "strk": "L4"
+      "strk": "W1"
      }
     ]
    }
@@ -5667,7 +5667,7 @@
       "l": 14,
       "otl": 5,
       "pts": 31,
-      "gf": 123,
+      "gf": 125,
       "ga": 127,
       "strk": "W2"
      },
@@ -5756,7 +5756,7 @@
       "l": 4,
       "otl": 3,
       "pts": 57,
-      "gf": 147,
+      "gf": 148,
       "ga": 70,
       "strk": "W5"
      },
@@ -5853,7 +5853,7 @@
       "otl": 3,
       "pts": 23,
       "gf": 92,
-      "ga": 171,
+      "ga": 172,
       "strk": "L3"
      },
      {
@@ -5877,7 +5877,7 @@
       "otl": 3,
       "pts": 17,
       "gf": 70,
-      "ga": 174,
+      "ga": 176,
       "strk": "L14"
      }
     ]
@@ -5938,14 +5938,14 @@
      {
       "name": "Listowel Cyclones",
       "abbr": "LIS",
-      "gp": 28,
-      "w": 15,
+      "gp": 29,
+      "w": 16,
       "l": 10,
       "otl": 3,
-      "pts": 33,
+      "pts": 35,
       "gf": 113,
       "ga": 94,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Stratford Warriors",
@@ -5998,11 +5998,11 @@
      {
       "name": "Komoka Kings",
       "abbr": "KOM",
-      "gp": 29,
+      "gp": 30,
       "w": 10,
       "l": 19,
-      "otl": 0,
-      "pts": 20,
+      "otl": 1,
+      "pts": 21,
       "gf": 110,
       "ga": 139,
       "strk": "W2"
@@ -6068,8 +6068,8 @@
       "l": 4,
       "otl": 2,
       "pts": 44,
-      "gf": 111,
-      "ga": 69,
+      "gf": 113,
+      "ga": 70,
       "strk": "W5"
      },
      {
@@ -6116,8 +6116,8 @@
       "l": 12,
       "otl": 3,
       "pts": 31,
-      "gf": 94,
-      "ga": 103,
+      "gf": 95,
+      "ga": 105,
       "strk": "W3"
      },
      {
@@ -6277,6 +6277,18 @@
       "strk": "2W"
      },
      {
+      "name": "Seattle Torrent",
+      "abbr": "SEA",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
+      "otl": 0,
+      "pts": 6,
+      "gf": 12,
+      "ga": 5,
+      "strk": "2W"
+     },
+     {
       "name": "Vegas Vanguards",
       "abbr": "VGS",
       "gp": 3,
@@ -6301,28 +6313,16 @@
       "strk": "1W"
      },
      {
-      "name": "Seattle Torrent",
-      "abbr": "SEA",
-      "gp": 2,
-      "w": 1,
-      "l": 1,
-      "otl": 0,
-      "pts": 3,
-      "gf": 12,
-      "ga": 5,
-      "strk": "1W"
-     },
-     {
       "name": "Minnesota Frost",
       "abbr": "MIN",
-      "gp": 2,
+      "gp": 3,
       "w": 1,
-      "l": 1,
+      "l": 2,
       "otl": 0,
       "pts": 3,
       "gf": 5,
       "ga": 8,
-      "strk": "1L"
+      "strk": "2L"
      },
      {
       "name": "San Jose Sea Lions",
