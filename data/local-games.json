@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:02:00-05:00",
+ "updated": "2026-12-13T14:17:01-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -3036,30 +3036,30 @@
   {
    "league": "pwhl",
    "start": "2026-12-13T14:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Minnesota Frost",
    "away": "Seattle Torrent",
    "home_abbr": "MIN",
    "away_abbr": "SEA",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Grand Casino Arena | St. Paul",
-   "note": "",
+   "note": "18:45 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/375"
   },
   {
    "league": "pwhl",
    "start": "2026-12-13T14:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Hamilton Havoc",
    "away": "Ottawa Charge",
    "home_abbr": "HAM",
    "away_abbr": "OTT",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "TD Coliseum | Hamilton",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/374"
   },
@@ -4116,6 +4116,34 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "Chuba Hubbard sets all-time Canadian NFL touchdown record",
+   "summary": "",
+   "published": "2026-12-13T14:12-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/chubby.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/chuba-hubbard-sets-all-time-canadian-nfl-touchdown-record/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Raptors’ Collin Murray-Boyles out vs. Thunder with shin contusion",
+   "summary": "",
+   "published": "2026-12-13T14:15-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/cmb-1.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-collin-murray-boyles-out-vs-thunder-with-shin-contusion/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Maple Leafs call up Akhtyamov, place Ekman-Larsson on IR",
    "summary": "",
@@ -4198,31 +4226,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Maple Leafs coach Jim Hiller loses challenge after original review of goal",
+   "league": "nfl",
+   "headline": "Chuba Hubbard sets all-time Canadian NFL touchdown record",
    "summary": "",
-   "published": "2026-12-12T21:19-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-44-1.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-coach-jim-hiller-loses-challenge-after-original-review-of-goal/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Ohio State receiver Jeremiah Smith wins Heisman Trophy",
-   "summary": "",
-   "published": "2026-12-12T20:02-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Brock-Nelson.jpg",
+   "published": "2026-12-13T14:12-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/chubby.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 0,
+   "sn_team_count": 1,
    "sport": "Football",
-   "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ohio-state-receiver-jeremiah-smith-wins-heisman-trophy/",
+   "url": "https://www.sportsnet.ca/nfl/article/chuba-hubbard-sets-all-time-canadian-nfl-touchdown-record/",
    "source": "Sportsnet"
   },
   {
@@ -5370,7 +5383,7 @@
       "otl": 2,
       "pts": 40,
       "gf": 119,
-      "ga": 92,
+      "ga": 93,
       "strk": "W1"
      },
      {
@@ -5446,7 +5459,7 @@
       "l": 13,
       "otl": 3,
       "pts": 31,
-      "gf": 113,
+      "gf": 114,
       "ga": 109,
       "strk": "W1"
      },
@@ -5536,7 +5549,7 @@
       "otl": 4,
       "pts": 30,
       "gf": 89,
-      "ga": 122,
+      "ga": 123,
       "strk": "W3"
      }
     ]
@@ -5576,7 +5589,7 @@
       "l": 14,
       "otl": 2,
       "pts": 36,
-      "gf": 111,
+      "gf": 112,
       "ga": 116,
       "strk": "L1"
      },
@@ -5968,7 +5981,7 @@
       "otl": 3,
       "pts": 33,
       "gf": 108,
-      "ga": 90,
+      "ga": 91,
       "strk": "W1"
      },
      {
@@ -6027,7 +6040,7 @@
       "l": 19,
       "otl": 0,
       "pts": 20,
-      "gf": 106,
+      "gf": 107,
       "ga": 134,
       "strk": "W2"
      },
