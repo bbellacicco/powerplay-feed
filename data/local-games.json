@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:33:00-05:00",
+ "updated": "2026-12-12T19:47:07-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -1149,13 +1149,12 @@
    "home_away": "A",
    "opponent": "Barrie Colts",
    "location": "Sadlon Arena, Barrie, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 1,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "14:58 1st",
    "links": {
-    "tickets": "https://barriecolts.ticketpro.ca/en/pages/BarrieColts_Games",
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29303/"
    }
   },
@@ -3131,7 +3130,7 @@
    "our_score": 0,
    "opp_score": 0,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "09:01 1st",
+   "note": "00:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/380"
   },
@@ -4436,19 +4435,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Braden Schneider to make Sabres debut against Ducks",
-   "summary": "",
-   "published": "2026-12-12T13:42-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/02/Braden.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/braden-schneider-to-make-sabres-debut-with-against-ducks/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "pwhl",
    "headline": "Detroit Clutch win first-ever home game over New York Sirens",
    "summary": "Hannah Bilka scored the go-ahead goal in the third period and Detroit beat the New York Sirens 3-2 on Saturday in the Clutch’s first home-opener.",
@@ -4459,32 +4445,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/detroit-clutch-win-first-ever-home-game-over-new-york-sirens/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada’s Holloway scores 30 as Alabama beats No. 7 St. John’s",
-   "summary": "",
-   "published": "2026-12-12T18:12-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Holloway.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/ncaa-mens-basketball/article/canadas-holloway-scores-30-as-alabama-beats-no-7-st-johns/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "South Carolina’s Alicia Tournebize dunks against Wofford",
-   "summary": "South Carolina’s latest dunk in a game came with a French twist: 6-foot-7 Alicia Tournebize from France threw down a two-handed jam against Wofford on Saturday.",
-   "published": "2026-12-12T18:09-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-25.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/basketball/article/south-carolinas-alicia-tournebize-dunks-against-wofford/",
    "source": "Sportsnet"
   },
   {
@@ -4511,6 +4471,71 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/tobias-harris-to-make-spurs-debut-vs-clippers/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada’s Holloway scores 30 as Alabama beats No. 7 St. John’s",
+   "summary": "",
+   "published": "2026-12-12T18:12-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Holloway.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/ncaa-mens-basketball/article/canadas-holloway-scores-30-as-alabama-beats-no-7-st-johns/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada’s Avery Howell leads Washington over Northern Colorado",
+   "summary": "",
+   "published": "2026-12-12T19:11-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/howell.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/basketball/article/canadas-avery-howell-leads-washington-over-northern-colorado/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada’s Pitt scores 25, Pacific beats Utah Valley",
+   "summary": "",
+   "published": "2026-12-12T19:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/pitt.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/article/canadas-pitt-scores-25-pacific-beats-utah-valley/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada’s Spencer Ahrens scores 23, Boise State rolls to victory",
+   "summary": "",
+   "published": "2026-12-12T17:30-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/ahrens.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/article/canadas-spencer-ahrens-scores-23-boise-state-rolls-to-victory/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "South Carolina’s Alicia Tournebize dunks against Wofford",
+   "summary": "South Carolina’s latest dunk in a game came with a French twist: 6-foot-7 Alicia Tournebize from France threw down a two-handed jam against Wofford on Saturday.",
+   "published": "2026-12-12T18:09-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-25.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/basketball/article/south-carolinas-alicia-tournebize-dunks-against-wofford/",
    "source": "Sportsnet"
   },
   {
@@ -5567,7 +5592,7 @@
       "otl": 4,
       "pts": 20,
       "gf": 79,
-      "ga": 124,
+      "ga": 125,
       "strk": "L2"
      }
     ]
@@ -5583,7 +5608,7 @@
       "l": 5,
       "otl": 1,
       "pts": 49,
-      "gf": 137,
+      "gf": 138,
       "ga": 89,
       "strk": "W5"
      },
@@ -5648,7 +5673,7 @@
       "l": 10,
       "otl": 3,
       "pts": 41,
-      "gf": 118,
+      "gf": 119,
       "ga": 94,
       "strk": "W4"
      },
@@ -5661,7 +5686,7 @@
       "otl": 2,
       "pts": 40,
       "gf": 122,
-      "ga": 95,
+      "ga": 96,
       "strk": "W3"
      },
      {
@@ -5913,7 +5938,7 @@
       "otl": 2,
       "pts": 48,
       "gf": 166,
-      "ga": 113,
+      "ga": 114,
       "strk": "W2"
      },
      {
@@ -5924,7 +5949,7 @@
       "l": 7,
       "otl": 3,
       "pts": 47,
-      "gf": 147,
+      "gf": 148,
       "ga": 72,
       "strk": "L2"
      },
@@ -5960,7 +5985,7 @@
       "l": 23,
       "otl": 3,
       "pts": 23,
-      "gf": 94,
+      "gf": 95,
       "ga": 162,
       "strk": "L1"
      },
@@ -5973,7 +5998,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 88,
-      "ga": 163,
+      "ga": 164,
       "strk": "L3"
      },
      {
@@ -6111,8 +6136,8 @@
       "l": 14,
       "otl": 2,
       "pts": 22,
-      "gf": 97,
-      "ga": 113,
+      "gf": 98,
+      "ga": 114,
       "strk": "L3"
      },
      {
@@ -6123,7 +6148,7 @@
       "l": 17,
       "otl": 3,
       "pts": 19,
-      "gf": 87,
+      "gf": 88,
       "ga": 133,
       "strk": "L6"
      },
@@ -6136,7 +6161,7 @@
       "otl": 0,
       "pts": 18,
       "gf": 101,
-      "ga": 130,
+      "ga": 131,
       "strk": "W1"
      },
      {
@@ -6147,8 +6172,8 @@
       "l": 24,
       "otl": 1,
       "pts": 3,
-      "gf": 56,
-      "ga": 185,
+      "gf": 57,
+      "ga": 186,
       "strk": "L13"
      }
     ]
@@ -6165,7 +6190,7 @@
       "otl": 1,
       "pts": 47,
       "gf": 143,
-      "ga": 63,
+      "ga": 64,
       "strk": "W4"
      },
      {
@@ -6176,7 +6201,7 @@
       "l": 2,
       "otl": 1,
       "pts": 45,
-      "gf": 135,
+      "gf": 136,
       "ga": 76,
       "strk": "L1"
      },
@@ -6188,8 +6213,8 @@
       "l": 4,
       "otl": 1,
       "pts": 43,
-      "gf": 108,
-      "ga": 65,
+      "gf": 109,
+      "ga": 66,
       "strk": "W5"
      },
      {
@@ -6236,8 +6261,8 @@
       "l": 12,
       "otl": 3,
       "pts": 29,
-      "gf": 90,
-      "ga": 100,
+      "gf": 91,
+      "ga": 101,
       "strk": "W2"
      },
      {
@@ -6248,7 +6273,7 @@
       "l": 15,
       "otl": 1,
       "pts": 21,
-      "gf": 98,
+      "gf": 99,
       "ga": 133,
       "strk": "L2"
      },
@@ -6285,7 +6310,7 @@
       "otl": 2,
       "pts": 10,
       "gf": 74,
-      "ga": 147,
+      "ga": 148,
       "strk": "L3"
      },
      {
