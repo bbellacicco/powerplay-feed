@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T23:52:53-05:00",
- "today": "2026-12-12",
+ "updated": "2026-12-13T00:07:18-05:00",
+ "today": "2026-12-13",
  "range": [
-  "2026-12-09",
-  "2026-12-15"
+  "2026-12-10",
+  "2026-12-16"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "cfl_standings": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 37
   },
   "club_news": {
    "ok": true,
@@ -111,184 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "highschool-2026-12-09-56",
-   "team": "highschool",
-   "sport": "Junior Boys Basketball",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Villanova",
-   "location": "Villanova",
-   "status": "final",
-   "our_score": 86,
-   "opp_score": 32,
-   "result": null,
-   "note": "Tier 1 · Moved from 12-8",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Holy Names",
-   "home": "Villanova"
-  },
-  {
-   "id": "highschool-2026-12-09-57",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Walkerville",
-   "location": "Walkerville",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 3,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Kennedy",
-   "home": "Walkerville"
-  },
-  {
-   "id": "highschool-2026-12-09-55",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Walkerville",
-   "location": "Walkerville",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 0,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Kennedy",
-   "home": "Walkerville"
-  },
-  {
-   "id": "highschool-2026-12-09-51",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Holy Names",
-   "location": "Central Park Athetics",
-   "status": "final",
-   "our_score": 6,
-   "opp_score": 2,
-   "result": null,
-   "note": "Tier One",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "St. Anne",
-   "home": "Holy Names"
-  },
-  {
-   "id": "highschool-2026-12-09-52",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Tecumseh Vista Academy",
-   "location": "Tecumseh Arena",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 2,
-   "result": null,
-   "note": "Tier One",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Erie Migration",
-   "home": "Tecumseh Vista Academy"
-  },
-  {
-   "id": "highschool-2026-12-09-53",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Massey",
-   "location": "Vollmer Culture and Recreation Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier Two - Non-Contact",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Leamington",
-   "home": "Massey"
-  },
-  {
-   "id": "highschool-2026-12-09-54",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-09T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Cardinal Carter",
-   "location": "Nature Fresh Farms Recreation Centre",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 1,
-   "result": null,
-   "note": "A/AA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Tecumseh Vista Academy",
-   "home": "Cardinal Carter"
-  },
-  {
-   "id": "junior-gojhl15771",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-09T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Chatham Maroons",
-   "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 3,
-   "result": "OTL",
-   "note": "OT",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15771"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
-   "id": "junior-gs2960822",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-09T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Lakeshore Canadiens",
-   "location": "Wheatley Area Arena",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 4,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960822?configuration=45"
-   },
-   "club": "Wheatley Sharks"
-  },
   {
    "id": "highschool-2026-12-10-70",
    "team": "highschool",
@@ -2213,9 +2035,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960887?configuration=45"
    },
    "club": "Essex 73's"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "junior-gojhl15795",
    "team": "junior",
@@ -2253,7 +2073,9 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960891?configuration=45"
    },
    "club": "Wheatley Sharks"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "junior-ojhl16787",
    "team": "junior",
@@ -2623,6 +2445,44 @@
  ],
  "last": [
   {
+   "id": "junior-gs2960822",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-12-09T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Lakeshore Canadiens",
+   "location": "Wheatley Area Arena",
+   "status": "final",
+   "our_score": 0,
+   "opp_score": 4,
+   "result": "L",
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960822?configuration=45"
+   },
+   "club": "Wheatley Sharks"
+  },
+  {
+   "id": "junior-gojhl15771",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-09T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Chatham Maroons",
+   "location": "Vollmer Culture R.C., LaSalle, ON",
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 3,
+   "result": "OTL",
+   "note": "OT",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15771"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
    "id": "junior-gs2960820",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -2660,44 +2520,6 @@
    }
   },
   {
-   "id": "junior-gojhl15766",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-06T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Fort Erie Meteors",
-   "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "final",
-   "our_score": 6,
-   "opp_score": 4,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15766"
-   },
-   "club": "Chatham Maroons"
-  },
-  {
-   "id": "junior-gs2960811",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-06T15:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Dresden Kings",
-   "location": "Lambton-Kent Memorial Centre",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 0,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960811?configuration=45"
-   },
-   "club": "Lakeshore Canadiens"
-  },
-  {
    "id": "junior-ojhl16752",
    "team": "junior",
    "sport": "OJHL (Jr. A)",
@@ -2715,44 +2537,6 @@
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16752"
    },
    "club": "Leamington Flyers"
-  },
-  {
-   "id": "junior-gojhl15764",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-06T14:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "London Nationals",
-   "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 1,
-   "result": "W",
-   "note": "OT",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15764"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
-   "id": "junior-gs2960787",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-04T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Dresden Kings",
-   "location": "Lambton-Kent Memorial Centre",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 4,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960787?configuration=45"
-   },
-   "club": "Wheatley Sharks"
   },
   {
    "id": "lancers-6231",
@@ -3076,36 +2860,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-09T19:00:00-05:00",
-   "status": "final",
-   "home": "Boston Fleet",
-   "away": "Ottawa Charge",
-   "home_abbr": "BOS",
-   "away_abbr": "OTT",
-   "our_score": 2,
-   "opp_score": 4,
-   "location": "Agganis Arena | Boston",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/372"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-09T22:00:00-05:00",
-   "status": "final",
-   "home": "San Jose Sea Lions",
-   "away": "Seattle Torrent",
-   "home_abbr": "SJ",
-   "away_abbr": "SEA",
-   "our_score": 5,
-   "opp_score": 1,
-   "location": "SAP Center | San Jose",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/377"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-10T22:00:00-05:00",
    "status": "final",
    "home": "Vegas Vanguards",
@@ -3223,9 +2977,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/382"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-16T19:00:00-05:00",
@@ -3240,7 +2992,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/383"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-17T19:00:00-05:00",
@@ -3450,6 +3204,36 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/394"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-27T16:00:00-05:00",
+   "status": "upcoming",
+   "home": "San Jose Sea Lions",
+   "away": "New York Sirens",
+   "home_abbr": "SJ",
+   "away_abbr": "NY",
+   "our_score": null,
+   "opp_score": null,
+   "location": "SAP Center | San Jose",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/396"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-27T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "Minnesota Frost",
+   "home_abbr": "SEA",
+   "away_abbr": "MIN",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/397"
   }
  ],
  "pro_news": [
@@ -4177,15 +3961,15 @@
  "more_news": [
   {
    "league": "nhl",
-   "headline": "Nugent-Hopkins scores OT winner as Oilers top Senators for 7th straight win",
-   "summary": "",
-   "published": "2026-12-12T22:04-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Oilers-4.jpg",
+   "headline": "Levi shines as Oilers edge Senators in playoff-like game",
+   "summary": "Devon Levi was brilliant as the Oilers and Senators played the type of game they will see in April and May. Mark Spector has the story from Edmonton’s overtime win.",
+   "published": "2026-12-12T23:57-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Levi.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
+   "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/nugent-hopkins-scores-ot-winner-as-oilers-top-senators-for-7th-straight-win/",
+   "url": "https://www.sportsnet.ca/nhl/article/levi-shines-as-oilers-edge-senators-in-playoff-like-game/",
    "source": "Sportsnet"
   },
   {
@@ -4208,12 +3992,25 @@
    "headline": "White scores two as Whitecaps punch ticket to MLS Cup final",
    "summary": "",
    "published": "2026-12-12T23:09-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/whitecaps.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/whitecaps-1.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/mls/article/white-scores-two-as-whitecaps-punch-ticket-to-mls-cup-final/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Lopes claims BMF title with knockout win over Oliveira at UFC 335",
+   "summary": "",
+   "published": "2026-12-13T00:00-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-29.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "MMA",
+   "url": "https://www.sportsnet.ca/ufc/article/lopes-claims-bmf-title-with-knockout-win-over-oliveira-at-ufc-335/",
    "source": "Sportsnet"
   },
   {
@@ -4245,19 +4042,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Lightning defenceman Hedman plays forward for first time vs. Penguins",
-   "summary": "",
-   "published": "2026-12-12T18:08-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/hedman.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/lightning-defenceman-victor-hedman-plays-forward-vs-penguins/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Ohio State receiver Jeremiah Smith wins Heisman Trophy",
    "summary": "",
@@ -4268,6 +4052,19 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ohio-state-receiver-jeremiah-smith-wins-heisman-trophy/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Campbell records 33-save shutout as Goldeneyes blank Vanguards",
+   "summary": "Olivia Knowles and Jenn Gardiner scored goals and goaltender Kristen Campbell stopped 33 shots as the Vancouver Goldeneyes used a 2-0 win to hand the expansion Vegas Vanguards their first loss on Saturday.",
+   "published": "2026-12-13T00:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-7-6.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/campbell-records-33-save-shutout-as-goldeneyes-blank-vanguards/",
    "source": "Sportsnet"
   },
   {
@@ -4443,6 +4240,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/bruins-nikita-zadorov-undergoes-surgery-for-forearm-fracture/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Lightning defenceman Hedman plays forward for first time vs. Penguins",
+   "summary": "",
+   "published": "2026-12-12T18:08-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/hedman.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/lightning-defenceman-victor-hedman-plays-forward-vs-penguins/",
    "source": "Sportsnet"
   },
   {
@@ -4642,19 +4452,6 @@
    "sn_team_count": 0,
    "sport": "",
    "url": "https://www.sportsnet.ca/olympics/article/canadas-pereira-michaud-take-pairs-bronze-medal-in-grand-prix-final/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada gets favourable draw for 2027 Women’s World Cup",
-   "summary": "Canada was pooled into Group D for the 2027 Women’s World Cup alongside China, Italy, and either South Africa or Venezuela. John Molinaro highlights how this is a favourable draw for the Canadians as they enter the tourn",
-   "published": "2026-12-11T16:50-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-33.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/womens-world-cup/article/canada-gets-favourable-draw-for-2027-womens-world-cup/",
    "source": "Sportsnet"
   },
   {
