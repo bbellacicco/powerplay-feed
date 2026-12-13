@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:32:03-05:00",
+ "updated": "2026-12-12T21:47:00-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -1130,11 +1130,11 @@
    "home_away": "A",
    "opponent": "Mooretown Flags",
    "location": "Mooretown Sports Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 0,
+   "opp_score": 3,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960868?configuration=45"
    },
@@ -1153,7 +1153,7 @@
    "our_score": 4,
    "opp_score": 1,
    "result": null,
-   "note": "19:42 3rd",
+   "note": "11:36 3rd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29303/"
    }
@@ -3128,9 +3128,9 @@
    "home_abbr": "TOR",
    "away_abbr": "BOS",
    "our_score": 1,
-   "opp_score": 0,
+   "opp_score": 1,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "03:44 3rd",
+   "note": "05:00 1st OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/380"
   },
@@ -3143,9 +3143,9 @@
    "home_abbr": "VAN",
    "away_abbr": "VGS",
    "our_score": 0,
-   "opp_score": 0,
+   "opp_score": 1,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "06:34 1st",
+   "note": "00:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
   },
@@ -5537,26 +5537,26 @@
      {
       "name": "Niagara IceDogs",
       "abbr": "NIAG",
-      "gp": 30,
+      "gp": 31,
       "w": 13,
       "l": 10,
-      "otl": 7,
-      "pts": 33,
+      "otl": 8,
+      "pts": 34,
       "gf": 103,
-      "ga": 124,
+      "ga": 125,
       "strk": "W3"
      },
      {
       "name": "North Bay Battalion",
       "abbr": "NB",
-      "gp": 29,
-      "w": 13,
+      "gp": 30,
+      "w": 14,
       "l": 13,
       "otl": 3,
-      "pts": 29,
-      "gf": 112,
+      "pts": 31,
+      "gf": 113,
       "ga": 109,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Brampton Steelheads",
@@ -5590,14 +5590,14 @@
      {
       "name": "Guelph Storm",
       "abbr": "GUE",
-      "gp": 30,
-      "w": 24,
+      "gp": 31,
+      "w": 25,
       "l": 5,
       "otl": 1,
-      "pts": 49,
+      "pts": 51,
       "gf": 140,
       "ga": 90,
-      "strk": "W5"
+      "strk": "W6"
      },
      {
       "name": "Kitchener Rangers",
@@ -5667,14 +5667,14 @@
      {
       "name": "Flint Firebirds",
       "abbr": "FLNT",
-      "gp": 30,
+      "gp": 31,
       "w": 19,
-      "l": 9,
+      "l": 10,
       "otl": 2,
       "pts": 40,
       "gf": 123,
       "ga": 98,
-      "strk": "W3"
+      "strk": "L1"
      },
      {
       "name": "Soo Greyhounds",
@@ -5770,14 +5770,14 @@
      {
       "name": "Stouffville Spirit",
       "abbr": "STO",
-      "gp": 30,
-      "w": 15,
+      "gp": 31,
+      "w": 16,
       "l": 10,
       "otl": 5,
-      "pts": 35,
-      "gf": 113,
+      "pts": 37,
+      "gf": 114,
       "ga": 91,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Aurora Tigers",
@@ -5854,14 +5854,14 @@
      {
       "name": "Toronto Warriors",
       "abbr": "TOW",
-      "gp": 32,
+      "gp": 33,
       "w": 3,
-      "l": 25,
+      "l": 26,
       "otl": 4,
       "pts": 10,
       "gf": 60,
-      "ga": 193,
-      "strk": "L17"
+      "ga": 194,
+      "strk": "L18"
      }
     ]
    },
@@ -5925,7 +5925,7 @@
       "otl": 2,
       "pts": 48,
       "gf": 168,
-      "ga": 117,
+      "ga": 118,
       "strk": "W2"
      },
      {
@@ -5936,7 +5936,7 @@
       "l": 7,
       "otl": 3,
       "pts": 47,
-      "gf": 151,
+      "gf": 152,
       "ga": 74,
       "strk": "L2"
      },
@@ -5953,6 +5953,18 @@
       "strk": "L1"
      },
      {
+      "name": "Niagara Falls Canucks",
+      "abbr": "NFC",
+      "gp": 37,
+      "w": 11,
+      "l": 23,
+      "otl": 3,
+      "pts": 25,
+      "gf": 98,
+      "ga": 165,
+      "strk": "W1"
+     },
+     {
       "name": "Georgetown Raiders",
       "abbr": "GEO",
       "gp": 36,
@@ -5965,25 +5977,13 @@
       "strk": "L2"
      },
      {
-      "name": "Niagara Falls Canucks",
-      "abbr": "NFC",
-      "gp": 36,
-      "w": 10,
-      "l": 23,
-      "otl": 3,
-      "pts": 23,
-      "gf": 98,
-      "ga": 165,
-      "strk": "L1"
-     },
-     {
       "name": "Mississauga Chargers",
       "abbr": "MIS",
-      "gp": 31,
+      "gp": 32,
       "w": 10,
       "l": 19,
-      "otl": 2,
-      "pts": 22,
+      "otl": 3,
+      "pts": 23,
       "gf": 91,
       "ga": 167,
       "strk": "L3"
@@ -6111,54 +6111,54 @@
       "l": 11,
       "otl": 5,
       "pts": 25,
-      "gf": 119,
-      "ga": 109,
+      "gf": 120,
+      "ga": 110,
       "strk": "W1"
      },
      {
       "name": "Woodstock Navy Vets",
       "abbr": "WNV",
-      "gp": 26,
-      "w": 10,
+      "gp": 27,
+      "w": 11,
       "l": 14,
       "otl": 2,
-      "pts": 22,
+      "pts": 24,
       "gf": 101,
       "ga": 117,
-      "strk": "L3"
-     },
-     {
-      "name": "London Nationals",
-      "abbr": "LON",
-      "gp": 28,
-      "w": 8,
-      "l": 17,
-      "otl": 3,
-      "pts": 19,
-      "gf": 91,
-      "ga": 138,
-      "strk": "L6"
+      "strk": "W1"
      },
      {
       "name": "Komoka Kings",
       "abbr": "KOM",
-      "gp": 28,
-      "w": 9,
+      "gp": 29,
+      "w": 10,
       "l": 19,
       "otl": 0,
-      "pts": 18,
+      "pts": 20,
       "gf": 106,
       "ga": 134,
-      "strk": "W1"
+      "strk": "W2"
+     },
+     {
+      "name": "London Nationals",
+      "abbr": "LON",
+      "gp": 29,
+      "w": 8,
+      "l": 18,
+      "otl": 3,
+      "pts": 19,
+      "gf": 91,
+      "ga": 138,
+      "strk": "L7"
      },
      {
       "name": "Sarnia Legionnaires",
       "abbr": "SAR",
-      "gp": 26,
+      "gp": 27,
       "w": 1,
       "l": 24,
-      "otl": 1,
-      "pts": 3,
+      "otl": 2,
+      "pts": 4,
       "gf": 60,
       "ga": 189,
       "strk": "L13"
@@ -6176,7 +6176,7 @@
       "l": 3,
       "otl": 1,
       "pts": 47,
-      "gf": 147,
+      "gf": 148,
       "ga": 67,
       "strk": "W4"
      },
@@ -6189,19 +6189,19 @@
       "otl": 1,
       "pts": 45,
       "gf": 139,
-      "ga": 80,
+      "ga": 81,
       "strk": "L1"
      },
      {
       "name": "Caledonia Corvairs",
       "abbr": "CAL",
-      "gp": 26,
+      "gp": 27,
       "w": 21,
       "l": 4,
-      "otl": 1,
-      "pts": 43,
+      "otl": 2,
+      "pts": 44,
       "gf": 110,
-      "ga": 67,
+      "ga": 68,
       "strk": "W5"
      },
      {
@@ -6224,8 +6224,8 @@
       "l": 6,
       "otl": 4,
       "pts": 34,
-      "gf": 106,
-      "ga": 79,
+      "gf": 107,
+      "ga": 80,
       "strk": "W3"
      },
      {
@@ -6243,14 +6243,14 @@
      {
       "name": "Pelham Panthers",
       "abbr": "PEL",
-      "gp": 28,
-      "w": 13,
+      "gp": 29,
+      "w": 14,
       "l": 12,
       "otl": 3,
-      "pts": 29,
-      "gf": 92,
+      "pts": 31,
+      "gf": 93,
       "ga": 102,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Hamilton Steel",
@@ -6339,7 +6339,7 @@
       "l": 0,
       "otl": 0,
       "pts": 5,
-      "gf": 13,
+      "gf": 14,
       "ga": 5,
       "strk": "2W"
      },
@@ -6364,7 +6364,7 @@
       "otl": 0,
       "pts": 3,
       "gf": 6,
-      "ga": 5,
+      "ga": 6,
       "strk": "1W"
      },
      {
@@ -6405,7 +6405,7 @@
       "otl": 0,
       "pts": 5,
       "gf": 7,
-      "ga": 5,
+      "ga": 6,
       "strk": "2W"
      },
      {
@@ -6428,7 +6428,7 @@
       "l": 0,
       "otl": 0,
       "pts": 3,
-      "gf": 3,
+      "gf": 4,
       "ga": 2,
       "strk": "1W"
      },
@@ -6512,6 +6512,18 @@
       "strk": "W3"
      },
      {
+      "name": "Mooretown Flags",
+      "abbr": "MOO",
+      "gp": 29,
+      "w": 14,
+      "l": 13,
+      "otl": 2,
+      "pts": 30,
+      "gf": 102,
+      "ga": 92,
+      "strk": "W2"
+     },
+     {
       "name": "Dresden Kings",
       "abbr": "DRE",
       "gp": 28,
@@ -6524,28 +6536,16 @@
       "strk": "W1"
      },
      {
-      "name": "Mooretown Flags",
-      "abbr": "MOO",
-      "gp": 28,
-      "w": 13,
-      "l": 13,
-      "otl": 2,
-      "pts": 28,
-      "gf": 99,
-      "ga": 92,
-      "strk": "W1"
-     },
-     {
       "name": "Wheatley Sharks",
       "abbr": "WHE",
-      "gp": 26,
+      "gp": 27,
       "w": 8,
-      "l": 16,
+      "l": 17,
       "otl": 2,
       "pts": 18,
       "gf": 75,
-      "ga": 108,
-      "strk": "L3"
+      "ga": 111,
+      "strk": "L4"
      },
      {
       "name": "Amherstburg Admirals",
