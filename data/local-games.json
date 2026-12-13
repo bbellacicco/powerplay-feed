@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:32:03-05:00",
+ "updated": "2026-12-12T23:52:53-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -3121,21 +3121,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-12T21:00:00-05:00",
-   "status": "live",
-   "home": "Vancouver Goldeneyes",
-   "away": "Vegas Vanguards",
-   "home_abbr": "VAN",
-   "away_abbr": "VGS",
-   "our_score": 0,
-   "opp_score": 2,
-   "location": "Pacific Coliseum | Vancouver",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/381"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-12T12:00:00-05:00",
    "status": "final",
    "home": "Detroit Clutch",
@@ -3178,6 +3163,21 @@
    "note": "OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/380"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-12T21:00:00-05:00",
+   "status": "final",
+   "home": "Vancouver Goldeneyes",
+   "away": "Vegas Vanguards",
+   "home_abbr": "VAN",
+   "away_abbr": "VGS",
+   "our_score": 0,
+   "opp_score": 2,
+   "location": "Pacific Coliseum | Vancouver",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/381"
   },
   {
    "league": "pwhl",
@@ -4393,6 +4393,21 @@
   },
   {
    "league": "nhl",
+   "headline": "Maple Leafs’ Nylander ends long goal drought in Toronto’s OT triumph",
+   "summary": "William Nylander had the puck on his stick in prime shooting position. In the midst of a brutal offensive downturn, the Maple Leafs winger took a beat, changed the angle and coolly slid a shot home.",
+   "published": "2026-12-12T23:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-4-5.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-nylander-ends-long-goal-drought-in-torontos-ot-triumph/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Panthers’ Matthew Tkachuk exits vs. Red Wings with upper-body injury",
    "summary": "",
    "published": "2026-12-12T21:17-05:00",
@@ -4431,34 +4446,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "‘They are so committed’: Oilers’ McDavid, Draisaitl set tone off the ice",
-   "summary": "As McDavid prepares to join Draisaitl in his 30s in about a month’s time, how far have they come as leaders?",
-   "published": "2026-12-11T16:45-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/McDavid-Draisaitl-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/they-are-so-committed-oilers-mcdavid-draisaitl-set-tone-off-the-ice/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Four Thoughts: On Connor McDavid’s brain, solving slumping scorers and more",
-   "summary": "Why is Connor McDavid’s rush goals so good? And what can Cole Caufield and William Nylander do to break out of painful slumps? Justin Bourne has some thoughts.",
-   "published": "2026-12-11T15:26-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/oilers-3.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 3,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/four-thoughts-on-connor-mcdavids-brain-solving-slumping-scorers-and-more/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "pwhl",
    "headline": "Detroit Clutch win first-ever home game over New York Sirens",
    "summary": "Hannah Bilka scored the go-ahead goal in the third period and Detroit beat the New York Sirens 3-2 on Saturday in the Clutch’s first home-opener.",
@@ -4469,6 +4456,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/detroit-clutch-win-first-ever-home-game-over-new-york-sirens/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Strickland, Imavov to headline UFC 337; UFC heading to Japan in March",
+   "summary": "",
+   "published": "2026-12-12T23:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/two-time-ufc-middleweight-champion-sean-strickland.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "MMA",
+   "url": "https://www.sportsnet.ca/ufc/article/strickland-imavov-to-headline-ufc-337-ufc-heading-to-japan-in-march/",
    "source": "Sportsnet"
   },
   {
@@ -6425,16 +6425,28 @@
     "group": "Western Conference",
     "teams": [
      {
-      "name": "Vegas Vanguards",
-      "abbr": "VGS",
+      "name": "Vancouver Goldeneyes",
+      "abbr": "VAN",
       "gp": 2,
       "w": 2,
       "l": 0,
       "otl": 0,
+      "pts": 6,
+      "gf": 5,
+      "ga": 2,
+      "strk": "2W"
+     },
+     {
+      "name": "Vegas Vanguards",
+      "abbr": "VGS",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
+      "otl": 0,
       "pts": 5,
       "gf": 7,
       "ga": 7,
-      "strk": "2W"
+      "strk": "1L"
      },
      {
       "name": "Detroit Clutch",
@@ -6446,18 +6458,6 @@
       "pts": 4,
       "gf": 7,
       "ga": 7,
-      "strk": "1W"
-     },
-     {
-      "name": "Vancouver Goldeneyes",
-      "abbr": "VAN",
-      "gp": 1,
-      "w": 1,
-      "l": 0,
-      "otl": 0,
-      "pts": 3,
-      "gf": 5,
-      "ga": 2,
       "strk": "1W"
      },
      {
