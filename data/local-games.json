@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:32:10-05:00",
+ "updated": "2026-12-13T17:47:00-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -1007,11 +1007,11 @@
    "home_away": "H",
    "opponent": "Hamilton Steel",
    "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 0,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 1st",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
    },
@@ -4102,21 +4102,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Raptors’ Collin Murray-Boyles out vs. Thunder with shin contusion",
-   "summary": "",
-   "published": "2026-12-13T14:15-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/cmb-1.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-collin-murray-boyles-out-vs-thunder-with-shin-contusion/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Maple Leafs call up Akhtyamov, place Ekman-Larsson on IR",
    "summary": "",
@@ -4145,6 +4130,32 @@
    "source": "Sportsnet"
   },
   {
+   "league": "pwhl",
+   "headline": "Charge spoil Havoc’s home opener with shootout win",
+   "summary": "",
+   "published": "2026-12-13T17:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177436966.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/charge-spoil-havocs-home-debut-with-shootout-win/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Lindsey Vonn announces she has cancer cells removed from under her eyelid",
+   "summary": "Lindsey Vonn announced on social media Sunday that she underwent surgery to have cancerous cells removed from underneath her eyelid.",
+   "published": "2026-12-13T17:28-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-92.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Olympics",
+   "url": "https://www.sportsnet.ca/olympics/article/lindsey-vonn-announces-she-has-cancer-cells-removed-from-under-her-eyelid/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Canada’s Adam Svensson narrowly misses PGA Tour card at Q School",
    "summary": "",
@@ -4168,19 +4179,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/original-proposal-was-for-this-to-be-gary-bettmans-final-year-as-commissioner/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "White scores two as Whitecaps punch ticket to MLS Cup final",
-   "summary": "",
-   "published": "2026-12-12T23:09-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/whitecaps-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/mls/article/white-scores-two-as-whitecaps-punch-ticket-to-mls-cup-final/",
    "source": "Sportsnet"
   },
   {
@@ -4261,6 +4259,19 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/report-lions-jahmyr-gibbs-unlikely-to-play-vs-titans/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "White scores two as Whitecaps punch ticket to MLS Cup final",
+   "summary": "",
+   "published": "2026-12-12T23:09-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/whitecaps-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/mls/article/white-scores-two-as-whitecaps-punch-ticket-to-mls-cup-final/",
    "source": "Sportsnet"
   },
   {
@@ -5762,6 +5773,18 @@
     "group": "West Conference",
     "teams": [
      {
+      "name": "King Rebellion",
+      "abbr": "KNG",
+      "gp": 35,
+      "w": 28,
+      "l": 4,
+      "otl": 3,
+      "pts": 59,
+      "gf": 150,
+      "ga": 70,
+      "strk": "W6"
+     },
+     {
       "name": "Milton Menace",
       "abbr": "MIL",
       "gp": 34,
@@ -5772,18 +5795,6 @@
       "gf": 144,
       "ga": 66,
       "strk": "W9"
-     },
-     {
-      "name": "King Rebellion",
-      "abbr": "KNG",
-      "gp": 34,
-      "w": 27,
-      "l": 4,
-      "otl": 3,
-      "pts": 57,
-      "gf": 150,
-      "ga": 70,
-      "strk": "W5"
      },
      {
       "name": "Collingwood Blues",
@@ -5872,14 +5883,14 @@
      {
       "name": "Mississauga Chargers",
       "abbr": "MIS",
-      "gp": 32,
+      "gp": 33,
       "w": 10,
-      "l": 19,
+      "l": 20,
       "otl": 3,
       "pts": 23,
       "gf": 92,
       "ga": 174,
-      "strk": "L3"
+      "strk": "L4"
      },
      {
       "name": "Buffalo Jr. Sabres",
