@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:31:59-05:00",
+ "updated": "2026-12-13T00:47:05-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -50,8 +50,8 @@
    "count": 9
   },
   "highschool": {
-   "ok": true,
-   "count": 185
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   "sheet": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 38
+   "count": 37
   },
   "club_news": {
    "ok": true,
@@ -2177,766 +2177,6 @@
  ],
  "ahead": [
   {
-   "id": "highschool-2026-12-17-147",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-17T01:01:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Villanova",
-   "location": "Vollmer Culture and Recreation Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier One · Mayor\\'s Cup",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Sandwich",
-   "home": "Villanova"
-  },
-  {
-   "id": "highschool-2026-12-17-148",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-17T12:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Villanova",
-   "location": "Vollmer Culture and Recreation Complex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "AAA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Sandwich",
-   "home": "Villanova"
-  },
-  {
-   "id": "highschool-2026-12-17-149",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-17T12:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Essex",
-   "location": "Essex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "A/AA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Erie Migration",
-   "home": "Essex"
-  },
-  {
-   "id": "highschool-2026-12-17-150",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-17T14:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Essex",
-   "location": "Essex Centre Sports Complex (Bowl)",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier One · Repko Cup - Special",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Erie Migration",
-   "home": "Essex"
-  },
-  {
-   "id": "highschool-2026-12-17-151",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T15:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Westview Freedom Academy",
-   "location": "Westview Freedom Academy",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Group 3",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Windsor Islamic",
-   "home": "Westview Freedom Academy"
-  },
-  {
-   "id": "highschool-2026-12-17-152",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Ste. Cecile",
-   "location": "Ste. Cecile",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 3",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "UMEI",
-   "home": "Ste. Cecile"
-  },
-  {
-   "id": "highschool-2026-12-17-153",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Windsor Islamic",
-   "location": "Windsor Islamic",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 3",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Westview Freedom Academy",
-   "home": "Windsor Islamic"
-  },
-  {
-   "id": "highschool-2026-12-17-154",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Erie Migration",
-   "location": "Erie Migration",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Riverside",
-   "home": "Erie Migration"
-  },
-  {
-   "id": "highschool-2026-12-17-155",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Holy Names",
-   "location": "Holy Names",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "L'Essor",
-   "home": "Holy Names"
-  },
-  {
-   "id": "highschool-2026-12-17-156",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Lajeunesse",
-   "location": "Lajeunesse",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Belle River",
-   "home": "Lajeunesse"
-  },
-  {
-   "id": "highschool-2026-12-17-157",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "St. Joseph's",
-   "location": "St. Joseph's",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Sandwich",
-   "home": "St. Joseph's"
-  },
-  {
-   "id": "highschool-2026-12-17-158",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Brennan",
-   "location": "Brennan",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Massey",
-   "home": "Brennan"
-  },
-  {
-   "id": "highschool-2026-12-17-159",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Tecumseh Vista Academy",
-   "location": "Tecumseh Vista Academy",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Walkerville",
-   "home": "Tecumseh Vista Academy"
-  },
-  {
-   "id": "highschool-2026-12-17-160",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Herman",
-   "location": "Herman",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2 · Sr Only",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Cardinal Carter",
-   "home": "Herman"
-  },
-  {
-   "id": "highschool-2026-12-17-161",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Kennedy",
-   "location": "Kennedy",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Catholic Central",
-   "home": "Kennedy"
-  },
-  {
-   "id": "highschool-2026-12-17-162",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "North Star",
-   "location": "North Star",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Assumption",
-   "home": "North Star"
-  },
-  {
-   "id": "highschool-2026-12-17-163",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Essex",
-   "location": "Essex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Leamington",
-   "home": "Essex"
-  },
-  {
-   "id": "highschool-2026-12-17-164",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "St. Anne",
-   "location": "St. Anne",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Herman",
-   "home": "St. Anne"
-  },
-  {
-   "id": "highschool-2026-12-17-165",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Assumption",
-   "location": "Assumption School",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Lajeunesse",
-   "home": "Assumption"
-  },
-  {
-   "id": "highschool-2026-12-17-166",
-   "team": "highschool",
-   "sport": "Junior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "L'Essor",
-   "location": "L'Essor",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Essex",
-   "home": "L'Essor"
-  },
-  {
-   "id": "highschool-2026-12-17-167",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Leamington",
-   "location": "Leamington District Secondary School",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Cardinal Carter",
-   "home": "Leamington"
-  },
-  {
-   "id": "highschool-2026-12-17-168",
-   "team": "highschool",
-   "sport": "Junior Boys Basketball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Riverside",
-   "location": "Riverside",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Villanova",
-   "home": "Riverside"
-  },
-  {
-   "id": "highschool-2026-12-17-169",
-   "team": "highschool",
-   "sport": "Senior Girls Volleyball",
-   "start": "2026-12-17T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "UMEI",
-   "location": "UMEI",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Group 3",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Ste. Cecile",
-   "home": "UMEI"
-  },
-  {
-   "id": "highschool-2026-12-17-170",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T16:45:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Walkerville",
-   "location": "Walkerville",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2 · Sr Only",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Essex",
-   "home": "Walkerville"
-  },
-  {
-   "id": "highschool-2026-12-17-171",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Erie Migration",
-   "location": "Erie Migration",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Riverside",
-   "home": "Erie Migration"
-  },
-  {
-   "id": "highschool-2026-12-17-172",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "St. Joseph's",
-   "location": "St. Joseph's",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Sandwich",
-   "home": "St. Joseph's"
-  },
-  {
-   "id": "highschool-2026-12-17-173",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Lajeunesse",
-   "location": "Lajeunesse",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Belle River",
-   "home": "Lajeunesse"
-  },
-  {
-   "id": "highschool-2026-12-17-174",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Holy Names",
-   "location": "Holy Names",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "L'Essor",
-   "home": "Holy Names"
-  },
-  {
-   "id": "highschool-2026-12-17-175",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "North Star",
-   "location": "North Star",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Assumption",
-   "home": "North Star"
-  },
-  {
-   "id": "highschool-2026-12-17-176",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Kennedy",
-   "location": "Kennedy",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Catholic Central",
-   "home": "Kennedy"
-  },
-  {
-   "id": "highschool-2026-12-17-177",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Brennan",
-   "location": "Brennan",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Massey",
-   "home": "Brennan"
-  },
-  {
-   "id": "highschool-2026-12-17-178",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Tecumseh Vista Academy",
-   "location": "Tecumseh Vista Academy",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Walkerville",
-   "home": "Tecumseh Vista Academy"
-  },
-  {
-   "id": "highschool-2026-12-17-179",
-   "team": "highschool",
-   "sport": "Junior Girls Volleyball",
-   "start": "2026-12-17T17:20:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Essex",
-   "location": "Essex",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Leamington",
-   "home": "Essex"
-  },
-  {
-   "id": "highschool-2026-12-17-180",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T17:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Riverside",
-   "location": "Riverside",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Villanova",
-   "home": "Riverside"
-  },
-  {
-   "id": "highschool-2026-12-17-181",
-   "team": "highschool",
-   "sport": "Junior Boys Basketball",
-   "start": "2026-12-17T17:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Leamington",
-   "location": "Leamington",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Cardinal Carter",
-   "home": "Leamington"
-  },
-  {
-   "id": "highschool-2026-12-17-182",
-   "team": "highschool",
-   "sport": "Senior Boys Basketball",
-   "start": "2026-12-17T17:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Belle River",
-   "location": "Belle River",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 2 · Sr Only",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Maranatha",
-   "home": "Belle River"
-  },
-  {
-   "id": "highschool-2026-12-17-183",
-   "team": "highschool",
-   "sport": "Junior Boys Basketball",
-   "start": "2026-12-17T17:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "St. Anne",
-   "location": "St. Anne",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Herman",
-   "home": "St. Anne"
-  },
-  {
-   "id": "highschool-2026-12-17-184",
-   "team": "highschool",
-   "sport": "Junior Boys Basketball",
-   "start": "2026-12-17T17:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Assumption",
-   "location": "Assumption School",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier 1",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Lajeunesse",
-   "home": "Assumption"
-  },
-  {
    "id": "junior-ojhl16787",
    "team": "junior",
    "sport": "OJHL (Jr. A)",
@@ -4834,17 +4074,17 @@
   },
   {
    "league": "nhl",
-   "headline": "John Tavares scores in overtime, Maple Leafs top Golden Knights",
-   "summary": "",
-   "published": "2026-12-12T22:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/maple-leafs.jpg",
+   "headline": "‘An adrenaline rush’: Maple Leafs deliver fans an emotional win over Vegas",
+   "summary": "Deliver an honest effort, finish a check, drive for a loose puck, kill a critical penalty, stick up for a goalie … and the whole barn will fall into your palm. On Saturday, that’s exactly what happened for the Maple Leaf",
+   "published": "2026-12-13T00:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/leafs-3.jpg",
    "video": false,
    "teams": [
     "Toronto Maple Leafs"
    ],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/john-tavares-scores-in-overtime-maple-leafs-top-golden-knights/",
+   "url": "https://www.sportsnet.ca/nhl/article/an-adrenaline-rush-maple-leafs-deliver-fans-an-emotional-win-over-vegas/",
    "source": "Sportsnet"
   },
   {
@@ -4861,26 +4101,11 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "‘An adrenaline rush’: Maple Leafs deliver fans an emotional win over Vegas",
-   "summary": "Deliver an honest effort, finish a check, drive for a loose puck, kill a critical penalty, stick up for a goalie … and the whole barn will fall into your palm. On Saturday, that’s exactly what happened for the Maple Leaf",
-   "published": "2026-12-13T00:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/leafs-3.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/an-adrenaline-rush-maple-leafs-deliver-fans-an-emotional-win-over-vegas/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "UFC 335 takeaways: Lopes claims BMF title, Pereira earns title shot",
    "summary": "It was an action-packed UFC 335, which saw Diego Lopes claim the BMF title and Alex Pereira earn another title shot. Adam Martin has all the biggest takeaways from the final UFC card of 2026.",
    "published": "2026-12-13T00:00-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-29.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/lopes_diego1280.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
@@ -4943,6 +4168,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Nylander snaps goalless streak as Maple Leafs’ offence finds progress",
+   "summary": "William Nylander was feeling the weight of these continued goose eggs — all he could do was push forward. Saturday night, with the hometown crowd at his back, he finally broke free.",
+   "published": "2026-12-12T23:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-42.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-nylander-ends-long-goal-drought-in-torontos-ot-triumph/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "pwhl",
    "headline": "Sceptres fall to visiting Fleet in shootout",
    "summary": "",
@@ -4992,19 +4232,6 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/jets-give-up-three-unanswered-goals-in-loss-to-wild/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "pwhl",
-   "headline": "Dubois, Desbiens lift defending champion Victoire past Sea Lions",
-   "summary": "",
-   "published": "2026-12-12T16:56-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177431004.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/pwhl/article/dubois-desbiens-lift-defending-champion-victoire-past-sea-lions/",
    "source": "Sportsnet"
   },
   {
@@ -5065,21 +4292,6 @@
   },
   {
    "league": "nhl",
-   "headline": "Maple Leafs’ Nylander ends long goal drought in Toronto’s OT triumph",
-   "summary": "William Nylander had the puck on his stick in prime shooting position. In the midst of a brutal offensive downturn, the Maple Leafs winger took a beat, changed the angle and coolly slid a shot home.",
-   "published": "2026-12-12T23:48-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-4-5.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-nylander-ends-long-goal-drought-in-torontos-ot-triumph/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
    "headline": "Panthers’ Matthew Tkachuk exits vs. Red Wings with upper-body injury",
    "summary": "",
    "published": "2026-12-12T21:17-05:00",
@@ -5132,6 +4344,19 @@
   },
   {
    "league": "pwhl",
+   "headline": "Dubois, Desbiens lift defending champion Victoire past Sea Lions",
+   "summary": "",
+   "published": "2026-12-12T16:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177431004.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/dubois-desbiens-lift-defending-champion-victoire-past-sea-lions/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "pwhl",
    "headline": "Detroit Clutch win first-ever home game over New York Sirens",
    "summary": "Hannah Bilka scored the go-ahead goal in the third period and Detroit beat the New York Sirens 3-2 on Saturday in the Clutch’s first home-opener.",
    "published": "2026-12-12T15:28-05:00",
@@ -5173,6 +4398,21 @@
   },
   {
    "league": "nba",
+   "headline": "Barrett staying ‘out of Scottie’s way’ as he reintegrates into Raptors lineup",
+   "summary": "RJ Barrett had the best seat in the house as Scottie Barnes blossomed into an MVP candidate, and he came away with an important lesson: “Stay out of Scottie’s way.” Sportsnet’s Kai Gammage has more on how the two Raptors",
+   "published": "2026-12-12T14:50-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/rj-scott.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/barrett-staying-out-of-scotties-way-as-he-reintegrates-into-raptors-lineup/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
    "headline": "Raptors’ Murray-Boyles listed as questionable vs. Thunder",
    "summary": "",
    "published": "2026-12-12T17:24-05:00",
@@ -5184,6 +4424,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/raptors-murray-boyles-listed-as-questionable-vs-thunder/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "NBA Roundup: Heat hand Knicks sixth loss in last seven games",
+   "summary": "Giannis Antetokounmpo scored 23 points, including a huge three-pointer for Miami with 2:01 left to halt a New York rally, and the Heat beat the Knicks 104-98 on Saturday night to drop the defending NBA champions to 1-6 i",
+   "published": "2026-12-13T00:30-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-8-5.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/nba-roundup-heat-hand-knicks-sixth-loss-in-last-seven-games/",
    "source": "Sportsnet"
   },
   {
@@ -5301,32 +4554,6 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/report-qb-drew-mestemaker-potential-no-1-pick-entering-nfl-draft/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Premier League Roundup: Wild week at Man City continues with chaotic draw",
-   "summary": "",
-   "published": "2026-12-12T12:15-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/morgan-rogers.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/premier-league/article/premier-league-roundup-liverpool-held-to-draw-as-brentford-newcastle-earn-wins/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada’s Pereira, Michaud take pairs bronze medal in Grand Prix final",
-   "summary": "Canadian figure skating pair Lia Pereira and Trennt Michaud closed out the Grand Prix season with a bronze medal Saturday in China.",
-   "published": "2026-12-12T13:08-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-61.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/olympics/article/canadas-pereira-michaud-take-pairs-bronze-medal-in-grand-prix-final/",
    "source": "Sportsnet"
   },
   {
