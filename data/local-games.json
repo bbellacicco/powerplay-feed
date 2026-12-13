@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:17:07-05:00",
+ "updated": "2026-12-12T22:38:00-05:00",
  "today": "2026-12-12",
  "range": [
   "2026-12-09",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -3130,24 +3130,9 @@
    "our_score": 0,
    "opp_score": 2,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "10:41 2nd",
+   "note": "00:00 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/381"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-12T19:00:00-05:00",
-   "status": "live",
-   "home": "Toronto Sceptres",
-   "away": "Boston Fleet",
-   "home_abbr": "TOR",
-   "away_abbr": "BOS",
-   "our_score": 2,
-   "opp_score": 1,
-   "location": "Coca-Cola Coliseum | Toronto",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/380"
   },
   {
    "league": "pwhl",
@@ -3178,6 +3163,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/379"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-12T19:00:00-05:00",
+   "status": "final",
+   "home": "Toronto Sceptres",
+   "away": "Boston Fleet",
+   "home_abbr": "TOR",
+   "away_abbr": "BOS",
+   "our_score": 2,
+   "opp_score": 1,
+   "location": "Coca-Cola Coliseum | Toronto",
+   "note": "OT",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/380"
   },
   {
    "league": "pwhl",
@@ -4243,19 +4243,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Panthers’ Matthew Tkachuk exits vs. Red Wings with upper-body injury",
-   "summary": "",
-   "published": "2026-12-12T21:17-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Matthew-Tkachuk.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/panthers-matthew-tkachuk-exits-vs-red-wings-with-upper-body-injury/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Ohio State receiver Jeremiah Smith wins Heisman Trophy",
    "summary": "",
@@ -4266,6 +4253,19 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ohio-state-receiver-jeremiah-smith-wins-heisman-trophy/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "pwhl",
+   "headline": "Sceptres fall to visiting Fleet in shootout",
+   "summary": "",
+   "published": "2026-12-12T22:27-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/sceptres-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/sceptres-fall-to-visiting-fleet-in-shootout/",
    "source": "Sportsnet"
   },
   {
@@ -4361,6 +4361,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/red-wings-hold-edvinsson-out-vs-panthers/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Panthers’ Matthew Tkachuk exits vs. Red Wings with upper-body injury",
+   "summary": "",
+   "published": "2026-12-12T21:17-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Matthew-Tkachuk.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/panthers-matthew-tkachuk-exits-vs-red-wings-with-upper-body-injury/",
    "source": "Sportsnet"
   },
   {
@@ -5904,28 +5917,28 @@
       "strk": "W5"
      },
      {
+      "name": "Toronto Patriots",
+      "abbr": "PAT",
+      "gp": 33,
+      "w": 23,
+      "l": 7,
+      "otl": 3,
+      "pts": 49,
+      "gf": 153,
+      "ga": 74,
+      "strk": "W1"
+     },
+     {
       "name": "Burlington Cougars",
       "abbr": "BUR",
-      "gp": 35,
+      "gp": 36,
       "w": 23,
-      "l": 10,
+      "l": 11,
       "otl": 2,
       "pts": 48,
       "gf": 168,
       "ga": 119,
-      "strk": "W2"
-     },
-     {
-      "name": "Toronto Patriots",
-      "abbr": "PAT",
-      "gp": 32,
-      "w": 22,
-      "l": 7,
-      "otl": 3,
-      "pts": 47,
-      "gf": 153,
-      "ga": 74,
-      "strk": "L2"
+      "strk": "L1"
      },
      {
       "name": "Oakville Blades",
@@ -6321,13 +6334,25 @@
      {
       "name": "Toronto Sceptres",
       "abbr": "TOR",
-      "gp": 2,
+      "gp": 3,
       "w": 2,
       "l": 0,
+      "otl": 1,
+      "pts": 6,
+      "gf": 14,
+      "ga": 6,
+      "strk": "1L"
+     },
+     {
+      "name": "Boston Fleet",
+      "abbr": "BOS",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
       "otl": 0,
       "pts": 5,
-      "gf": 14,
-      "ga": 5,
+      "gf": 7,
+      "ga": 6,
       "strk": "2W"
      },
      {
@@ -6341,18 +6366,6 @@
       "gf": 5,
       "ga": 4,
       "strk": "1L"
-     },
-     {
-      "name": "Boston Fleet",
-      "abbr": "BOS",
-      "gp": 2,
-      "w": 1,
-      "l": 1,
-      "otl": 0,
-      "pts": 3,
-      "gf": 6,
-      "ga": 6,
-      "strk": "1W"
      },
      {
       "name": "Ottawa Charge",
