@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:06:41-05:00",
+ "updated": "2026-12-13T21:17:04-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -1007,11 +1007,11 @@
    "home_away": "H",
    "opponent": "Hamilton Steel",
    "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 2,
    "opp_score": 1,
-   "result": null,
-   "note": "Unofficial Final",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
    },
@@ -5639,21 +5639,21 @@
       "l": 8,
       "otl": 2,
       "pts": 50,
-      "gf": 152,
+      "gf": 153,
       "ga": 98,
       "strk": "L3"
      },
      {
       "name": "Wellington Dukes",
       "abbr": "WEL",
-      "gp": 32,
+      "gp": 33,
       "w": 19,
-      "l": 9,
+      "l": 10,
       "otl": 4,
       "pts": 42,
       "gf": 134,
       "ga": 102,
-      "strk": "L2"
+      "strk": "L3"
      },
      {
       "name": "Newmarket Hurricanes",
@@ -5682,14 +5682,14 @@
      {
       "name": "Aurora Tigers",
       "abbr": "AUR",
-      "gp": 32,
-      "w": 17,
+      "gp": 33,
+      "w": 18,
       "l": 15,
       "otl": 0,
-      "pts": 34,
+      "pts": 36,
       "gf": 111,
       "ga": 110,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Trenton Golden Hawks",
@@ -5760,7 +5760,7 @@
       "otl": 4,
       "pts": 10,
       "gf": 61,
-      "ga": 200,
+      "ga": 201,
       "strk": "L18"
      }
     ]
@@ -5928,8 +5928,20 @@
       "otl": 0,
       "pts": 48,
       "gf": 170,
-      "ga": 66,
+      "ga": 67,
       "strk": "W7"
+     },
+     {
+      "name": "Chatham Maroons",
+      "abbr": "CHA",
+      "gp": 27,
+      "w": 22,
+      "l": 5,
+      "otl": 0,
+      "pts": 44,
+      "gf": 122,
+      "ga": 71,
+      "strk": "W11"
      },
      {
       "name": "St. Thomas Stars",
@@ -5942,18 +5954,6 @@
       "gf": 121,
       "ga": 76,
       "strk": "W1"
-     },
-     {
-      "name": "Chatham Maroons",
-      "abbr": "CHA",
-      "gp": 26,
-      "w": 21,
-      "l": 5,
-      "otl": 0,
-      "pts": 42,
-      "gf": 122,
-      "ga": 71,
-      "strk": "W10"
      },
      {
       "name": "LaSalle Vipers",
@@ -5980,6 +5980,18 @@
       "strk": "W2"
      },
      {
+      "name": "Elmira Sugar Kings",
+      "abbr": "ELM",
+      "gp": 29,
+      "w": 16,
+      "l": 12,
+      "otl": 1,
+      "pts": 33,
+      "gf": 116,
+      "ga": 107,
+      "strk": "W2"
+     },
+     {
       "name": "Stratford Warriors",
       "abbr": "SFD",
       "gp": 25,
@@ -5987,33 +5999,21 @@
       "l": 8,
       "otl": 3,
       "pts": 31,
-      "gf": 88,
+      "gf": 89,
       "ga": 82,
-      "strk": "W1"
-     },
-     {
-      "name": "Elmira Sugar Kings",
-      "abbr": "ELM",
-      "gp": 28,
-      "w": 15,
-      "l": 12,
-      "otl": 1,
-      "pts": 31,
-      "gf": 116,
-      "ga": 107,
       "strk": "W1"
      },
      {
       "name": "Strathroy Rockets",
       "abbr": "SRY",
-      "gp": 27,
+      "gp": 28,
       "w": 11,
-      "l": 11,
+      "l": 12,
       "otl": 5,
       "pts": 27,
       "gf": 121,
       "ga": 115,
-      "strk": "W2"
+      "strk": "L1"
      },
      {
       "name": "Woodstock Navy Vets",
@@ -6137,7 +6137,7 @@
       "otl": 4,
       "pts": 32,
       "gf": 95,
-      "ga": 78,
+      "ga": 79,
       "strk": "L2"
      },
      {
@@ -6160,21 +6160,21 @@
       "l": 15,
       "otl": 1,
       "pts": 23,
-      "gf": 107,
+      "gf": 108,
       "ga": 140,
       "strk": "W1"
      },
      {
       "name": "Hamilton Steel",
       "abbr": "HAM",
-      "gp": 30,
+      "gp": 31,
       "w": 9,
-      "l": 17,
+      "l": 18,
       "otl": 4,
       "pts": 22,
       "gf": 103,
       "ga": 133,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Stoney Creek Generals",
