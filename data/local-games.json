@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:47:03-05:00",
+ "updated": "2026-12-13T21:06:41-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -989,11 +989,11 @@
    "home_away": "A",
    "opponent": "Oshawa Generals",
    "location": "Tribute Communities Centre, Oshawa",
-   "status": "live",
+   "status": "final",
    "our_score": 3,
    "opp_score": 2,
-   "result": null,
-   "note": "End of Game",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29309/"
    }
@@ -1009,9 +1009,9 @@
    "location": "Chatham Memorial Arena, Chatham, ON",
    "status": "live",
    "our_score": 2,
-   "opp_score": 0,
+   "opp_score": 1,
    "result": null,
-   "note": "11:28 3rd",
+   "note": "Unofficial Final",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
    },
@@ -1026,11 +1026,11 @@
    "home_away": "A",
    "opponent": "Blenheim Blades",
    "location": "Blenheim Memorial Arena",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 2,
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960884?configuration=45"
    },
@@ -4340,6 +4340,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Canada opens training camp ahead of world junior men’s hockey championship",
+   "summary": "",
+   "published": "2026-12-13T20:51-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/canada-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/canadian-team-opens-training-camp-ahead-of-world-junior-mens-hockey-championship/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Maple Leafs’ Ben Danford makes NHL debut vs. Ducks",
    "summary": "",
@@ -4501,34 +4514,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/franz-wagner-suffered-sprained-ankle-to-be-reevaluated-in-7-to-10-days/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Report: Spurs’ De’Aaron Fox out several weeks with hamstring strain",
-   "summary": "",
-   "published": "2026-12-13T17:13-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-34.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/report-spurs-deaaron-fox-out-several-weeks-with-hamstring-strain/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "‘Window shopping’ paying off for Raptors’ Jamison Battle",
-   "summary": "Jamison Battle’s off-ball movement and accurate shooting make him a point guard’s best friend. Michael Grange details how the undrafted sharpshooter has carved out a promising career.",
-   "published": "2026-12-12T08:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Battle.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/window-shopping-paying-off-for-raptors-jamison-battle/",
    "source": "Sportsnet"
   },
   {
@@ -5423,14 +5408,14 @@
      {
       "name": "Oshawa Generals",
       "abbr": "OSH",
-      "gp": 31,
+      "gp": 32,
       "w": 9,
-      "l": 16,
+      "l": 17,
       "otl": 6,
       "pts": 24,
       "gf": 91,
       "ga": 124,
-      "strk": "L1"
+      "strk": "L2"
      }
     ]
    },
@@ -5570,14 +5555,14 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 33,
-      "w": 20,
+      "gp": 34,
+      "w": 21,
       "l": 10,
       "otl": 3,
-      "pts": 43,
+      "pts": 45,
       "gf": 125,
       "ga": 97,
-      "strk": "W5"
+      "strk": "W6"
      },
      {
       "name": "Flint Firebirds",
@@ -5654,7 +5639,7 @@
       "l": 8,
       "otl": 2,
       "pts": 50,
-      "gf": 148,
+      "gf": 152,
       "ga": 98,
       "strk": "L3"
      },
@@ -5775,7 +5760,7 @@
       "otl": 4,
       "pts": 10,
       "gf": 61,
-      "ga": 196,
+      "ga": 200,
       "strk": "L18"
      }
     ]
@@ -5967,7 +5952,7 @@
       "otl": 0,
       "pts": 42,
       "gf": 122,
-      "ga": 70,
+      "ga": 71,
       "strk": "W10"
      },
      {
@@ -6014,7 +5999,7 @@
       "l": 12,
       "otl": 1,
       "pts": 31,
-      "gf": 115,
+      "gf": 116,
       "ga": 107,
       "strk": "W1"
      },
@@ -6027,7 +6012,7 @@
       "otl": 5,
       "pts": 27,
       "gf": 121,
-      "ga": 114,
+      "ga": 115,
       "strk": "W2"
      },
      {
@@ -6098,14 +6083,14 @@
      {
       "name": "Fort Erie Meteors",
       "abbr": "FEM",
-      "gp": 26,
-      "w": 22,
+      "gp": 27,
+      "w": 23,
       "l": 2,
       "otl": 2,
-      "pts": 46,
-      "gf": 143,
+      "pts": 48,
+      "gf": 145,
       "ga": 81,
-      "strk": "L1"
+      "strk": "W1"
      },
      {
       "name": "Caledonia Corvairs",
@@ -6151,7 +6136,7 @@
       "l": 9,
       "otl": 4,
       "pts": 32,
-      "gf": 94,
+      "gf": 95,
       "ga": 78,
       "strk": "L2"
      },
@@ -6176,7 +6161,7 @@
       "otl": 1,
       "pts": 23,
       "gf": 107,
-      "ga": 139,
+      "ga": 140,
       "strk": "W1"
      },
      {
@@ -6187,7 +6172,7 @@
       "l": 17,
       "otl": 4,
       "pts": 22,
-      "gf": 102,
+      "gf": 103,
       "ga": 133,
       "strk": "W1"
      },
@@ -6218,14 +6203,14 @@
      {
       "name": "Welland Canadians",
       "abbr": "WEL",
-      "gp": 30,
+      "gp": 31,
       "w": 4,
-      "l": 25,
+      "l": 26,
       "otl": 1,
       "pts": 9,
       "gf": 64,
-      "ga": 168,
-      "strk": "W1"
+      "ga": 170,
+      "strk": "L1"
      }
     ]
    }
@@ -6393,14 +6378,14 @@
      {
       "name": "Essex 73's",
       "abbr": "ESS",
-      "gp": 28,
-      "w": 26,
+      "gp": 29,
+      "w": 27,
       "l": 1,
       "otl": 1,
-      "pts": 53,
-      "gf": 128,
-      "ga": 42,
-      "strk": "W7"
+      "pts": 55,
+      "gf": 131,
+      "ga": 44,
+      "strk": "W8"
      },
      {
       "name": "Lakeshore Canadiens",
@@ -6417,14 +6402,14 @@
      {
       "name": "Blenheim Blades",
       "abbr": "BLE",
-      "gp": 27,
+      "gp": 28,
       "w": 16,
-      "l": 11,
+      "l": 12,
       "otl": 0,
       "pts": 32,
-      "gf": 104,
-      "ga": 85,
-      "strk": "W3"
+      "gf": 106,
+      "ga": 88,
+      "strk": "L1"
      },
      {
       "name": "Mooretown Flags",
