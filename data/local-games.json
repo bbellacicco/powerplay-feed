@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:03:20-05:00",
+ "updated": "2026-12-14T18:28:18-05:00",
  "today": "2026-12-14",
  "range": [
   "2026-12-11",
@@ -50,8 +50,8 @@
    "count": 9
   },
   "highschool": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 185
   },
   "sheet": {
    "ok": true,
@@ -281,31 +281,11 @@
    "club": "Essex 73's"
   },
   {
-   "id": "highschool-2026-12-14-93",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-14T14:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Tecumseh Vista Academy",
-   "location": "Tecumseh Arena",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "A/AA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Lajeunesse",
-   "home": "Tecumseh Vista Academy"
-  },
-  {
    "id": "highschool-2026-12-14-96",
    "team": "highschool",
    "sport": "Varsity Boys Hockey",
-   "start": "2026-12-14T15:00:00-05:00",
-   "time_tbd": false,
+   "start": "2026-12-14T00:00:00-05:00",
+   "time_tbd": true,
    "home_away": "N",
    "opponent": "Lajeunesse",
    "location": "Central Park Athetics",
@@ -321,17 +301,57 @@
    "home": "Lajeunesse"
   },
   {
+   "id": "highschool-2026-12-14-97",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2026-12-14T00:00:00-05:00",
+   "time_tbd": true,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Kingsville Arena",
+   "status": "final",
+   "our_score": 5,
+   "opp_score": 1,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2026-12-14-93",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2026-12-14T00:00:00-05:00",
+   "time_tbd": true,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Arena",
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 3,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
    "id": "highschool-2026-12-14-94",
    "team": "highschool",
    "sport": "Varsity Girls Hockey",
-   "start": "2026-12-14T15:00:00-05:00",
-   "time_tbd": false,
+   "start": "2026-12-14T00:00:00-05:00",
+   "time_tbd": true,
    "home_away": "N",
    "opponent": "North Star",
    "location": "Libro Credit Union Centre",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "final",
+   "our_score": 1,
+   "opp_score": 1,
    "result": null,
    "note": "A/AA",
    "links": {
@@ -344,8 +364,8 @@
    "id": "highschool-2026-12-14-95",
    "team": "highschool",
    "sport": "Varsity Girls Hockey",
-   "start": "2026-12-14T15:00:00-05:00",
-   "time_tbd": false,
+   "start": "2026-12-14T00:00:00-05:00",
+   "time_tbd": true,
    "home_away": "N",
    "opponent": "Sandwich",
    "location": "Vollmer Culture and Recreation Complex",
@@ -359,26 +379,6 @@
    },
    "away": "Holy Names",
    "home": "Sandwich"
-  },
-  {
-   "id": "highschool-2026-12-14-97",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-14T15:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Erie Migration",
-   "location": "Kingsville Arena",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Tier One",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Belle River",
-   "home": "Erie Migration"
   },
   {
    "id": "highschool-2026-12-15-98",
