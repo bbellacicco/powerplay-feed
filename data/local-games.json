@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:17:03-05:00",
+ "updated": "2026-12-13T20:32:09-05:00",
  "today": "2026-12-13",
  "range": [
   "2026-12-10",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -990,10 +990,10 @@
    "opponent": "Oshawa Generals",
    "location": "Tribute Communities Centre, Oshawa",
    "status": "live",
-   "our_score": 2,
-   "opp_score": 1,
+   "our_score": 3,
+   "opp_score": 2,
    "result": null,
-   "note": "08:41 3rd",
+   "note": "01:03 3rd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29309/"
    }
@@ -1007,11 +1007,11 @@
    "home_away": "H",
    "opponent": "Hamilton Steel",
    "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 1,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "18:19 3rd",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
    },
@@ -4143,6 +4143,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Islanders’ Owen Conrad breaks CHL record for fastest game-opening goal",
+   "summary": "",
+   "published": "2026-12-13T20:19-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Untitled-design-53.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/juniors/article/islanders-owen-conrad-breaks-chl-record-for-fastest-game-opening-goal/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Chuba Hubbard sets all-time Canadian NFL touchdown record",
    "summary": "",
@@ -4181,19 +4194,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/charge-spoil-havocs-home-debut-with-shootout-win/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada’s Adam Svensson narrowly misses PGA Tour card at Q School",
-   "summary": "",
-   "published": "2026-12-13T15:07-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/08/Adam-Svensson.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/pga/article/canadas-adam-svensson-narrowly-misses-pga-tour-card-at-q-school/",
    "source": "Sportsnet"
   },
   {
@@ -4317,6 +4317,32 @@
   },
   {
    "league": "other",
+   "headline": "Canada’s Adam Svensson narrowly misses PGA Tour card at Q School",
+   "summary": "",
+   "published": "2026-12-13T15:07-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/08/Adam-Svensson.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Golf",
+   "url": "https://www.sportsnet.ca/pga/article/canadas-adam-svensson-narrowly-misses-pga-tour-card-at-q-school/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Puig, Penge among 11 players added to 2027 Masters through world ranking",
+   "summary": "David Puig of Spain is going from LIV Golf to his first appearance in the Masters, one of 11 players who can expect an invitation in the mail after the Official World Golf Ranking on Sunday published the top 50 for the e",
+   "published": "2026-12-13T19:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-95.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Golf",
+   "url": "https://www.sportsnet.ca/pga/article/puig-penge-among-11-players-added-to-2027-masters-through-world-ranking/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
    "headline": "Premier League roundup: Man U loses to last-place Palace, Arsenal extends lead",
    "summary": "Manchester United was beaten 2-1 by last-placed Crystal Palace in the battle at the bottom of the Premier League on Sunday.",
    "published": "2026-12-13T11:36-05:00",
@@ -4434,19 +4460,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-find-confidence-in-win-over-blue-jackets-that-must-be-maintained/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Ohio State receiver Jeremiah Smith wins Heisman Trophy",
-   "summary": "",
-   "published": "2026-12-12T20:02-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Brock-Nelson.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/ncaa-mens-football/article/ohio-state-receiver-jeremiah-smith-wins-heisman-trophy/",
    "source": "Sportsnet"
   },
   {
@@ -5417,8 +5430,8 @@
       "l": 16,
       "otl": 6,
       "pts": 24,
-      "gf": 90,
-      "ga": 123,
+      "gf": 91,
+      "ga": 124,
       "strk": "L1"
      }
     ]
@@ -5564,8 +5577,8 @@
       "l": 10,
       "otl": 3,
       "pts": 43,
-      "gf": 124,
-      "ga": 96,
+      "gf": 125,
+      "ga": 97,
       "strk": "W5"
      },
      {
@@ -5931,8 +5944,8 @@
       "l": 4,
       "otl": 0,
       "pts": 48,
-      "gf": 168,
-      "ga": 65,
+      "gf": 169,
+      "ga": 66,
       "strk": "W7"
      },
      {
@@ -5991,8 +6004,8 @@
       "l": 8,
       "otl": 3,
       "pts": 31,
-      "gf": 87,
-      "ga": 80,
+      "gf": 88,
+      "ga": 81,
       "strk": "W1"
      },
      {
