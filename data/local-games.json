@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:16:58-05:00",
+ "updated": "2026-12-15T19:01:59-05:00",
  "today": "2026-12-15",
  "range": [
   "2026-12-12",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -1216,7 +1216,7 @@
    "our_score": null,
    "opp_score": null,
    "result": null,
-   "note": "",
+   "note": "In progress",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960887?configuration=45"
    },
@@ -3016,15 +3016,15 @@
   {
    "league": "pwhl",
    "start": "2026-12-15T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Ottawa Charge",
    "away": "San Jose Sea Lions",
    "home_abbr": "OTT",
    "away_abbr": "SJ",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Canadian Tire Centre | Ottawa",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/382"
   },
@@ -4021,19 +4021,6 @@
  "more_news": [
   {
    "league": "nhl",
-   "headline": "Hutson vs. Hutson: Is Cole already better than Lane?",
-   "summary": "Both Hutson brothers have had sensational starts to their NHL careers, and it is only natural to compare their progress. Which leads to this question: Could Cole already be better than Lane? Adam Vingan takes a look.",
-   "published": "2026-12-15T11:31-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
    "headline": "Jonathan Huberdeau’s return arriving with assist from Patrick Kane",
    "summary": "If Jonathan Huberdeau makes his season debut Tuesday against the Sabres, he’ll so do with help from an unlikely source: Patrick Kane. Sportsnet’s Eric Francis has more.",
    "published": "2026-12-15T10:13-05:00",
@@ -4047,15 +4034,15 @@
   },
   {
    "league": "nhl",
-   "headline": "Surging Stutzle gears up for German homecoming with Senators",
-   "summary": "Tim Stützle’s family, friends and fans have long circled this week on their calendars. The Senators star is back home in Germany for two games that are sure to be special for Stützle.",
-   "published": "2026-12-15T10:46-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/ed8d949e8ae5599e5c11ad24a7d689c5ae3e3d86570e79364d085e8eec5cf308.jpg",
+   "headline": "Hutson vs. Hutson: Is Cole already better than Lane?",
+   "summary": "Both Hutson brothers have had sensational starts to their NHL careers, and it is only natural to compare their progress. Which leads to this question: Could Cole already be better than Lane? Adam Vingan takes a look.",
+   "published": "2026-12-15T11:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
+   "sn_team_count": 2,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/surging-stutzle-gears-up-for-german-homecoming-with-senators/",
+   "url": "https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane/",
    "source": "Sportsnet"
   },
   {
@@ -4073,15 +4060,15 @@
   },
   {
    "league": "nhl",
-   "headline": "‘My time will come’: Penguins’ Erik Karlsson talks trade rumours",
-   "summary": "",
-   "published": "2026-12-15T13:25-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/erik-karlsson.jpg",
+   "headline": "Surging Stutzle gears up for German homecoming with Senators",
+   "summary": "Tim Stützle’s family, friends and fans have long circled this week on their calendars. The Senators star is back home in Germany for two games that are sure to be special for Stützle.",
+   "published": "2026-12-15T10:46-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/ed8d949e8ae5599e5c11ad24a7d689c5ae3e3d86570e79364d085e8eec5cf308.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/my-time-will-come-penguins-erik-karlsson-talks-trade-rumours/",
+   "url": "https://www.sportsnet.ca/nhl/article/surging-stutzle-gears-up-for-german-homecoming-with-senators/",
    "source": "Sportsnet"
   },
   {
@@ -4100,6 +4087,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "‘My time will come’: Penguins’ Erik Karlsson talks trade rumours",
+   "summary": "",
+   "published": "2026-12-15T13:25-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/erik-karlsson.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/my-time-will-come-penguins-erik-karlsson-talks-trade-rumours/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Canada, U.S. world junior teams may wear generic jerseys over dispute",
    "summary": "",
@@ -4110,21 +4110,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/canada-u-s-world-junior-teams-may-wear-generic-jerseys-over-dispute/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Maple Leafs’ Ekman-Larsson to return, Stolarz to start vs. Wild",
-   "summary": "",
-   "published": "2026-12-15T13:24-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/OEL.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-to-return-stolarz-to-start-vs-wild/",
    "source": "Sportsnet"
   },
   {
@@ -4141,16 +4126,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Lionel Messi wins MLS MVP award for third consecutive year",
-   "summary": "",
-   "published": "2026-12-15T10:06-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/messi2.jpg",
+   "league": "nhl",
+   "headline": "Oilers recall forward Matt Savoie from AHL",
+   "summary": "It appears Matt Savoie will be making his season debut soon.",
+   "published": "2026-12-15T18:41-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/CP174206865.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/mls/article/lionel-messi-wins-mls-mvp-award-for-third-consecutive-year/",
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-forward-matt-savoie-from-ahl/",
    "source": "Sportsnet"
   },
   {
@@ -4223,42 +4208,29 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Lightning’s O’Reilly, Cirelli could return vs. Penguins",
-   "summary": "Sitting tied with the Montreal Canadiens for third in the Atlantic Division, the Tampa Lightning are set to gain two significant reinforcements.",
-   "published": "2026-12-15T11:46-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-4-7.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/lightnings-oreilly-cirelli-could-return-vs-penguins/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Flames recall forward Aydar Suniev from AHL",
+   "league": "other",
+   "headline": "Lionel Messi wins MLS MVP award for third consecutive year",
    "summary": "",
-   "published": "2026-12-15T11:11-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/09/Aydar-Suniev.jpg",
+   "published": "2026-12-15T10:06-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/messi2.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/flames-recall-forward-aydar-suniev-from-ahl/",
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/mls/article/lionel-messi-wins-mls-mvp-award-for-third-consecutive-year/",
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Flyers back Michkov after confrontation with Marchand",
-   "summary": "Matvei Michkov got the last laugh against Brad Marchand Monday night, and his teammates backed him up.",
-   "published": "2026-12-14T23:01-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Philadelphia-Flyers-goaltender-Joseph-Woll-53-celebrates-with-Matvei-Michkov.jpg",
+   "league": "other",
+   "headline": "‘He has embraced it’: Midfielder-turned-defender Priso shines for Whitecaps",
+   "summary": "",
+   "published": "2026-12-15T18:52-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/f7575fce86ce3b421b774d8cb1dc064f371069667525041d2251a7a047d13a49.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/flyers-back-michkov-after-confrontation-with-marchand/",
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/mls/article/he-has-embraced-it-midfielder-turned-defender-priso-shines-for-whitecaps/",
    "source": "Sportsnet"
   },
   {
@@ -4287,6 +4259,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-looking-at-ben-danfords-nhl-debut/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Flyers back Michkov after confrontation with Marchand",
+   "summary": "Matvei Michkov got the last laugh against Brad Marchand Monday night, and his teammates backed him up.",
+   "published": "2026-12-14T23:01-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Philadelphia-Flyers-goaltender-Joseph-Woll-53-celebrates-with-Matvei-Michkov.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/flyers-back-michkov-after-confrontation-with-marchand/",
    "source": "Sportsnet"
   },
   {
