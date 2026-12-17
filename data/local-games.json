@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:02:13-05:00",
+ "updated": "2026-12-17T10:06:44-05:00",
  "today": "2026-12-17",
  "range": [
   "2026-12-14",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 32
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -3098,21 +3098,6 @@
    "league": "pwhl",
    "start": "2026-12-26T19:00:00-05:00",
    "status": "upcoming",
-   "home": "Hamilton Havoc",
-   "away": "Toronto Sceptres",
-   "home_abbr": "HAM",
-   "away_abbr": "TOR",
-   "our_score": null,
-   "opp_score": null,
-   "location": "TD Coliseum | Hamilton",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/394"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-26T19:00:00-05:00",
-   "status": "upcoming",
    "home": "Vegas Vanguards",
    "away": "Boston Fleet",
    "home_abbr": "VGS",
@@ -3123,6 +3108,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/395"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-26T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Hamilton Havoc",
+   "away": "Toronto Sceptres",
+   "home_abbr": "HAM",
+   "away_abbr": "TOR",
+   "our_score": null,
+   "opp_score": null,
+   "location": "TD Coliseum | Hamilton",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/394"
   },
   {
    "league": "pwhl",
@@ -3246,6 +3246,19 @@
   }
  ],
  "pro_news": [
+  {
+   "league": "cfl",
+   "headline": "Argos sign Americans Millard Bradford and Eddy Latanauskas",
+   "summary": "",
+   "published": "2026-12-17T00:00:00-05:00",
+   "image": "https://images.ctfassets.net/yfsr4emgn242/k5aa1oaHLkD1RY95v2XdC/d09d6d3117f47a833cdc2c41be9151c3/Generic_Argonauts_Helmet_2026.jpg?w=640&fm=jpg&q=70",
+   "video": false,
+   "teams": [
+    "Argonauts"
+   ],
+   "url": "https://www.cfl.ca/article/argos-sign-americans-millard-bradford-and-eddy-latanauskas",
+   "source": "CFL.ca"
+  },
   {
    "league": "cfl",
    "headline": "1 position each team should target in free agency",
@@ -3460,19 +3473,6 @@
     "Stampeders"
    ],
    "url": "https://www.cfl.ca/article/zy-alexander-s-2026-highlights",
-   "source": "CFL.ca"
-  },
-  {
-   "league": "cfl",
-   "headline": "Riders sign offensive lineman Jacob Brammer to two-year extension",
-   "summary": "",
-   "published": "2026-12-11T00:00:00-05:00",
-   "image": "https://images.ctfassets.net/yfsr4emgn242/3QAgeXhdVuY5cSFxqp8o5C/22a54732330fe7c743660caf30f40d26/Jacob_Brammer_2026.jpg?w=640&fm=jpg&q=70",
-   "video": false,
-   "teams": [
-    "Roughriders"
-   ],
-   "url": "https://www.cfl.ca/article/riders-sign-offensive-lineman-jacob-brammer-to-two-year-extension",
    "source": "CFL.ca"
   },
   {
@@ -4014,19 +4014,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "KIOTI Players’ Cup Takeaways: Jacobs delivers in must-win, tension-filled game",
-   "summary": "It’s safe to say when Brad Jacobs chuckled after Danny Casper made a fantastic shot for three and the lead in the seventh end, it was like he was saying: “alright, let’s tango.”",
-   "published": "2026-12-16T22:53-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/2026GSOCKiotiPlayersCup-Kingston-248-copy.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/grand-slam-of-curling/article/kioti-players-cup-takeaways-jacobs-pulls-out-must-win-in-tension-filled-game/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Islanders’ Varlamov ejected after slashing Avalanche’s Kadri",
    "summary": "Semyon Varlamov’s night came to an abrupt end after the New York Islanders goaltender lost his cool and took a costly swing at Colorado Avalanche forward Nazem Kadri.",
@@ -4037,6 +4024,19 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/islanders-varlamov-ejected-after-slashing-avalanches-kadri/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Scout’s Analysis: Ranking the top 2027 NHL Draft prospects ahead of WJC",
+   "summary": "As we head into the holiday season, Jason Bukala shares his latest ranking of the top 32 prospects for the 2027 NHL Draft.",
+   "published": "2026-12-17T09:59-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Untitled-23.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-ranking-the-top-2027-nhl-draft-prospects-ahead-of-wjc/",
    "source": "Sportsnet"
   },
   {
@@ -4079,6 +4079,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "KIOTI Players’ Cup Takeaways: Jacobs delivers in must-win, tension-filled game",
+   "summary": "It’s safe to say when Brad Jacobs chuckled after Danny Casper made a fantastic shot for three and the lead in the seventh end, it was like he was saying: “alright, let’s tango.”",
+   "published": "2026-12-16T22:53-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/2026GSOCKiotiPlayersCup-Kingston-248-copy.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/grand-slam-of-curling/article/kioti-players-cup-takeaways-jacobs-pulls-out-must-win-in-tension-filled-game/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "cfl",
    "headline": "Report: Argonauts sign Canadian WR Kaion Julien-Grant",
    "summary": "",
@@ -4093,15 +4106,15 @@
   },
   {
    "league": "nba",
-   "headline": "Doncic, Reaves combine for 77 points as Lakers hold off Timberwolves",
+   "headline": "Celtics sign president Brad Stevens to multi-year extension",
    "summary": "",
-   "published": "2026-12-17T00:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Luka-1.jpg",
+   "published": "2026-12-17T09:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/07/Brad.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
+   "sn_team_count": 1,
    "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/doncic-reaves-combine-for-77-points-as-lakers-hold-off-timberwolves/",
+   "url": "https://www.sportsnet.ca/nba/article/celtics-sign-president-brad-stevens-to-multi-year-extension/",
    "source": "Sportsnet"
   },
   {
@@ -4128,19 +4141,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/pacers-haliburton-exits-vs-warriors-with-left-leg-injury/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Nicolas Roy scores first NHL hat trick as Avalanche beat Islanders",
-   "summary": "Nicolas Roy had his first NHL hat trick and the Colorado Avalanche beat the New York Islanders 5-3 on Wednesday night.",
-   "published": "2026-12-17T00:18-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-64-2.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/nicolas-roy-scores-first-nhl-hat-trick-as-avalanche-beat-islanders/",
    "source": "Sportsnet"
   },
   {
@@ -4236,6 +4236,19 @@
    "sn_team_count": 0,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/report-las-vegas-nba-expansion-team-to-walmart-family-seattle-to-kraken-owner/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Doncic, Reaves combine for 77 points as Lakers hold off Timberwolves",
+   "summary": "",
+   "published": "2026-12-17T00:40-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Luka-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/doncic-reaves-combine-for-77-points-as-lakers-hold-off-timberwolves/",
    "source": "Sportsnet"
   },
   {
