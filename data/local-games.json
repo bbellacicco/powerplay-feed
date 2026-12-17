@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:26:37-05:00",
+ "updated": "2026-12-16T19:32:32-05:00",
  "today": "2026-12-16",
  "range": [
   "2026-12-13",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 37
   },
   "club_news": {
    "ok": true,
@@ -1275,11 +1275,11 @@
    "home_away": "H",
    "opponent": "Sarnia Legionnaires",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "live",
-   "our_score": 2,
-   "opp_score": 0,
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
    "result": null,
-   "note": "04:21 1st",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15795"
    },
@@ -2921,7 +2921,7 @@
    "our_score": 1,
    "opp_score": 1,
    "location": "Agganis Arena | Boston",
-   "note": "09:36 1st",
+   "note": "05:51 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/383"
   },
@@ -4005,6 +4005,21 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/flames-huberdeau-considered-day-to-day-with-minor-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Duren back in Pistons lineup after missing 23 games with hamstring injury",
+   "summary": "",
+   "published": "2026-12-16T19:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/pistons.jpg",
+   "video": false,
+   "teams": [
+    "Detroit Pistons"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/duren-back-in-pistons-lineup-after-missing-23-games-with-hamstring-injury/",
    "source": "Sportsnet"
   },
   {
@@ -5333,7 +5348,7 @@
       "otl": 3,
       "pts": 39,
       "gf": 110,
-      "ga": 91,
+      "ga": 92,
       "strk": "W1"
      },
      {
@@ -5397,7 +5412,7 @@
       "l": 5,
       "otl": 1,
       "pts": 51,
-      "gf": 140,
+      "gf": 141,
       "ga": 90,
       "strk": "W6"
      },
@@ -5498,7 +5513,7 @@
       "l": 14,
       "otl": 5,
       "pts": 29,
-      "gf": 110,
+      "gf": 111,
       "ga": 116,
       "strk": "L2"
      },
@@ -5511,7 +5526,7 @@
       "otl": 2,
       "pts": 28,
       "gf": 113,
-      "ga": 133,
+      "ga": 134,
       "strk": "W1"
      }
     ]
