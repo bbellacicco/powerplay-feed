@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:32:32-05:00",
+ "updated": "2026-12-16T19:47:14-05:00",
  "today": "2026-12-16",
  "range": [
   "2026-12-13",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 37
+   "count": 36
   },
   "club_news": {
    "ok": true,
@@ -1275,11 +1275,11 @@
    "home_away": "H",
    "opponent": "Sarnia Legionnaires",
    "location": "Vollmer Culture R.C., LaSalle, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 2,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 2nd",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15795"
    },
@@ -2918,10 +2918,10 @@
    "away": "Montréal Victoire",
    "home_abbr": "BOS",
    "away_abbr": "MTL",
-   "our_score": 1,
+   "our_score": 2,
    "opp_score": 1,
    "location": "Agganis Arena | Boston",
-   "note": "05:51 1st",
+   "note": "00:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/383"
   },
@@ -3982,6 +3982,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Oilers acquire Brazeau from Penguins in exchange for Stonehouse",
+   "summary": "The Edmonton Oilers have acquired a new winger.",
+   "published": "2026-12-16T19:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/Brazeau.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-acquire-brazeau-from-penguins-in-exchange-for-stonehouse/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "AP source: NBA chooses owners for Las Vegas, Seattle expansion",
    "summary": "",
@@ -4077,34 +4090,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "FIFA shuts down plan for 64-team 2030 World Cup with entry quotas agreed for 48",
-   "summary": "",
-   "published": "2026-12-16T10:24-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/dominguez_infantino1280-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/fifa-world-cup/article/fifa-shuts-down-plan-for-64-team-2030-world-cup-with-entry-quotas-agreed-for-48/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Blue Jays agree to terms with nine international free agents",
-   "summary": "",
-   "published": "2026-12-16T15:21-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/05/Baseball-MLB-generic.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-agree-to-terms-with-nine-international-free-agents/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "How Maple Leafs’ Duhaime, identity line have found impact amid trying season",
    "summary": "Amid a tumultuous year for the Maple Leafs, one thing hasn’t wavered: the quiet impact of the team’s blue-collar fourth line. Sonny Sachdeva has the story on Toronto’s hard-nosed identity line.",
@@ -4159,6 +4144,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "mlb",
+   "headline": "Blue Jays agree to terms with nine international free agents",
+   "summary": "",
+   "published": "2026-12-16T15:21-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/05/Baseball-MLB-generic.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-agree-to-terms-with-nine-international-free-agents/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Ryan Getzlaf returns to world juniors over 20 years later as a coach",
    "summary": "",
@@ -4182,6 +4182,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/rockets-coach-ime-udoka-fined-50k-for-language-towards-officials/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "FIFA shuts down plan for 64-team 2030 World Cup with entry quotas agreed for 48",
+   "summary": "",
+   "published": "2026-12-16T10:24-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/dominguez_infantino1280-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/fifa-world-cup/article/fifa-shuts-down-plan-for-64-team-2030-world-cup-with-entry-quotas-agreed-for-48/",
    "source": "Sportsnet"
   },
   {
@@ -4405,32 +4418,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/report-blazers-lillard-under-review-by-nba-over-possibility-of-new-blood-clot/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Top NBA players who could be traded now that they’re eligible",
-   "summary": "As of today, NBA players that signed a free-agent contract in the off-season are now trade eligible. Joseph Luca Casciaro lists the top players who could now be moved.",
-   "published": "2026-12-15T09:44-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-43.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/top-nba-players-who-could-be-traded-now-that-theyre-eligible/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Toronto FC job the challenge new coach Brian Priske ‘was exactly looking for’",
-   "summary": "",
-   "published": "2026-12-15T11:52-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/06/Brian-Priske.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/mls/article/toronto-fc-job-the-challenge-new-coach-brian-priske-was-exactly-looking-for/",
    "source": "Sportsnet"
   },
   {
@@ -6144,7 +6131,7 @@
       "l": 0,
       "otl": 0,
       "pts": 6,
-      "gf": 6,
+      "gf": 7,
       "ga": 1,
       "strk": "2W"
      },
@@ -6169,7 +6156,7 @@
       "otl": 0,
       "pts": 5,
       "gf": 8,
-      "ga": 7,
+      "ga": 8,
       "strk": "2W"
      },
      {
