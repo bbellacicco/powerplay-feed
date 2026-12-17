@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T23:47:19-05:00",
- "today": "2026-12-16",
+ "updated": "2026-12-17T00:11:32-05:00",
+ "today": "2026-12-17",
  "range": [
-  "2026-12-13",
-  "2026-12-19"
+  "2026-12-14",
+  "2026-12-20"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 8
+   "count": 9
   },
   "cfl_standings": {
    "ok": true,
@@ -111,62 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "spitfires-ohl29309",
-   "team": "spitfires",
-   "sport": "Hockey",
-   "start": "2026-12-13T18:05:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Oshawa Generals",
-   "location": "Tribute Communities Centre, Oshawa",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 2,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29309/"
-   }
-  },
-  {
-   "id": "junior-gojhl15789",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-13T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Hamilton Steel",
-   "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
-   },
-   "club": "Chatham Maroons"
-  },
-  {
-   "id": "junior-gs2960884",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-13T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Blenheim Blades",
-   "location": "Blenheim Memorial Arena",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 2,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960884?configuration=45"
-   },
-   "club": "Essex 73's"
-  },
   {
    "id": "highschool-2026-12-14-3",
    "team": "highschool",
@@ -2196,9 +2140,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960935?configuration=45"
    },
    "club": "Wheatley Sharks"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "lancers-6512",
    "team": "lancers",
@@ -2271,7 +2213,9 @@
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
    },
    "club": "Leamington Flyers"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "junior-ojhl16811",
    "team": "junior",
@@ -2378,6 +2322,25 @@
    "links": {}
   },
   {
+   "id": "spitfires-ohl29355",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2026-12-31T14:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Saginaw Spirit",
+   "location": "WFCU Centre, Windsor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://wfcucentre.evenue.net/event/S27/G19",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29355/"
+   }
+  },
+  {
    "id": "lancers-6446",
    "team": "lancers",
    "sport": "Men's Volleyball",
@@ -2432,6 +2395,44 @@
    "club": "Amherstburg Admirals"
   },
   {
+   "id": "junior-gojhl15824",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-03T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Woodstock Navy Vets",
+   "location": "Chatham Memorial Arena, Chatham, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15824"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-gojhl15828",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-06T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Strathroy Rockets",
+   "location": "Vollmer Culture R.C., LaSalle, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15828"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
    "id": "junior-gs2961000",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -2449,6 +2450,22 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961000?configuration=45"
    },
    "club": "Lakeshore Canadiens"
+  },
+  {
+   "id": "lancers-6475",
+   "team": "lancers",
+   "sport": "Track and Field",
+   "start": "2027-01-08T00:00:00-05:00",
+   "time_tbd": true,
+   "home_away": "H",
+   "opponent": "Can Am Classic",
+   "location": "Dennis Fairall Fieldhouse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {}
   },
   {
    "id": "lancers-6252",
@@ -2508,21 +2525,59 @@
  ],
  "last": [
   {
-   "id": "spitfires-ohl29303",
-   "team": "spitfires",
-   "sport": "Hockey",
-   "start": "2026-12-12T19:30:00-05:00",
+   "id": "junior-gojhl15789",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-13T19:00:00-05:00",
    "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Barrie Colts",
-   "location": "Sadlon Arena, Barrie, ON",
+   "home_away": "H",
+   "opponent": "Hamilton Steel",
+   "location": "Chatham Memorial Arena, Chatham, ON",
    "status": "final",
-   "our_score": 4,
+   "our_score": 2,
    "opp_score": 1,
    "result": "W",
    "note": "",
    "links": {
-    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29303/"
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15789"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-gs2960884",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-12-13T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Blenheim Blades",
+   "location": "Blenheim Memorial Arena",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 2,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960884?configuration=45"
+   },
+   "club": "Essex 73's"
+  },
+  {
+   "id": "spitfires-ohl29309",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2026-12-13T18:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Oshawa Generals",
+   "location": "Tribute Communities Centre, Oshawa",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 2,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29309/"
    }
   },
   {
@@ -2619,44 +2674,6 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960833?configuration=45"
    },
    "club": "Lakeshore Canadiens"
-  },
-  {
-   "id": "junior-gs2960831",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-10T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Walpole Island Wild",
-   "location": "Walpole Island Complex",
-   "status": "final",
-   "our_score": 9,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960831?configuration=45"
-   },
-   "club": "Essex 73's"
-  },
-  {
-   "id": "junior-gojhl15766",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-06T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Fort Erie Meteors",
-   "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "final",
-   "our_score": 6,
-   "opp_score": 4,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15766"
-   },
-   "club": "Chatham Maroons"
   },
   {
    "id": "lancers-6231",
@@ -2867,36 +2884,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-13T14:00:00-05:00",
-   "status": "final",
-   "home": "Hamilton Havoc",
-   "away": "Ottawa Charge",
-   "home_abbr": "HAM",
-   "away_abbr": "OTT",
-   "our_score": 3,
-   "opp_score": 2,
-   "location": "TD Coliseum | Hamilton",
-   "note": "OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/374"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-13T14:00:00-05:00",
-   "status": "final",
-   "home": "Minnesota Frost",
-   "away": "Seattle Torrent",
-   "home_abbr": "MIN",
-   "away_abbr": "SEA",
-   "our_score": 5,
-   "opp_score": 1,
-   "location": "Grand Casino Arena | St. Paul",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/375"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-15T19:00:00-05:00",
    "status": "final",
    "home": "Ottawa Charge",
@@ -2984,9 +2971,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/387"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-20T14:00:00-05:00",
@@ -3031,7 +3016,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/376"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-22T19:00:00-05:00",
@@ -3226,6 +3213,36 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/401"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-31T17:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "New York Sirens",
+   "home_abbr": "SEA",
+   "away_abbr": "NY",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/402"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-31T20:00:00-05:00",
+   "status": "upcoming",
+   "home": "Minnesota Frost",
+   "away": "Hamilton Havoc",
+   "home_abbr": "MIN",
+   "away_abbr": "HAM",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Grand Casino Arena | St. Paul",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/403"
   }
  ],
  "pro_news": [
@@ -3939,6 +3956,19 @@
  ],
  "more_news": [
   {
+   "league": "nhl",
+   "headline": "Canucks fall to Ducks as Gauthier breaks tie in third period",
+   "summary": "Cutter Gauthier broke a tie with his NHL-leading 29th goal early in the third period, and Beckett Sennecke had a goal and an assist in the Anaheim Ducks’ 4-2 victory over the Vancouver Canucks on Wednesday night.",
+   "published": "2026-12-17T00:00-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Canucks-vs-Ducks.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/canucks-fall-to-ducks-as-gauthier-breaks-tie-in-third-period/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "Raptors lose to dominant Wembanyama and Spurs, Barnes avoids injury",
    "summary": "Victor Wembanyama had a double-double to lead the San Antonio Spurs past the Toronto Raptors 106-93 on Wednesday.",
@@ -4111,6 +4141,19 @@
    "sn_team_count": 0,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/report-las-vegas-nba-expansion-team-to-walmart-family-seattle-to-kraken-owner/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "NBA Roundup: Miller leads Hornets past Clippers for third straight win",
+   "summary": "",
+   "published": "2026-12-17T00:08-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/miller-hornets.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/nba-roundup-miller-leads-hornets-past-clippers-for-third-straight-win/",
    "source": "Sportsnet"
   },
   {
@@ -4349,32 +4392,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/colts-lose-cb-sauce-gardner-for-rest-of-season-because-of-fractured-neck-vertebra/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Jaguars WR Parker Washington on track to return vs. Texans",
-   "summary": "",
-   "published": "2026-12-16T15:30-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/jaguars-wr-parker-washington-on-track-to-return-vs-texans/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "cfl",
-   "headline": "Riders re-sign running back Bertrand-Hudon, Stamps fill out coaching staff",
-   "summary": "",
-   "published": "2026-12-16T15:22-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/01/CP173213994-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/cfl/article/riders-re-sign-running-back-bertrand-hudon-stamps-fill-out-coaching-staff/",
    "source": "Sportsnet"
   },
   {
