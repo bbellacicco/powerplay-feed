@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:02:48-05:00",
+ "updated": "2026-12-16T22:18:07-05:00",
  "today": "2026-12-16",
  "range": [
   "2026-12-13",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 34
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -2913,7 +2913,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-16T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Boston Fleet",
    "away": "Montréal Victoire",
    "home_abbr": "BOS",
@@ -2921,7 +2921,7 @@
    "our_score": 2,
    "opp_score": 3,
    "location": "Agganis Arena | Boston",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/383"
   },
@@ -3938,6 +3938,21 @@
   }
  ],
  "more_news": [
+  {
+   "league": "nba",
+   "headline": "Raptors lose to dominant Wembanyama and Spurs, Barnes avoids injury",
+   "summary": "Victor Wembanyama had a double-double to lead the San Antonio Spurs past the Toronto Raptors 106-93 on Wednesday.",
+   "published": "2026-12-16T22:13-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Barnes-Wemby.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-lose-to-dominant-wembanyama-and-spurs-barnes-avoids-injury/",
+   "source": "Sportsnet"
+  },
   {
    "league": "nhl",
    "headline": "Six questions facing Maple Leafs as they figure out better way forward",
@@ -6094,16 +6109,28 @@
     "group": "Eastern Conference",
     "teams": [
      {
+      "name": "Boston Fleet",
+      "abbr": "BOS",
+      "gp": 4,
+      "w": 3,
+      "l": 1,
+      "otl": 0,
+      "pts": 8,
+      "gf": 10,
+      "ga": 8,
+      "strk": "3W"
+     },
+     {
       "name": "Montréal Victoire",
       "abbr": "MTL",
-      "gp": 2,
+      "gp": 3,
       "w": 2,
-      "l": 0,
+      "l": 1,
       "otl": 0,
       "pts": 6,
       "gf": 7,
       "ga": 3,
-      "strk": "2W"
+      "strk": "1L"
      },
      {
       "name": "Toronto Sceptres",
@@ -6116,18 +6143,6 @@
       "gf": 14,
       "ga": 6,
       "strk": "1L"
-     },
-     {
-      "name": "Boston Fleet",
-      "abbr": "BOS",
-      "gp": 3,
-      "w": 2,
-      "l": 1,
-      "otl": 0,
-      "pts": 5,
-      "gf": 10,
-      "ga": 8,
-      "strk": "2W"
      },
      {
       "name": "Ottawa Charge",
