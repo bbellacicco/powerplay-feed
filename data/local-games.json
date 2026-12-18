@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:47:33-05:00",
+ "updated": "2026-12-17T22:02:12-05:00",
  "today": "2026-12-17",
  "range": [
   "2026-12-14",
@@ -2915,7 +2915,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-17T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Hamilton Havoc",
    "away": "San Jose Sea Lions",
    "home_abbr": "HAM",
@@ -2923,7 +2923,7 @@
    "our_score": 2,
    "opp_score": 3,
    "location": "TD Coliseum | Hamilton",
-   "note": "Unofficial Final",
+   "note": "OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/384"
   },
@@ -5403,6 +5403,18 @@
       "strk": "W6"
      },
      {
+      "name": "Soo Greyhounds",
+      "abbr": "SOO",
+      "gp": 35,
+      "w": 19,
+      "l": 14,
+      "otl": 2,
+      "pts": 40,
+      "gf": 122,
+      "ga": 124,
+      "strk": "W2"
+     },
+     {
       "name": "Flint Firebirds",
       "abbr": "FLNT",
       "gp": 32,
@@ -5415,28 +5427,16 @@
       "strk": "L2"
      },
      {
-      "name": "Soo Greyhounds",
-      "abbr": "SOO",
-      "gp": 34,
-      "w": 18,
-      "l": 14,
-      "otl": 2,
-      "pts": 38,
-      "gf": 122,
-      "ga": 124,
-      "strk": "W1"
-     },
-     {
       "name": "Saginaw Spirit",
       "abbr": "SAG",
-      "gp": 32,
+      "gp": 33,
       "w": 13,
-      "l": 14,
+      "l": 15,
       "otl": 5,
       "pts": 31,
       "gf": 120,
       "ga": 126,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Sarnia Sting",
@@ -5711,7 +5711,7 @@
       "otl": 2,
       "pts": 24,
       "gf": 113,
-      "ga": 188,
+      "ga": 189,
       "strk": "L2"
      },
      {
@@ -5734,7 +5734,7 @@
       "l": 24,
       "otl": 2,
       "pts": 18,
-      "gf": 92,
+      "gf": 93,
       "ga": 132,
       "strk": "L2"
      },
@@ -6120,14 +6120,14 @@
      {
       "name": "Hamilton Havoc",
       "abbr": "HAM",
-      "gp": 3,
-      "w": 0,
+      "gp": 4,
+      "w": 1,
       "l": 2,
       "otl": 1,
-      "pts": 1,
-      "gf": 6,
+      "pts": 3,
+      "gf": 7,
       "ga": 16,
-      "strk": "3L"
+      "strk": "1W"
      }
     ]
    },
@@ -6197,14 +6197,14 @@
      {
       "name": "San Jose Sea Lions",
       "abbr": "SJ",
-      "gp": 4,
+      "gp": 5,
       "w": 0,
       "l": 3,
-      "otl": 1,
-      "pts": 1,
+      "otl": 2,
+      "pts": 2,
       "gf": 6,
-      "ga": 17,
-      "strk": "4L"
+      "ga": 18,
+      "strk": "5L"
      }
     ]
    }
