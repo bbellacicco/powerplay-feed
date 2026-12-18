@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:30:01-05:00",
+ "updated": "2026-12-18T03:45:01-05:00",
  "today": "2026-12-18",
  "leagues": {
   "oua": {
@@ -1410,110 +1410,103 @@
   },
   "oua_wice": {
    "label": "OUA Women's Hockey",
-   "url": "https://en.usports.ca/sports/wice/2025-26/standings",
+   "url": "https://oua.ca/sports/wice/2026-27/standings",
    "groups": [
     {
-     "group": "OUA Women's Hockey · OUA West",
+     "group": "OUA Women's Hockey · West",
      "cols": [
       "GP",
       "W",
       "L",
-      "T",
-      "GF",
-      "GA",
-      "Pts"
+      "SOW",
+      "SOL",
+      "PTS",
+      "WIN %"
      ],
      "teams": [
       {
-       "name": "Guelph",
-       "stats": [
-        "26",
-        "19",
-        "7",
-        "0",
-        "72",
-        "32",
-        "44"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/y9zzvf5tqy3cx6kk.png"
-      },
-      {
        "name": "Laurier",
        "stats": [
-        "26",
-        "21",
-        "5",
-        "0",
-        "76",
-        "30",
-        "43"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/n08evmlo2fq6x5xq.png"
-      },
-      {
-       "name": "Waterloo",
-       "stats": [
-        "26",
-        "17",
+        "13",
         "9",
+        "4",
         "0",
-        "78",
-        "53",
-        "36"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/7qoq5e0dxywur34k.png"
+        "2",
+        "0",
+        "0.923"
+       ]
       },
       {
        "name": "Windsor",
        "stats": [
-        "26",
         "13",
-        "13",
+        "9",
+        "4",
         "0",
-        "66",
-        "65",
-        "29"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/j9uso3w82u4tbgdc.png"
+        "0",
+        "0",
+        "0.692"
+       ]
       },
       {
-       "name": "Brock",
+       "name": "Guelph",
        "stats": [
-        "26",
-        "13",
-        "13",
+        "14",
+        "9",
+        "5",
+        "1",
         "0",
-        "53",
-        "71",
-        "28"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/d8ihpwospfmpd9tx.png"
+        "0",
+        "0.714"
+       ]
       },
       {
        "name": "Western",
        "stats": [
-        "26",
-        "11",
-        "15",
+        "13",
+        "6",
+        "7",
         "0",
-        "54",
-        "67",
-        "26"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/q1co0d8rfhd9ds25.png"
+        "0",
+        "0",
+        "0.538"
+       ]
+      },
+      {
+       "name": "Brock",
+       "stats": [
+        "14",
+        "4",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0.429"
+       ]
+      },
+      {
+       "name": "Waterloo",
+       "stats": [
+        "12",
+        "4",
+        "8",
+        "0",
+        "1",
+        "0",
+        "0.458"
+       ]
       },
       {
        "name": "York",
        "stats": [
-        "26",
-        "8",
-        "18",
+        "13",
+        "2",
+        "11",
+        "1",
         "0",
-        "36",
-        "80",
-        "18"
-       ],
-       "logo": "https://cdn.prestosports.com/action/cdn/logos/id/3bp5ptzdso9eqcvx.png"
+        "0",
+        "0.308"
+       ]
       }
      ]
     }
