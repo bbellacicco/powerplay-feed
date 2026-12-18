@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:47:36-05:00",
+ "updated": "2026-12-17T19:06:36-05:00",
  "today": "2026-12-17",
  "range": [
   "2026-12-14",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 37
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -2017,11 +2017,11 @@
    "home_away": "H",
    "opponent": "Collingwood Blues",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 0,
+   "opp_score": 0,
    "result": null,
-   "note": "",
+   "note": "20:00 1st",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16787"
    },
@@ -2915,30 +2915,30 @@
   {
    "league": "pwhl",
    "start": "2026-12-17T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Hamilton Havoc",
    "away": "San Jose Sea Lions",
    "home_abbr": "HAM",
    "away_abbr": "SJ",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "TD Coliseum | Hamilton",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/384"
   },
   {
    "league": "pwhl",
    "start": "2026-12-17T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Minnesota Frost",
    "away": "Vancouver Goldeneyes",
    "home_abbr": "MIN",
    "away_abbr": "VAN",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Grand Casino Arena | St. Paul",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/385"
   },
@@ -3992,32 +3992,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Oilers notebook: On what Brazeau brings, Andersen’s recovery",
-   "summary": "What is Edmonton getting in six-foot-seven newcomer Justin Brazeau? Mark Spector explores that question and more in his Oilers notebook.",
-   "published": "2026-12-17T14:07-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Justin-Brazeau.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-notebook-on-what-brazeau-brings-andersens-recovery/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 15 Pick ‘Em: 49ers look to continue dominance vs. Chargers",
-   "summary": "Week 15 has plenty of intriguing matchups, including a couple of NFC showdowns that will shape the playoff race and a rare Saturday night clash. David Morassutti provides his best bet for each game.",
-   "published": "2026-12-16T17:54-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/08/49ers.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-15-pick-em-49ers-look-to-continue-dominance-vs-chargers/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Scout’s Analysis: Ranking the top 2027 NHL Draft prospects ahead of WJC",
    "summary": "As we head into the holiday season, Jason Bukala shares his latest ranking of the top 32 prospects for the 2027 NHL Draft.",
@@ -4028,6 +4002,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/scouts-analysis-ranking-the-top-2027-nhl-draft-prospects-ahead-of-wjc/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Oilers notebook: On what Brazeau brings, Andersen’s recovery",
+   "summary": "What is Edmonton getting in six-foot-seven newcomer Justin Brazeau? Mark Spector explores that question and more in his Oilers notebook.",
+   "published": "2026-12-17T14:07-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Justin-Brazeau.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-notebook-on-what-brazeau-brings-andersens-recovery/",
    "source": "Sportsnet"
   },
   {
@@ -4190,6 +4177,19 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/cfl/article/city-of-champions-slogan-returns-to-edmonton-with-new-sign-to-greet-motorists/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "NFL Week 15 Pick ‘Em: 49ers look to continue dominance vs. Chargers",
+   "summary": "Week 15 has plenty of intriguing matchups, including a couple of NFC showdowns that will shape the playoff race and a rare Saturday night clash. David Morassutti provides his best bet for each game.",
+   "published": "2026-12-16T17:54-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/08/49ers.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-15-pick-em-49ers-look-to-continue-dominance-vs-chargers/",
    "source": "Sportsnet"
   },
   {
@@ -4404,49 +4404,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/report-nuggets-trading-aaron-gordon-to-clippers-in-five-player-trade/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ loss to Spurs just another night of fun in Wemby’s World",
-   "summary": "Victor Wembanyama made Wednesday night’s dismantling of the Raptors look like child’s play. The joy of basketball has been a point of emphasis for the French star this season, writes Michael Grange.",
-   "published": "2026-12-17T01:12-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Wemby-1.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-loss-to-spurs-just-another-night-of-fun-in-wembys-world/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Nuggets’ Jokic, Trail Blazers’ Morant fined after altercation",
-   "summary": "",
-   "published": "2026-12-17T11:10-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-Design-19-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/nuggets-jokic-trail-blazers-morant-fined-after-altercation/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors right to play it safe after Barnes’ injury scare vs. Spurs",
-   "summary": "Life without Scottie Barnes is a terrifying proposition for a team that, as of Wednesday, is living below the play-in line.",
-   "published": "2026-12-17T01:00-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/scott.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-right-to-play-it-safe-after-barnes-injury-scare-vs-spurs/",
    "source": "Sportsnet"
   },
   {
