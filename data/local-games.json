@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T23:47:19-05:00",
- "today": "2026-12-17",
+ "updated": "2026-12-18T00:12:43-05:00",
+ "today": "2026-12-18",
  "range": [
-  "2026-12-14",
-  "2026-12-20"
+  "2026-12-15",
+  "2026-12-21"
  ],
  "teams": {
   "spitfires": {
@@ -39,7 +39,7 @@
   },
   "lancers": {
    "ok": true,
-   "count": 70
+   "count": 121
   },
   "junior": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 37
+   "count": 36
   },
   "club_news": {
    "ok": true,
@@ -111,106 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "highschool-2026-12-14-3",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-14T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Lajeunesse",
-   "location": "Central Park Athetics",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 7,
-   "result": null,
-   "note": "Tier Two - Non-Contact",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Massey",
-   "home": "Lajeunesse"
-  },
-  {
-   "id": "highschool-2026-12-14-4",
-   "team": "highschool",
-   "sport": "Varsity Boys Hockey",
-   "start": "2026-12-14T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Erie Migration",
-   "location": "Kingsville Arena",
-   "status": "final",
-   "our_score": 5,
-   "opp_score": 1,
-   "result": null,
-   "note": "Tier One",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Belle River",
-   "home": "Erie Migration"
-  },
-  {
-   "id": "highschool-2026-12-14-0",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-14T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Tecumseh Vista Academy",
-   "location": "Tecumseh Arena",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 3,
-   "result": null,
-   "note": "A/AA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Lajeunesse",
-   "home": "Tecumseh Vista Academy"
-  },
-  {
-   "id": "highschool-2026-12-14-1",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-14T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "North Star",
-   "location": "Libro Credit Union Centre",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 1,
-   "result": null,
-   "note": "A/AA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Erie Migration",
-   "home": "North Star"
-  },
-  {
-   "id": "highschool-2026-12-14-2",
-   "team": "highschool",
-   "sport": "Varsity Girls Hockey",
-   "start": "2026-12-14T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "N",
-   "opponent": "Sandwich",
-   "location": "Vollmer Culture and Recreation Complex",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 10,
-   "result": null,
-   "note": "AAA",
-   "links": {
-    "standings": "https://wecssaa.com/viewScores.php"
-   },
-   "away": "Holy Names",
-   "home": "Sandwich"
-  },
   {
    "id": "highschool-2026-12-15-20",
    "team": "highschool",
@@ -3961,15 +3861,15 @@
  "more_news": [
   {
    "league": "nhl",
-   "headline": "Draisaitl, McDavid lead Oilers to win over Stars",
-   "summary": "",
-   "published": "2026-12-17T23:09-05:00",
+   "headline": "Oilers heating up as Christmas break approaches",
+   "summary": "The Oilers got a dominating win over the Stars on Thursday as they continue to heat up heading towards the Christmas break.",
+   "published": "2026-12-18T00:07-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-46.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
+   "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/draisaitl-mcdavid-lead-oilers-to-win-over-stars/",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-heating-up-as-christmas-break-approaches/",
    "source": "Sportsnet"
   },
   {
@@ -4030,7 +3930,7 @@
   },
   {
    "league": "nhl",
-   "headline": "Flames’ Backlund shares emotional moment with family in loss to Lightning",
+   "headline": "Backlund shares emotional moment with family in Flames’ loss to Lightning",
    "summary": "While the Flames didn’t get the storybook ending they hoped for in Thursday’s overtime loss, captain Mikael Backlund and his family shared a special moment on his second-period goal.",
    "published": "2026-12-17T23:29-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177463449.jpg",
@@ -4295,6 +4195,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Canada’s Alexander-Walker scores 32 as Hawks rally to beat Nuggets",
+   "summary": "Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 on Thursday night.",
+   "published": "2026-12-18T00:01-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177463720.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/canadas-alexander-walker-scores-32-as-hawks-rally-to-beat-nuggets/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Scout’s Analysis: Ranking the top 2027 NHL Draft prospects ahead of WJC",
    "summary": "As we head into the holiday season, Jason Bukala shares his latest ranking of the top 32 prospects for the 2027 NHL Draft.",
@@ -4390,19 +4303,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Nuggets coach: Aaron Gordon ‘one of the best players to wear the jersey’",
-   "summary": "Nuggets coach David Adelman, still shaken a day after Aaron Gordon’s trade, talked about a player who helped the team to its first NBA title.",
-   "published": "2026-12-17T21:06-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-69-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/nuggets-coach-aaron-gordon-one-of-the-best-players-to-wear-the-jersey/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Canadian Paul Osaruyi commits to Mississippi State",
    "summary": "",
@@ -4443,19 +4343,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/warriors-curry-green-questionable-vs-raptors/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "MLS Cup final preview: Whitecaps, Revolution eye breakthrough title",
-   "summary": "We’re down to two clubs left in the MLS season, with the Vancouver Whitecaps set to face the New England Revolution in Friday’s final. Sportsnet’s John Molinaro breaks down everything you need to know.",
-   "published": "2026-12-17T08:38-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/brian-white.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/mls/article/mls-cup-final-preview-whitecaps-revolution-eye-breakthrough-title/",
    "source": "Sportsnet"
   },
   {
