@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:36:45-05:00",
+ "updated": "2026-12-17T21:47:33-05:00",
  "today": "2026-12-17",
  "range": [
   "2026-12-14",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 31
+   "count": 30
   },
   "club_news": {
    "ok": true,
@@ -2017,11 +2017,11 @@
    "home_away": "H",
    "opponent": "Collingwood Blues",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 0,
    "opp_score": 4,
-   "result": null,
-   "note": "Unofficial Final",
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16787"
    },
@@ -2921,16 +2921,16 @@
    "home_abbr": "HAM",
    "away_abbr": "SJ",
    "our_score": 2,
-   "opp_score": 2,
+   "opp_score": 3,
    "location": "TD Coliseum | Hamilton",
-   "note": "00:00 1st OT",
+   "note": "Unofficial Final",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/384"
   },
   {
    "league": "pwhl",
    "start": "2026-12-17T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Minnesota Frost",
    "away": "Vancouver Goldeneyes",
    "home_abbr": "MIN",
@@ -2938,7 +2938,7 @@
    "our_score": 0,
    "opp_score": 2,
    "location": "Grand Casino Arena | St. Paul",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/385"
   },
@@ -4234,19 +4234,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "76ers’ Jaylen Brown returning vs. Mavericks",
-   "summary": "Jaylen Brown will return against the Dallas Mavericks on Thursday, the team announced.",
-   "published": "2026-12-17T18:39-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/dae1af4ae3a9835dbf4aa0d2fd941d57f7e3e00341e77709e53856f43c35601c.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/76ers-jaylen-brown-returning-vs-mavericks/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Canadian Paul Osaruyi commits to Mississippi State",
    "summary": "",
@@ -5241,7 +5228,7 @@
       "otl": 1,
       "pts": 37,
       "gf": 121,
-      "ga": 107,
+      "ga": 108,
       "strk": "W3"
      },
      {
@@ -5305,33 +5292,33 @@
       "l": 10,
       "otl": 8,
       "pts": 34,
-      "gf": 105,
+      "gf": 106,
       "ga": 128,
       "strk": "W3"
      },
      {
-      "name": "Brampton Steelheads",
-      "abbr": "BRAM",
-      "gp": 32,
-      "w": 8,
-      "l": 20,
-      "otl": 4,
-      "pts": 20,
-      "gf": 86,
-      "ga": 135,
-      "strk": "L1"
-     },
-     {
       "name": "Barrie Colts",
       "abbr": "BAR",
+      "gp": 34,
+      "w": 9,
+      "l": 21,
+      "otl": 4,
+      "pts": 22,
+      "gf": 85,
+      "ga": 131,
+      "strk": "W1"
+     },
+     {
+      "name": "Brampton Steelheads",
+      "abbr": "BRAM",
       "gp": 33,
       "w": 8,
       "l": 21,
       "otl": 4,
       "pts": 20,
-      "gf": 85,
-      "ga": 131,
-      "strk": "L3"
+      "gf": 86,
+      "ga": 135,
+      "strk": "L2"
      }
     ]
    },
@@ -5632,6 +5619,18 @@
       "strk": "W6"
      },
      {
+      "name": "Collingwood Blues",
+      "abbr": "COL",
+      "gp": 37,
+      "w": 29,
+      "l": 8,
+      "otl": 0,
+      "pts": 58,
+      "gf": 193,
+      "ga": 88,
+      "strk": "W2"
+     },
+     {
       "name": "Milton Menace",
       "abbr": "MIL",
       "gp": 35,
@@ -5642,18 +5641,6 @@
       "gf": 145,
       "ga": 68,
       "strk": "L1"
-     },
-     {
-      "name": "Collingwood Blues",
-      "abbr": "COL",
-      "gp": 36,
-      "w": 28,
-      "l": 8,
-      "otl": 0,
-      "pts": 56,
-      "gf": 193,
-      "ga": 88,
-      "strk": "W1"
      },
      {
       "name": "Toronto Patriots",
@@ -5682,14 +5669,14 @@
      {
       "name": "Leamington Flyers",
       "abbr": "LEA",
-      "gp": 32,
+      "gp": 33,
       "w": 24,
-      "l": 7,
+      "l": 8,
       "otl": 1,
       "pts": 49,
       "gf": 135,
       "ga": 70,
-      "strk": "W5"
+      "strk": "L1"
      },
      {
       "name": "Oakville Blades",
@@ -5723,8 +5710,8 @@
       "l": 23,
       "otl": 2,
       "pts": 24,
-      "gf": 112,
-      "ga": 187,
+      "gf": 113,
+      "ga": 188,
       "strk": "L2"
      },
      {
@@ -5747,8 +5734,8 @@
       "l": 24,
       "otl": 2,
       "pts": 18,
-      "gf": 91,
-      "ga": 131,
+      "gf": 92,
+      "ga": 132,
       "strk": "L2"
      },
      {
@@ -6148,18 +6135,6 @@
     "group": "Western Conference",
     "teams": [
      {
-      "name": "Vancouver Goldeneyes",
-      "abbr": "VAN",
-      "gp": 2,
-      "w": 2,
-      "l": 0,
-      "otl": 0,
-      "pts": 6,
-      "gf": 5,
-      "ga": 4,
-      "strk": "2W"
-     },
-     {
       "name": "Seattle Torrent",
       "abbr": "SEA",
       "gp": 3,
@@ -6170,6 +6145,30 @@
       "gf": 12,
       "ga": 5,
       "strk": "2W"
+     },
+     {
+      "name": "Vancouver Goldeneyes",
+      "abbr": "VAN",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
+      "otl": 0,
+      "pts": 6,
+      "gf": 5,
+      "ga": 4,
+      "strk": "1L"
+     },
+     {
+      "name": "Minnesota Frost",
+      "abbr": "MIN",
+      "gp": 4,
+      "w": 2,
+      "l": 2,
+      "otl": 0,
+      "pts": 6,
+      "gf": 7,
+      "ga": 8,
+      "strk": "1W"
      },
      {
       "name": "Vegas Vanguards",
@@ -6194,18 +6193,6 @@
       "gf": 7,
       "ga": 7,
       "strk": "1W"
-     },
-     {
-      "name": "Minnesota Frost",
-      "abbr": "MIN",
-      "gp": 3,
-      "w": 1,
-      "l": 2,
-      "otl": 0,
-      "pts": 3,
-      "gf": 7,
-      "ga": 8,
-      "strk": "2L"
      },
      {
       "name": "San Jose Sea Lions",
