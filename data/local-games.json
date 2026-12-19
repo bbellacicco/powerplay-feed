@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:32:38-05:00",
+ "updated": "2026-12-18T21:49:17-05:00",
  "today": "2026-12-18",
  "range": [
   "2026-12-15",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "club_news": {
    "ok": true,
@@ -1915,11 +1915,11 @@
    "home_away": "A",
    "opponent": "St. Marys Lincolns",
    "location": "Pyramid R.C., St. Marys, ON",
-   "status": "live",
-   "our_score": 1,
-   "opp_score": 4,
-   "result": null,
-   "note": "11:40 3rd",
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 5,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15805"
    },
@@ -1934,11 +1934,11 @@
    "home_away": "A",
    "opponent": "St. Thomas Stars",
    "location": "Joe Thornton C.C., St. Thomas, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 7,
    "opp_score": 6,
-   "result": null,
-   "note": "10:51 3rd",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15806"
    },
@@ -4075,6 +4075,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "mlb",
+   "headline": "Rob Manfred sends memo to clubs that Pride Night uniforms no longer allowed",
+   "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.",
+   "published": "2026-12-18T21:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/02/manfred.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/rob-manfred-sends-memo-to-clubs-that-pride-night-uniforms-no-longer-allowed/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Castellanos cleared for playoff game after NCAA denied emergency stay",
    "summary": "",
@@ -5063,14 +5076,14 @@
      {
       "name": "Kingston Frontenacs",
       "abbr": "KGN",
-      "gp": 33,
-      "w": 20,
+      "gp": 34,
+      "w": 21,
       "l": 11,
       "otl": 2,
-      "pts": 42,
+      "pts": 44,
       "gf": 141,
       "ga": 113,
-      "strk": "W4"
+      "strk": "W5"
      },
      {
       "name": "Brantford Bulldogs",
@@ -5081,7 +5094,7 @@
       "otl": 3,
       "pts": 41,
       "gf": 126,
-      "ga": 100,
+      "ga": 101,
       "strk": "W1"
      },
      {
@@ -5133,9 +5146,21 @@
       "l": 10,
       "otl": 3,
       "pts": 41,
-      "gf": 123,
+      "gf": 124,
       "ga": 96,
       "strk": "W2"
+     },
+     {
+      "name": "Niagara IceDogs",
+      "abbr": "NIAG",
+      "gp": 33,
+      "w": 14,
+      "l": 10,
+      "otl": 9,
+      "pts": 37,
+      "gf": 111,
+      "ga": 131,
+      "strk": "W4"
      },
      {
       "name": "North Bay Battalion",
@@ -5145,33 +5170,21 @@
       "l": 13,
       "otl": 3,
       "pts": 35,
-      "gf": 120,
-      "ga": 115,
-      "strk": "W3"
-     },
-     {
-      "name": "Niagara IceDogs",
-      "abbr": "NIAG",
-      "gp": 32,
-      "w": 13,
-      "l": 10,
-      "otl": 9,
-      "pts": 35,
-      "gf": 111,
-      "ga": 131,
+      "gf": 121,
+      "ga": 118,
       "strk": "W3"
      },
      {
       "name": "Barrie Colts",
       "abbr": "BAR",
-      "gp": 34,
+      "gp": 35,
       "w": 9,
-      "l": 21,
+      "l": 22,
       "otl": 4,
       "pts": 22,
       "gf": 87,
       "ga": 136,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Brampton Steelheads",
@@ -5181,8 +5194,8 @@
       "l": 21,
       "otl": 4,
       "pts": 20,
-      "gf": 88,
-      "ga": 136,
+      "gf": 91,
+      "ga": 137,
       "strk": "L2"
      }
     ]
@@ -5211,7 +5224,7 @@
       "otl": 4,
       "pts": 48,
       "gf": 124,
-      "ga": 87,
+      "ga": 88,
       "strk": "W14"
      },
      {
@@ -5229,14 +5242,14 @@
      {
       "name": "Erie Otters",
       "abbr": "ER",
-      "gp": 32,
+      "gp": 33,
       "w": 16,
-      "l": 13,
+      "l": 14,
       "otl": 3,
       "pts": 35,
       "gf": 114,
       "ga": 123,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Owen Sound Attack",
@@ -5311,7 +5324,7 @@
       "l": 19,
       "otl": 2,
       "pts": 28,
-      "gf": 121,
+      "gf": 122,
       "ga": 143,
       "strk": "L1"
      }
@@ -5330,7 +5343,7 @@
       "l": 7,
       "otl": 2,
       "pts": 52,
-      "gf": 168,
+      "gf": 169,
       "ga": 116,
       "strk": "W4"
      },
@@ -5355,7 +5368,7 @@
       "otl": 4,
       "pts": 42,
       "gf": 136,
-      "ga": 103,
+      "ga": 104,
       "strk": "L3"
      },
      {
@@ -5378,21 +5391,21 @@
       "l": 10,
       "otl": 5,
       "pts": 39,
-      "gf": 120,
-      "ga": 94,
+      "gf": 121,
+      "ga": 95,
       "strk": "W3"
      },
      {
       "name": "Aurora Tigers",
       "abbr": "AUR",
-      "gp": 33,
-      "w": 18,
+      "gp": 34,
+      "w": 19,
       "l": 15,
       "otl": 0,
-      "pts": 36,
+      "pts": 38,
       "gf": 118,
       "ga": 112,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Trenton Golden Hawks",
@@ -5402,8 +5415,8 @@
       "l": 14,
       "otl": 5,
       "pts": 33,
-      "gf": 126,
-      "ga": 130,
+      "gf": 127,
+      "ga": 131,
       "strk": "W3"
      },
      {
@@ -5421,38 +5434,38 @@
      {
       "name": "North York Rangers",
       "abbr": "NYR",
-      "gp": 30,
-      "w": 12,
+      "gp": 31,
+      "w": 13,
       "l": 16,
       "otl": 2,
-      "pts": 26,
+      "pts": 28,
       "gf": 96,
       "ga": 120,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "St. Michaels Buzzers",
       "abbr": "STM",
-      "gp": 33,
+      "gp": 34,
       "w": 9,
-      "l": 21,
+      "l": 22,
       "otl": 3,
       "pts": 21,
       "gf": 93,
       "ga": 157,
-      "strk": "L2"
+      "strk": "L3"
      },
      {
       "name": "Lindsay Muskies",
       "abbr": "LIN",
-      "gp": 32,
+      "gp": 33,
       "w": 9,
-      "l": 21,
+      "l": 22,
       "otl": 2,
       "pts": 20,
       "gf": 99,
       "ga": 149,
-      "strk": "L2"
+      "strk": "L3"
      },
      {
       "name": "Toronto Warriors",
@@ -5472,6 +5485,18 @@
     "group": "West Conference",
     "teams": [
      {
+      "name": "Collingwood Blues",
+      "abbr": "COL",
+      "gp": 38,
+      "w": 30,
+      "l": 8,
+      "otl": 0,
+      "pts": 60,
+      "gf": 206,
+      "ga": 88,
+      "strk": "W3"
+     },
+     {
       "name": "King Rebellion",
       "abbr": "KNG",
       "gp": 35,
@@ -5482,18 +5507,6 @@
       "gf": 150,
       "ga": 70,
       "strk": "W6"
-     },
-     {
-      "name": "Collingwood Blues",
-      "abbr": "COL",
-      "gp": 37,
-      "w": 29,
-      "l": 8,
-      "otl": 0,
-      "pts": 58,
-      "gf": 206,
-      "ga": 88,
-      "strk": "W2"
      },
      {
       "name": "Milton Menace",
@@ -5606,14 +5619,14 @@
      {
       "name": "Caledon Admirals",
       "abbr": "CAL",
-      "gp": 35,
+      "gp": 36,
       "w": 7,
-      "l": 25,
+      "l": 26,
       "otl": 3,
       "pts": 17,
       "gf": 70,
       "ga": 189,
-      "strk": "L15"
+      "strk": "L16"
      }
     ]
    }
@@ -5630,8 +5643,8 @@
       "l": 4,
       "otl": 0,
       "pts": 50,
-      "gf": 175,
-      "ga": 68,
+      "gf": 176,
+      "ga": 69,
       "strk": "W8"
      },
      {
@@ -5666,8 +5679,8 @@
       "l": 10,
       "otl": 1,
       "pts": 37,
-      "gf": 94,
-      "ga": 100,
+      "gf": 95,
+      "ga": 101,
       "strk": "W11"
      },
      {
@@ -5679,7 +5692,7 @@
       "otl": 4,
       "pts": 36,
       "gf": 120,
-      "ga": 100,
+      "ga": 101,
       "strk": "W2"
      },
      {
@@ -5702,7 +5715,7 @@
       "l": 9,
       "otl": 3,
       "pts": 31,
-      "gf": 91,
+      "gf": 92,
       "ga": 87,
       "strk": "L1"
      },
@@ -5726,8 +5739,8 @@
       "l": 14,
       "otl": 2,
       "pts": 24,
-      "gf": 105,
-      "ga": 118,
+      "gf": 107,
+      "ga": 119,
       "strk": "W1"
      },
      {
@@ -5750,8 +5763,8 @@
       "l": 18,
       "otl": 3,
       "pts": 21,
-      "gf": 96,
-      "ga": 145,
+      "gf": 97,
+      "ga": 147,
       "strk": "W1"
      },
      {
@@ -5810,14 +5823,14 @@
      {
       "name": "St. Catharines Falcons",
       "abbr": "SCF",
-      "gp": 26,
-      "w": 18,
+      "gp": 27,
+      "w": 19,
       "l": 6,
       "otl": 2,
-      "pts": 38,
-      "gf": 119,
+      "pts": 40,
+      "gf": 120,
       "ga": 83,
-      "strk": "W1"
+      "strk": "W2"
      },
      {
       "name": "Ayr Centennials",
@@ -5834,13 +5847,13 @@
      {
       "name": "Waterloo Siskins",
       "abbr": "WAT",
-      "gp": 29,
+      "gp": 30,
       "w": 14,
       "l": 9,
-      "otl": 6,
-      "pts": 34,
+      "otl": 7,
+      "pts": 35,
       "gf": 100,
-      "ga": 85,
+      "ga": 86,
       "strk": "L2"
      },
      {
@@ -5864,7 +5877,7 @@
       "otl": 1,
       "pts": 25,
       "gf": 113,
-      "ga": 145,
+      "ga": 146,
       "strk": "W2"
      },
      {
@@ -5875,7 +5888,7 @@
       "l": 18,
       "otl": 4,
       "pts": 24,
-      "gf": 118,
+      "gf": 119,
       "ga": 138,
       "strk": "W1"
      },
@@ -6105,14 +6118,14 @@
      {
       "name": "Blenheim Blades",
       "abbr": "BLE",
-      "gp": 28,
-      "w": 16,
+      "gp": 29,
+      "w": 17,
       "l": 12,
       "otl": 0,
-      "pts": 32,
-      "gf": 106,
-      "ga": 88,
-      "strk": "L1"
+      "pts": 34,
+      "gf": 112,
+      "ga": 92,
+      "strk": "W1"
      },
      {
       "name": "Mooretown Flags",
@@ -6129,14 +6142,14 @@
      {
       "name": "Dresden Kings",
       "abbr": "DRE",
-      "gp": 28,
+      "gp": 29,
       "w": 14,
-      "l": 12,
+      "l": 13,
       "otl": 2,
       "pts": 30,
-      "gf": 118,
-      "ga": 109,
-      "strk": "W1"
+      "gf": 122,
+      "ga": 115,
+      "strk": "L1"
      },
      {
       "name": "Wheatley Sharks",
