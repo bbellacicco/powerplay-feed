@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:17:48-05:00",
+ "updated": "2026-12-19T01:32:18-05:00",
  "today": "2026-12-19",
  "range": [
   "2026-12-16",
@@ -50,8 +50,8 @@
    "count": 9
   },
   "highschool": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 90
   },
   "sheet": {
    "ok": true,
@@ -299,8 +299,8 @@
    "opponent": "Leamington",
    "location": "Leamington",
    "status": "final",
-   "our_score": 64,
-   "opp_score": 36,
+   "our_score": 77,
+   "opp_score": 29,
    "result": null,
    "note": "Tier 2",
    "links": {
@@ -599,8 +599,8 @@
    "opponent": "Leamington",
    "location": "Leamington District Secondary School",
    "status": "final",
-   "our_score": 77,
-   "opp_score": 29,
+   "our_score": 64,
+   "opp_score": 36,
    "result": null,
    "note": "Tier 2",
    "links": {
@@ -918,9 +918,9 @@
    "home_away": "N",
    "opponent": "Essex",
    "location": "Essex Centre Sports Complex (Bowl)",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 3,
    "result": null,
    "note": "Tier One · Repko Cup - Special",
    "links": {
@@ -2975,15 +2975,15 @@
  "more_news": [
   {
    "league": "other",
-   "headline": "Whitecaps beat Revolution to claim franchise’s first MLS Cup",
-   "summary": "With the defeat against Inter Miami still fresh in the mind, the Whitecaps learned from their mistakes and played out a sturdy 1-0 win over the New England Revolution on home turf Friday night to hoist the MLS Cup for th",
-   "published": "2026-12-18T23:19-05:00",
+   "headline": "Takeaways: Whitecaps’ depth on full display in historic MLS Cup win",
+   "summary": "The Whitecaps made amends for last year’s loss by earning the franchise’s first MLS Cup in front of sold-out Vancouver crowd. John Molinaro has three takeaways from the historic win.",
+   "published": "2026-12-19T01:19-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/whitecaps1.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
    "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/mls/article/whitecaps-beat-revolution-to-claim-franchises-first-mls-cup/",
+   "url": "https://www.sportsnet.ca/mls/article/takeaways-whitecaps-depth-on-full-display-in-historic-mls-cup-win/",
    "source": "Sportsnet"
   },
   {
@@ -2999,19 +2999,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/quickleys-season-high-30-points-leads-depleted-raptors-past-warriors/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "The value of analytics: Why players and observers need different information",
-   "summary": "When NHL players say they don’t use analytics, it’s not an indictment of their value. In fact, we shouldn’t expect players to pore over the numbers. Justin Bourne writes how players, teams and analysts adjust differently",
-   "published": "2026-12-18T14:07-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177350229.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/the-value-of-analytics-why-players-and-observers-need-different-information/",
    "source": "Sportsnet"
   },
   {
@@ -3040,6 +3027,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/jamal-shead/article/raptors-see-opportunity-to-grow-through-mounting-injury-woes/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "The value of analytics: Why players and observers need different information",
+   "summary": "When NHL players say they don’t use analytics, it’s not an indictment of their value. In fact, we shouldn’t expect players to pore over the numbers. Justin Bourne writes how players, teams and analysts adjust differently",
+   "published": "2026-12-18T14:07-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177350229.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/the-value-of-analytics-why-players-and-observers-need-different-information/",
    "source": "Sportsnet"
   },
   {
