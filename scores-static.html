@@ -7,11 +7,11 @@
 <title>Scores | Powerplay Windsor</title>
 <!--
   Static scores bar for the landing page (Dec. 2026): 4 to 6 score cards that stay put (no scrolling),
-  with a gold MORE tab at the right end that opens the scores page.
+  every card opens the scores page. On phones the cards swipe sideways, with a gold arrow at the right edge while there are more.
   Same games as the scrolling ticker: live first, then fresh finals and games later today,
   local teams (Spitfires, junior hockey, Lancers, Saints) with the pro teams locals follow mixed in.
   Embed in Wix at full width, 84px tall on computers. In the Wix mobile editor: 84px tall
-  (on phones the cards swipe sideways and MORE stays at the right).
+  (on phones the cards swipe sideways).
     https://bbellacicco.github.io/powerplay-feed/scores-static.html
   Options: ?n=4 / ?n=5 / ?n=6  how many cards (default 6)
            ?mix=local or ?mix=pro
@@ -19,7 +19,7 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
-#wrap{display:flex;width:100%;height:84px;align-items:stretch}
+#wrap{display:flex;width:100%;height:84px;align-items:stretch;position:relative}
 #cards{flex:1;min-width:0;display:flex;gap:8px;padding:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 #cards::-webkit-scrollbar{display:none}
 .card{flex:1 1 0;min-width:150px;max-width:260px;background:#111827;border:1px solid #1f2a3d;border-radius:6px;padding:6px 10px;
@@ -37,29 +37,27 @@ html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Ari
 .row .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .row .s{font-weight:800;font-variant-numeric:tabular-nums}
 .row.lose{color:#8b95a7}
-#more{flex:0 0 auto;display:flex;align-items:center;padding:8px 10px 8px 2px;text-decoration:none}
-#more span{display:flex;align-items:center;height:100%;background:#FFE600;color:#000;font:900 13px/1 Arial,sans-serif;letter-spacing:.8px;
-  text-transform:uppercase;padding:0 16px;border-radius:6px;box-shadow:0 0 12px rgba(255,230,0,.4);white-space:nowrap}
-#more:hover span{background:#fff}
+/* swipe hint: a gold arrow at the right edge while more cards are off screen (gone once you reach the end) */
+#arrow{position:absolute;top:0;right:0;bottom:0;width:34px;display:none;align-items:center;justify-content:flex-end;padding-right:5px;
+  background:linear-gradient(to right,rgba(0,0,0,0),#000 70%);color:#FFE600;font:900 26px/1 Arial,sans-serif;pointer-events:none}
+#arrow.on{display:flex}
 .empty{color:#fff;font-size:14px;font-weight:600;align-self:center;padding-left:6px}
-/* phones: smaller type and narrower cards so about three and a half fit, and a slim MORE tab */
+/* phones: smaller type and narrower cards so about three and a half fit, and a swipe arrow */
 @media (max-width:480px){
-  #cards{gap:5px;padding:8px 5px 8px 6px}
+  #cards{gap:5px;padding:8px 28px 8px 6px}
   .card{min-width:104px;max-width:128px;padding:5px 6px;gap:2px;border-radius:5px}
   .top{gap:4px}
   .badge{font-size:7.5px;padding:1px 4px;letter-spacing:.5px}
   .badge-live::before{width:4px;height:4px}
   .meta{font-size:8.5px;letter-spacing:.2px}
   .row{font-size:10.5px;gap:4px}
-  #more{padding:0 5px 0 1px}
-  #more span{height:auto;padding:6px 7px;font-size:9px;letter-spacing:.4px;border-radius:11px;box-shadow:none}
-}
+    }
 </style>
 </head>
 <body>
 <div id="wrap">
   <div id="cards"></div>
-  <a id="more" target="_top" href="https://www.powerplaywindsor.com/scores-standings?tab=allscores"><span>More &rsaquo;</span></a>
+  <div id="arrow" aria-hidden="true">&rsaquo;</div>
 </div>
 <script>
 var MAX_ITEMS = 6;              // local items
@@ -237,7 +235,7 @@ function build(items){
   cards.innerHTML = '';
   if (!items.length) { var d = document.createElement('div'); d.className = 'empty'; d.textContent = 'Scores will appear here on game days'; cards.appendChild(d); return; }
   items.forEach(function(it){ cards.appendChild(card(it)); });
-  fit();
+  fit(); hint();
 }
 // computers: only whole cards (a card that doesn't fit is left off, never cut in half). Phones swipe instead.
 function fit(){
@@ -247,6 +245,11 @@ function fit(){
   for (var j = kids.length - 1; j > 3 && cards.scrollWidth > cards.clientWidth + 1; j--) kids[j].style.display = 'none';
 }
 window.addEventListener('resize', fit);
+// the arrow shows while there are cards off to the right
+var arrow = document.getElementById('arrow');
+function hint(){ arrow.classList.toggle('on', cards.scrollWidth - cards.scrollLeft - cards.clientWidth > 4); }
+cards.addEventListener('scroll', hint, {passive: true});
+window.addEventListener('resize', hint);
 
 function refresh(){
   Promise.all([mix === 'pro' ? [] : localItems(), mix === 'local' ? [] : proItems()])
