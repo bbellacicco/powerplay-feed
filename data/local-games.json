@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:17:07-05:00",
+ "updated": "2026-12-19T21:33:35-05:00",
  "today": "2026-12-19",
  "range": [
   "2026-12-16",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -1054,11 +1054,11 @@
    "home_away": "H",
    "opponent": "London Knights",
    "location": "WFCU Centre, Windsor",
-   "status": "live",
+   "status": "final",
    "our_score": 3,
    "opp_score": 1,
-   "result": null,
-   "note": "03:22 3rd",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29335/"
    }
@@ -1091,11 +1091,11 @@
    "home_away": "H",
    "opponent": "Essex 73's",
    "location": "Wheatley Area Arena",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress",
+   "status": "final",
+   "our_score": 0,
+   "opp_score": 1,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960935?configuration=45"
    },
@@ -1934,9 +1934,9 @@
    "home_abbr": "NY",
    "away_abbr": "OTT",
    "our_score": 0,
-   "opp_score": 1,
+   "opp_score": 2,
    "location": "Prudential Center | Newark",
-   "note": "05:47 3rd",
+   "note": "Unofficial Final",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/387"
   },
@@ -2264,7 +2264,7 @@
    "headline": "Stampeders sign Jalen Philpot to two-year extension",
    "summary": "",
    "published": "2026-12-19T00:00:00-05:00",
-   "image": "https://images.ctfassets.net/yfsr4emgn242/7Cf0yxptE7Qezui59XG80Y/f7839308d29a2f146afbac533db99afe/Jalen_Philpot_2026.jpg?w=640&fm=jpg&q=70",
+   "image": "https://images.ctfassets.net/yfsr4emgn242/5upJXQP4EXAAUpRgvoks3e/edc9e660bc6f2e6f83deac9b3d5d99a1/Jalen_Philpot_2026_4.jpg?w=640&fm=jpg&q=70",
    "video": false,
    "teams": [
     "Stampeders"
@@ -3118,6 +3118,45 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Rantanen, Skinner exit in Jets-Stars",
+   "summary": "",
+   "published": "2026-12-19T21:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/CP175199501.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/rantanen-skinner-exit-in-jets-stars/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Canucks taking time with Pettersson’s injury",
+   "summary": "",
+   "published": "2026-12-18T14:58-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/Vancouver-Canucks-Elias-Pettersson.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/canucks-give-injury-updates-on-pettersson-debrusk/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Philadelphia to host 2027 NHL Draft",
+   "summary": "",
+   "published": "2026-12-19T21:14-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP174552989.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/philadelphia-to-host-2027-nhl-draft/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "Rockets’ Fred VanVleet maintains Toronto ties in launch of new business",
    "summary": "Fred VanVleet has come a long way from pitching peanut butter and jam sandwiches, shawarma and battery chargers. The ex-Raptors all-star is now launching a new business — while maintaining his Toronto ties, writes Sports",
@@ -3399,60 +3438,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "NHL Roundup: Karlsson, Penguins top Kraken in overtime",
-   "summary": "Erik Karlsson’s second goal of the game was the winner in overtime as the Pittsburgh Penguins beat the Seattle Kraken 5-4 on Friday night.",
-   "published": "2026-12-18T22:18-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-75-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/karlssons-second-goal-gives-penguins-victory-over-kraken-in-overtime/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "The value of analytics: Why players and observers need different information",
-   "summary": "When NHL players say they don’t use analytics, it’s not an indictment of their value. In fact, we shouldn’t expect players to pore over the numbers. Justin Bourne writes how players, teams and analysts adjust differently",
-   "published": "2026-12-18T14:07-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177350229.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/the-value-of-analytics-why-players-and-observers-need-different-information/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Real Kyper’s Trade Board 4.0: What the market looks like ahead of holiday freeze",
-   "summary": "Just before the NHL heads into a roster freeze and holiday break, Nick Kypreos takes a look through the state of the trade market and offers updates on several players to watch into 2027.",
-   "published": "2026-12-17T14:57-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Kyper4point0.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/real-kypers-trade-board-4-0-what-the-market-looks-like-ahead-of-holiday-freeze/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Blue Jays minor-league pitcher Jose Melo suspended 56 games",
-   "summary": "",
-   "published": "2026-12-18T15:26-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2022/10/Baseballs.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-minor-league-pitcher-jose-melo-suspended-56-games/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "Lions at Vikings: How to watch, listen and follow",
    "summary": "The Detroit Lions take on the Minnesota Vikings on the road in Week 15 on Sunday, Dec. 20 at 8:20 p.m. EST. Here is everything you need to keep up with the action.",
@@ -3649,6 +3634,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Bills issue injury update on Landon Jackson",
+   "summary": "Landon Jackson ruled out due to a concussion",
+   "published": "2026-12-19T21:15-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/l9bhkceyrkct7zy6aft5.jpg",
+   "video": false,
+   "teams": [
+    "Buffalo Bills"
+   ],
+   "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson",
+   "source": "Team site"
+  },
+  {
+   "league": "nfl",
    "headline": "Buffalo Bills inactives vs. Bears | Week 15",
    "summary": "Game status for OLB Greg Rousseau revealed",
    "published": "2026-12-19T18:48-05:00",
@@ -3762,19 +3760,6 @@
     "Buffalo Bills"
    ],
    "url": "https://www.buffalobills.com/news/bills-vs-bears-breakdown-what-advanced-stats-say-about-the-primetime-week-15-matchup",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "Bills and Argonauts surprise Toronto flag football coach with tickets to Super Bowl LXI",
-   "summary": "A former quarterback and four-time Canadian national champion, Bezzant has spent many years passing on her knowledge and experience to the young athletes.",
-   "published": "2026-12-17T14:34-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/onpqwewyeb3tof2e619o.jpg",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "url": "https://www.buffalobills.com/news/bills-and-argonauts-surprise-toronto-flag-football-coach-with-tickets-to-super-bowl-lxi",
    "source": "Team site"
   },
   {
@@ -4301,7 +4286,7 @@
       "l": 11,
       "otl": 2,
       "pts": 44,
-      "gf": 145,
+      "gf": 147,
       "ga": 115,
       "strk": "W5"
      },
@@ -4379,7 +4364,7 @@
       "otl": 9,
       "pts": 37,
       "gf": 113,
-      "ga": 135,
+      "ga": 137,
       "strk": "W4"
      },
      {
@@ -4612,7 +4597,7 @@
       "otl": 5,
       "pts": 41,
       "gf": 122,
-      "ga": 97,
+      "ga": 98,
       "strk": "W4"
      },
      {
@@ -4624,7 +4609,7 @@
       "otl": 0,
       "pts": 38,
       "gf": 121,
-      "ga": 114,
+      "ga": 115,
       "strk": "W2"
      },
      {
@@ -4635,7 +4620,7 @@
       "l": 15,
       "otl": 5,
       "pts": 33,
-      "gf": 129,
+      "gf": 130,
       "ga": 134,
       "strk": "L1"
      },
@@ -4683,7 +4668,7 @@
       "l": 22,
       "otl": 2,
       "pts": 20,
-      "gf": 101,
+      "gf": 102,
       "ga": 150,
       "strk": "L3"
      },
@@ -4858,14 +4843,14 @@
      {
       "name": "St. Marys Lincolns",
       "abbr": "SMY",
-      "gp": 30,
-      "w": 26,
+      "gp": 31,
+      "w": 27,
       "l": 4,
       "otl": 0,
-      "pts": 52,
+      "pts": 54,
       "gf": 178,
       "ga": 69,
-      "strk": "W9"
+      "strk": "W10"
      },
      {
       "name": "Chatham Maroons",
@@ -4954,26 +4939,26 @@
      {
       "name": "Woodstock Navy Vets",
       "abbr": "WNV",
-      "gp": 28,
+      "gp": 29,
       "w": 12,
-      "l": 14,
+      "l": 15,
       "otl": 2,
       "pts": 26,
       "gf": 111,
       "ga": 124,
-      "strk": "W2"
+      "strk": "L1"
      },
      {
       "name": "Komoka Kings",
       "abbr": "KOM",
-      "gp": 30,
-      "w": 10,
+      "gp": 31,
+      "w": 11,
       "l": 19,
       "otl": 1,
-      "pts": 21,
+      "pts": 23,
       "gf": 115,
       "ga": 143,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "London Nationals",
@@ -5007,26 +4992,26 @@
      {
       "name": "Fort Erie Meteors",
       "abbr": "FEM",
-      "gp": 28,
-      "w": 24,
+      "gp": 29,
+      "w": 25,
       "l": 2,
       "otl": 2,
-      "pts": 50,
+      "pts": 52,
       "gf": 153,
       "ga": 85,
-      "strk": "W2"
+      "strk": "W3"
      },
      {
       "name": "Cambridge Redhawks",
       "abbr": "CAM",
-      "gp": 28,
+      "gp": 29,
       "w": 24,
-      "l": 3,
+      "l": 4,
       "otl": 1,
       "pts": 49,
       "gf": 148,
       "ga": 69,
-      "strk": "W5"
+      "strk": "L1"
      },
      {
       "name": "Caledonia Corvairs",
@@ -5036,7 +5021,7 @@
       "l": 4,
       "otl": 2,
       "pts": 48,
-      "gf": 120,
+      "gf": 122,
       "ga": 74,
       "strk": "W7"
      },
@@ -5055,14 +5040,14 @@
      {
       "name": "Ayr Centennials",
       "abbr": "AYR",
-      "gp": 28,
+      "gp": 29,
       "w": 16,
-      "l": 7,
+      "l": 8,
       "otl": 5,
       "pts": 37,
       "gf": 117,
       "ga": 91,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Waterloo Siskins",
@@ -5097,7 +5082,7 @@
       "otl": 2,
       "pts": 26,
       "gf": 116,
-      "ga": 151,
+      "ga": 153,
       "strk": "W2"
      },
      {
@@ -5200,7 +5185,7 @@
       "otl": 1,
       "pts": 5,
       "gf": 10,
-      "ga": 12,
+      "ga": 13,
       "strk": "2W"
      },
      {
@@ -5211,7 +5196,7 @@
       "l": 1,
       "otl": 0,
       "pts": 3,
-      "gf": 6,
+      "gf": 7,
       "ga": 4,
       "strk": "1L"
      },
@@ -5314,14 +5299,14 @@
      {
       "name": "Essex 73's",
       "abbr": "ESS",
-      "gp": 31,
-      "w": 29,
+      "gp": 32,
+      "w": 30,
       "l": 1,
       "otl": 1,
-      "pts": 59,
-      "gf": 144,
+      "pts": 61,
+      "gf": 145,
       "ga": 45,
-      "strk": "W10"
+      "strk": "W11"
      },
      {
       "name": "Lakeshore Canadiens",
@@ -5374,14 +5359,14 @@
      {
       "name": "Wheatley Sharks",
       "abbr": "WHE",
-      "gp": 29,
+      "gp": 30,
       "w": 9,
-      "l": 18,
+      "l": 19,
       "otl": 2,
       "pts": 20,
       "gf": 77,
-      "ga": 121,
-      "strk": "W1"
+      "ga": 122,
+      "strk": "L1"
      },
      {
       "name": "Amherstburg Admirals",
