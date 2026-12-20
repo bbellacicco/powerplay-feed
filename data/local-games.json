@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:32:41-05:00",
+ "updated": "2026-12-20T18:47:14-05:00",
  "today": "2026-12-20",
  "range": [
   "2026-12-17",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -1030,7 +1030,7 @@
    "our_score": 1,
    "opp_score": 0,
    "result": null,
-   "note": "09:09 1st",
+   "note": "20:00 2nd",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
    },
@@ -1839,21 +1839,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-20T16:00:00-05:00",
-   "status": "live",
-   "home": "Toronto Sceptres",
-   "away": "San Jose Sea Lions",
-   "home_abbr": "TOR",
-   "away_abbr": "SJ",
-   "our_score": 4,
-   "opp_score": 3,
-   "location": "Coca-Cola Coliseum | Toronto",
-   "note": "03:06 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/544"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-20T19:00:00-05:00",
    "status": "upcoming",
    "home": "Seattle Torrent",
@@ -1866,6 +1851,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/376"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-20T16:00:00-05:00",
+   "status": "live",
+   "home": "Toronto Sceptres",
+   "away": "San Jose Sea Lions",
+   "home_abbr": "TOR",
+   "away_abbr": "SJ",
+   "our_score": 5,
+   "opp_score": 3,
+   "location": "Coca-Cola Coliseum | Toronto",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/544"
   },
   {
    "league": "pwhl",
@@ -3057,6 +3057,19 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/premier-league/article/premier-league-roundup-crystal-palace-draws-with-sunderland/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Team Xenia Schwaller defeats Team Wrana for first-ever GSOC title",
+   "summary": "",
+   "published": "2026-12-20T14:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/2026GSOCKiotiPlayersCup-Kingston-663-copy.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/curling/article/team-xenia-schwaller-defeats-team-wrana-for-first-ever-gsoc-title/",
    "source": "Sportsnet"
   },
   {
@@ -4639,8 +4652,8 @@
       "l": 5,
       "otl": 2,
       "pts": 60,
-      "gf": 152,
-      "ga": 71,
+      "gf": 153,
+      "ga": 72,
       "strk": "W1"
      },
      {
@@ -4699,8 +4712,8 @@
       "l": 25,
       "otl": 3,
       "pts": 25,
-      "gf": 107,
-      "ga": 182,
+      "gf": 108,
+      "ga": 183,
       "strk": "L2"
      },
      {
@@ -5091,7 +5104,7 @@
       "otl": 1,
       "pts": 6,
       "gf": 17,
-      "ga": 10,
+      "ga": 11,
       "strk": "1L"
      },
      {
@@ -5203,7 +5216,7 @@
       "l": 3,
       "otl": 2,
       "pts": 2,
-      "gf": 10,
+      "gf": 11,
       "ga": 21,
       "strk": "5L"
      }
