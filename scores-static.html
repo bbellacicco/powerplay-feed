@@ -206,7 +206,7 @@ function card(it){
   var b = document.createElement('span'); b.className = 'badge badge-' + it.kind;
   b.textContent = it.kind === 'live' ? 'Live' : it.kind === 'final' ? 'Final' : (it.today ? 'Today' : 'Next');
   top.appendChild(b);
-  if (it.meta) { var m = document.createElement('span'); m.className = 'meta'; m.textContent = it.meta; top.appendChild(m); }
+  if (it.meta) { var m = document.createElement('span'); m.className = 'meta'; m.textContent = it.meta.replace(/\s*\(jr\.?\s*[abc]\)/i, ''); top.appendChild(m); }   // "GOHL (Jr. B)" -> "GOHL": room for the time
   a.appendChild(top);
   var done = it.kind === 'final';
   function row(name, score, lost){
