@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:17:11-05:00",
+ "updated": "2026-12-20T15:32:25-05:00",
  "today": "2026-12-20",
  "range": [
   "2026-12-17",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 32
+   "count": 31
   },
   "club_news": {
    "ok": true,
@@ -988,11 +988,11 @@
    "home_away": "A",
    "opponent": "Elmira Sugar Kings",
    "location": "Dan Snyder Memorial Arena, Elmira, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
+   "status": "live",
+   "our_score": 2,
+   "opp_score": 2,
    "result": null,
-   "note": "",
+   "note": "18:11 3rd",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15813"
    },
@@ -1845,10 +1845,10 @@
    "away": "Montréal Victoire",
    "home_abbr": "MIN",
    "away_abbr": "MTL",
-   "our_score": 1,
+   "our_score": 3,
    "opp_score": 4,
    "location": "Grand Casino Arena | St. Paul",
-   "note": "13:44 2nd",
+   "note": "06:44 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/388"
   },
@@ -2928,6 +2928,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Batherson scores twice as Senators beat Blackhawks in second Germany game",
+   "summary": "",
+   "published": "2026-12-20T11:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Batherson.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/batherson-scores-twice-as-senators-beat-blackhawks-in-second-germany-game/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "Raptors’ Scottie Barnes out at least one week with knee injury",
    "summary": "",
@@ -2940,19 +2953,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/raptors-scottie-barnes-out-at-least-one-week-with-knee-injury/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Batherson scores twice as Senators beat Blackhawks in second Germany game",
-   "summary": "",
-   "published": "2026-12-20T11:48-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Batherson.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/batherson-scores-twice-as-senators-beat-blackhawks-in-second-germany-game/",
    "source": "Sportsnet"
   },
   {
@@ -3031,19 +3031,6 @@
    "sn_team_count": 2,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/von-miller-a-surprise-healthy-scratch-for-giants-against-browns/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "KIOTI Players’ Cup Playoff Takeaways: Homan’s first-end gamble proves costly in semifinal loss",
-   "summary": "Rachel Homan made a rare miscalculation in her semifinal loss to Team Isabella Wrana. Justin Arenburg has the takeaways from the Kioti Players’ Cup playoffs.",
-   "published": "2026-12-19T23:24-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/2026GSOCKiotiPlayersCup-Kingston-554-copy.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/grand-slam-of-curling/article/kioti-players-cup-playoff-takeaways-homans-first-end-gamble-proves-costly-in-semifinal-loss/",
    "source": "Sportsnet"
   },
   {
@@ -4461,7 +4448,7 @@
       "l": 8,
       "otl": 3,
       "pts": 53,
-      "gf": 159,
+      "gf": 162,
       "ga": 102,
       "strk": "W1"
      },
@@ -4546,7 +4533,7 @@
       "otl": 2,
       "pts": 28,
       "gf": 97,
-      "ga": 123,
+      "ga": 124,
       "strk": "W2"
      },
      {
@@ -4558,7 +4545,7 @@
       "otl": 2,
       "pts": 22,
       "gf": 104,
-      "ga": 154,
+      "ga": 157,
       "strk": "W1"
      },
      {
@@ -4569,7 +4556,7 @@
       "l": 22,
       "otl": 3,
       "pts": 21,
-      "gf": 96,
+      "gf": 97,
       "ga": 158,
       "strk": "L3"
      },
@@ -4786,7 +4773,7 @@
       "otl": 4,
       "pts": 38,
       "gf": 121,
-      "ga": 103,
+      "ga": 104,
       "strk": "W3"
      },
      {
@@ -4821,7 +4808,7 @@
       "l": 10,
       "otl": 3,
       "pts": 31,
-      "gf": 94,
+      "gf": 95,
       "ga": 88,
       "strk": "L2"
      },
@@ -5061,7 +5048,7 @@
       "l": 1,
       "otl": 0,
       "pts": 6,
-      "gf": 8,
+      "gf": 10,
       "ga": 7,
       "strk": "1L"
      },
@@ -5151,7 +5138,7 @@
       "otl": 0,
       "pts": 6,
       "gf": 11,
-      "ga": 9,
+      "ga": 11,
       "strk": "1W"
      },
      {
