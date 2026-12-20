@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:02:13-05:00",
+ "updated": "2026-12-20T16:17:14-05:00",
  "today": "2026-12-20",
  "range": [
   "2026-12-17",
@@ -50,8 +50,8 @@
    "count": 9
   },
   "highschool": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 186
   },
   "sheet": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "club_news": {
    "ok": true,
@@ -1008,10 +1008,10 @@
    "opponent": "St. Thomas Stars",
    "location": "Chatham Memorial Arena, Chatham, ON",
    "status": "live",
-   "our_score": 0,
+   "our_score": 1,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 1st",
+   "note": "11:52 1st",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15815"
    },
@@ -1269,6 +1269,126 @@
     "gamecentre": "https://www.gohl.ca/stats/game-center/15824"
    },
    "club": "Chatham Maroons"
+  },
+  {
+   "id": "highschool-2027-01-04-90",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-04T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "WFCU - BOWL",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-04-91",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-04T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Kingsville Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-05-96",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-05-106",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-05-107",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-05-126",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Lajeunesse"
   },
   {
    "id": "junior-gs2960994",
@@ -1846,24 +1966,24 @@
    "home_abbr": "MIN",
    "away_abbr": "MTL",
    "our_score": 3,
-   "opp_score": 4,
+   "opp_score": 5,
    "location": "Grand Casino Arena | St. Paul",
-   "note": "14:18 3rd",
+   "note": "06:26 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/388"
   },
   {
    "league": "pwhl",
    "start": "2026-12-20T16:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Toronto Sceptres",
    "away": "San Jose Sea Lions",
    "home_abbr": "TOR",
    "away_abbr": "SJ",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "",
+   "note": "13:37 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/544"
   },
@@ -2969,6 +3089,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "Chuba Hubbard sets NFL single-season international TD record",
+   "summary": "The Canadian back punched in his 18th touchdown of the season on Sunday against the Bengals, setting the NFL’s single-season TD record by an international-born player.",
+   "published": "2026-12-20T14:44-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/chuba-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/chuba-hubbard-sets-nfl-single-season-international-td-record/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Stars place Mikko Rantanen on injured reserve with hand injury",
    "summary": "",
@@ -2992,19 +3125,6 @@
    "sn_team_count": 0,
    "sport": "",
    "url": "https://www.sportsnet.ca/curling/article/team-xenia-schwaller-defeats-team-wrana-for-first-ever-gsoc-title/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Chuba Hubbard sets NFL single-season international TD record",
-   "summary": "The Canadian back punched in his 18th touchdown of the season on Sunday against the Bengals, setting the NFL’s single-season TD record by an international-born player.",
-   "published": "2026-12-20T14:44-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/chuba-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/chuba-hubbard-sets-nfl-single-season-international-td-record/",
    "source": "Sportsnet"
   },
   {
@@ -3044,6 +3164,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/nba-finds-bucks-guilty-of-salary-cap-circumvention-strips-two-first-round-picks/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Jordan Love accounts for three TDs as Packers top Dolphins",
+   "summary": "Jordan Love threw two touchdown passes and ran for a 12-yard score and the Green Bay Packers rushed for a season-high 163 yards in a 28-7 victory over the Miami Dolphins on Sunday.",
+   "published": "2026-12-20T16:13-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Jordan.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/jordan-love-accounts-for-three-tds-as-packers-top-dolphins/",
    "source": "Sportsnet"
   },
   {
@@ -4750,7 +4883,7 @@
       "l": 5,
       "otl": 0,
       "pts": 46,
-      "gf": 129,
+      "gf": 130,
       "ga": 77,
       "strk": "W12"
      },
@@ -4763,7 +4896,7 @@
       "otl": 2,
       "pts": 44,
       "gf": 127,
-      "ga": 83,
+      "ga": 84,
       "strk": "L1"
      },
      {
@@ -4775,7 +4908,7 @@
       "otl": 4,
       "pts": 38,
       "gf": 123,
-      "ga": 105,
+      "ga": 107,
       "strk": "W3"
      },
      {
@@ -4810,7 +4943,7 @@
       "l": 10,
       "otl": 3,
       "pts": 31,
-      "gf": 96,
+      "gf": 98,
       "ga": 90,
       "strk": "L2"
      },
@@ -5051,7 +5184,7 @@
       "otl": 0,
       "pts": 6,
       "gf": 10,
-      "ga": 7,
+      "ga": 8,
       "strk": "1L"
      },
      {
@@ -5139,7 +5272,7 @@
       "l": 2,
       "otl": 0,
       "pts": 6,
-      "gf": 11,
+      "gf": 12,
       "ga": 11,
       "strk": "1W"
      },
