@@ -998,8 +998,15 @@ document.addEventListener('load', function (e) {
   // Game Day Snaps slideshows play in the same pop-up, below the strip heading
   // a quick post from the phone sheet (photo + a few words): opens right here, over the box it was tapped in
   function playPost(s, at) {
-    var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.add('pic');
-    var im = new Image(); im.src = s.image; im.alt = s.headline; fr.appendChild(im);
+    var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic');
+    var emb = s.video && vidEmbed(s.video);
+    if (emb) {   // a video quick post (the phone sheet's Video column): the video plays, with your copy under it
+      vp.classList.add('on');   // shown full size first, so the video picks a sharp quality
+      var vf = document.createElement('iframe'); requestAnimationFrame(function () { vf.src = emb; }); vf.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture'; vf.allowFullscreen = true; vf.title = s.headline; fr.appendChild(vf);
+    } else {
+      fr.classList.add('pic');
+      var im = new Image(); im.src = s.image; im.alt = s.headline; fr.appendChild(im);
+    }
     document.getElementById('vtitle').textContent = s.headline;
     document.getElementById('vext').style.display = 'none';
     vcur = s; document.getElementById('vshare').style.display = '';
