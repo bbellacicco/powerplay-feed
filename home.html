@@ -121,11 +121,12 @@
   .natbtn b { font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
   .natbtn span { flex: 1; min-width: 0; color: var(--muted); font-size: 11.5px; font-weight: 700; letter-spacing: .04em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .natbtn i { font-style: normal; color: var(--accent); font-size: 24px; font-weight: 800; line-height: 1; }
-  /* strip headings: each in its own framed plate so it stands apart from the page */
-  .rhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 40px 12px; padding: 9px 14px 9px 16px;
-    background: linear-gradient(90deg, #17336a, #10244a); border-left: 4px solid var(--accent); border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+  /* strip headings (Dec. 2026): plain and clear -- a big white title on the page itself with a solid gold rule
+     under it, so each strip starts with an obvious line instead of a box that blends into the blue */
+  .rhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 0 40px 12px; padding: 0 0 8px;
+    background: none; border: 0; border-bottom: 3px solid var(--accent); border-radius: 0; box-shadow: none; }
   .rhead > div:first-child { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; min-width: 0; }
-  .rhead h2 { margin: 0; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
+  .rhead h2 { margin: 0; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 36px; line-height: .95; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
   .rhead h2 em { font-style: normal; color: var(--accent); }
   /* "NEW" badge: gold pill with a light sweep and a soft pulse */
   .newbadge { position: relative; display: inline-flex; align-items: center; gap: 5px; overflow: hidden; vertical-align: 5px; margin-left: 10px;
@@ -331,9 +332,9 @@
     .followband { margin: 2px 16px 14px; padding: 0; }
     .followband .pps-follow a { width: 42px; height: 42px; }
     /* phones: title and buttons always share the top line (title left, small round share + compact See all right, a clear gap between), sponsor underneath */
-    .rhead { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; row-gap: 5px; align-items: center; margin: 0 16px 10px; padding: 8px 10px 8px 12px; }
+    .rhead { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; row-gap: 5px; align-items: center; margin: 0 16px 10px; padding: 0 0 7px; }
     .rhead > div:first-child { display: contents; }
-    .rhead h2 { grid-column: 1; grid-row: 1; font-size: clamp(21px, 6.6vw, 26px); white-space: nowrap; min-width: 0; }
+    .rhead h2 { grid-column: 1; grid-row: 1; font-size: clamp(24px, 7.4vw, 30px); white-space: nowrap; min-width: 0; }
     .rhead .rright { grid-column: 2; grid-row: 1; gap: 6px; }
     .rhead .by { grid-column: 1 / -1; grid-row: 2; font-size: 10px; gap: 6px; }
     .rhead .by .chip { height: 22px; padding: 2px 5px; } .rhead .by img { height: 17px; }
@@ -535,8 +536,8 @@ document.addEventListener('load', function (e) {
     { key: 'stories', title: 'What\u2019s New', gold: 'New', by: ['St. Clair College Alumni', 'logos/st-clair-alumni.png'], all: LINK.local, tab: 'stories' },
     // Shout Outs: the people who deserve one (blog category "Shout Out", one a week; the whole archive rides along)
     { key: 'shout', title: 'Shout Outs', gold: 'Outs', by: null, all: SITE + 'headlines/categories/shout-out', tab: 'stories', share: SITE + 'scores-standings?strip=shout' },
-    { key: 'spitfires', title: 'Windsor Spitfires', gold: 'Spitfires', by: ['Unifor Local 444', 'logos/unifor-444.png'], all: SITE + 'scores-standings?tab=spitfires', tab: 'spitfires', share: SITE + 'scores-standings?strip=spitfires' },
-    { key: 'hs', title: 'High School Huddle', gold: 'Huddle', by: ['Unifor Local 2458', 'logos/unifor-2458.png'], all: SITE + 'scores-standings?tab=hs', tab: 'hs', share: SITE + 'scores-standings?strip=hs' },
+    { key: 'spitfires', title: 'Windsor Spitfires', gold: 'Spitfires', by: ['Unifor Local 2458', 'logos/unifor-2458.png'], all: SITE + 'scores-standings?tab=spitfires', tab: 'spitfires', share: SITE + 'scores-standings?strip=spitfires' },
+    { key: 'hs', title: 'High School Huddle', gold: 'Huddle', by: ['Unifor Local 444', 'logos/unifor-444.png'], all: SITE + 'scores-standings?tab=hs', tab: 'hs', share: SITE + 'scores-standings?strip=hs' },
     { key: 'saints', title: 'Saints Nation', gold: 'Nation', by: ['The D’Amore Group', 'logos/damore-group.png'], all: SITE + 'scores-standings?tab=saints', tab: 'saints', share: SITE + 'scores-standings?strip=saints' },
     { key: 'lancers', title: 'Windsor Lancers', gold: 'Lancers', by: null, all: SITE + 'scores-standings?tab=lancers', tab: 'lancers', share: SITE + 'scores-standings?strip=lancers' },
     // Lancers Lounge: what UWindsor students make through their classwork (stories and videos), apart from the Lancers' own posts
