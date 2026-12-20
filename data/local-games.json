@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:47:12-05:00",
+ "updated": "2026-12-19T22:02:10-05:00",
  "today": "2026-12-19",
  "range": [
   "2026-12-16",
@@ -3025,19 +3025,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Penguins claim Nick Blankenburg off waivers",
-   "summary": "",
-   "published": "2026-12-19T14:13-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/blankenburg.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/penguins-claim-nick-blankenburg-off-waivers/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Aces’ A’ja Wilson announces pregnancy and engagement with Bam Adebayo",
    "summary": "The five-time WNBA MVP and her partner, Miami Heat centre Bam Adebayo, are engaged and expecting their first child together, they announced exclusively via Vogue Magazine on Saturday.",
@@ -3061,6 +3048,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/juodikiss-first-career-goal-lifts-clutch-over-goldeneyes/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "pwhl",
+   "headline": "Denisa Krizová and Sarah Fillier score goals, Sirens beat Charge",
+   "summary": "",
+   "published": "2026-12-19T21:58-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/sarah-fillier.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/denisa-krizova-and-sarah-fillier-score-goals-sirens-beat-charge/",
    "source": "Sportsnet"
   },
   {
@@ -4346,14 +4346,14 @@
      {
       "name": "Sudbury Wolves",
       "abbr": "SBY",
-      "gp": 33,
-      "w": 20,
+      "gp": 34,
+      "w": 21,
       "l": 10,
       "otl": 3,
-      "pts": 43,
+      "pts": 45,
       "gf": 130,
       "ga": 98,
-      "strk": "W3"
+      "strk": "W4"
      },
      {
       "name": "Niagara IceDogs",
@@ -4459,14 +4459,14 @@
      {
       "name": "Owen Sound Attack",
       "abbr": "OS",
-      "gp": 33,
+      "gp": 34,
       "w": 14,
-      "l": 14,
+      "l": 15,
       "otl": 5,
       "pts": 33,
       "gf": 99,
       "ga": 134,
-      "strk": "W4"
+      "strk": "L1"
      }
     ]
    },
@@ -4500,14 +4500,26 @@
      {
       "name": "Flint Firebirds",
       "abbr": "FLNT",
-      "gp": 32,
+      "gp": 33,
       "w": 19,
-      "l": 11,
+      "l": 12,
       "otl": 2,
       "pts": 40,
       "gf": 125,
       "ga": 104,
-      "strk": "L2"
+      "strk": "L3"
+     },
+     {
+      "name": "Saginaw Spirit",
+      "abbr": "SAG",
+      "gp": 34,
+      "w": 14,
+      "l": 15,
+      "otl": 5,
+      "pts": 33,
+      "gf": 122,
+      "ga": 127,
+      "strk": "W1"
      },
      {
       "name": "Sarnia Sting",
@@ -4520,18 +4532,6 @@
       "gf": 125,
       "ga": 145,
       "strk": "W2"
-     },
-     {
-      "name": "Saginaw Spirit",
-      "abbr": "SAG",
-      "gp": 33,
-      "w": 13,
-      "l": 15,
-      "otl": 5,
-      "pts": 31,
-      "gf": 122,
-      "ga": 127,
-      "strk": "L1"
      }
     ]
    }
@@ -4609,7 +4609,7 @@
       "otl": 0,
       "pts": 38,
       "gf": 121,
-      "ga": 115,
+      "ga": 117,
       "strk": "W2"
      },
      {
@@ -4620,7 +4620,7 @@
       "l": 15,
       "otl": 5,
       "pts": 33,
-      "gf": 130,
+      "gf": 132,
       "ga": 134,
       "strk": "L1"
      },
@@ -4786,28 +4786,28 @@
       "strk": "L2"
      },
      {
+      "name": "Mississauga Chargers",
+      "abbr": "MIS",
+      "gp": 35,
+      "w": 11,
+      "l": 21,
+      "otl": 3,
+      "pts": 25,
+      "gf": 100,
+      "ga": 178,
+      "strk": "W1"
+     },
+     {
       "name": "Georgetown Raiders",
       "abbr": "GEO",
-      "gp": 37,
+      "gp": 38,
       "w": 11,
-      "l": 24,
+      "l": 25,
       "otl": 2,
       "pts": 24,
       "gf": 114,
       "ga": 196,
-      "strk": "L3"
-     },
-     {
-      "name": "Mississauga Chargers",
-      "abbr": "MIS",
-      "gp": 34,
-      "w": 10,
-      "l": 21,
-      "otl": 3,
-      "pts": 23,
-      "gf": 100,
-      "ga": 178,
-      "strk": "L5"
+      "strk": "L4"
      },
      {
       "name": "Buffalo Jr. Sabres",
@@ -4933,7 +4933,7 @@
       "otl": 5,
       "pts": 27,
       "gf": 124,
-      "ga": 118,
+      "ga": 120,
       "strk": "L1"
      },
      {
@@ -4968,7 +4968,7 @@
       "l": 19,
       "otl": 3,
       "pts": 21,
-      "gf": 100,
+      "gf": 102,
       "ga": 150,
       "strk": "L1"
      },
@@ -5002,6 +5002,18 @@
       "strk": "W3"
      },
      {
+      "name": "Caledonia Corvairs",
+      "abbr": "CAL",
+      "gp": 30,
+      "w": 24,
+      "l": 4,
+      "otl": 2,
+      "pts": 50,
+      "gf": 122,
+      "ga": 74,
+      "strk": "W8"
+     },
+     {
       "name": "Cambridge Redhawks",
       "abbr": "CAM",
       "gp": 29,
@@ -5012,18 +5024,6 @@
       "gf": 148,
       "ga": 69,
       "strk": "L1"
-     },
-     {
-      "name": "Caledonia Corvairs",
-      "abbr": "CAL",
-      "gp": 29,
-      "w": 23,
-      "l": 4,
-      "otl": 2,
-      "pts": 48,
-      "gf": 122,
-      "ga": 74,
-      "strk": "W7"
      },
      {
       "name": "St. Catharines Falcons",
@@ -5076,14 +5076,14 @@
      {
       "name": "Port Colborne Sailors",
       "abbr": "PCS",
-      "gp": 29,
+      "gp": 30,
       "w": 12,
-      "l": 15,
+      "l": 16,
       "otl": 2,
       "pts": 26,
       "gf": 116,
       "ga": 153,
-      "strk": "W2"
+      "strk": "L1"
      },
      {
       "name": "Hamilton Steel",
