@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="robots" content="noindex, indexifembedded">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scores | Powerplay Windsor</title>
+<!--
+  Static scores bar for the landing page (Dec. 2026): 4 to 6 score cards that stay put (no scrolling),
+  with a gold MORE tab at the right end that opens the scores page.
+  Same games as the scrolling ticker: live first, then fresh finals and games later today,
+  local teams (Spitfires, junior hockey, Lancers, Saints) with the pro teams locals follow mixed in.
+  Embed in Wix at full width, 84px tall on computers. In the Wix mobile editor: 84px tall
+  (on phones the cards swipe sideways and MORE stays at the right).
+    https://bbellacicco.github.io/powerplay-feed/scores-static.html
+  Options: ?n=4 / ?n=5 / ?n=6  how many cards (default 6)
+           ?mix=local or ?mix=pro
+-->
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
+#wrap{display:flex;width:100%;height:84px;align-items:stretch}
+#cards{flex:1;min-width:0;display:flex;gap:8px;padding:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#cards::-webkit-scrollbar{display:none}
+.card{flex:1 1 0;min-width:168px;max-width:260px;background:#111827;border:1px solid #1f2a3d;border-radius:6px;padding:6px 10px;
+  display:flex;flex-direction:column;justify-content:center;gap:3px;text-decoration:none;color:#fff}
+.card:hover{border-color:#FFE600}
+.top{display:flex;align-items:center;gap:6px;min-width:0}
+.badge{font-size:9px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:2px 5px;border-radius:3px;flex-shrink:0;display:inline-flex;align-items:center;gap:4px}
+.badge-live{background:#ff2d2d;color:#fff}
+.badge-live::before{content:"";width:5px;height:5px;border-radius:50%;background:#fff;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.badge-final{background:#FFE600;color:#000}
+.badge-upcoming{color:#FFE600;box-shadow:inset 0 0 0 1.2px #FFE600}
+.meta{color:#ff6b6b;font-weight:700;font-size:10px;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;font-weight:700;line-height:1.15}
+.row .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .s{font-weight:800;font-variant-numeric:tabular-nums}
+.row.lose{color:#8b95a7}
+#more{flex:0 0 auto;display:flex;align-items:center;padding:8px 10px 8px 2px;text-decoration:none}
+#more span{display:flex;align-items:center;height:100%;background:#FFE600;color:#000;font:900 13px/1 Arial,sans-serif;letter-spacing:.8px;
+  text-transform:uppercase;padding:0 16px;border-radius:6px;box-shadow:0 0 12px rgba(255,230,0,.4);white-space:nowrap}
+#more:hover span{background:#fff}
+.empty{color:#fff;font-size:14px;font-weight:600;align-self:center;padding-left:6px}
+@media (max-width:480px){.card{min-width:150px}.row{font-size:13px}#more span{padding:0 12px;font-size:12px}}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="cards"></div>
+  <a id="more" target="_top" href="https://www.powerplaywindsor.com/scores-standings?tab=allscores"><span>More &rsaquo;</span></a>
+</div>
+<script>
+var MAX_ITEMS = 6;              // local items
+var MAX_PRO = 2;                // pro games mixed in
+var MAX_FINALS = 16;
+var MAX_UPCOMING = 12;
+var FRESH_HOURS = 24;
+var CARDS = Math.max(4, Math.min(6, parseInt(new URLSearchParams(location.search).get('n'), 10) || 6));
+var TZ = 'America/Toronto';
+var BASE = 'https://bbellacicco.github.io/powerplay-feed/data/';
+var PRO = {                     // league: [ESPN path, our team abbreviations, label]
+  nfl: ['football/nfl', ['DET','BUF'], 'NFL'],
+  nhl: ['hockey/nhl', ['DET','TOR','MTL'], 'NHL'],
+  nba: ['basketball/nba', ['DET','TOR'], 'NBA'],
+  mlb: ['baseball/mlb', ['DET','TOR'], 'MLB']
+};
+var mix = new URLSearchParams(location.search).get('mix') || 'all';   // local + our pro teams; ?mix=local or ?mix=pro for one only
+
+
+function fmt(d, o){ return new Intl.DateTimeFormat('en-CA', Object.assign({timeZone: TZ}, o)).format(d); }
+function dayKey(d){ return fmt(d, {year:'numeric', month:'2-digit', day:'2-digit'}); }
+function clock(d){ return fmt(d, {hour:'numeric', minute:'2-digit'}).replace(/\s?([ap])\.?m\.?/i, function(_, a){ return ' ' + a.toUpperCase() + 'M'; }); }
+function getJSON(u){ return fetch(u + (u.indexOf('?') < 0 ? '?' : '&') + 't=' + Date.now(), {cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }); }
+
+// ---------- priority: lower number shows first within finals / live / upcoming
+function priority(g){
+  if (g.team === 'lancers' && g.sport === 'Football') return 1;   // Lancers football
+  if (g.team === 'saints' && g.sport === 'Football') return 2;    // St. Clair football
+  if (g.team === 'spitfires') return 3;                           // Spitfires
+  if (g.team === 'lancers' && /^men's hockey$/i.test(g.sport || '')) return 3;   // Lancers men's hockey, alongside the Spitfires
+  if (g.team === 'junior') return 4;                              // junior hockey
+  return 5;                                                       // everything else
+}
+function byPrio(newestFirst){
+  return function(a, b){
+    var pa = a.prio || 5, pb = b.prio || 5;
+    if (pa !== pb) return pa - pb;
+    return newestFirst ? (a.start < b.start ? 1 : -1) : (a.start < b.start ? -1 : 1);
+  };
+}
+
+// Which local games count as ticker / feed material (everything else stays in the Local Hub):
+// all Spitfires and junior hockey, Lancers football + basketball, St. Clair football, softball and soccer.
+function pertinent(g){
+  var s = (g.sport || '').toLowerCase();
+  if (g.team === 'spitfires' || g.team === 'junior') return true;
+  if (g.team === 'lancers') return /football|basketball|\bmen's hockey/.test(s);   // men's hockey only (not women's)
+  if (g.team === 'saints') return /football|softball|fastball|soccer/.test(s);   // St. Clair calls softball "Fastball"
+  return false;
+}
+
+// ---------- local
+function localItems(){
+  return Promise.all([getJSON(BASE + 'local-games.json'), getJSON(BASE + 'highschool.json').catch(function(){ return null; }),
+                      getJSON(BASE + 'saints.json').catch(function(){ return null; })])
+    .then(function(r){
+      var j = r[0], hs = r[1], sc = r[2], teams = j.teams || {};
+      var games = j.games.filter(function(g){ return g.team !== 'highschool'; })
+        .concat(hs && hs.games ? hs.games : j.games.filter(function(g){ return g.team === 'highschool'; }));
+      if (sc && sc.games) games = games.filter(function(g){ return !(g.team === 'saints' && g.sport !== 'Football'); })
+        .concat(sc.games.filter(function(g){ return g.sport !== 'Football'; }));
+      var today = dayKey(new Date());
+      var out = [];
+      games.forEach(function(g){
+        var d = new Date(g.start), isToday = dayKey(d) === today;
+        var kind = g.status === 'live' ? 'live' : g.status === 'final' ? 'final' : (g.status === 'upcoming' ? 'upcoming' : null);
+        if (!kind || (kind !== 'upcoming' && g.our_score == null)) return;
+        if (!pertinent(g)) return;                       // high school and other sports stay in the Local Hub
+        // a game still marked live 4+ hours after it started is stale data, not a live game
+        if (kind === 'live' && Date.now() - d.getTime() > 4 * 3600e3) return;                          // volleyball left off the ticker
+        var left, right;
+        if (g.home && g.away) { left = g.away; right = g.home; }                  // high school: away @ home
+        else {
+          var us = g.club || (teams[g.team] || {}).short || g.team;
+          if (g.home_away === 'H') { left = g.opponent; right = us; } else { left = us; right = g.opponent; }
+        }
+        var ls, rs;
+        if (g.home && g.away) { ls = g.our_score; rs = g.opp_score; }
+        else if (g.home_away === 'H') { ls = g.opp_score; rs = g.our_score; } else { ls = g.our_score; rs = g.opp_score; }
+        var label = g.team === 'spitfires' ? 'OHL' : g.team === 'saints' && g.sport === 'Football' ? 'CJFL' : g.sport;
+        if (kind === 'upcoming' && d < new Date(Date.now() - 3 * 3600e3)) return;   // started a while ago, no score yet
+        out.push({kind: kind, start: g.start, hs: g.team === 'highschool', prio: priority(g), vs: g.home_away === 'N' && !(g.home && g.away), left: left, right: right, ls: ls, rs: rs,
+                  today: isToday,
+                  meta: [label, kind === 'upcoming' ? (isToday ? '' : fmt(d, {weekday: 'short'}) + ' ') + (g.time_tbd ? '' : clock(d)) : '', g.note && kind === 'final' && g.note !== label ? g.note : ''].map(function(x){ return String(x).trim(); }).filter(Boolean).join(' · ')});
+      });
+      return out;
+    }).catch(function(){ return []; });
+}
+
+// ---------- pro (ESPN), yesterday + today
+function proItems(){
+  var now = new Date(), days = [new Date(now.getTime() - 864e5), now];
+  var jobs = [];
+  Object.keys(PRO).forEach(function(k){
+    days.forEach(function(d){
+      var url = 'https://site.api.espn.com/apis/site/v2/sports/' + PRO[k][0] + '/scoreboard?dates=' + dayKey(d).replace(/-/g, '');
+      jobs.push(fetch(url).then(function(r){ return r.json(); }).then(function(j){
+        return (j.events || []).filter(function(e){
+          return e.competitions[0].competitors.some(function(c){ return PRO[k][1].indexOf(c.team.abbreviation) >= 0; });
+        }).map(function(e){
+          var st = e.status.type, c = e.competitions[0].competitors;
+          var a = c.filter(function(t){ return t.homeAway === 'away'; })[0], h = c.filter(function(t){ return t.homeAway === 'home'; })[0];
+          var kind = st.state === 'in' ? 'live' : st.state === 'post' ? 'final' : (dayKey(new Date(e.date)) === dayKey(now) ? 'upcoming' : null);
+          if (!kind) return null;
+          return {pro: true, today: kind === 'upcoming', kind: kind, start: e.date, left: a.team.shortDisplayName, right: h.team.shortDisplayName,
+                  ls: kind === 'upcoming' ? null : Number(a.score), rs: kind === 'upcoming' ? null : Number(h.score),
+                  meta: [PRO[k][2], kind === 'live' ? st.shortDetail : kind === 'upcoming' ? clock(new Date(e.date)) : (st.shortDetail !== 'Final' ? st.shortDetail.replace('Final/', '') : '')].filter(Boolean).join(' · ')};
+        }).filter(Boolean);
+      }).catch(function(){ return []; }));
+    });
+  });
+  return Promise.all(jobs).then(function(r){ return [].concat.apply([], r); });
+}
+
+// Order: team priority comes first (Lancers football, St. Clair football, Spitfires,
+// junior hockey, then everything else), whether the game is live, final or later today.
+// Within a team group: live, then finals (newest first), then upcoming.
+// Once the finals are old (none in the last FRESH_HOURS), upcoming games fill the bar.
+var KIND_ORDER = { live: 0, final: 1, upcoming: 2 };
+function order(items, max){
+  max = max || MAX_ITEMS;
+  var now = Date.now(), since = now - FRESH_HOURS * 3600e3;
+  var todayKey = dayKey(new Date());
+  var live = items.filter(function(i){ return i.kind === 'live'; });
+  var fin = items.filter(function(i){ return i.kind === 'final' && new Date(i.start).getTime() >= since; });
+  var up = items.filter(function(i){ return i.kind === 'upcoming'; });
+  var byPrio = function(a, b){
+    var pa = a.prio || 5, pb = b.prio || 5;
+    if (pa !== pb) return pa - pb;
+    if (a.kind !== b.kind) return KIND_ORDER[a.kind] - KIND_ORDER[b.kind];
+    if (a.kind === 'final') return a.start < b.start ? 1 : -1;
+    return a.start < b.start ? -1 : 1;
+  };
+  // live games and fresh finals first; if that's fewer than MAX_ITEMS, the next games coming up
+  // fill the rest (soonest first), so a lone score doesn't just repeat across the bar
+  var top = live.concat(fin).sort(byPrio).slice(0, max);
+  var soon = up.sort(function(a, b){ return a.start < b.start ? -1 : a.start > b.start ? 1 : (a.prio || 5) - (b.prio || 5); });
+  var out = top.concat(soon.slice(0, max - top.length));
+  // the ticker never opens on high school: junior hockey leads instead (or, with none, the first other game)
+  if (out.length > 1 && out[0].hs) {
+    var ji = -1, ni = -1;
+    for (var i = 1; i < out.length; i++) { if (ji < 0 && out[i].prio === 4) ji = i; if (ni < 0 && !out[i].hs) ni = i; }
+    var pick = ji > 0 ? ji : ni;
+    if (pick > 0) out.unshift(out.splice(pick, 1)[0]);
+  }
+  return out;
+}
+
+// ---------- drawing: static cards, every one opens the scores page
+var LINK_ALL = 'https://www.powerplaywindsor.com/scores-standings?tab=allscores';
+var cards = document.getElementById('cards'), lastKey = '';
+function card(it){
+  var a = document.createElement('a'); a.className = 'card'; a.target = '_top'; a.href = LINK_ALL;
+  var top = document.createElement('div'); top.className = 'top';
+  var b = document.createElement('span'); b.className = 'badge badge-' + it.kind;
+  b.textContent = it.kind === 'live' ? 'Live' : it.kind === 'final' ? 'Final' : (it.today ? 'Today' : 'Next');
+  top.appendChild(b);
+  if (it.meta) { var m = document.createElement('span'); m.className = 'meta'; m.textContent = it.meta; top.appendChild(m); }
+  a.appendChild(top);
+  var done = it.kind === 'final';
+  function row(name, score, lost){
+    var r = document.createElement('div'); r.className = 'row' + (lost ? ' lose' : '');
+    var t = document.createElement('span'); t.className = 't'; t.textContent = name; r.appendChild(t);
+    if (score != null) { var s = document.createElement('span'); s.className = 's'; s.textContent = score; r.appendChild(s); }
+    a.appendChild(r);
+  }
+  row(it.left, it.ls, done && it.ls < it.rs);
+  row(it.right, it.rs, done && it.rs < it.ls);
+  return a;
+}
+function build(items){
+  var key = JSON.stringify(items);
+  if (key === lastKey) return;
+  lastKey = key;
+  cards.innerHTML = '';
+  if (!items.length) { var d = document.createElement('div'); d.className = 'empty'; d.textContent = 'Scores will appear here on game days'; cards.appendChild(d); return; }
+  items.forEach(function(it){ cards.appendChild(card(it)); });
+}
+
+function refresh(){
+  Promise.all([mix === 'pro' ? [] : localItems(), mix === 'local' ? [] : proItems()])
+    .then(function(r){
+      var isLive = function(i){ return i.kind === 'live'; }, notLive = function(i){ return i.kind !== 'live'; };
+      var liveL = order(r[0].filter(isLive), 20), liveP = order(r[1].filter(isLive), 20);
+      var out = liveL.concat(liveP);
+      var loc = order(r[0].filter(notLive), Math.max(0, CARDS - liveL.length)),
+          pro = order(r[1].filter(notLive), Math.max(0, (mix === 'pro' ? CARDS : MAX_PRO) - liveP.length));
+      while (loc.length || pro.length) {
+        out = out.concat(loc.splice(0, pro.length ? 2 : loc.length));
+        if (pro.length) out.push(pro.shift());
+      }
+      build(out.slice(0, CARDS));
+    });
+}
+refresh();
+setInterval(refresh, 60000);            // new scores every minute
+</script>
+</body>
+</html>
