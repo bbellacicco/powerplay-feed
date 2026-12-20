@@ -22,7 +22,7 @@ html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Ari
 #wrap{display:flex;width:100%;height:84px;align-items:stretch}
 #cards{flex:1;min-width:0;display:flex;gap:8px;padding:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 #cards::-webkit-scrollbar{display:none}
-.card{flex:1 1 0;min-width:168px;max-width:260px;background:#111827;border:1px solid #1f2a3d;border-radius:6px;padding:6px 10px;
+.card{flex:1 1 0;min-width:150px;max-width:260px;background:#111827;border:1px solid #1f2a3d;border-radius:6px;padding:6px 10px;
   display:flex;flex-direction:column;justify-content:center;gap:3px;text-decoration:none;color:#fff}
 .card:hover{border-color:#FFE600}
 .top{display:flex;align-items:center;gap:6px;min-width:0}
@@ -226,7 +226,16 @@ function build(items){
   cards.innerHTML = '';
   if (!items.length) { var d = document.createElement('div'); d.className = 'empty'; d.textContent = 'Scores will appear here on game days'; cards.appendChild(d); return; }
   items.forEach(function(it){ cards.appendChild(card(it)); });
+  fit();
 }
+// computers: only whole cards (a card that doesn't fit is left off, never cut in half). Phones swipe instead.
+function fit(){
+  var kids = cards.children;
+  for (var i = 0; i < kids.length; i++) kids[i].style.display = '';
+  if (window.innerWidth <= 480) return;
+  for (var j = kids.length - 1; j > 3 && cards.scrollWidth > cards.clientWidth + 1; j--) kids[j].style.display = 'none';
+}
+window.addEventListener('resize', fit);
 
 function refresh(){
   Promise.all([mix === 'pro' ? [] : localItems(), mix === 'local' ? [] : proItems()])
