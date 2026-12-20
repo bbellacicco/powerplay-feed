@@ -45,12 +45,13 @@ html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Ari
 /* phones: smaller type and narrower cards so about three and a half fit, and a swipe arrow */
 @media (max-width:480px){
   #cards{gap:5px;padding:8px 28px 8px 6px}
-  .card{min-width:104px;max-width:128px;padding:5px 6px;gap:2px;border-radius:5px}
+  .card{flex:0 0 auto;min-width:100px;max-width:none;padding:5px 7px;gap:2px;border-radius:5px}   /* each card as wide as its names and clock need: nothing is ever cut */
   .top{gap:4px}
   .badge{font-size:6.5px;padding:1px 3px;letter-spacing:.3px;gap:2px;border-radius:2px}
   .badge-live::before{width:3px;height:3px}
   .meta{font-size:8.5px;letter-spacing:0}
-  .row{font-size:10.5px;gap:4px}
+  .row{font-size:10.5px;gap:8px}
+  .row .t,.meta{overflow:visible;text-overflow:clip}
     }
 </style>
 </head>
