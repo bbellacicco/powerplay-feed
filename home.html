@@ -530,6 +530,16 @@ document.addEventListener('load', function (e) {
       return !(/football|basketball|volleyball|soccer|baseball|softball|rugby|wrestling|cross country|track and field|high school|secondary|wecssaa|swossa|ofsaa|red raiders/i.test(x) && !/hockey|\b(ohl|ojhl|gohl|pjhl)\b|junior [abc]\b|puck|goalie|power play/i.test(x)); } },
     highschool: /high school|wecssaa|ofsaa|secondary|holy names|villanova|st\.? joseph|assumption|brennan|kennedy|massey|walkerville|riverside|herman|forster|tecumseh vista|belle river|essex dist|kingsville|leamington dist|cardinal carter|st\.? anne|l'essor|sandwich|harrow|general amherst|north star|ste\.? cecile|lajeunesse|catholic central|\blaj\b/i
   };
+  // which group strips a post's blog category names (Lancers, Saints, high school, junior hockey); none for a general one
+  function catStrips(x) {
+    var c = ' ' + String(x.cats || '') + ' ', out = [];
+    if (!x.cats || /^\s*(powerplay today|featured|all posts|community calendar)\s*$/i.test(x.cats)) return out;
+    if (THEME.lancers.test(c)) out.push('lancers');
+    if (THEME.saints.test(c)) out.push('saints');
+    if (THEME.highschool.test(c)) out.push('hs');
+    if (THEME.junior.test(c) && !/spitfires/i.test(c)) out.push('junior');
+    return out;
+  }
   function isVid(s) { return s.source === 'YouTube' || s.source === 'Vimeo'; }
   function openUrl(u) { if (u.indexOf(SITE) === 0) { try { top.location.href = u; } catch (e) { location.href = u; } } else window.open(u, '_blank', 'noopener'); }
 
@@ -1508,6 +1518,11 @@ document.addEventListener('load', function (e) {
           if (t[0] === 'junior' && aboutSpits(x)) return false;   // Spitfires stories and highlights: Windsor Spitfires strip only
           if (teams.indexOf(x.team) >= 0) return true;
           if (x.team !== 'powerplay' && !isVid(x) && !x.video) return false;
+          // a Powerplay post whose blog category names a group goes in that group's strip only (Dec. 2026):
+          // Keyanni Elliott's move from the Saints to the Lancers is filed under University of Windsor, so it's a
+          // Windsor Lancers story, not a Saints Nation or High School Huddle one because the write-up mentions them
+          var ct = catStrips(x);
+          if (ct.length) return ct.indexOf(t[0]) >= 0;
           return t[2].test(' ' + x.headline + ' ' + (x.summary || '') + ' ' + (x.cats || '') + ' ');
         }).filter(function (x) { var k = isVid(x) || x.video ? vidId(x.url) : x.url; if (seenT[k]) return false; seenT[k] = 1; return true; })
           .sort(function (a, b) { return new Date(b.published) - new Date(a.published); }).slice(0, 25);
