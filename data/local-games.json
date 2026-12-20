@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:33:35-05:00",
+ "updated": "2026-12-19T21:47:12-05:00",
  "today": "2026-12-19",
  "range": [
   "2026-12-16",
@@ -1927,21 +1927,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-19T19:00:00-05:00",
-   "status": "live",
-   "home": "New York Sirens",
-   "away": "Ottawa Charge",
-   "home_abbr": "NY",
-   "away_abbr": "OTT",
-   "our_score": 0,
-   "opp_score": 2,
-   "location": "Prudential Center | Newark",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/387"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-19T14:00:00-05:00",
    "status": "final",
    "home": "Detroit Clutch",
@@ -1954,6 +1939,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/386"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-19T19:00:00-05:00",
+   "status": "final",
+   "home": "New York Sirens",
+   "away": "Ottawa Charge",
+   "home_abbr": "NY",
+   "away_abbr": "OTT",
+   "our_score": 0,
+   "opp_score": 2,
+   "location": "Prudential Center | Newark",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/387"
   },
   {
    "league": "pwhl",
@@ -4435,14 +4435,14 @@
      {
       "name": "London Knights",
       "abbr": "LDN",
-      "gp": 32,
+      "gp": 33,
       "w": 17,
-      "l": 11,
+      "l": 12,
       "otl": 4,
       "pts": 38,
       "gf": 119,
       "ga": 115,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Erie Otters",
@@ -4476,14 +4476,14 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 34,
-      "w": 21,
+      "gp": 35,
+      "w": 22,
       "l": 10,
       "otl": 3,
-      "pts": 45,
+      "pts": 47,
       "gf": 128,
       "ga": 98,
-      "strk": "W6"
+      "strk": "W7"
      },
      {
       "name": "Soo Greyhounds",
@@ -4505,7 +4505,7 @@
       "l": 11,
       "otl": 2,
       "pts": 40,
-      "gf": 124,
+      "gf": 125,
       "ga": 104,
       "strk": "L2"
      },
@@ -4530,7 +4530,7 @@
       "otl": 5,
       "pts": 31,
       "gf": 122,
-      "ga": 126,
+      "ga": 127,
       "strk": "L1"
      }
     ]
@@ -4591,14 +4591,14 @@
      {
       "name": "Stouffville Spirit",
       "abbr": "STO",
-      "gp": 33,
+      "gp": 34,
       "w": 18,
-      "l": 10,
+      "l": 11,
       "otl": 5,
       "pts": 41,
       "gf": 122,
-      "ga": 98,
-      "strk": "W4"
+      "ga": 99,
+      "strk": "L1"
      },
      {
       "name": "Aurora Tigers",
@@ -4649,6 +4649,18 @@
       "strk": "W2"
      },
      {
+      "name": "Lindsay Muskies",
+      "abbr": "LIN",
+      "gp": 34,
+      "w": 10,
+      "l": 22,
+      "otl": 2,
+      "pts": 22,
+      "gf": 103,
+      "ga": 150,
+      "strk": "W1"
+     },
+     {
       "name": "St. Michaels Buzzers",
       "abbr": "STM",
       "gp": 34,
@@ -4658,18 +4670,6 @@
       "pts": 21,
       "gf": 93,
       "ga": 157,
-      "strk": "L3"
-     },
-     {
-      "name": "Lindsay Muskies",
-      "abbr": "LIN",
-      "gp": 33,
-      "w": 9,
-      "l": 22,
-      "otl": 2,
-      "pts": 20,
-      "gf": 102,
-      "ga": 150,
       "strk": "L3"
      },
      {
@@ -4722,7 +4722,7 @@
       "otl": 3,
       "pts": 59,
       "gf": 151,
-      "ga": 70,
+      "ga": 71,
       "strk": "W6"
      },
      {
@@ -4745,7 +4745,7 @@
       "l": 7,
       "otl": 3,
       "pts": 51,
-      "gf": 156,
+      "gf": 157,
       "ga": 76,
       "strk": "W2"
      },
@@ -4933,7 +4933,7 @@
       "otl": 5,
       "pts": 27,
       "gf": 124,
-      "ga": 116,
+      "ga": 118,
       "strk": "L1"
      },
      {
@@ -4968,7 +4968,7 @@
       "l": 19,
       "otl": 3,
       "pts": 21,
-      "gf": 98,
+      "gf": 100,
       "ga": 150,
       "strk": "L1"
      },
@@ -5165,6 +5165,18 @@
       "strk": "1L"
      },
      {
+      "name": "New York Sirens",
+      "abbr": "NY",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
+      "otl": 0,
+      "pts": 6,
+      "gf": 7,
+      "ga": 4,
+      "strk": "1W"
+     },
+     {
       "name": "Toronto Sceptres",
       "abbr": "TOR",
       "gp": 3,
@@ -5179,25 +5191,13 @@
      {
       "name": "Ottawa Charge",
       "abbr": "OTT",
-      "gp": 4,
+      "gp": 5,
       "w": 2,
-      "l": 1,
+      "l": 2,
       "otl": 1,
       "pts": 5,
       "gf": 10,
       "ga": 13,
-      "strk": "2W"
-     },
-     {
-      "name": "New York Sirens",
-      "abbr": "NY",
-      "gp": 2,
-      "w": 1,
-      "l": 1,
-      "otl": 0,
-      "pts": 3,
-      "gf": 7,
-      "ga": 4,
       "strk": "1L"
      },
      {
