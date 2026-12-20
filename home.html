@@ -1431,8 +1431,7 @@ document.addEventListener('load', function (e) {
         var c = storyCard({ headline: sh.title.replace(/^(game day|community) snaps:\s*/i, '') + ' \u00b7\u00a0' + cpDate(new Date(sh.date + 'T12:00:00')).replace(' ', '\u00a0'), url: sh.url, image: sh.cover, published: sh.date + 'T12:00:00', team: 'powerplay' },
           {});
         var sm = c.querySelector('.sm'); if (sm) sm.remove();   // just who's playing under the picture
-        // NEW only on the newest one
-        if (n === 0 && Date.now() - new Date(sh.date + 'T12:00:00').getTime() < 3 * 864e5) { var pc = c.querySelector('.pic'); if (pc) pc.appendChild(el('span', 'newbadge', 'NEW')); }
+        // no NEW badge on Community Snaps (dropped Dec. 2026)
         c.onclick = function (e) { e.preventDefault(); playShow(sh, c.closest('section')); };
         if (window.PPShare) {      // Share: the slideshow's own powerplaywindsor.com page (with its cover picture on Facebook)
           var sb2 = PPShare.button({ title: sh.title, url: sh.url, text: sh.title + ' | Powerplay Windsor', image: sh.cover });
@@ -1441,9 +1440,6 @@ document.addEventListener('load', function (e) {
         }
         return c;
       }), 'Game reports in pictures are on the way.');
-      // "NEW" beside the strip title
-      var h2p = document.querySelector('#row-photos h2');
-      if (h2p && !h2p.querySelector('.newbadge')) h2p.appendChild(el('span', 'newbadge', 'NEW'));
       // Powerplay Network: newest YouTube/Vimeo videos
       var vids = stories.filter(isVid), seenV = {};
       top.slice(0, heads.length >= 3 ? 2 : 3).forEach(function (t) { if (t.isVideo) { seenV[vidId(t.url)] = 1; seenV[t.headline.toLowerCase().replace(/[^a-z0-9]+/g, '')] = 1; } });   // already featured at the top
