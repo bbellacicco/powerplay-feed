@@ -47,9 +47,9 @@ html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Ari
   #cards{gap:5px;padding:8px 28px 8px 6px}
   .card{min-width:104px;max-width:128px;padding:5px 6px;gap:2px;border-radius:5px}
   .top{gap:4px}
-  .badge{font-size:7.5px;padding:1px 4px;letter-spacing:.5px}
-  .badge-live::before{width:4px;height:4px}
-  .meta{font-size:8.5px;letter-spacing:.2px}
+  .badge{font-size:6.5px;padding:1px 3px;letter-spacing:.3px;gap:2px;border-radius:2px}
+  .badge-live::before{width:3px;height:3px}
+  .meta{font-size:8.5px;letter-spacing:0}
   .row{font-size:10.5px;gap:4px}
     }
 </style>
@@ -147,6 +147,14 @@ function localItems(){
     }).catch(function(){ return []; });
 }
 
+// a live game's clock in as few letters as possible, so the period always shows on a phone:
+// "13:14 - 2nd" -> "2nd 13:14", "End of 2nd" / "End of the 2nd" -> "End 2nd", "Halftime" -> "Half", "Top 7th"/"Bot 7th" stay
+function compactClock(t){
+  t = String(t || '').trim();
+  var m = t.match(/^([\d:.]+)\s*-\s*(.+)$/); if (m) t = m[2] + ' ' + m[1];
+  return t.replace(/^End of (the )?/i, 'End ').replace(/^Halftime$/i, 'Half').replace(/\s+Period\b/i, '').replace(/\bOvertime\b/i, 'OT')
+          .replace(/\bIntermission\b/i, 'Int.');
+}
 // ---------- pro (ESPN), yesterday + today
 function proItems(){
   var now = new Date(), days = [new Date(now.getTime() - 864e5), now];
@@ -164,7 +172,7 @@ function proItems(){
           if (!kind) return null;
           return {pro: true, today: kind === 'upcoming', kind: kind, start: e.date, left: a.team.shortDisplayName, right: h.team.shortDisplayName,
                   ls: kind === 'upcoming' ? null : Number(a.score), rs: kind === 'upcoming' ? null : Number(h.score),
-                  meta: [PRO[k][2], kind === 'live' ? st.shortDetail : kind === 'upcoming' ? clock(new Date(e.date)) : (st.shortDetail !== 'Final' ? st.shortDetail.replace('Final/', '') : '')].filter(Boolean).join(' · ')};
+                  meta: [PRO[k][2], kind === 'live' ? compactClock(st.shortDetail) : kind === 'upcoming' ? clock(new Date(e.date)) : (st.shortDetail !== 'Final' ? st.shortDetail.replace('Final/', '') : '')].filter(Boolean).join(' · ')};
         }).filter(Boolean);
       }).catch(function(){ return []; }));
     });
@@ -206,6 +214,17 @@ function order(items, max){
   return out;
 }
 
+// phones: local teams go by their town so a name is never cut ("Leamington Flyers" -> "Leamington").
+// Two-word nicknames come off whole ("Elmira Sugar Kings" -> "Elmira"). One-word names (Spitfires, Lancers) stay.
+// Pro names are already just the nickname (Red Wings, Lightning) and stay as they are.
+var NICK2 = /\s+(Sugar Kings|Red Wings|Maple Leafs|Blue Jays|Blue Jackets|Golden Hawks|Golden Knights|Golden Eagles|Grey Cup|Red Raiders|Silver Stars|Black Hawks|Sea Dogs|Ice Dogs|Steel Hawks|Fighting Irish)$/i;
+function town(name){
+  name = String(name || '');
+  if (NICK2.test(name)) return name.replace(NICK2, '');
+  var w = name.split(' ');
+  return w.length > 1 ? w.slice(0, -1).join(' ') : name;
+}
+var PHONE = window.matchMedia('(max-width: 480px)');
 // ---------- drawing: static cards, every one opens the scores page
 var LINK_ALL = 'https://www.powerplaywindsor.com/scores-standings?tab=allscores';
 var cards = document.getElementById('cards'), lastKey = '';
@@ -224,8 +243,9 @@ function card(it){
     if (score != null) { var s = document.createElement('span'); s.className = 's'; s.textContent = score; r.appendChild(s); }
     a.appendChild(r);
   }
-  row(it.left, it.ls, done && it.ls < it.rs);
-  row(it.right, it.rs, done && it.rs < it.ls);
+  var nm = function (n) { return PHONE.matches && !it.pro ? town(n) : n; };
+  row(nm(it.left), it.ls, done && it.ls < it.rs);
+  row(nm(it.right), it.rs, done && it.rs < it.ls);
   return a;
 }
 function build(items){
@@ -245,6 +265,7 @@ function fit(){
   for (var j = kids.length - 1; j > 3 && cards.scrollWidth > cards.clientWidth + 1; j--) kids[j].style.display = 'none';
 }
 window.addEventListener('resize', fit);
+if (PHONE.addEventListener) PHONE.addEventListener('change', function () { lastKey = ''; refresh(); });
 // the arrow shows while there are cards off to the right
 var arrow = document.getElementById('arrow');
 function hint(){ arrow.classList.toggle('on', cards.scrollWidth - cards.scrollLeft - cards.clientWidth > 4); }
