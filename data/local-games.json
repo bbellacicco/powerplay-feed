@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:02:14-05:00",
+ "updated": "2026-12-20T18:32:41-05:00",
  "today": "2026-12-20",
  "range": [
   "2026-12-17",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 32
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -1007,11 +1007,11 @@
    "home_away": "H",
    "opponent": "St. Thomas Stars",
    "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 7,
    "opp_score": 3,
-   "result": null,
-   "note": "11:28 3rd",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://www.gohl.ca/stats/game-center/15815"
    },
@@ -1027,10 +1027,10 @@
    "opponent": "Oakville Blades",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
    "status": "live",
-   "our_score": 0,
+   "our_score": 1,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 1st",
+   "note": "09:09 1st",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
    },
@@ -1846,9 +1846,9 @@
    "home_abbr": "TOR",
    "away_abbr": "SJ",
    "our_score": 4,
-   "opp_score": 2,
+   "opp_score": 3,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "19:04 3rd",
+   "note": "03:06 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/544"
   },
@@ -2546,6 +2546,17 @@
   },
   {
    "league": "pwhl",
+   "headline": "Minnesota Prevails in 5-3 Win Over MontréAl",
+   "summary": "",
+   "published": "2026-12-20T22:40:16+00:00",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/12.20.26_MN_Win_Shot",
+   "video": false,
+   "teams": [],
+   "url": "https://www.thepwhl.com/en/news/2026/december/20/minnesota-prevails-in-5-3-win-over-montr-al",
+   "source": "thepwhl.com"
+  },
+  {
+   "league": "pwhl",
    "headline": "Dec. 20: Vegas at Seattle Pregame Primer",
    "summary": "",
    "published": "2026-12-20T19:21:16+00:00",
@@ -2586,17 +2597,6 @@
    "video": false,
    "teams": [],
    "url": "https://www.thepwhl.com/en/news/2026/december/19/chuli-shines-for-new-york-in-2-0-shutout-win-over-ottawa",
-   "source": "thepwhl.com"
-  },
-  {
-   "league": "pwhl",
-   "headline": "Juodikis Calls Game As Detroit Defeats Vancouver 2-1 at Home",
-   "summary": "",
-   "published": "2026-12-19T22:45:50+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/Detroit_celebration_12.19",
-   "video": false,
-   "teams": [],
-   "url": "https://www.thepwhl.com/en/news/2026/december/19/juodikis-calls-game-as-detroit-defeats-vancouver-2-1-at-home",
    "source": "thepwhl.com"
   },
   {
@@ -2912,6 +2912,21 @@
   }
  ],
  "more_news": [
+  {
+   "league": "nba",
+   "headline": "Murray-Boyles steps up in Poeltl’s absence as Raptors take down Rockets",
+   "summary": "Collin Murray-Boyles stepped up in the absence of starting centre Jakob Poeltl to lead the Toronto Raptors to a 108-106 upset of the Houston Rockets on Sunday afternoon.",
+   "published": "2026-12-20T18:24-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/cmb.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/murray-boyles-steps-up-in-poeltls-absence-as-raptors-take-down-rockets/",
+   "source": "Sportsnet"
+  },
   {
    "league": "nhl",
    "headline": "Nathan MacKinnon returns to Avalanche lineup ahead of schedule",
@@ -4631,14 +4646,14 @@
      {
       "name": "Toronto Patriots",
       "abbr": "PAT",
-      "gp": 35,
-      "w": 25,
+      "gp": 36,
+      "w": 26,
       "l": 7,
       "otl": 3,
-      "pts": 53,
-      "gf": 163,
-      "ga": 77,
-      "strk": "W3"
+      "pts": 55,
+      "gf": 164,
+      "ga": 78,
+      "strk": "W4"
      },
      {
       "name": "Burlington Cougars",
@@ -4660,7 +4675,7 @@
       "l": 8,
       "otl": 1,
       "pts": 49,
-      "gf": 135,
+      "gf": 136,
       "ga": 70,
       "strk": "L1"
      },
@@ -4673,7 +4688,7 @@
       "otl": 4,
       "pts": 48,
       "gf": 137,
-      "ga": 118,
+      "ga": 119,
       "strk": "W3"
      },
      {
@@ -4715,14 +4730,14 @@
      {
       "name": "Buffalo Jr. Sabres",
       "abbr": "BUF",
-      "gp": 36,
+      "gp": 37,
       "w": 9,
-      "l": 25,
+      "l": 26,
       "otl": 2,
       "pts": 20,
-      "gf": 95,
-      "ga": 143,
-      "strk": "L1"
+      "gf": 96,
+      "ga": 144,
+      "strk": "L2"
      },
      {
       "name": "Caledon Admirals",
@@ -4758,26 +4773,26 @@
      {
       "name": "Chatham Maroons",
       "abbr": "CHA",
-      "gp": 28,
-      "w": 23,
+      "gp": 29,
+      "w": 24,
       "l": 5,
       "otl": 0,
-      "pts": 46,
+      "pts": 48,
       "gf": 136,
       "ga": 80,
-      "strk": "W12"
+      "strk": "W13"
      },
      {
       "name": "St. Thomas Stars",
       "abbr": "STT",
-      "gp": 29,
+      "gp": 30,
       "w": 21,
-      "l": 6,
+      "l": 7,
       "otl": 2,
       "pts": 44,
       "gf": 130,
       "ga": 90,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Listowel Cyclones",
@@ -5075,8 +5090,8 @@
       "l": 0,
       "otl": 1,
       "pts": 6,
-      "gf": 16,
-      "ga": 9,
+      "gf": 17,
+      "ga": 10,
       "strk": "1L"
      },
      {
@@ -5188,8 +5203,8 @@
       "l": 3,
       "otl": 2,
       "pts": 2,
-      "gf": 9,
-      "ga": 20,
+      "gf": 10,
+      "ga": 21,
       "strk": "5L"
      }
     ]
