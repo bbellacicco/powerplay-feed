@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:07:56-05:00",
+ "updated": "2026-12-21T00:36:41-05:00",
  "today": "2026-12-21",
  "range": [
   "2026-12-18",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "club_news": {
    "ok": true,
@@ -2173,10 +2173,23 @@
   },
   {
    "league": "nfl",
-   "headline": "NFL Week 15 roundup: Offensive explosion helps Panthers clinch playoff berth",
+   "headline": "NFL Week 15 takeaways: Broncos survive again with late-game heroics",
+   "summary": "No matter how pretty or how ugly, Bo Nix and the Broncos keep willing their way to victories. Evan Davidson breaks down Denver’s latest comeback and more in the Week 15 takeaways.",
+   "published": "2026-12-21T00:12-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/bo.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 4,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-15-takeaways-broncos-survive-again-with-late-game-heroics/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "NFL Week 15 roundup: Lions move into tie atop NFC North",
    "summary": "Bryce Young threw for 340 yards and four touchdowns, Tetairoa McMillan caught five passes for 171 yards and two TDs, and the Carolina Panthers hammered the Cincinnati Bengals 45-20 on Sunday to clinch their second straig",
    "published": "2026-12-20T16:55-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Bryce-2.jpg",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Detroit-Lions-quarterback-Jared-Goff-.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 0,
@@ -2239,29 +2252,18 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Desnoyers scores twice Canada beats Sweden in world junior tune-up",
+   "league": "nfl",
+   "headline": "Lions’ defence steps up for big win over Vikings",
    "summary": "",
-   "published": "2026-12-20T21:05-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Caleb-Desnoyers.jpg",
+   "published": "2026-12-21T00:16-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Detroit-Lions-running-back-Jahmyr-Gibbs.jpg",
    "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/world-juniors/article/desnoyers-scores-twice-canada-beats-sweden-in-world-junior-tune-up/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Former Stanley Cup-winning goaltender Antti Niemi passes away at 43",
-   "summary": "",
-   "published": "2026-12-20T09:04-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Niami.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/former-stanley-cup-winning-goaltender-antti-niemi-passes-away-at-43/",
+   "teams": [
+    "Detroit Lions"
+   ],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/lions-defence-steps-up-for-big-win-over-vikings/",
    "source": "Sportsnet"
   },
   {
@@ -2278,8 +2280,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Desnoyers scores twice Canada beats Sweden in world junior tune-up",
+   "summary": "",
+   "published": "2026-12-20T21:05-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Caleb-Desnoyers.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/world-juniors/article/desnoyers-scores-twice-canada-beats-sweden-in-world-junior-tune-up/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
-   "headline": "Bucks’ Trent Jr. scores season-high 26 points in first game since cap ruling",
+   "headline": "Bucks’ Trent declines comment on team’s NBA penalties, says focus is ‘moving forward’ with career",
    "summary": "Stephen Curry scored 31 points and Yaxel Lendeborg 26 to lead the Golden State Warriors past the Milwaukee Bucks 116-101 on Sunday night.",
    "published": "2026-12-20T22:51-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Gary-Trent-Jr.jpg",
@@ -2329,6 +2344,19 @@
    "sn_team_count": 4,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-maple-leafs-should-sell-high-on-stolarz/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Former Stanley Cup-winning goaltender Antti Niemi passes away at 43",
+   "summary": "",
+   "published": "2026-12-20T09:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Niami.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/former-stanley-cup-winning-goaltender-antti-niemi-passes-away-at-43/",
    "source": "Sportsnet"
   },
   {
@@ -2541,19 +2569,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/premier-league/article/premier-league-roundup-crystal-palace-draws-with-sunderland/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Two years after massive stroke, 10-year-old steals show at Blackhawks practice",
-   "summary": "Blackhawks head coach Jeff Blashill halted practice on Saturday and sent Henning Blomgren in alone on a shootout attempt. Giving the 10-year-old his best day is part of the magic of the NHL’s Global Series, writes Frank ",
-   "published": "2026-12-19T09:58-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-8.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/two-years-after-massive-stroke-10-year-old-steals-show-at-blackhawks-practice/",
    "source": "Sportsnet"
   },
   {
