@@ -622,7 +622,7 @@ document.addEventListener('load', function (e) {
   if (only !== 'pro' && only !== 'local') document.getElementById('panels').appendChild(document.getElementById('minute'));   // the Sports Minute, between the two panels
   var R = only === 'local' ? null : panel('pro', 'Around the', 'Pros', 'Our teams: Wings, Leafs, Lions, Tigers, Jays, Pistons, Raptors', PAGE.proHub, 'pro');
   // the same strips as the homepage, in the same order
-  if (L) [['Scores', PAGE.localHub + '?tab=allscores', 'allscores', 'score'], ['Network', PAGE.localHub + '?tab=network', 'scores', 'play'], ['Windsor Spitfires', PAGE.localHub + '?tab=spitfires', 'spitfires', 'star'],
+  if (L) [['Scores', PAGE.localHub + '?tab=allscores', 'allscores', 'score'], ['Local Hub', PAGE.localHub + '?tab=network', 'scores', 'play'], ['Windsor Spitfires', PAGE.localHub + '?tab=spitfires', 'spitfires', 'star'],
           ['High School Huddle', PAGE.localHub + '?tab=hs', 'hs', 'news'], ['Saints Nation', PAGE.localHub + '?tab=saints', 'saints', 'news'],
           ['Lancers Lounge', PAGE.localHub + '?tab=lancers', 'lancers', 'news'], ['Community Snaps', PAGE.snaps, null, 'camera'],
           ['Athletes', PAGE.localHub + '?tab=athletes', 'athletes', 'person'], ['Spotlight', PAGE.localHub + '?tab=spotlight', 'spotlight', 'star'], ['Junior Hockey', PAGE.localHub + '?tab=junior', 'junior', 'news']]
