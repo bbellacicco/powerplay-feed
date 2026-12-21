@@ -204,15 +204,19 @@
   function pic(u) { var m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=)([\w-]{20,})/); return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w800' : u; }
   function drawCC(box) {
     var hd = el('div', 'cchead'), h = el('div', 'dayhead', 'Community Calendar');
-    h.appendChild(el('span', null, ccEvents ? ' \u00b7 ' + ccEvents.length + (ccEvents.length === 1 ? ' event' : ' events') : ''));
+
     hd.appendChild(h);
     if (window.PPShare) hd.appendChild(PPShare.button({ title: 'Community Calendar', url: 'https://www.powerplaywindsor.com/scores-standings?tab=network&day=calendar',
       text: 'Community sporting events around Windsor-Essex | Powerplay Windsor' }));
     box.appendChild(hd);
     if (!ccEvents) { box.appendChild(el('div', 'empty', 'Loading events\u2026')); return; }
-    if (!ccEvents.length) { box.appendChild(el('div', 'empty', 'No community events on the calendar right now. Check back soon.')); return; }
+    var today0 = dayKey(new Date()), seenH = {};
+    var list = ccEvents.concat(((calData && calData.events) || []).filter(function (e) { return e.date && e.headline && !evOver(e, today0); }))   // + the Community Calendar blog posts
+      .filter(function (e) { var k = e.date + '|' + String(e.headline).toLowerCase(); if (seenH[k]) return false; seenH[k] = 1; return true; })
+      .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+    if (!list.length) { box.appendChild(el('div', 'empty', 'No community events on the calendar right now. Check back soon.')); return; }
     var today = dayKey(new Date());
-    ccEvents.forEach(function (e) {
+    list.forEach(function (e) {
       var c = el('div', 'ccev' + (e.image ? '' : ' noimg')), p = parts(noon(e.date)), dt = el('div', 'dt');
       dt.appendChild(el('small', null, MON[+p.month - 1].replace('.', ''))); dt.appendChild(el('b', null, +p.day));
       dt.appendChild(el('i', null, e.date === today ? 'Today' : weekday(e.date).slice(0, 3)));
@@ -249,6 +253,8 @@
   }
 
   function drawCal(c) {
+    // Dec. 2026: no Events & games strip (it repeated the day's games below it); community events live in the Community Calendar tab
+    document.getElementById('cal').hidden = true; if (day === CC) draw(); return;
     var box = document.getElementById('cal'), today = dayKey(new Date());
     var evs = ((c && c.events) || []).concat((ccEvents || []).map(function (e) { return Object.assign({}, e, { cc: true }); }))
       .filter(function (e) { return !evOver(e, today); }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 5);
