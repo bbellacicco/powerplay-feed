@@ -102,7 +102,6 @@
   <div class="top" id="top">
     <div class="switch" role="tablist" aria-label="Section">
       <button type="button" role="tab" data-tab="scores">All</button>
-      <button type="button" role="tab" data-tab="stories">What&rsquo;s New</button>
       <button type="button" role="tab" data-tab="spitfires">Spitfires</button>
       <button type="button" role="tab" data-tab="hs">High School</button>
       <button type="button" role="tab" data-tab="saints">Saints</button>
@@ -126,7 +125,7 @@
   var PARTS = {
     scores:    [['upcoming.html', 900, 1100, '']],   // All: the score bar and guide header, then Coming Up (any of the next seven days, events on top)   // Scores: the sports guide (today's games, latest scores, coming up) right under the tabs; each team's page has its own scores, standings and stats
     // a part with no name of its own goes with the named part above it (Powerplay stories = What's Going On + Every story)
-    // Stories: two strips stacked, Powerplay's (with its top story) and team news, then every Powerplay story
+    // Stories (no button since Dec. 2026; shared story and quick-post links still open here): two strips stacked, Powerplay's (with its top story) and team news, then every Powerplay story
     stories:   [['home.html', 1000, 1350, '&view=hub'], ['local-news.html', 470, 570, '&other=none&lock=1'], ['news.html', 900, 1300, '&every=1']],
     // each team section: its teams up top (tap one for its page: schedule, standings, stats, news), the group's
     // results and games coming up under them, then the homepage strip
@@ -147,7 +146,8 @@
     photos:    [['home.html', 900, 1200, '&view=strip&strip=photos&grid=1']],   // See All: every set, filling the page
     spotlight: [['spotlight.html', 1250, 1180, '']],
     athletes:  [['athletes.html', 1100, 1400, '&all=1']],   // every athlete profile on one page (the homepage strip's See All lands here)
-    network:   [['network.html', 1300, 1520, '&only=local']]
+    // Network: the video channel, then Every story (moved here from the What's New tab, dropped Dec. 2026 as redundant)
+    network:   [['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']]
   };
   // a shared video link (powerplaywindsor.com/scores-standings?tab=network&v=...) opens the Network with it playing
   var PLAY = (new URLSearchParams(location.search).get('play') || '').replace(/[^\w-]/g, '');
