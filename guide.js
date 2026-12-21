@@ -801,7 +801,7 @@
       b.appendChild(el('b', null, k === today ? 'Today' : k === dayKey(new Date(Date.now() - 864e5)) ? 'Yesterday' : k === dayKey(new Date(Date.now() + 864e5)) ? 'Tomorrow' : wd(k).slice(0, 3)));
       b.appendChild(el('small', null, cpDate(k)));
       b.setAttribute('aria-pressed', String(k === o._day));
-      b.onclick = function () { o._day = k; var n = proScores(d, target, o); n.style.display = sec.style.display; sec.replaceWith(n); };
+      b.onclick = function () { o._day = k; var n = proScores(d, target, o); n.style.display = sec.style.display; if (sec.classList.contains('pt-thin')) n.classList.add('pt-thin'); sec.replaceWith(n); };
       dbar.appendChild(b);
     });
     sec.appendChild(dbar);
@@ -1110,7 +1110,7 @@
         var all = local.concat(r[1].pro);
         live = all.some(function (g) { return g.state === 'in'; });
         box.innerHTML = '';
-        var head = el('div', 'pt-allh' + (opts && opts.sponsor ? ' pt-allph' : ''));   // pt-allph: a phone in the Local Hub (Dec. 2026)
+        var head = el('div', 'pt-allh' + (opts && opts.sponsor ? ' pt-allph' : '') + (opts && opts.hub ? ' pt-allhub' : ''));   // pt-allph: a phone in the Local Hub (Dec. 2026)
         if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-allk', 'Powerplay Windsor'));   // phones in the hub: no kicker, Scores goes to the top
         var h1r = el('div', 'pt-allt'); h1r.appendChild(el('h1', null, 'Scores'));
         if (opts && opts.sponsor) {   // phones in the Local Hub: the guide's sponsor rides on the Scores heading
@@ -1121,7 +1121,7 @@
         head.appendChild(h1r);
         if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-alls', 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));   // phones in the hub: no description
         box.appendChild(head);
-        var sc = proScores({ pro: all }, o.target, o); sc.style.display = 'block'; box.appendChild(sc);
+        var sc = proScores({ pro: all }, o.target, o); sc.style.display = 'block'; if (opts && opts.hub) sc.classList.add('pt-thin'); box.appendChild(sc);
         if (opts && opts.onDraw) opts.onDraw();
       });
     }
@@ -1143,6 +1143,20 @@
     '.pt-allh + .pt-scores .pt-grid .pt-st{order:-1;display:flex;justify-content:flex-start;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}' +
     '.pt-allh + .pt-scores .pt-grid .pt-st .pt-lgn{margin-left:auto}.pt-allh + .pt-scores .pt-grid .pt-s2{max-width:none}' +
     '.pt-allh + .pt-scores .pt-grid .pt-r{grid-template-columns:22px minmax(0,1fr) 32px}';
+  // the Local Sports Hub (Dec. 2026): the Scores heading like the hub's other headings, and each game a thin row across
+  // (away · score, home · score, then the time or result), two columns on computers, one on phones
+  PRO_CSS += '.pt-allhub h1{font-family:Graduate,Rockwell,Georgia,serif!important;font-weight:400!important;font-size:22px!important;-webkit-text-stroke:.8px currentColor;paint-order:stroke fill;letter-spacing:.03em!important;text-transform:uppercase;line-height:1.1!important}' +
+    '@media (max-width:700px){.pt-allhub h1{font-size:19px!important}}.pt-allhub.pt-allph{margin-bottom:12px}' +
+    '.pt-thin .pt-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px 10px!important}' +
+    '@media (max-width:700px){.pt-thin .pt-grid{grid-template-columns:minmax(0,1fr)!important}}' +
+    '.pt-thin .pt-grid .pt-card{display:flex!important;flex-direction:row!important;align-items:center;gap:10px!important;padding:6px 10px!important;min-height:0!important;border-radius:6px}' +
+    '.pt-thin .pt-card .pt-rows{display:flex!important;flex:1;min-width:0;align-items:center;gap:14px!important}' +
+    '.pt-thin .pt-card .pt-r{display:flex!important;align-items:center;gap:6px;min-width:0}' +
+    '.pt-thin .pt-card .pt-r .pt-ab{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;font-size:13px!important}' +
+    '.pt-thin .pt-card .pt-r .pt-sc{min-width:0;font-weight:900}' +
+    '.pt-thin .pt-card .pt-lg,.pt-thin .pt-card .pt-mono{width:18px!important;height:18px!important;flex:none}' +
+    '.pt-thin .pt-card .pt-st{order:2!important;flex:none;display:flex!important;gap:5px;align-items:center;font-size:11px;white-space:nowrap;margin:0!important}' +
+    '.pt-thin .pt-card .pt-st .pt-lgn,.pt-thin .pt-card .pt-st .pt-day{display:none!important}';
   // score cards: full team names, never cut off. Both teams share one grid (logo | name | score), so the scores
   // line up and the name column is as wide as the longer name; in score grids a long name wraps to a second line
   PRO_CSS += '.pt-rows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:7px;row-gap:5px;align-items:center}' +

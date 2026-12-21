@@ -5,6 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scores | Powerplay Windsor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Graduate&display=swap" rel="stylesheet">
 <!--
   Every score in one place: our local teams first, then the NHL, NFL, NBA, MLB, CFL, PWHL and Big Ten, day by day
   (today, what's next, then last night). Opened by a tap on the scores ticker (Local Hub ?tab=allscores).
@@ -23,7 +24,7 @@
 (function () {
   var s = document.createElement('script'); s.src = 'guide.js?v=' + Math.floor(Date.now() / 6e5);
   if (/[?&]in=sports\b/.test(location.search)) document.body.classList.add('inhub');
-  s.onload = function () { if (window.PPGuide && PPGuide.allScores) PPGuide.allScores(document.getElementById('all'), { sponsor: /[?&]in=sports\b/.test(location.search) && window.innerWidth <= 560 }); };   // phones in the Local Hub: St. Clair College Alumni on the Scores heading
+  s.onload = function () { if (window.PPGuide && PPGuide.allScores) PPGuide.allScores(document.getElementById('all'), { hub: /[?&]in=sports\b/.test(location.search), sponsor: /[?&]in=sports\b/.test(location.search) && window.innerWidth <= 560 }); };   // phones in the Local Hub: St. Clair College Alumni on the Scores heading
   document.body.appendChild(s);
 })();
 // inside the Local Hub: report the height so nothing scrolls inside the page
