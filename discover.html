@@ -280,6 +280,16 @@ document.addEventListener('load', function (e) {
   var OHL = { bulldogs: 1, frontenacs: 2, generals: 4, '67': 5, petes: 6, colts: 7, otters: 8, storm: 9, rangers: 10, attack: 11, wolves: 12,
     firebirds: 13, knights: 14, sting: 15, greyhounds: 16, spitfires: 17, steelheads: 18, battalion: 19, icedogs: 20, spirit: 34 };
   var TEAM_LOGOS = {};
+  var JR_LOGOS = {      // local junior clubs: logo for stories, headlines and score cards (logos/junior/ are copies on GitHub)
+    'Chatham Maroons': 'https://bbellacicco.github.io/powerplay-feed/logos/junior/chatham-maroons.png',
+    "Essex 73's": 'https://bbellacicco.github.io/powerplay-feed/logos/junior/essex-73s.png',
+    'LaSalle Vipers': 'https://assets.leaguestat.com/gojhl/logos/50x50/19.png',
+    'Leamington Flyers': 'https://assets.leaguestat.com/ojhl/logos/50x50/19.png',
+    'Amherstburg Admirals': 'https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/cff8047d-808d-4925-36de-4f3a0f83f100/256',
+    'Lakeshore Canadiens': 'https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/463ba5c9-0f2d-4d2c-d205-56d34ab32100/256',
+    'Wheatley Sharks': 'https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/9a13d52f-6120-4c7c-b14c-32e488f0f000/256'
+  };
+  function jrLogo(c) { c = String(c || ''); for (var k in JR_LOGOS) if (c.toLowerCase().indexOf(k.toLowerCase().replace(/^(chatham|essex|lasalle|leamington|amherstburg|lakeshore|wheatley) /, '')) >= 0) return JR_LOGOS[k]; return ''; }
 
   // small helpers
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
@@ -522,7 +532,7 @@ document.addEventListener('load', function (e) {
       var usedT = {}; boxes.forEach(function (it) { usedT[it.s.url] = 1; });
       var hl = ts.filter(function (x) { return !usedT[x.url]; }).slice(0, 4).map(function (x) {
         var tg = LTAG[x.team] || ['Local', ''];
-        return { url: x.url, headline: x.headline, logo: x.team === 'saints' ? saintsLogo() : tg[1], abbr: x.team === 'junior' ? (x.club || 'Junior').replace(/^(Windsor|St\. Clair)\s+/, '') : tg[0] };
+        return { url: x.url, headline: x.headline, logo: x.team === 'saints' ? saintsLogo() : x.team === 'junior' ? jrLogo(x.club) : tg[1], abbr: x.team === 'junior' ? (x.club || 'Junior').replace(/^(Windsor|St\. Clair)\s+/, '') : tg[0] };
       });
       fillGrid(P.grid, boxes.map(function (it, n) { var b = it.kind === 'story' ? storyBox(it.s, cat(it.s), 'Read the story \u203a') : videoBox(it.s, 'Powerplay video'); if (b) b.classList.add(n ? 'second' : 'lead'); return b; })
         .concat([hl.length && headsBox('Latest headlines', hl)]));
@@ -539,7 +549,7 @@ document.addEventListener('load', function (e) {
       if (heads.length >= 4 || isVid(s) || used[s.url]) return;
       var key = s.team === 'junior' ? s.club : s.team; if (seen[key]) return; seen[key] = 1;
       var tg = LTAG[s.team] || ['Local', ''];
-      var logo = s.team === 'saints' ? saintsLogo() : tg[1];
+      var logo = s.team === 'saints' ? saintsLogo() : s.team === 'junior' ? jrLogo(s.club) : tg[1];
       heads.push({ url: s.url, headline: s.headline, logo: logo, abbr: s.team === 'junior' ? (s.club || 'Junior').replace(/^(Windsor|St\. Clair)\s+/, '') : tg[0] });
     });
     fillGrid(P.grid, latest.map(function (it, n) { var b = it.kind === 'story' ? storyBox(it.s, cat(it.s), 'Read the story ›') : videoBox(it.s, 'Powerplay video'); if (b) b.classList.add(n ? 'second' : 'lead'); return b; })
