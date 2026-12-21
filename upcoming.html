@@ -101,7 +101,8 @@
   @media (max-width: 640px) { .hsg { grid-template-columns: 1fr; } }
   @media (max-width: 520px) { .g { grid-template-columns: 62px 1fr; } .g .r { grid-column: 2; text-align: left; } .days button { padding: 7px 9px; font-size: 12px; } }
   /* phones: the day buttons in two even rows of four, so Community Calendar always sits next to Sunday */
-  @media (max-width: 560px) { .days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; } .days button { padding: 6px 2px; min-width: 0; } .days button small { font-size: 10px; } }
+  @media (max-width: 560px) { .days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; } .days button { padding: 6px 2px; min-width: 0; overflow: hidden; } .days button small { font-size: 10px; }
+    .days button.ccbtn { font-size: clamp(9px, 2.9vw, 12px); letter-spacing: -.01em; padding-left: 1px; padding-right: 1px; } .days button.ccbtn small { font-size: clamp(8.5px, 2.6vw, 10px); } }   /* Community Calendar always fits its box */
 </style>
 </head>
 <body>
