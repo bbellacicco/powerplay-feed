@@ -941,7 +941,9 @@
     var sch = el('div', 'grid2'), a3 = col(), b3 = col();
     // the next two weeks (or the next game, if there's nothing that soon)
     var two = up.filter(function (g) { return new Date(g.start) < now + 15 * 864e5; });
-    a3.appendChild(gameBox(two.length || !up.length ? 'Next two weeks' : 'Next game', two.length ? two : up.slice(0, 1), t, 'No games in the next two weeks.', tapId));
+    // a high school sport with nothing in two weeks (a break): every game on its next game day, not just one
+    var nextDay = up.length ? new Date(up[0].start).toDateString() : '', nd = t.neutral ? up.filter(function (g) { return new Date(g.start).toDateString() === nextDay; }) : up.slice(0, 1);
+    a3.appendChild(gameBox(two.length || !up.length ? 'Next two weeks' : (nd.length > 1 ? 'Next games' : 'Next game'), two.length ? two : nd, t, 'No games in the next two weeks.', tapId));
     b3.appendChild(gameBox('Recent scores', fin.slice().sort(function (a, b) { return new Date(b.start) - new Date(a.start); }).slice(0, t.neutral ? 20 : 10), t, 'No scores yet this week.', tapId));
     sch.appendChild(a3); sch.appendChild(b3);
     if (t.neutral) {   // a high school sport, laid out like a team's page (Dec. 2026): latest score and coming up beside the news, then Schedule · Standings · News
