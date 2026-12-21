@@ -177,7 +177,9 @@ var PPFocus = (function () {
 <script>
 (function () {
   var BASE = 'https://bbellacicco.github.io/powerplay-feed/data/';
-  var PER = 12;
+  var INHUB = window.parent !== window && /[?&]in=sports\b/.test(location.search);
+  var PER = INHUB ? 8 : 12;   // the Local Sports Hub (Dec. 2026): eight videos a page, no tagline or "Never miss a video" row
+  if (INHUB) { var tg0 = document.getElementById('tagline'); if (tg0) tg0.style.display = 'none'; document.documentElement.classList.add('inhub'); }
   var qs = new URLSearchParams(location.search);
   var state = { tab: qs.get('tab') === 'pro' ? 'pro' : 'local', chip: 'all', team: '', q: '', page: 0 };
   var ONLY = qs.get('only') === 'pro' ? 'pro' : qs.get('only') === 'local' ? 'local' : '';
@@ -559,6 +561,6 @@ var PPFocus = (function () {
   setInterval(send, 1500); send();
 })();
 </script>
-<script>if (window.PPShare) document.getElementById('follow').appendChild(PPShare.follow('Never miss a video:'));</script>
+<script>if (window.PPShare && !(window.parent !== window && /[?&]in=sports\b/.test(location.search))) document.getElementById('follow').appendChild(PPShare.follow('Never miss a video:'));</script>
 </body>
 </html>
