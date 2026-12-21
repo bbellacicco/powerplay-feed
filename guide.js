@@ -1168,8 +1168,8 @@
     '.pt-allh + .pt-scores .pt-grid .pt-r{grid-template-columns:22px minmax(0,1fr) 32px}';
   // the Local Sports Hub (Dec. 2026): the Scores heading like the hub's other headings, and each game a thin row across
   // (away · score, home · score, then the time or result), two columns on computers, one on phones
-  PRO_CSS += '.pt-allhub h1{font-family:Graduate,Rockwell,Georgia,serif!important;font-weight:400!important;font-size:20px!important;-webkit-text-stroke:.8px currentColor;paint-order:stroke fill;letter-spacing:.03em!important;text-transform:uppercase;line-height:1.1!important}' +
-    '@media (min-width:701px){.pt-allhub h1{font-size:26px!important}}.pt-allhub.pt-allph{margin-bottom:12px}' +   /* computers 26px, phones 20px */   /* one size (20px) on computers and phones, like Coming Up, Powerplay Network and Every Story */
+  PRO_CSS += '.pt-allhub h1{font-family:Graduate,Rockwell,Georgia,serif!important;font-weight:400!important;font-size:26px!important;-webkit-text-stroke:1px currentColor;paint-order:stroke fill;letter-spacing:.03em!important;text-transform:uppercase;line-height:1.1!important}' +
+    '@media (min-width:701px){.pt-allhub h1{font-size:34px!important}}.pt-allhub.pt-allph{margin-bottom:12px}' +   /* computers 26px, phones 20px */   /* one size (20px) on computers and phones, like Coming Up, Powerplay Network and Every Story */
     '.pt-thin .pt-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px 10px!important}' +
     '@media (max-width:700px){.pt-thin .pt-grid{grid-template-columns:minmax(0,1fr)!important}}' +
     '.pt-thin .pt-grid .pt-card{display:flex!important;flex-direction:row!important;align-items:center;gap:10px!important;padding:6px 10px!important;min-height:0!important;border-radius:6px}' +
