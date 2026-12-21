@@ -14,6 +14,7 @@
   html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .wrap { padding: 12px 40px 24px; }
   @media (max-width: 700px) { .wrap { padding: 10px 12px 20px; } }
+  @media (max-width: 560px) { body.inhub .wrap { padding-top: 4px; } }   /* phones in the Local Hub: Scores right under the tabs */
 </style>
 </head>
 <body>
@@ -21,6 +22,7 @@
 <script>
 (function () {
   var s = document.createElement('script'); s.src = 'guide.js?v=' + Math.floor(Date.now() / 6e5);
+  if (/[?&]in=sports\b/.test(location.search)) document.body.classList.add('inhub');
   s.onload = function () { if (window.PPGuide && PPGuide.allScores) PPGuide.allScores(document.getElementById('all'), { sponsor: /[?&]in=sports\b/.test(location.search) && window.innerWidth <= 560 }); };   // phones in the Local Hub: St. Clair College Alumni on the Scores heading
   document.body.appendChild(s);
 })();
