@@ -572,7 +572,7 @@ document.addEventListener('load', function (e) {
     h2.appendChild(document.createTextNode(r.title.slice(0, r.title.length - goldPart.length))); h2.appendChild(el('em', null, goldPart));   // last part in gold
     left.appendChild(h2);
     if (r.by) {
-      var by = el('span', 'by'), chip = el('span', 'chip' + (r.by[2] === 'dark' ? ' dark' : ''));   // 'dark': a logo made for a dark background (white lettering) var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
+      var by = el('span', 'by'), chip = el('span', 'chip' + (r.by[2] === 'dark' ? ' dark' : '')); /* 'dark': a logo made for a dark background (white lettering) */ var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
       chip.appendChild(im); by.appendChild(document.createTextNode(r.byLabel || 'Presented by ')); by.appendChild(chip); by.appendChild(el('b', null, r.by[0]));
       left.appendChild(by);
     }
