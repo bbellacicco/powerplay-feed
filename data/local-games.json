@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:02:13-05:00",
+ "updated": "2026-12-20T19:36:46-05:00",
  "today": "2026-12-20",
  "range": [
   "2026-12-17",
@@ -1027,10 +1027,10 @@
    "opponent": "Oakville Blades",
    "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
    "status": "live",
-   "our_score": 1,
+   "our_score": 3,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 2nd",
+   "note": "06:19 2nd",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
    },
@@ -1840,15 +1840,15 @@
   {
    "league": "pwhl",
    "start": "2026-12-20T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Seattle Torrent",
    "away": "Vegas Vanguards",
    "home_abbr": "SEA",
    "away_abbr": "VGS",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 3,
    "location": "Climate Pledge Arena | Seattle",
-   "note": "",
+   "note": "08:31 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/376"
   },
@@ -3140,6 +3140,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Islanders captain Bo Horvat out four to six weeks with lower-body injury",
+   "summary": "",
+   "published": "2026-12-20T19:02-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Untitled-design-6-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/islanders-captain-bo-horvat-out-four-to-six-weeks-with-lower-body-injury/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "pwhl",
    "headline": "Zumwinkle scores fourth goal of season as Frost beat Victoire",
    "summary": "",
@@ -3336,21 +3349,6 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/premier-league/article/ipswich-manager-gary-oneil-loses-job-after-rout-by-brighton-in-premier-league/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Josh Allen throws four TD passes and Bills clinch AFC East with win over Bears",
-   "summary": "",
-   "published": "2026-12-20T00:00-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-9.png",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/josh-allen-throws-four-td-passes-and-bills-clinch-afc-east-with-win-over-bears/",
    "source": "Sportsnet"
   },
   {
@@ -3693,15 +3691,15 @@
   },
   {
    "league": "mlb",
-   "headline": "The best Minor League promos of 2026 -- one from every organization",
+   "headline": "2026 by the numbers: The Year in Prospects",
    "summary": "",
-   "published": "2026-12-19T19:45-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
+   "published": "2026-12-20T18:55-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/m2hluggtpqzzvilzwruh",
    "video": false,
    "teams": [
     "Detroit Tigers"
    ],
-   "url": "https://www.mlb.com/tigers/news/best-minor-league-promos-from-every-farm-system-in-2026",
+   "url": "https://www.mlb.com/tigers/news/mlb-pipeline-2026-by-the-numbers",
    "source": "Team site"
   },
   {
@@ -3719,15 +3717,15 @@
   },
   {
    "league": "mlb",
-   "headline": "From Ruth to Cruz: 10 hitters who made life miserable for the Tigers",
+   "headline": "The best Minor League promos of 2026 -- one from every organization",
    "summary": "",
-   "published": "2026-12-18T14:01-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j7abvaxlo8h9s6hkj0r6",
+   "published": "2026-12-19T19:45-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
    "video": false,
    "teams": [
     "Detroit Tigers"
    ],
-   "url": "https://www.mlb.com/tigers/news/greatest-hitters-against-tigers-in-history",
+   "url": "https://www.mlb.com/tigers/news/best-minor-league-promos-from-every-farm-system-in-2026",
    "source": "Team site"
   },
   {
@@ -3741,6 +3739,19 @@
     "Detroit Tigers"
    ],
    "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "From Ruth to Cruz: 10 hitters who made life miserable for the Tigers",
+   "summary": "",
+   "published": "2026-12-18T14:01-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j7abvaxlo8h9s6hkj0r6",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/greatest-hitters-against-tigers-in-history",
    "source": "Team site"
   },
   {
@@ -3862,19 +3873,6 @@
   },
   {
    "league": "mlb",
-   "headline": "Complete results of the 2026 Rule 5 Draft",
-   "summary": "",
-   "published": "2026-12-09T15:58-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zcac57kiq0f5o24giosw",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/2026-rule-5-draft-minor-league-phase",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
    "headline": "The best homegrown Blue Jays in history",
    "summary": "",
    "published": "2026-12-17T11:02-05:00",
@@ -3888,15 +3886,15 @@
   },
   {
    "league": "mlb",
-   "headline": "The best Minor League promos of 2026 -- one from every organization",
+   "headline": "2026 by the numbers: The Year in Prospects",
    "summary": "",
-   "published": "2026-12-19T19:45-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
+   "published": "2026-12-20T18:55-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/m2hluggtpqzzvilzwruh",
    "video": false,
    "teams": [
     "Toronto Blue Jays"
    ],
-   "url": "https://www.mlb.com/bluejays/news/best-minor-league-promos-from-every-farm-system-in-2026",
+   "url": "https://www.mlb.com/bluejays/news/mlb-pipeline-2026-by-the-numbers",
    "source": "Team site"
   },
   {
@@ -3914,15 +3912,15 @@
   },
   {
    "league": "mlb",
-   "headline": "A perfect fit: History of Blue Jays' spring home in Dunedin",
+   "headline": "The best Minor League promos of 2026 -- one from every organization",
    "summary": "",
-   "published": "2026-12-17T14:39-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/irewp9xhw1li4bocllau",
+   "published": "2026-12-19T19:45-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
    "video": false,
    "teams": [
     "Toronto Blue Jays"
    ],
-   "url": "https://www.mlb.com/bluejays/news/blue-jays-history-in-dunedin",
+   "url": "https://www.mlb.com/bluejays/news/best-minor-league-promos-from-every-farm-system-in-2026",
    "source": "Team site"
   },
   {
@@ -3936,6 +3934,19 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/app/atbat/bluejays/daily-walkoff",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "A perfect fit: History of Blue Jays' spring home in Dunedin",
+   "summary": "",
+   "published": "2026-12-17T14:39-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/irewp9xhw1li4bocllau",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "url": "https://www.mlb.com/bluejays/news/blue-jays-history-in-dunedin",
    "source": "Team site"
   },
   {
@@ -4053,19 +4064,6 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/bluejays/news/2026-rule-5-draft-minor-league-phase",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "The youngest ranked hitting prospect in each farm system",
-   "summary": "",
-   "published": "2026-12-10T10:15-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796868274/mlb/casmitiuzggh3qsc0dsm",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "url": "https://www.mlb.com/bluejays/news/youngest-ranked-hitting-prospect-on-each-team-2026",
    "source": "Team site"
   }
  ],
@@ -4226,7 +4224,7 @@
       "l": 13,
       "otl": 1,
       "pts": 41,
-      "gf": 126,
+      "gf": 128,
       "ga": 111,
       "strk": "W5"
      },
@@ -4251,7 +4249,7 @@
       "otl": 6,
       "pts": 24,
       "gf": 92,
-      "ga": 127,
+      "ga": 129,
       "strk": "L3"
      }
     ]
@@ -4500,7 +4498,7 @@
       "l": 10,
       "otl": 4,
       "pts": 44,
-      "gf": 137,
+      "gf": 138,
       "ga": 104,
       "strk": "W1"
      },
@@ -4512,7 +4510,7 @@
       "l": 11,
       "otl": 5,
       "pts": 41,
-      "gf": 122,
+      "gf": 125,
       "ga": 99,
       "strk": "L1"
      },
@@ -4549,7 +4547,7 @@
       "otl": 3,
       "pts": 29,
       "gf": 102,
-      "ga": 113,
+      "ga": 114,
       "strk": "L2"
      },
      {
@@ -4597,7 +4595,7 @@
       "otl": 4,
       "pts": 12,
       "gf": 68,
-      "ga": 208,
+      "ga": 211,
       "strk": "L1"
      }
     ]
@@ -4673,7 +4671,7 @@
       "l": 8,
       "otl": 1,
       "pts": 49,
-      "gf": 136,
+      "gf": 138,
       "ga": 70,
       "strk": "L1"
      },
@@ -4686,7 +4684,7 @@
       "otl": 4,
       "pts": 48,
       "gf": 137,
-      "ga": 119,
+      "ga": 121,
       "strk": "W3"
      },
      {
@@ -4843,14 +4841,14 @@
      {
       "name": "Strathroy Rockets",
       "abbr": "SRY",
-      "gp": 29,
+      "gp": 30,
       "w": 11,
-      "l": 13,
+      "l": 14,
       "otl": 5,
       "pts": 27,
       "gf": 126,
-      "ga": 123,
-      "strk": "L2"
+      "ga": 124,
+      "strk": "L3"
      },
      {
       "name": "Woodstock Navy Vets",
@@ -4867,14 +4865,14 @@
      {
       "name": "Komoka Kings",
       "abbr": "KOM",
-      "gp": 31,
-      "w": 11,
+      "gp": 32,
+      "w": 12,
       "l": 19,
       "otl": 1,
-      "pts": 23,
-      "gf": 117,
+      "pts": 25,
+      "gf": 118,
       "ga": 144,
-      "strk": "W3"
+      "strk": "W4"
      },
      {
       "name": "London Nationals",
@@ -4973,8 +4971,8 @@
       "l": 9,
       "otl": 7,
       "pts": 35,
-      "gf": 100,
-      "ga": 86,
+      "gf": 101,
+      "ga": 87,
       "strk": "L2"
      },
      {
@@ -4985,7 +4983,7 @@
       "l": 13,
       "otl": 4,
       "pts": 32,
-      "gf": 97,
+      "gf": 98,
       "ga": 108,
       "strk": "L1"
      },
@@ -5033,8 +5031,8 @@
       "l": 23,
       "otl": 2,
       "pts": 12,
-      "gf": 81,
-      "ga": 165,
+      "gf": 82,
+      "ga": 166,
       "strk": "W1"
      },
      {
@@ -5046,7 +5044,7 @@
       "otl": 1,
       "pts": 9,
       "gf": 64,
-      "ga": 170,
+      "ga": 171,
       "strk": "L1"
      }
     ]
@@ -5165,7 +5163,7 @@
       "l": 1,
       "otl": 0,
       "pts": 6,
-      "gf": 12,
+      "gf": 15,
       "ga": 5,
       "strk": "2W"
      },
@@ -5190,7 +5188,7 @@
       "otl": 0,
       "pts": 5,
       "gf": 7,
-      "ga": 7,
+      "ga": 10,
       "strk": "1L"
      },
      {
