@@ -214,11 +214,14 @@
   .bar.logobar .lg:hover, .bar.logobar .lg:focus-visible { border-color: var(--accent); outline: none; }
   .bar.logobar .lg.on { background: #fff; border-color: #fff; }
   /* the JR. HOCKEY puck and the ALL SCORES sign sit on the bar's own blue tiles, filling them */
-  .bar.logobar .lg[data-k="junior"], .bar.logobar .lgscores { padding: 3px 4px; }
-  .bar.logobar .lg[data-k="junior"] img, .bar.logobar .lgscores img { width: 100% !important; height: 100% !important; max-height: none !important; object-fit: contain; }
-  .bar.logobar .lg[data-k="junior"] img, .bar.logobar .lgscores img { width: 100% !important; height: 100% !important; max-height: none !important; object-fit: contain; }
   .bar.logobar .lg img, .bar.logobar .lg svg { max-width: 100%; max-height: 34px; width: auto; height: 34px; object-fit: contain; }
   .bar.logobar .lg svg { width: 34px; }
+  /* JR. HOCKEY and ALL SCORES tiles: the words themselves, two lines filling the tile, second word in gold like the strip titles */
+  .bar.logobar .lgword { display: block; width: 100%; text-align: center; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400;
+    font-size: min(23px, 31cqw); line-height: .92; letter-spacing: .03em; color: #fff; text-transform: uppercase; }
+  .bar.logobar .lgword em { font-style: normal; color: var(--accent); }
+  .bar.logobar .lg.on .lgword { color: #0b1a33; }
+  @media (max-width: 760px) { .bar.logobar .lgword { font-size: min(19px, 30cqw); } }
   .bar.logobar .lgtxt { font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: clamp(12px, 3.6vw, 17px); letter-spacing: .02em; overflow: hidden; white-space: nowrap; }
   @media (min-width: 761px) { .bar.logobar .lgscores svg { height: 34px !important; width: 40px !important; } .bar.logobar .lgcap { font-size: 11px; }
     .bar.logobar { gap: 10px; padding: 9px 12px; } .bar.logobar .lg { height: 54px; } .bar.logobar .lg img, .bar.logobar .lg svg { height: 40px; max-height: 40px; } .bar.logobar .lg svg { width: 40px; } }
@@ -671,7 +674,7 @@
     ['ohl', 'Windsor Spitfires', 'https://assets.leaguestat.com/ohl/logos/17.png', 'SPITS', '#ff5a5f'],
     ['saints', 'St. Clair Saints', 'https://bbellacicco.github.io/powerplay-feed/logos/saints-logo.png', 'SC', '#1f9d55'],
     ['lancers', 'Windsor Lancers', 'https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/golancers.ca/images/responsive_2025/logo_main.png', 'LANCERS', '#3b8ee8'],
-    ['junior', 'Junior hockey', 'https://bbellacicco.github.io/powerplay-feed/logos/bar-junior.png?v=3'],   // Buddy's JR. HOCKEY puck (Dec. 2026)
+    ['junior', 'Junior hockey', ''],   // the words JR. HOCKEY fill the tile (Dec. 2026)
     ['hs', 'High school (WECSSAA): pick a sport, then a school', 'https://bbellacicco.github.io/powerplay-feed/logos/wecssaa.png'],   // logos/wecssaa.png; until it's there, an HS shield
     ['pro:nhl', 'NHL', 'https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png'],
     ['pro:nba', 'NBA', 'https://a.espncdn.com/i/teamlogos/leagues/500/nba.png'],
@@ -684,7 +687,7 @@
       if (x[0] === 'scores') {   // every score, local and national, on one page
         var sb = el('a', 'lg lgscores'); sb.href = 'https://www.powerplaywindsor.com/scores-standings?tab=allscores'; sb.target = '_top';
         sb.title = x[1]; sb.setAttribute('aria-label', x[1]);
-        sb.innerHTML = '<img src="https://bbellacicco.github.io/powerplay-feed/logos/bar-scores.png?v=3" alt="">';   // Buddy's ALL SCORES sign (Dec. 2026)
+        sb.innerHTML = '<span class="lgword">All<br><em>Scores</em></span>';   // just the words, filling the tile (Dec. 2026)
         bar.appendChild(sb); return;
       }
       if (x[0] === 'search') {   // search for any team: the search box drops down under the bar
@@ -700,7 +703,8 @@
       b.dataset.k = x[0]; b.title = x[1]; b.setAttribute('aria-label', x[1]);
       var HS_SHIELD = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l17 6v12c0 11-7.5 18.5-17 22C14.5 40.5 7 33 7 22V10z" fill="#8b5cf6" stroke="#e8b021" stroke-width="2.5"/>' +
         '<text x="24" y="30" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="15" fill="#fff">HS</text></svg>';
-      if (!x[2]) b.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true">' + ICONS.hockey + '</svg>';
+      if (x[0] === 'junior') b.innerHTML = '<span class="lgword">Jr.<br><em>Hockey</em></span>';   // just the words, filling the tile (Dec. 2026)
+      else if (!x[2]) b.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true">' + ICONS.hockey + '</svg>';
       else { var im = new Image(); im.src = x[2]; im.alt = ''; im.onerror = function () { if (x[0] === 'hs') { var t = document.createElement('span'); t.innerHTML = HS_SHIELD; im.replaceWith(t.firstChild); return; } im.replaceWith(Object.assign(el('b', 'lgtxt', x[3] || x[1]), { style: 'color:' + (x[4] || '#fff') })); }; b.appendChild(im); }
       if (x[0] === 'hs') b.appendChild(el('span', 'lgcap', 'High school'));
       if (pro) {   // straight to that league on the National Hub
