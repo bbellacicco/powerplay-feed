@@ -225,7 +225,7 @@
   .bar.logobar .lgtxt { font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: clamp(12px, 3.6vw, 17px); letter-spacing: .02em; overflow: hidden; white-space: nowrap; }
   @media (min-width: 761px) { .bar.logobar .lgscores svg { height: 34px !important; width: 40px !important; } .bar.logobar .lgcap { font-size: 11px; }
     .bar.logobar { gap: 10px; padding: 9px 12px; } .bar.logobar .lg { height: 54px; } .bar.logobar .lg img, .bar.logobar .lg svg { height: 40px; max-height: 40px; } .bar.logobar .lg svg { width: 40px; } }
-  .hsbelow { display: grid; gap: 14px; margin-top: 16px; } .hsbelow[hidden] { display: none; } .hsbelow > .box { margin: 0; }
+  .hsbelow { display: block; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); } .hsbelow[hidden] { display: none; }
   .drop { padding: 10px 16px 12px; border-bottom: 1px solid var(--line); background: #0d1f40; }
   .drop[hidden] { display: none; }
   .drop .prohead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
@@ -540,14 +540,11 @@
             .forEach(function (t) { sch.appendChild(tile(logoNode(hsLogo(t.school), sp), t.school, t)); });
           // under the school crests, the sport's standings and its games (results, then coming up), laid out like
           // the Saints and Lancers tabs, instead of a "Standings & every game" tile lost among the crests (Dec. 2026)
-          hsBelow.innerHTML = ''; hsBelow.hidden = false;
-          var allBox = document.getElementById('hsallsched'); if (allBox) allBox.hidden = true;   // the every-sport list steps aside
-          var gs = groupSchedule('hs', spl.concat(all ? [all] : []), true);   // every school's games in this sport (duplicates drop out)
-          if (gs) { var h3 = gs.querySelector('h3'); if (h3) h3.textContent = shortSport(sp) + ': schedule & results'; hsBelow.appendChild(gs); }
-          var stn = all ? standings(all) : null;
-          if (stn) { var sb = el('section', 'box hsstand'); sb.appendChild(el('h3', null, shortSport(sp) + ' standings')); sb.appendChild(stn); hsBelow.appendChild(sb); }
-          if (all) { var more = el('button', 'more', 'Every ' + shortSport(sp) + ' game \u203a'); more.type = 'button'; more.style.margin = '4px 0 0'; more.onclick = function () { openTeam(all); }; hsBelow.appendChild(more); }
-          if (!hsBelow.children.length) hsBelow.hidden = true;
+          // under the school crests: the sport's own page, laid out like a team's (latest score, coming up, news,
+          // then Schedule · Standings · News), as on the Saints and Lancers tabs (Dec. 2026)
+          hsBelow.innerHTML = ''; hsBelow.hidden = !all;
+          var allBox = document.getElementById('hsallsched'); if (allBox) allBox.hidden = !!all;   // the every-sport list steps aside
+          if (all) openTeam(all, true, '', hsBelow);
         }
         function drawSports() {
           hsports.forEach(function (sp) {
@@ -824,18 +821,19 @@
       if (h && h.team === id && Date.now() - h.t < 120000) { g = g || h.g || ''; localStorage.removeItem('pp-game'); } } catch (e) {}
     return g;
   }
-  function openTeam(t, fromLink, tapId) {
-    tapId = tapId || takeTap(t.id) || (lastTap.id === t.id ? lastTap.g : '');
-    lastTap = { id: t.id, g: tapId };
+  // inl: draw the page inside that element instead (the High School tab: a sport's page right under its school crests)
+  function openTeam(t, fromLink, tapId, inl) {
+    tapId = inl ? '' : tapId || takeTap(t.id) || (lastTap.id === t.id ? lastTap.g : '');
+    if (!inl) lastTap = { id: t.id, g: tapId };
     var tapG = tapId ? t.games.filter(function (g) { return g.id === tapId; })[0] : null;
-    var box = document.getElementById('team'); box.innerHTML = ''; box.hidden = false; document.getElementById('dir').hidden = true;
-    box.dataset.id = t.id;
-    if (!BAR) { try { history.replaceState(null, '', '?find=' + t.id); } catch (e) {} }
+    var box = inl || document.getElementById('team'); box.innerHTML = '';
+    if (!inl) { box.hidden = false; document.getElementById('dir').hidden = true; box.dataset.id = t.id; }
+    if (inl) {} else if (!BAR) { try { history.replaceState(null, '', '?find=' + t.id); } catch (e) {} }
     else { if (!fromLink) fromPick = barPick; barPick = ''; drawDrop(); markBar(); }   // remember the list it came from (kept through a refresh)
-    try { parent.postMessage({ pp: 'team', team: t.id }, '*'); } catch (e) {}
+    if (!inl) try { parent.postMessage({ pp: 'team', team: t.id }, '*'); } catch (e) {}
     var back = el('button', 'back', BAR ? (fromPick ? '\u2039 Back to the list' : '\u2715 Close') : ONLY ? '\u2039 Back to the teams' : '\u2039 All teams'); back.type = 'button'; back.onclick = backToList;
-    if (SOLO) back.style.display = 'none';
-    if (BAR) { var cb = el('div', 'closebar'); cb.appendChild(back); box.appendChild(cb); } else box.appendChild(back);
+    if (SOLO || inl) back.style.display = 'none';
+    if (BAR && !inl) { var cb = el('div', 'closebar'); cb.appendChild(back); box.appendChild(cb); } else box.appendChild(back);
     var head = el('div', 'thead'), hl = el('div'); var h = el('h1'); h.textContent = t.full || t.name; hl.appendChild(h); hl.appendChild(el('div', 'lgl', t.league));
     var sl = standLine(t); if (sl) hl.appendChild(el('div', 'spos', sl));   // where they sit in the standings, right under the name
     head.appendChild(hl);
@@ -843,7 +841,7 @@
     if (window.PPShare) hr.appendChild(PPShare.button({ title: t.full || t.name, url: SITE + '?find=' + t.id, text: (t.full || t.name) + ': schedule and scores on Powerplay Windsor' }));
     head.appendChild(hr); box.appendChild(head);
     // high school: a sport's page (standings and every game) has a school picker; a school's page can switch schools or go back to the whole sport
-    if (t.neutral || t.sec === 'hs') {
+    if (!inl && (t.neutral || t.sec === 'hs')) {
       var hsp = t.neutral ? t.hsSport : t.sport, schT = T.filter(function (x) { return x.sec === 'hs' && x.sport === hsp; }).sort(function (a, b) { return a.school.localeCompare(b.school); });
       if (schT.length) {
         var sp2 = el('div', 'sctl schoolpick'), ss = el('select'); ss.setAttribute('aria-label', 'Pick a school');
@@ -946,11 +944,10 @@
     a3.appendChild(gameBox(two.length || !up.length ? 'Next two weeks' : 'Next game', two.length ? two : up.slice(0, 1), t, 'No games in the next two weeks.', tapId));
     b3.appendChild(gameBox('Recent scores', fin.slice().sort(function (a, b) { return new Date(b.start) - new Date(a.start); }).slice(0, t.neutral ? 20 : 10), t, 'No scores yet this week.', tapId));
     sch.appendChild(a3); sch.appendChild(b3);
-    if (t.neutral) {   // a high school sport: the standings first, then every school's games
-      addPane('Standings', standings(t, tapG));
+    if (t.neutral) {   // a high school sport, laid out like a team's page (Dec. 2026): latest score and coming up beside the news, then Schedule · Standings · News
       addPane('Schedule', sch);
+      addPane('Standings', standings(t, tapG));
       addPane('News', newsPane);
-      box.insertBefore(panes, row1);   // the standings (and every game) right under the school picker; the score box follows
     } else {
       // after picking a team: its games, where it sits, its stats, then the stories
       addPane('Schedule', sch);
@@ -963,13 +960,14 @@
     if (firstPane) firstPane[0].onclick();
     // arrived from a game on a phone: the game box, then the standings right under it (the news goes below)
     if (tapId && window.innerWidth < 760) { var nr = el('div', 'grid2'); nr.appendChild(b1); box.insertBefore(nr, panes.nextSibling); }
-    if (BAR) { var cb2 = el('div', 'closebar bottom'); var bk2 = el('button', 'back', fromPick ? '\u2039 Back to the list' : '\u2715 Close'); bk2.type = 'button'; bk2.onclick = backToList; cb2.appendChild(bk2); box._bottom = cb2; }
+    if (BAR && !inl) { var cb2 = el('div', 'closebar bottom'); var bk2 = el('button', 'back', fromPick ? '\u2039 Back to the list' : '\u2715 Close'); bk2.type = 'button'; bk2.onclick = backToList; cb2.appendChild(bk2); box._bottom = cb2; }
     if (t.id === 'spitfires') {
       var ct = el('a', 'box contest'); ct.href = 'https://www.powerplaywindsor.com/scores-standings?contest=spitfires'; ct.target = '_top';
       ct.appendChild(el('b', null, 'Win two Spitfires tickets')); ct.appendChild(el('span', null, 'Enter by 10 a.m. on game day \u203a')); box.appendChild(ct);
     }
     if (box._bottom) box.appendChild(box._bottom);
     box.appendChild(el('div', 'note', 'Schedules and scores update every 15 minutes.'));
+    if (inl) return;
     if (!fromLink && !BAR) { try { window.scrollTo(0, 0); parent.postMessage({ pp: 'scrolltop' }, '*'); } catch (e) {} }
   }
   // the homepage bar: closing a team picked from a list (Lancers, Saints, junior, high school) goes back to that list
