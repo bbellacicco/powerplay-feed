@@ -59,6 +59,7 @@
   .count { color: var(--muted); font-size: 12.5px; margin: 0 2px 8px; }
   /* the Local Sports Hub (Dec. 2026): a lighter search box with room above and below it, no video count, the heading like the others */
   html.inhub header { margin-bottom: 14px; }
+  html.inhub .presby .pbw { display: none; }   /* the hub: just the sponsor's logo and name, flush left */
   html.inhub h1 { font-size: 20px !important; }   /* the hub's headings: 20px on phones, 26px on computers */
   @media (min-width: 701px) { html.inhub h1 { font-size: 26px !important; } }
   html.inhub .find { flex: 1 1 auto; max-width: 480px; }
@@ -158,7 +159,7 @@ var PPFocus = (function () {
     <div>
       <h1>Powerplay <span>Network</span></h1>
       <div class="tagline" id="tagline">Every Powerplay highlight and interview, in one place</div>
-      <div class="presby">Presented by <span class="chip"><img src="https://static.wixstatic.com/media/0be2db_9da56760ff7c49b798008220ba008a1a~mv2.jpg/v1/fit/w_200,h_200,q_90/mlp-pro-wrestling.jpg" alt="Maple Leaf Pro Wrestling" onerror="this.parentNode.remove()"></span><b>Maple Leaf Pro Wrestling</b></div>
+      <div class="presby"><span class="pbw">Presented by </span><span class="chip"><img src="https://static.wixstatic.com/media/0be2db_9da56760ff7c49b798008220ba008a1a~mv2.jpg/v1/fit/w_200,h_200,q_90/mlp-pro-wrestling.jpg" alt="Maple Leaf Pro Wrestling" onerror="this.parentNode.remove()"></span><b>Maple Leaf Pro Wrestling</b></div>
     </div>
     <div class="tabs" role="tablist">
       <button class="tab on" type="button" role="tab" data-tab="local">Local Network</button>

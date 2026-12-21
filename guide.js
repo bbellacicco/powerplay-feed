@@ -1113,6 +1113,7 @@
         var head = el('div', 'pt-allh' + (opts && opts.sponsor ? ' pt-allph' : '') + (opts && opts.hub ? ' pt-allhub' : ''));   // pt-allph: a phone in the Local Hub (Dec. 2026)
         if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-allk', 'Powerplay Windsor'));   // phones in the hub: no kicker, Scores goes to the top
         var h1r = el('div', 'pt-allt'); h1r.appendChild(el('h1', null, 'Scores'));
+        if (opts && opts.sponsor) { head.appendChild(h1r); h1r = el('div', 'pt-allt pt-allsp'); }   // phones: the sponsor on its own line under Scores, flush left (like the Network's)
         if (opts && opts.sponsor) {   // phones in the Local Hub: the guide's sponsor rides on the Scores heading
           var sb = el('div', 'pt-allby');   // just the logo and the name (no "Presented by")
           var ch = el('span', 'pt-allchip'), im2 = new Image(); im2.src = SPONSOR.logo; im2.alt = SPONSOR.name; im2.onerror = function () { ch.remove(); };
@@ -1153,8 +1154,9 @@
     /* phones in the hub: Scores right at the top, Presented by on the same line, the same gap (10px) between the heading, its line and the day buttons */
     '.pt-allph{margin:0 0 10px}.pt-allph .pt-allt{flex-wrap:nowrap;gap:8px}.pt-allph h1{margin:0!important;line-height:1}' +
     '.pt-allph .pt-alls{margin-top:10px;line-height:1.3}.pt-allph + .pt-scores .pt-days{margin-top:0}' +
-    '.pt-allph .pt-allby{gap:4px;font-size:8px;letter-spacing:.04em;white-space:nowrap;min-width:0}.pt-allph .pt-allby b{font-size:10px}' +
-    '.pt-allph .pt-allchip{width:20px;height:20px;border-radius:4px;flex:none}' +
+    '.pt-allph .pt-allsp{justify-content:flex-start;margin-top:7px}' +
+    '.pt-allph .pt-allby{gap:7px;white-space:nowrap;min-width:0}.pt-allph .pt-allby b{font-size:12.5px;font-weight:700}' +   /* the same size as the Network's Maple Leaf Pro Wrestling */
+    '.pt-allph .pt-allchip{width:auto;height:30px;border-radius:4px;flex:none;padding:2px}.pt-allph .pt-allchip img{height:26px;width:auto}' +
     '.pt-allby{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#9fb0cf}' +
     '.pt-allby b{color:#fff;font-size:11.5px;letter-spacing:0;text-transform:none}' +
     '.pt-allchip{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;padding:2px}.pt-allchip img{max-width:100%;max-height:100%}' +
