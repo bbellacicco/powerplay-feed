@@ -489,7 +489,7 @@ document.addEventListener('load', function (e) {
     scores: qs.get('scores') || SITE + 'scores-standings',
     pro: qs.get('pro') || SITE + 'local-sports',
     network: qs.get('network') || SITE + 'scores-standings',
-    athletes: qs.get('athletes') || SITE + 'scores-standings',
+    athletes: qs.get('athletes') || SITE + 'scores-standings?tab=athletes',   // the Athletes page: every profile
     search: qs.get('search') || SITE + 'search-1'
   };
   var TZ = 'America/Toronto';

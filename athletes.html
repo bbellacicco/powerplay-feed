@@ -67,6 +67,9 @@
   .view .bar button:hover, .view .bar a:hover { border-color: var(--accent); color: var(--accent); }
   .view .bar .acts { display: flex; gap: 6px; }
   .view .bar a { background: var(--row); color: #fff; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; font-size: 12px; font-weight: 700; padding: 6px 12px; text-decoration: none; }
+  /* ?all=1 (the Athletes page): every profile at once, filling the page row after row (Dec. 2026) */
+  html.all .grid { grid-template-rows: none; grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px 12px; overflow: visible; scroll-snap-type: none; }
+  @media (max-width: 560px) { html.all .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; } }
   @media (max-width: 560px) {
     .grid { gap: 8px; grid-auto-columns: 150px; } .grid .card { flex-basis: 165px; } h1 { font-size: 19px; }
     .view { left: 6px; right: 6px; padding: 6px; } .view .nav { width: 40px; height: 40px; margin-top: -20px; font-size: 18px; }
@@ -135,6 +138,7 @@ var PPFocus = (function () {
   var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
   var PER = 1000;   // one swipeable row with every profile (no pages)
   var qs = new URLSearchParams(location.search);
+  var ALL = qs.get('all') === '1'; if (ALL) document.documentElement.classList.add('all');
   if (qs.get('title')) document.getElementById('title').textContent = qs.get('title');
   var list = [], page = 0, cur = -1;
 
@@ -180,7 +184,7 @@ var PPFocus = (function () {
       box.appendChild(c);
     });
     var pg = document.getElementById('pager'); pg.innerHTML = '';
-    if (list.length > 2) pg.appendChild(el('div', 'swipe', 'Swipe for more \u00b7 tap a profile to enlarge it'));
+    if (list.length > 2) pg.appendChild(el('div', 'swipe', ALL ? 'Tap a profile to enlarge it' : 'Swipe for more \u00b7 tap a profile to enlarge it'));
     if (pages > 1) {
       var back = el('button', null, '← Back'); back.type = 'button'; back.disabled = page === 0;
       var next = el('button', null, 'More →'); next.type = 'button'; next.disabled = page >= pages - 1;
