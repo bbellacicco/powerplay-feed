@@ -539,7 +539,7 @@
           // the Saints and Lancers tabs, instead of a "Standings & every game" tile lost among the crests (Dec. 2026)
           hsBelow.innerHTML = ''; hsBelow.hidden = false;
           var allBox = document.getElementById('hsallsched'); if (allBox) allBox.hidden = true;   // the every-sport list steps aside
-          var gs = groupSchedule('hs', all ? [all] : spl, true);
+          var gs = groupSchedule('hs', spl.concat(all ? [all] : []), true);   // every school's games in this sport (duplicates drop out)
           if (gs) { var h3 = gs.querySelector('h3'); if (h3) h3.textContent = shortSport(sp) + ': schedule & results'; hsBelow.appendChild(gs); }
           var stn = all ? standings(all) : null;
           if (stn) { var sb = el('section', 'box hsstand'); sb.appendChild(el('h3', null, shortSport(sp) + ' standings')); sb.appendChild(stn); hsBelow.appendChild(sb); }
