@@ -127,10 +127,14 @@
   .everyonly .rhead h2 span { color: #e8b021; }
   @media (max-width: 700px) { .everyonly .rhead h2 { font-size: 19px; } }
   .everyonly .grid { gap: 12px; min-height: 0; }
-  .everyonly .grid .card { background: #132b57; border-radius: 8px; overflow: hidden; padding-bottom: 9px; text-decoration: none; }
+  .everyonly .grid .card { background: #132b57; border-radius: 8px; overflow: hidden; padding-bottom: 10px; text-decoration: none; display: flex; flex-direction: column; border-top: 3px solid #e8b021; }
+  /* like the video cards above: date first (small, muted), then the headline (14px bold, two lines) */
+  .everyonly .grid .card .sm { order: 2; margin-top: 8px; font-size: 11.5px; color: #9fb0cf; }
+  .everyonly .grid .card .hl { order: 3; margin-top: 3px !important; font-size: 14px; font-weight: 700; line-height: 1.28; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .everyonly .field { height: 38px; border-radius: 999px; background: #132b57; border-color: #2a4a85; padding: 0 12px; }
+  .everyonly .field input { font-size: 14px; }
   .everyonly .grid .card .pic { border-radius: 0; }
   .everyonly .grid .card .hl, .everyonly .grid .card .sm { padding: 0 10px; }
-  .everyonly .grid .card .hl { margin-top: 8px; }
   @media (max-width: 760px) { .everyonly .rhead, .everyonly .browse { padding: 0 8px; } .everyonly .grid { gap: 8px; } }
   @media (max-width: 700px) { .hubchips { padding: 0 16px; margin-top: 22px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .hubchips .chip { flex: none; } }
 </style>
