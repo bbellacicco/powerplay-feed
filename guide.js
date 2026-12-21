@@ -1107,7 +1107,7 @@
       Promise.all([load(), proLoad()]).then(function (r) {
         var lo = dayKey(new Date(Date.now() - 864e5)), hi = dayKey(new Date(Date.now() + 3 * 864e5));
         var local = localTickerGames(r[0]).filter(function (g) { var k = dayKey(new Date(g.start)); return k >= lo && k <= hi; });
-        var all = local.concat(r[1].pro);
+        var all = opts && opts.hub ? local : local.concat(r[1].pro);   // the Local Sports Hub: local scores only (Dec. 2026)
         live = all.some(function (g) { return g.state === 'in'; });
         box.innerHTML = '';
         var head = el('div', 'pt-allh' + (opts && opts.sponsor ? ' pt-allph' : '') + (opts && opts.hub ? ' pt-allhub' : ''));   // pt-allph: a phone in the Local Hub (Dec. 2026)
@@ -1119,7 +1119,7 @@
           ch.appendChild(im2); sb.appendChild(ch); sb.appendChild(el('b', null, SPONSOR.name)); h1r.appendChild(sb);
         }
         head.appendChild(h1r);
-        if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-alls', 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));   // phones in the hub: no description
+        if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-alls', opts && opts.hub ? 'Every local game: the Spitfires, junior hockey, high school, the Lancers and the Saints, updated live.' : 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));   // phones in the hub: no description
         box.appendChild(head);
         var sc = proScores({ pro: all }, o.target, o); sc.style.display = 'block'; if (opts && opts.hub) sc.classList.add('pt-thin'); box.appendChild(sc);
         if (opts && opts.onDraw) opts.onDraw();
@@ -1145,8 +1145,8 @@
     '.pt-allh + .pt-scores .pt-grid .pt-r{grid-template-columns:22px minmax(0,1fr) 32px}';
   // the Local Sports Hub (Dec. 2026): the Scores heading like the hub's other headings, and each game a thin row across
   // (away · score, home · score, then the time or result), two columns on computers, one on phones
-  PRO_CSS += '.pt-allhub h1{font-family:Graduate,Rockwell,Georgia,serif!important;font-weight:400!important;font-size:22px!important;-webkit-text-stroke:.8px currentColor;paint-order:stroke fill;letter-spacing:.03em!important;text-transform:uppercase;line-height:1.1!important}' +
-    '@media (max-width:700px){.pt-allhub h1{font-size:19px!important}}.pt-allhub.pt-allph{margin-bottom:12px}' +
+  PRO_CSS += '.pt-allhub h1{font-family:Graduate,Rockwell,Georgia,serif!important;font-weight:400!important;font-size:20px!important;-webkit-text-stroke:.8px currentColor;paint-order:stroke fill;letter-spacing:.03em!important;text-transform:uppercase;line-height:1.1!important}' +
+    '.pt-allhub.pt-allph{margin-bottom:12px}' +   /* one size (20px) on computers and phones, like Coming Up, Powerplay Network and Every Story */
     '.pt-thin .pt-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px 10px!important}' +
     '@media (max-width:700px){.pt-thin .pt-grid{grid-template-columns:minmax(0,1fr)!important}}' +
     '.pt-thin .pt-grid .pt-card{display:flex!important;flex-direction:row!important;align-items:center;gap:10px!important;padding:6px 10px!important;min-height:0!important;border-radius:6px}' +
