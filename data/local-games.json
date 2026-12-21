@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:47:15-05:00",
+ "updated": "2026-12-20T22:08:18-05:00",
  "today": "2026-12-20",
  "range": [
   "2026-12-17",
@@ -1839,21 +1839,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-20T19:00:00-05:00",
-   "status": "live",
-   "home": "Seattle Torrent",
-   "away": "Vegas Vanguards",
-   "home_abbr": "SEA",
-   "away_abbr": "VGS",
-   "our_score": 1,
-   "opp_score": 4,
-   "location": "Climate Pledge Arena | Seattle",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/376"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-20T14:00:00-05:00",
    "status": "final",
    "home": "Minnesota Frost",
@@ -1881,6 +1866,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/544"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-20T19:00:00-05:00",
+   "status": "final",
+   "home": "Seattle Torrent",
+   "away": "Vegas Vanguards",
+   "home_abbr": "SEA",
+   "away_abbr": "VGS",
+   "our_score": 1,
+   "opp_score": 4,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/376"
   },
   {
    "league": "pwhl",
@@ -4480,14 +4480,14 @@
      {
       "name": "Wellington Dukes",
       "abbr": "WEL",
-      "gp": 34,
+      "gp": 35,
       "w": 20,
-      "l": 10,
+      "l": 11,
       "otl": 4,
       "pts": 44,
       "gf": 138,
       "ga": 107,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Stouffville Spirit",
@@ -4528,14 +4528,14 @@
      {
       "name": "Pickering Panthers",
       "abbr": "PIC",
-      "gp": 33,
-      "w": 13,
+      "gp": 34,
+      "w": 14,
       "l": 17,
       "otl": 3,
-      "pts": 29,
+      "pts": 31,
       "gf": 105,
       "ga": 114,
-      "strk": "L2"
+      "strk": "W1"
      },
      {
       "name": "North York Rangers",
@@ -5119,6 +5119,18 @@
     "group": "Western Conference",
     "teams": [
      {
+      "name": "Seattle Torrent",
+      "abbr": "SEA",
+      "gp": 4,
+      "w": 3,
+      "l": 1,
+      "otl": 0,
+      "pts": 9,
+      "gf": 16,
+      "ga": 6,
+      "strk": "3W"
+     },
+     {
       "name": "Minnesota Frost",
       "abbr": "MIN",
       "gp": 5,
@@ -5143,18 +5155,6 @@
       "strk": "2W"
      },
      {
-      "name": "Seattle Torrent",
-      "abbr": "SEA",
-      "gp": 3,
-      "w": 2,
-      "l": 1,
-      "otl": 0,
-      "pts": 6,
-      "gf": 16,
-      "ga": 6,
-      "strk": "2W"
-     },
-     {
       "name": "Vancouver Goldeneyes",
       "abbr": "VAN",
       "gp": 4,
@@ -5169,14 +5169,14 @@
      {
       "name": "Vegas Vanguards",
       "abbr": "VGS",
-      "gp": 3,
+      "gp": 4,
       "w": 2,
-      "l": 1,
+      "l": 2,
       "otl": 0,
       "pts": 5,
       "gf": 8,
       "ga": 11,
-      "strk": "1L"
+      "strk": "2L"
      },
      {
       "name": "San Jose Sea Lions",
