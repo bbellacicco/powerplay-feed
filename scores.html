@@ -191,6 +191,16 @@
     window.addEventListener('message', function (e) { if (e.data && e.data.pp === 'unfocus') unfocus(); });
     setTimeout(unfocus, 120000);   // never leaves the page blurred for good
   }
+  // phones: every tab's name fits its box (a long word like SPOTLIGHT shrinks a little instead of being cut off)
+  function fitTabs() {
+    [].forEach.call(document.querySelectorAll('.switch > button, .switch > .tipcell'), function (b) {
+      b.style.fontSize = ''; b.style.letterSpacing = '';
+      if (window.innerWidth > 560) return;
+      var fs = parseFloat(getComputedStyle(b).fontSize), n = 0;
+      while ((b.scrollWidth > b.clientWidth + 0.5) && fs > 6 && n++ < 40) { fs -= 0.25; b.style.fontSize = fs + 'px'; b.style.letterSpacing = '0'; }
+    });
+  }
+  fitTabs(); window.addEventListener('resize', fitTabs); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTabs);
   var gs = document.createElement('script'); gs.src = REPO + 'guide.js?v=' + Math.floor(Date.now() / 6e5);
   gs.onload = function () { if (window.PPGuide) PPGuide.render(document.getElementById('guide'), { target: '_top', pro: false, ticker: false, cols: false,
     kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab

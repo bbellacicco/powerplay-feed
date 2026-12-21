@@ -171,6 +171,15 @@
   var HUB = window.parent !== window && /[?&]in=sports\b/.test(location.search);
   // ?every=1 (the Local Hub, under What's Going On): only the Every story section
   var EVERY = /[?&]every=1\b/.test(location.search);
+  function fitSearch() {   // the search box's hint always fits: shorter wording on a narrow phone
+    var q = document.getElementById('q'); if (!q) return;
+    var opts = ['Search every Powerplay story since 2019\u2026', 'Search every story since 2019\u2026', 'Search stories since 2019\u2026', 'Search stories\u2026'];
+    var c = document.createElement('canvas').getContext('2d'), cs = getComputedStyle(q);
+    c.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    var room = q.clientWidth - 4;
+    for (var i = 0; i < opts.length; i++) { if (c.measureText(opts[i]).width <= room || i === opts.length - 1) { q.placeholder = opts[i]; break; } }
+  }
+  window.addEventListener('load', fitSearch); window.addEventListener('resize', fitSearch); setTimeout(fitSearch, 300);
   if (EVERY) document.documentElement.classList.add('everyonly');
   var TZ = 'America/Toronto', PER = HUB ? 8 : 12, rowTeam = 'latest';   // in the hub: 8 a page, like the Network's videos above
   var MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
