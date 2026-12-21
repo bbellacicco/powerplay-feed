@@ -70,6 +70,12 @@
   /* ?all=1 (the Athletes page): every profile at once, filling the page row after row (Dec. 2026) */
   html.all .wrap { max-width: none; padding: 14px 18px 20px; }
   html.all .grid { grid-template-rows: none; grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px 16px; overflow: visible; scroll-snap-type: none; }
+  /* computers: full rows of five (up to six rows); whatever doesn't make a full row swipes sideways in a strip under them */
+  .morewrap { margin-top: 22px; } .morewrap[hidden] { display: none; }
+  .moreh { font-family: 'Graduate', 'Rockwell', Georgia, serif; font-weight: 400; font-size: 18px; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 10px; }
+  .moreh span { color: var(--accent); }
+  .morerow { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 64px) / 5); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: thin; }
+  .morerow .card { scroll-snap-align: start; }
   @media (max-width: 1000px) { html.all .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   @media (max-width: 760px) { html.all .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 560px) { html.all .wrap { padding: 10px 8px 16px; } html.all .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; } }
@@ -126,6 +132,7 @@ var PPFocus = (function () {
     <div class="count" id="count"></div>
   </header>
   <div class="grid" id="grid"><div class="empty">Loading…</div></div>
+  <div class="morewrap" id="morewrap" hidden><h2 class="moreh">More <span>athletes</span></h2><div class="morerow" id="morerow"></div></div>
   <div class="pager" id="pager"></div>
   <div class="view" id="view" role="dialog" aria-label="Athlete profile">
     <div class="bar"><span id="pos"></span><span class="acts"><span id="ashare"></span><a id="fullsize" target="_blank" rel="noopener" href="#">Open full size &#8599;</a><button type="button" id="close">&#10005; Close</button></span></div>
@@ -142,6 +149,8 @@ var PPFocus = (function () {
   var PER = 1000;   // one swipeable row with every profile (no pages)
   var qs = new URLSearchParams(location.search);
   var ALL = qs.get('all') === '1'; if (ALL) document.documentElement.classList.add('all');
+  var wide0 = window.innerWidth > 1000;
+  window.addEventListener('resize', function () { var w = window.innerWidth > 1000; if (ALL && w !== wide0 && list.length) { wide0 = w; grid(); } });
   if (qs.get('title')) document.getElementById('title').textContent = qs.get('title');
   var list = [], page = 0, cur = -1;
 
@@ -186,6 +195,12 @@ var PPFocus = (function () {
       c.onclick = function () { enlarge(n, c); };
       box.appendChild(c);
     });
+    // computers (five across): full rows of five, at most six rows; the rest go in a sideways strip under them
+    var mw = document.getElementById('morewrap'), mr = document.getElementById('morerow'); mr.innerHTML = ''; mw.hidden = true;
+    if (ALL && window.innerWidth > 1000) {
+      var cards = [].slice.call(box.children), cut = Math.min(30, Math.floor(cards.length / 5) * 5);
+      if (cut && cut < cards.length) { cards.slice(cut).forEach(function (c) { mr.appendChild(c); }); mw.hidden = false; }
+    }
     var pg = document.getElementById('pager'); pg.innerHTML = '';
     if (list.length > 2) pg.appendChild(el('div', 'swipe', ALL ? 'Tap a profile to enlarge it' : 'Swipe for more \u00b7 tap a profile to enlarge it'));
     if (pages > 1) {
