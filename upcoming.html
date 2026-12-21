@@ -312,7 +312,7 @@
     var bar = document.getElementById('days'); bar.innerHTML = '';
     list.forEach(function (k, i) {
       var b = el('button'); b.type = 'button';
-      b.appendChild(document.createTextNode(k === today ? 'Today' : i === 1 && k === dayKey(new Date(Date.now() + 864e5)) ? 'Tomorrow' : weekday(k).slice(0, 3)));
+      b.appendChild(document.createTextNode(k === today ? 'Today' : k === dayKey(new Date(noon(today).getTime() + 864e5)) ? 'Tomorrow' : weekday(k).slice(0, 3)));
       b.appendChild(el('small', null, cpDate(k)));
       b.setAttribute('aria-pressed', String(k === day));
       b.onclick = function () { day = k; draw(); };
