@@ -138,12 +138,12 @@
   .heads a:hover .t { color: var(--pc); }
 
   /* doors into the rest of the site */
-  .doors { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 14px 14px 18px; }
-  .door { display: inline-flex; align-items: center; gap: 7px; padding: 9px 13px; border-radius: 999px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); font-weight: 700; font-size: 12.5px; transition: background .2s, border-color .2s, transform .2s; }
-  .door svg { width: 15px; height: 15px; fill: var(--pc); flex: none; }
-  .door:hover { background: var(--pc); border-color: var(--pc); color: #0b1a33; transform: translateY(-1px); }
+  .doors { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px 12px 18px; }
+  .door { display: inline-flex; align-items: center; padding: 6px 11px; border-radius: 5px; background: transparent; border: 1px solid rgba(255,255,255,.16); color: #dfe6f3; font-weight: 700; font-size: 10.5px; letter-spacing: .07em; text-transform: uppercase; line-height: 1; transition: background .2s, border-color .2s, color .2s; }   /* Dec. 2026: smaller, cleaner tabs, words only */
+  .door svg { display: none; }
+  .door:hover { border-color: var(--pc); color: var(--pc); }
   .door:hover svg { fill: #0b1a33; }
-  .door.hot { background: var(--accent); border-color: var(--accent); color: #0b1a33; font-weight: 900; } .door.hot svg { fill: #0b1a33; }
+  .door.hot { border-color: var(--accent); color: var(--accent); } .door.hot:hover { background: var(--accent); color: #0b1a33; }
   .door.new::after { content: 'NEW'; font-size: 9px; font-weight: 900; letter-spacing: .06em; background: #ff3b3b; color: #fff; padding: 2px 5px; border-radius: 3px; }
 
   .empty { color: var(--muted); padding: 30px 0; text-align: center; }
@@ -159,7 +159,7 @@
     .story { min-height: 0; height: 250px; } .story h3 { font-size: 18px; }
     .vid { aspect-ratio: auto; height: 250px; }
     .heads { height: 250px; overflow: hidden; }
-    .doors { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 10px 12px 12px 14px; }
+    .doors { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 8px 12px 10px 14px; }
     .doors::-webkit-scrollbar { display: none; }
     .door { flex: none; }
   }
