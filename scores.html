@@ -149,6 +149,7 @@
   };
   // a shared video link (powerplaywindsor.com/scores-standings?tab=network&v=...) opens the Network with it playing
   var PLAY = (new URLSearchParams(location.search).get('play') || '').replace(/[^\w-]/g, '');
+  var DAYQ = (new URLSearchParams(location.search).get('day') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // ?day=calendar: Coming Up opens on the Community Calendar
   // a shared team story (powerplaywindsor.com/scores-standings?tab=stories&s=...) opens Stories > Team news with it on top
   var STORY = (new URLSearchParams(location.search).get('story') || '').replace(/[^0-9a-f]/g, '');
   var PROFILE = (new URLSearchParams(location.search).get('profile') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // a shared athlete profile
@@ -195,7 +196,7 @@
       if (tab === 'stories' && STORY) parts.sort(function (a, b) { return (b[0] === 'local-news.html') - (a[0] === 'local-news.html'); });   // a shared team story: team news first
       parts.forEach(function (w) {
         var f = document.createElement('iframe');
-        f.src = REPO + w[0] + V + w[3] + ((tab === 'scores' || tab === 'spotlight') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + (tab === 'standings' && HSQ ? '&hs=' + HSQ : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
+        f.src = REPO + w[0] + V + w[3] + ((tab === 'scores' || tab === 'spotlight') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + (tab === 'standings' && HSQ ? '&hs=' + HSQ : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
         var isFocal = DEEP && (DEEP === w[0] || (DEEP === 'play' && (w[0] === 'network.html' || w[0] === 'spotlight.html')));
         if (isFocal) { f.classList.add('focal'); f.src += '&focus=1'; }
         f.scrolling = 'no';

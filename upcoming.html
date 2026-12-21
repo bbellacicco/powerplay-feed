@@ -5,12 +5,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coming Up | Powerplay Windsor</title>
+<script src="share.js?v=5"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Graduate&display=swap" rel="stylesheet">
 <!--
   Coming Up (Local Hub tab): every local game on ONE day, nothing before or after.
   Opens on today; the day buttons pick any of the next seven days.
   Data: local-games.json (Spitfires, Lancers, junior hockey), saints.json (St. Clair), highschool.json (WECSSAA).
-  ?day=2026-10-22 opens on that day.
+  ?day=2026-10-22 opens on that day; ?day=calendar opens the Community Calendar.
+  Community Calendar (the button after the seven days, Dec. 2026): Buddy's Google Sheet "Community Calendar"
+  (Date · Time · Event · Sport · Location · Details · Link · Picture), read straight from Google, so a new row shows at once.
   Events & games strip on top: Community Calendar posts (calendar.json), topped up with upcoming home games; (the collector reads each post's "When:" line; past events are dropped).
 -->
 <style>
@@ -74,6 +77,25 @@
   .cal .ev.noimg { grid-template-columns: 52px 1fr; }
   .cal .ev.game { border-left-color: var(--tc); } .cal .ev.game .dt { box-shadow: inset 0 -3px 0 var(--tc); }
   @media (max-width: 520px) { .cal .ev { grid-template-columns: 48px 1fr 72px; } .cal .ev img { width: 72px; height: 48px; } }
+  /* Community Calendar tab: Buddy's sheet of community sporting events, soonest first */
+  .days button.ccbtn { border-color: var(--accent); color: var(--accent); }
+  .days button.ccbtn[aria-pressed="true"] { color: #0b1a33; }
+  .cchead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 2px 0 10px; }
+  .cchead .dayhead { margin: 0; }
+  .ccev { display: grid; grid-template-columns: 58px 1fr 150px; gap: 12px; align-items: start; background: var(--row); border-left: 4px solid var(--accent); border-radius: 6px; padding: 9px 10px; margin-bottom: 7px; }
+  .ccev.noimg { grid-template-columns: 58px 1fr; }
+  .ccev .dt { text-align: center; background: #fff; color: #0b1a33; border-radius: 5px; padding: 5px 0 6px; line-height: 1; }
+  .ccev .dt small { display: block; font-size: 10px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #a5161f; }
+  .ccev .dt b { display: block; font-size: 22px; font-weight: 800; margin-top: 2px; }
+  .ccev .dt i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: #3a4a6b; margin-top: 3px; text-transform: uppercase; }
+  .ccev .hl { font-weight: 800; font-size: 15px; line-height: 1.25; }
+  .ccev .sp { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+  .ccev .meta { color: var(--muted); font-size: 12.5px; margin-top: 3px; }
+  .ccev .meta b { color: var(--text); font-weight: 700; }
+  .ccev .det { font-size: 13px; margin-top: 6px; line-height: 1.4; white-space: pre-line; }
+  .ccev .more { display: inline-block; margin-top: 7px; color: var(--accent); font-weight: 800; font-size: 12.5px; text-decoration: none; }
+  .ccev img { width: 150px; height: 100px; object-fit: cover; border-radius: 5px; display: block; }
+  @media (max-width: 520px) { .ccev { grid-template-columns: 50px 1fr; } .ccev img { grid-column: 1 / -1; width: 100%; height: auto; max-height: 220px; } }
   @media (max-width: 640px) { .hsg { grid-template-columns: 1fr; } }
   @media (max-width: 520px) { .g { grid-template-columns: 62px 1fr; } .g .r { grid-column: 2; text-align: left; } .days button { padding: 7px 9px; font-size: 12px; } }
 </style>
@@ -126,6 +148,83 @@
   }
   var calData = null;
 
+  // ---------- Community Calendar (Buddy's Google Sheet) ----------
+  var CC_SHEET = 'https://docs.google.com/spreadsheets/d/1oupGlwMsif0GoG896JauwvPVlyJssdFPsruEepit6iM/gviz/tq?tqx=out:csv';
+  var CC = 'calendar', ccEvents = null;
+  var MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+  function csv(t) {   // rows of cells (handles quotes, commas and line breaks inside a cell)
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if (q) { if (ch === '"') { if (t[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  // "2026-12-27", "12/27/2026", "Dec. 27", "December 27, 2026", "Sat., Dec. 27" -> "2026-12-27" (no year: the next one coming)
+  function ccDate(v) {
+    v = String(v || '').trim(); if (!v) return '';
+    var m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/); if (m) return m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2);
+    m = v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/); if (m) { var y = +m[3]; if (y < 100) y += 2000; return y + '-' + ('0' + m[1]).slice(-2) + '-' + ('0' + m[2]).slice(-2); }
+    m = v.match(/([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:\w{0,2})?(?:,?\s+(\d{4}))?/i);
+    if (m && MONTHS[m[1].toLowerCase()]) {
+      var mo = MONTHS[m[1].toLowerCase()], d = +m[2], today = dayKey(new Date()), yr = m[3] ? +m[3] : +today.slice(0, 4);
+      var k = yr + '-' + ('0' + mo).slice(-2) + '-' + ('0' + d).slice(-2);
+      if (!m[3] && noon(k).getTime() < noon(today).getTime() - 60 * 864e5) k = (yr + 1) + k.slice(4);   // "Jan. 10" typed in December: next year
+      return k;
+    }
+    return '';
+  }
+  function loadCC() {
+    return fetch(CC_SHEET + '&t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }).then(function (t) {
+      if (!t) return ccEvents;
+      var rows = csv(t), head = (rows.shift() || []).map(function (h) { return String(h).trim().toLowerCase(); });
+      var col = function (r, n) { var i = head.indexOf(n); return i >= 0 ? String(r[i] || '').trim() : ''; };
+      var today = dayKey(new Date());
+      ccEvents = rows.map(function (r) {
+        var date = ccDate(col(r, 'date')), ev = col(r, 'event');
+        return { date: date, when: col(r, 'time'), headline: ev, sport: col(r, 'sport'), where: col(r, 'location'), details: col(r, 'details'),
+                 url: /^https?:/.test(col(r, 'link')) ? col(r, 'link') : '', image: /^https?:/.test(col(r, 'picture')) ? pic(col(r, 'picture')) : '', sheet: true };
+      }).filter(function (e) { return e.date && e.headline && !evOver(e, today); })
+        .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+      return ccEvents;
+    });
+  }
+  // a Google Drive photo link ("Anyone with the link") shows as a picture
+  function pic(u) { var m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=)([\w-]{20,})/); return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w800' : u; }
+  function drawCC(box) {
+    var hd = el('div', 'cchead'), h = el('div', 'dayhead', 'Community Calendar');
+    h.appendChild(el('span', null, ccEvents ? ' \u00b7 ' + ccEvents.length + (ccEvents.length === 1 ? ' event' : ' events') : ''));
+    hd.appendChild(h);
+    if (window.PPShare) hd.appendChild(PPShare.button({ title: 'Community Calendar', url: 'https://www.powerplaywindsor.com/scores-standings?tab=network&day=calendar',
+      text: 'Community sporting events around Windsor-Essex | Powerplay Windsor' }));
+    box.appendChild(hd);
+    if (!ccEvents) { box.appendChild(el('div', 'empty', 'Loading events\u2026')); return; }
+    if (!ccEvents.length) { box.appendChild(el('div', 'empty', 'No community events on the calendar right now. Check back soon.')); return; }
+    var today = dayKey(new Date());
+    ccEvents.forEach(function (e) {
+      var c = el('div', 'ccev' + (e.image ? '' : ' noimg')), p = parts(noon(e.date)), dt = el('div', 'dt');
+      dt.appendChild(el('small', null, MON[+p.month - 1].replace('.', ''))); dt.appendChild(el('b', null, +p.day));
+      dt.appendChild(el('i', null, e.date === today ? 'Today' : weekday(e.date).slice(0, 3)));
+      c.appendChild(dt);
+      var m = el('div', 'm');
+      if (e.sport) m.appendChild(el('div', 'sp', e.sport));
+      m.appendChild(el('div', 'hl', e.headline));
+      var meta = el('div', 'meta'); meta.appendChild(el('b', null, weekday(e.date) + ', ' + cpDate(e.date) + (e.when ? ' \u00b7 ' + e.when : '')));
+      if (e.where) meta.appendChild(document.createTextNode(' \u00b7 ' + e.where));
+      m.appendChild(meta);
+      if (e.details) m.appendChild(el('div', 'det', e.details));
+      if (e.url) { var a = el('a', 'more', 'More info \u203a'); a.href = e.url; a.target = /powerplaywindsor\.com/.test(e.url) ? '_top' : '_blank'; a.rel = 'noopener'; m.appendChild(a); }
+      c.appendChild(m);
+      if (e.image) { var im = el('img'); im.src = e.image; im.alt = ''; im.loading = 'lazy'; im.onerror = function () { this.remove(); c.classList.add('noimg'); }; c.appendChild(im); }
+      box.appendChild(c);
+    });
+  }
+
   // an event post is "over" once its day has passed, or on the day itself once its time has passed:
   // "7:10 p.m." -> gone 3 hours after the start; "1 to 4 p.m." -> gone an hour after it ends; no time -> end of the day
   function evOver(e, today) {
@@ -145,7 +244,8 @@
 
   function drawCal(c) {
     var box = document.getElementById('cal'), today = dayKey(new Date());
-    var evs = ((c && c.events) || []).filter(function (e) { return !evOver(e, today); }).slice(0, 5);
+    var evs = ((c && c.events) || []).concat((ccEvents || []).map(function (e) { return Object.assign({}, e, { cc: true }); }))
+      .filter(function (e) { return !evOver(e, today); }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 5);
     evs = evs.concat(gameEvents(5 - evs.length))
       .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.game ? 1 : 0) - (b.game ? 1 : 0) || ((a.start || '') < (b.start || '') ? -1 : 1); });
     box.innerHTML = '';
@@ -157,6 +257,8 @@
       if (e.game) {      // a game: opens that day's schedule right here
         a.href = '#'; a.style.setProperty('--tc', 'var(--' + e.team + ')');
         a.onclick = function (ev) { ev.preventDefault(); day = e.date; draw(); try { document.getElementById('days').scrollIntoView({ behavior: 'smooth' }); } catch (er) {} };
+      } else if (e.cc) {   // a Community Calendar row: opens the Community Calendar tab
+        a.href = '#'; a.onclick = function (ev) { ev.preventDefault(); day = CC; draw(); try { document.getElementById('days').scrollIntoView({ behavior: 'smooth' }); } catch (er) {} };
       } else { a.href = e.url; a.target = '_top'; }
       var p = parts(noon(e.date)), dt = el('div', 'dt');
       dt.appendChild(el('small', '', e.date === today ? 'Today' : MON[+p.month - 1].replace('.', '')));
@@ -173,6 +275,7 @@
 
   function load() {
     getJSON('calendar.json').then(function (c) { calData = c; if (games.length) drawCal(calData); });
+    loadCC().then(function () { if (games.length) { drawCal(calData); if (day === CC) draw(); } });
     Promise.all([getJSON('local-games.json'), getJSON('saints.json'), getJSON('highschool.json')]).then(function (r) {
       var lg = r[0] || {}, sc = r[1], hs = r[2];
       // this week's games plus each source's games further ahead ("ahead"), so all seven days are filled
@@ -192,8 +295,8 @@
     // the day buttons: the next seven days, today first, every day shown (a day with no games says so)
     var keys = {}, list = [];
     for (var i = 0; i < 7; i++) { var k0 = dayKey(new Date(noon(today).getTime() + i * 864e5)); if (list.indexOf(k0) < 0) { list.push(k0); keys[k0] = 1; } }
-    if (!day) day = qs.get('day') && keys[qs.get('day')] ? qs.get('day') : today;
-    if (list.indexOf(day) < 0) day = today;
+    if (!day) day = qs.get('day') === CC ? CC : qs.get('day') && keys[qs.get('day')] ? qs.get('day') : today;
+    if (day !== CC && list.indexOf(day) < 0) day = today;
     var bar = document.getElementById('days'); bar.innerHTML = '';
     list.forEach(function (k, i) {
       var b = el('button'); b.type = 'button';
@@ -203,6 +306,9 @@
       b.onclick = function () { day = k; draw(); };
       bar.appendChild(b);
     });
+    var cb = el('button', 'ccbtn'); cb.type = 'button'; cb.appendChild(document.createTextNode('Community')); cb.appendChild(el('small', null, 'Calendar'));
+    cb.setAttribute('aria-pressed', String(day === CC)); cb.onclick = function () { day = CC; draw(); }; bar.appendChild(cb);
+    if (day === CC) { var cbox = document.getElementById('list'); cbox.innerHTML = ''; drawCC(cbox); return; }
 
     var box = document.getElementById('list'); box.innerHTML = '';
     var mine = games.filter(function (g) { return dayKey(new Date(g.start)) === day; })
