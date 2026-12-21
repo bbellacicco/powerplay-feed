@@ -1121,7 +1121,27 @@
         head.appendChild(h1r);
         if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-alls', opts && opts.hub ? 'Every local game: the Spitfires, junior hockey, high school, the Lancers and the Saints, updated live.' : 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));   // phones in the hub: no description
         box.appendChild(head);
-        var sc = proScores({ pro: all }, o.target, o); sc.style.display = 'block'; if (opts && opts.hub) sc.classList.add('pt-thin'); box.appendChild(sc);
+        var sc;
+        if (opts && opts.hub) {   // the Local Sports Hub (Dec. 2026): just the scores (live and the last day's finals), no day buttons
+          var yk = dayKey(new Date(Date.now() - 864e5));
+          var done = all.filter(function (g) { return (g.state === 'in' || g.state === 'post') && dayKey(new Date(g.start)) >= yk; });
+          sc = el('div', 'pt-scores pt-thin');
+          if (!done.length) sc.appendChild(el('div', 'pt-none', 'No games right now.'));
+          else {
+            var by = {}; done.forEach(function (g) { (by[g.lg] = by[g.lg] || []).push(g); });
+            Object.keys(by).sort(function (a, b) { var ra = LOC_RANK[a] == null ? 99 : LOC_RANK[a], rb = LOC_RANK[b] == null ? 99 : LOC_RANK[b]; return ra - rb; }).forEach(function (lg) {
+              var go = LOC_TAB[lg] ? HUB + '?tab=' + LOC_TAB[lg] : '';
+              var lb = el(go ? 'a' : 'div', 'pt-dl', lgName(lg) + (go ? ' \u203a' : '')); lb.style.setProperty('--c', lgColor(lg));
+              if (go) { lb.href = go; lb.target = o.target; }
+              sc.appendChild(lb);
+              var grid = el('div', 'pt-grid');
+              by[lg].sort(function (a, b) { return (a.state === 'in' ? 0 : 1) - (b.state === 'in' ? 0 : 1) || (a.start < b.start ? 1 : -1); })
+                .forEach(function (g) { grid.appendChild(tkCard(g, o.target, o)); });
+              sc.appendChild(grid);
+            });
+          }
+        } else sc = proScores({ pro: all }, o.target, o);
+        sc.style.display = 'block'; box.appendChild(sc);
         if (opts && opts.onDraw) opts.onDraw();
       });
     }
