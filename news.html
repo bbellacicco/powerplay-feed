@@ -119,6 +119,14 @@
   .hub .grid { min-height: 0 !important; }
   .everyonly .ptitle, .everyonly #feat, .everyonly #rows { display: none !important; }
   .everyonly .page { padding-top: 4px; } .everyonly #every { margin-top: 10px; }
+  /* under the Network's video channel (Dec. 2026): the same edges, spacing and tiles as the videos above, three rows of four */
+  .everyonly .rhead, .everyonly .browse { padding: 0 14px; }
+  .everyonly .grid { gap: 12px; min-height: 0; }
+  .everyonly .grid .card { background: #132b57; border-radius: 8px; overflow: hidden; padding-bottom: 9px; text-decoration: none; }
+  .everyonly .grid .card .pic { border-radius: 0; }
+  .everyonly .grid .card .hl, .everyonly .grid .card .sm { padding: 0 10px; }
+  .everyonly .grid .card .hl { margin-top: 8px; }
+  @media (max-width: 760px) { .everyonly .rhead, .everyonly .browse { padding: 0 8px; } .everyonly .grid { gap: 8px; } }
   @media (max-width: 700px) { .hubchips { padding: 0 16px; margin-top: 22px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .hubchips .chip { flex: none; } }
 </style>
 </head>
@@ -151,7 +159,7 @@
   // ?every=1 (the Local Hub, under What's Going On): only the Every story section
   var EVERY = /[?&]every=1\b/.test(location.search);
   if (EVERY) document.documentElement.classList.add('everyonly');
-  var TZ = 'America/Toronto', PER = HUB ? 8 : 12, rowTeam = 'latest';
+  var TZ = 'America/Toronto', PER = HUB && !EVERY ? 8 : 12, rowTeam = 'latest';   // under the Network's videos: 12, three rows of four like the videos
   var MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
   // teams: blog categories first, then words in the headline/summary
   var TEAMS = [
