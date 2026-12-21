@@ -142,6 +142,7 @@
   @media (prefers-reduced-motion: reduce) { .newbadge, .newbadge::after { animation: none; } }
   .rhead .by { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
   .rhead .by .chip { display: inline-flex; align-items: center; background: #fff; border-radius: 4px; padding: 3px 7px; height: 28px; }
+  .rhead .by .chip.dark { background: #0a1a33; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
   .rhead .by img { height: 22px; width: auto; max-width: 78px; object-fit: contain; display: block; }
   .rhead .by b { color: #d4dcee; font-weight: 700; text-transform: none; letter-spacing: 0; font-size: 12px; }
   .rhead a.all { color: var(--accent); font-size: 12px; font-weight: 800; text-decoration: none; white-space: nowrap; letter-spacing: .04em; text-transform: uppercase;
@@ -551,14 +552,14 @@ document.addEventListener('load', function (e) {
     { key: 'spitfires', title: 'Windsor Spitfires', gold: 'Spitfires', by: ['Unifor Local 2458', 'logos/unifor-2458.png'], all: SITE + 'scores-standings?tab=spitfires', tab: 'spitfires', share: SITE + 'scores-standings?strip=spitfires' },
     { key: 'hs', title: 'High School Huddle', gold: 'Huddle', by: ['Unifor Local 444', 'logos/unifor-444.png'], all: SITE + 'scores-standings?tab=hs', tab: 'hs', share: SITE + 'scores-standings?strip=hs' },
     { key: 'saints', title: 'Saints Nation', gold: 'Nation', by: ['The D’Amore Group', 'logos/damore-group.png'], all: SITE + 'scores-standings?tab=saints', tab: 'saints', share: SITE + 'scores-standings?strip=saints' },
-    { key: 'lancers', title: 'Windsor Lancers', gold: 'Lancers', by: null, all: SITE + 'scores-standings?tab=lancers', tab: 'lancers', share: SITE + 'scores-standings?strip=lancers' },
+    { key: 'lancers', title: 'Windsor Lancers', gold: 'Lancers', by: ['Maple Leaf Pro Wrestling', 'logos/mlp-wrestling.png', 'dark'], all: SITE + 'scores-standings?tab=lancers', tab: 'lancers', share: SITE + 'scores-standings?strip=lancers' },
     // Lancers Lounge: what UWindsor students make through their classwork (stories and videos), apart from the Lancers' own posts
     { key: 'lounge', title: 'Lancers Lounge', gold: 'Lounge', by: null, all: SITE + 'scores-standings?tab=lancers', tab: 'lancers', share: SITE + 'scores-standings?strip=lounge' },
     { key: 'photos', title: 'Community Snaps', gold: 'Snaps', by: null, all: SITE + 'scores-standings?strip=photos', tab: 'photos', share: SITE + 'scores-standings?strip=photos' },
     { key: 'athletes', title: 'Athlete profiles', by: null, all: LINK.athletes, tab: 'athletes' },
     { key: 'junior', title: 'Junior Hockey', gold: 'Hockey', by: null, all: SITE + 'scores-standings?tab=junior', tab: 'junior', share: SITE + 'scores-standings?strip=junior' },
     // Local scores strip dropped (Dec. 2026): the static scores bar at the top of the page covers it
-    { key: 'prohead', title: 'National headlines', gold: 'headlines', by: ['The D’Amore Group', 'logos/damore-group.png'], all: LINK.pro, tab: 'pro' }
+    { key: 'prohead', title: 'National headlines', gold: 'headlines', by: null, all: LINK.pro, tab: 'pro' }
   ];
   var SHARE_TEXT = { network: 'Watch the latest local highlights and interviews', local: 'Local scores', stories: 'The latest Windsor-Essex sports stories',
     lancers: 'Windsor Lancers: everything the Lancers post', lounge: 'Lancers Lounge: stories and videos by UWindsor students', saints: 'Saints Nation: everything St. Clair Saints', hs: 'High School Huddle: Windsor-Essex high school sports', junior: 'Junior Hockey: the Spitfires and our junior teams',
@@ -571,7 +572,7 @@ document.addEventListener('load', function (e) {
     h2.appendChild(document.createTextNode(r.title.slice(0, r.title.length - goldPart.length))); h2.appendChild(el('em', null, goldPart));   // last part in gold
     left.appendChild(h2);
     if (r.by) {
-      var by = el('span', 'by'), chip = el('span', 'chip'); var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
+      var by = el('span', 'by'), chip = el('span', 'chip' + (r.by[2] === 'dark' ? ' dark' : ''));   // 'dark': a logo made for a dark background (white lettering) var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
       chip.appendChild(im); by.appendChild(document.createTextNode(r.byLabel || 'Presented by ')); by.appendChild(chip); by.appendChild(el('b', null, r.by[0]));
       left.appendChild(by);
     }

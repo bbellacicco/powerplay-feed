@@ -222,6 +222,7 @@
   .bar.logobar .lgtxt { font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: clamp(12px, 3.6vw, 17px); letter-spacing: .02em; overflow: hidden; white-space: nowrap; }
   @media (min-width: 761px) { .bar.logobar .lgscores svg { height: 34px !important; width: 40px !important; } .bar.logobar .lgcap { font-size: 11px; }
     .bar.logobar { gap: 10px; padding: 9px 12px; } .bar.logobar .lg { height: 54px; } .bar.logobar .lg img, .bar.logobar .lg svg { height: 40px; max-height: 40px; } .bar.logobar .lg svg { width: 40px; } }
+  .hsbelow { display: grid; gap: 14px; margin-top: 16px; } .hsbelow[hidden] { display: none; } .hsbelow > .box { margin: 0; }
   .drop { padding: 10px 16px 12px; border-bottom: 1px solid var(--line); background: #0d1f40; }
   .drop[hidden] { display: none; }
   .drop .prohead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
@@ -531,10 +532,19 @@
         function hpick(sp) {
           hsPick = sp; sg.innerHTML = ''; drawSports();
           shead.textContent = sp + ' \u00b7 pick a school'; sch.innerHTML = '';
-          var all = BYID['hs-' + slug(sp)];
-          if (all) { var at = tile(iconNode(sp), 'Standings & every game', all); at.classList.add('allsch'); sch.appendChild(at); }
-          list.filter(function (t) { return t.sport === sp; }).sort(function (a, b) { return a.school.localeCompare(b.school); })
+          var all = BYID['hs-' + slug(sp)], spl = list.filter(function (t) { return t.sport === sp; });
+          spl.slice().sort(function (a, b) { return a.school.localeCompare(b.school); })
             .forEach(function (t) { sch.appendChild(tile(logoNode(hsLogo(t.school), sp), t.school, t)); });
+          // under the school crests, the sport's standings and its games (results, then coming up), laid out like
+          // the Saints and Lancers tabs, instead of a "Standings & every game" tile lost among the crests (Dec. 2026)
+          hsBelow.innerHTML = ''; hsBelow.hidden = false;
+          var allBox = document.getElementById('hsallsched'); if (allBox) allBox.hidden = true;   // the every-sport list steps aside
+          var gs = groupSchedule('hs', all ? [all] : spl);
+          if (gs) { var h3 = gs.querySelector('h3'); if (h3) h3.textContent = shortSport(sp) + ': schedule & results'; hsBelow.appendChild(gs); }
+          var stn = all ? standings(all) : null;
+          if (stn) { var sb = el('section', 'box hsstand'); sb.appendChild(el('h3', null, shortSport(sp) + ' standings')); sb.appendChild(stn); hsBelow.appendChild(sb); }
+          if (all) { var more = el('button', 'more', 'Every ' + shortSport(sp) + ' game \u203a'); more.type = 'button'; more.style.margin = '4px 0 0'; more.onclick = function () { openTeam(all); }; hsBelow.appendChild(more); }
+          if (!hsBelow.children.length) hsBelow.hidden = true;
         }
         function drawSports() {
           hsports.forEach(function (sp) {
@@ -543,7 +553,8 @@
             b.onclick = function () { hpick(sp); }; sg.appendChild(b);
           });
         }
-        drawSports(); c.appendChild(sg); c.appendChild(shead); c.appendChild(sch);
+        var hsBelow = el('div', 'hsbelow'); hsBelow.hidden = true;
+        drawSports(); c.appendChild(sg); c.appendChild(shead); c.appendChild(sch); c.appendChild(hsBelow);
         if (!hsports.length) c.appendChild(el('div', 'none', 'High school games show up here as they’re scheduled.'));
         else if (hsPick && hsports.indexOf(hsPick) >= 0) hpick(hsPick);
       } else if (s[0] === 'hs') {
@@ -581,7 +592,7 @@
         }
       }
       box.appendChild(c);
-      if (ONLY) { var gsb = groupSchedule(s[0], list); if (gsb) box.appendChild(gsb); }
+      if (ONLY) { var gsb = groupSchedule(s[0], list); if (gsb) { if (s[0] === 'hs') { gsb.id = 'hsallsched'; if (hsPick) gsb.hidden = true; } box.appendChild(gsb); } }
       if (s[0] === 'junior' && ONLY) ['ojhl', 'gohl'].forEach(function (k) { var lb = leagueBox(k, /leamington|lasalle|chatham/i); if (lb) box.appendChild(lb); });
     });
     search();
