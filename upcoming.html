@@ -27,7 +27,8 @@
   h1 span { color: var(--accent); }
   /* phones: the same heading as Scores above it (size and type), so the two read as one page */
   /* every heading in the hub's Network tab the same (Dec. 2026): Graduate, 20px */
-  h1 { font-size: 20px !important; -webkit-text-stroke: .8px currentColor; margin-bottom: 12px; }   /* 20px on computers and phones */
+  h1 { font-size: 20px !important; -webkit-text-stroke: .8px currentColor; margin-bottom: 12px; }   /* phones 20px */
+  @media (min-width: 701px) { h1 { font-size: 26px !important; } }   /* computers 26px */
   .days { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
   .days button { border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: 13px; font-weight: 700; padding: 8px 12px; border-radius: 4px; cursor: pointer; text-align: center; line-height: 1.15; }
   .days button small { display: block; font-size: 11px; font-weight: 600; color: var(--muted); }

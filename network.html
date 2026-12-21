@@ -59,7 +59,9 @@
   .count { color: var(--muted); font-size: 12.5px; margin: 0 2px 8px; }
   /* the Local Sports Hub (Dec. 2026): a lighter search box with room above and below it, no video count, the heading like the others */
   html.inhub header { margin-bottom: 14px; }
-  html.inhub h1 { font-size: 20px !important; }   /* the hub's headings: 20px on computers and phones */
+  html.inhub h1 { font-size: 20px !important; }   /* the hub's headings: 20px on phones, 26px on computers */
+  @media (min-width: 701px) { html.inhub h1 { font-size: 26px !important; } }
+  html.inhub .find { flex: 1 1 auto; max-width: 480px; }
   html.inhub .bar { margin-bottom: 16px; }
   html.inhub .find { flex: 0 1 380px; height: 32px; border-color: var(--line); background: rgba(255,255,255,.05); }
   html.inhub .find input { font-size: 13px; }

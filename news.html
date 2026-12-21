@@ -125,13 +125,16 @@
   .everyonly .rhead h2 { font-family: 'Graduate', 'Rockwell', Georgia, serif; font-weight: 400; font-size: 20px !important; -webkit-text-stroke: .8px currentColor; paint-order: stroke fill;
     letter-spacing: .03em; text-transform: uppercase; line-height: 1.1; color: #f2f5fb; }
   .everyonly .rhead h2 span { color: #e8b021; }
+  @media (min-width: 701px) { .everyonly .rhead h2 { font-size: 26px !important; } }   /* computers: the hub's headings at 26px */
   .everyonly .grid { gap: 12px; min-height: 0; }
   .everyonly .grid .card { background: #132b57; border-radius: 8px; overflow: hidden; padding-bottom: 10px; text-decoration: none; display: flex; flex-direction: column; border-top: 3px solid #e8b021; }
   /* like the video cards above: date first (small, muted), then the headline (14px bold, two lines) */
   .everyonly .grid .card .sm { order: 2; margin-top: 8px; font-size: 11.5px; color: #9fb0cf; }
   .everyonly .grid .card .hl { order: 3; margin-top: 3px !important; font-size: 14px; font-weight: 700; line-height: 1.28; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .everyonly .field { flex: 0 1 380px; height: 32px; border-radius: 999px; background: rgba(255,255,255,.05); border-color: #1e3a6e; padding: 0 12px; }
-  .everyonly .field input { font-size: 13px; }
+  .everyonly .field { flex: 1 1 auto; width: 100%; max-width: 480px; height: 32px; border-radius: 999px; background: rgba(255,255,255,.05); border-color: #1e3a6e; padding: 0 12px; }
+  .everyonly .field input { font-size: 13px; min-width: 0; text-overflow: ellipsis; }
+  .everyonly .field input::placeholder { font-size: 13px; }
+  @media (max-width: 400px) { .everyonly .field input, .everyonly .field input::placeholder { font-size: 12px; } }
   .everyonly .tools { margin: 4px 0 16px; } .everyonly .rhead { margin-bottom: 14px; }
   .everyonly .cnt { display: none; }
   .everyonly .grid .card .pic { border-radius: 0; }
