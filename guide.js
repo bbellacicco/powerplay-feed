@@ -1124,7 +1124,8 @@
         var sc;
         if (opts && opts.hub) {   // the Local Sports Hub (Dec. 2026): just the scores (live and the last day's finals), no day buttons
           var yk = dayKey(new Date(Date.now() - 864e5));
-          var done = all.filter(function (g) { return (g.state === 'in' || g.state === 'post') && dayKey(new Date(g.start)) >= yk; });
+          var tk = dayKey(new Date());   // live, the last day's finals, and today's games still to come (Coming Up starts tomorrow)
+          var done = all.filter(function (g) { var k = dayKey(new Date(g.start)); return ((g.state === 'in' || g.state === 'post') && k >= yk) || (k === tk && g.state !== 'post'); });
           sc = el('div', 'pt-scores pt-thin');
           if (!done.length) sc.appendChild(el('div', 'pt-none', 'No games right now.'));
           else {

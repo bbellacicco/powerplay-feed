@@ -112,7 +112,6 @@
   <div class="cal" id="cal" hidden></div>
   <div class="days" id="days"></div>
   <div id="list"><div class="empty">Loading games…</div></div>
-  <footer>Powerplay Windsor · Schedules from chl.ca, golancers.ca, stclairsaints.ca, ojhl.ca, gohl.ca, thepjhl.ca and wecssaa.com</footer>
 </div>
 <script>
 (function () {
@@ -306,9 +305,10 @@
     var today = dayKey(new Date());
     // the day buttons: the next seven days, today first, every day shown (a day with no games says so)
     var keys = {}, list = [];
-    for (var i = 0; i < 7; i++) { var k0 = dayKey(new Date(noon(today).getTime() + i * 864e5)); if (list.indexOf(k0) < 0) { list.push(k0); keys[k0] = 1; } }
-    if (!day) day = qs.get('day') === CC ? CC : qs.get('day') && keys[qs.get('day')] ? qs.get('day') : today;
-    if (day !== CC && list.indexOf(day) < 0) day = today;
+    // Dec. 2026: Coming Up starts tomorrow (today's games are with the scores above it), seven days ahead
+    for (var i = 1; i <= 7; i++) { var k0 = dayKey(new Date(noon(today).getTime() + i * 864e5)); if (list.indexOf(k0) < 0) { list.push(k0); keys[k0] = 1; } }
+    if (!day) day = qs.get('day') === CC ? CC : qs.get('day') && keys[qs.get('day')] ? qs.get('day') : list[0];
+    if (day !== CC && list.indexOf(day) < 0) day = list[0];
     var bar = document.getElementById('days'); bar.innerHTML = '';
     list.forEach(function (k, i) {
       var b = el('button'); b.type = 'button';
