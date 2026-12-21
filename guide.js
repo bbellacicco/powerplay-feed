@@ -1038,7 +1038,8 @@
     }
     var g = el('div', 'ppg' + (o.compact ? ' compact' : ''));
     var h = el('div', 'pg-gh'), l = el('div');
-    var krow = el('div', 'pg-krow'); krow.appendChild(el('div', 'pg-gk', o.kicker || 'Your local sports guide')); l.appendChild(krow);
+    var krow = el('div', 'pg-krow');
+    if (o.kicker !== false) { krow.appendChild(el('div', 'pg-gk', o.kicker || 'Your local sports guide')); l.appendChild(krow); }   // kicker: false = no kicker line
     l.appendChild(el('div', 'pg-gt', o.title || 'Windsor-Essex sports, all in one place'));
     l.appendChild(el('div', 'pg-gs', o.sub || 'Every local game, score and community event, checked around the clock.'));
     h.appendChild(l);
@@ -1050,7 +1051,7 @@
       chip.appendChild(im); by.appendChild(chip); by.appendChild(el('b', null, sp.name));
       rt.appendChild(by);
     }
-    var f = ago(d.updated);
+    var f = o.fresh === false ? '' : ago(d.updated);   // fresh: false = no "Updated 5 min ago"
     if (f) {   // computers: under the sponsor; phones: beside "Your local sports guide" (short: "6 min ago")
       var fr = el('span', 'pg-fresh pg-fd'); fr.appendChild(el('i')); fr.appendChild(document.createTextNode(f)); rt.appendChild(fr);
       var fm = el('span', 'pg-fresh pg-fm'); fm.appendChild(el('i')); fm.appendChild(document.createTextNode(f.replace(/^Updated /, ''))); krow.appendChild(fm);

@@ -123,7 +123,7 @@
   var HUB = encodeURIComponent('https://www.powerplaywindsor.com/scores-standings');
   var PARTS = {
     // Network (the first tab, was "All"; Dec. 2026): the score bar and guide header, Coming Up, then the video channel and Every story
-    scores:    [['upcoming.html', 900, 1100, ''], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],   // All: the score bar and guide header, then Coming Up (any of the next seven days, events on top)   // Scores: the sports guide (today's games, latest scores, coming up) right under the tabs; each team's page has its own scores, standings and stats
+    scores:    [['scores-all.html', 1500, 2200, ''], ['upcoming.html', 900, 1100, ''], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],   // all scores first (ALL SCORES lands here)   // All: the score bar and guide header, then Coming Up (any of the next seven days, events on top)   // Scores: the sports guide (today's games, latest scores, coming up) right under the tabs; each team's page has its own scores, standings and stats
     // a part with no name of its own goes with the named part above it (Powerplay stories = What's Going On + Every story)
     // Stories (no button since Dec. 2026; shared story and quick-post links still open here): two strips stacked, Powerplay's (with its top story) and team news, then every Powerplay story
     stories:   [['home.html', 1000, 1350, '&view=hub'], ['local-news.html', 470, 570, '&other=none&lock=1'], ['news.html', 900, 1300, '&every=1']],
@@ -183,20 +183,22 @@
     setTimeout(unfocus, 120000);   // never leaves the page blurred for good
   }
   var gs = document.createElement('script'); gs.src = REPO + 'guide.js?v=' + Math.floor(Date.now() / 6e5);
-  gs.onload = function () { if (window.PPGuide) PPGuide.render(document.getElementById('guide'), { target: '_top', pro: false, ticker: true, cols: false }); };   // local only: no Pro Hub line here
+  gs.onload = function () { if (window.PPGuide) PPGuide.render(document.getElementById('guide'), { target: '_top', pro: false, ticker: false, cols: false,
+    kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab
   document.body.appendChild(gs);
   var built = {}, box = document.getElementById('panes');
   function show(tab) {
-    if (tab === 'network') tab = 'scores';   // the Network now lives in the first tab (old ?tab=network links land there)
+    if (tab === 'network' || tab === 'allscores') tab = 'scores';   // ALL SCORES and old Network links land on the Network tab (scores on top)   // the Network now lives in the first tab (old ?tab=network links land there)
     if (!PARTS[tab]) tab = 'scores';
     if (!built[tab]) {
       var pane = document.createElement('div'); pane.className = 'pane'; pane.id = 'pane-' + tab;
       var parts = PARTS[tab].slice();
       if (tab === 'scores' && PLAY) parts.sort(function (a, b) { return (b[0] === 'network.html') - (a[0] === 'network.html'); });   // a shared video: the player first
+      if (tab === 'scores' && DAYQ === 'calendar') parts.sort(function (a, b) { return (b[0] === 'upcoming.html') - (a[0] === 'upcoming.html'); });   // a shared calendar: Coming Up first
       if (tab === 'stories' && STORY) parts.sort(function (a, b) { return (b[0] === 'local-news.html') - (a[0] === 'local-news.html'); });   // a shared team story: team news first
       parts.forEach(function (w) {
         var f = document.createElement('iframe');
-        f.src = REPO + w[0] + V + w[3] + ((tab === 'scores' || tab === 'spotlight') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + (tab === 'standings' && HSQ ? '&hs=' + HSQ : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
+        f.src = REPO + w[0] + V + w[3] + ((tab === 'scores' || tab === 'spotlight') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' && w[0] !== 'scores-all.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + (tab === 'standings' && HSQ ? '&hs=' + HSQ : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
         var isFocal = DEEP && (DEEP === w[0] || (DEEP === 'play' && (w[0] === 'network.html' || w[0] === 'spotlight.html')));
         if (isFocal) { f.classList.add('focal'); f.src += '&focus=1'; }
         f.scrolling = 'no';
