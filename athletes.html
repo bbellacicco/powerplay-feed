@@ -68,8 +68,11 @@
   .view .bar .acts { display: flex; gap: 6px; }
   .view .bar a { background: var(--row); color: #fff; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; font-size: 12px; font-weight: 700; padding: 6px 12px; text-decoration: none; }
   /* ?all=1 (the Athletes page): every profile at once, filling the page row after row (Dec. 2026) */
-  html.all .grid { grid-template-rows: none; grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px 12px; overflow: visible; scroll-snap-type: none; }
-  @media (max-width: 560px) { html.all .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; } }
+  html.all .wrap { max-width: none; padding: 14px 18px 20px; }
+  html.all .grid { grid-template-rows: none; grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px 16px; overflow: visible; scroll-snap-type: none; }
+  @media (max-width: 1000px) { html.all .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 760px) { html.all .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { html.all .wrap { padding: 10px 8px 16px; } html.all .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; } }
   @media (max-width: 560px) {
     .grid { gap: 8px; grid-auto-columns: 150px; } .grid .card { flex-basis: 165px; } h1 { font-size: 19px; }
     .view { left: 6px; right: 6px; padding: 6px; } .view .nav { width: 40px; height: 40px; margin-top: -20px; font-size: 18px; }
