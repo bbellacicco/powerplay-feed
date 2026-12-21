@@ -1114,11 +1114,12 @@
         if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-allk', 'Powerplay Windsor'));   // phones in the hub: no kicker, Scores goes to the top
         var h1r = el('div', 'pt-allt'); h1r.appendChild(el('h1', null, 'Scores'));
         if (opts && opts.sponsor) {   // phones in the Local Hub: the guide's sponsor rides on the Scores heading
-          var sb = el('div', 'pt-allby'); sb.appendChild(el('span', null, 'Presented by'));
+          var sb = el('div', 'pt-allby');   // just the logo and the name (no "Presented by")
           var ch = el('span', 'pt-allchip'), im2 = new Image(); im2.src = SPONSOR.logo; im2.alt = SPONSOR.name; im2.onerror = function () { ch.remove(); };
           ch.appendChild(im2); sb.appendChild(ch); sb.appendChild(el('b', null, SPONSOR.name)); h1r.appendChild(sb);
         }
-        head.appendChild(h1r); head.appendChild(el('div', 'pt-alls', 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));
+        head.appendChild(h1r);
+        if (!(opts && opts.sponsor)) head.appendChild(el('div', 'pt-alls', 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));   // phones in the hub: no description
         box.appendChild(head);
         var sc = proScores({ pro: all }, o.target, o); sc.style.display = 'block'; box.appendChild(sc);
         if (opts && opts.onDraw) opts.onDraw();
