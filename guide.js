@@ -1111,7 +1111,13 @@
         live = all.some(function (g) { return g.state === 'in'; });
         box.innerHTML = '';
         var head = el('div', 'pt-allh'); head.appendChild(el('div', 'pt-allk', 'Powerplay Windsor'));
-        head.appendChild(el('h1', null, 'Scores')); head.appendChild(el('div', 'pt-alls', 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));
+        var h1r = el('div', 'pt-allt'); h1r.appendChild(el('h1', null, 'Scores'));
+        if (opts && opts.sponsor) {   // phones in the Local Hub: the guide's sponsor rides on the Scores heading
+          var sb = el('div', 'pt-allby'); sb.appendChild(el('span', null, 'Presented by'));
+          var ch = el('span', 'pt-allchip'), im2 = new Image(); im2.src = SPONSOR.logo; im2.alt = SPONSOR.name; im2.onerror = function () { ch.remove(); };
+          ch.appendChild(im2); sb.appendChild(ch); sb.appendChild(el('b', null, SPONSOR.name)); h1r.appendChild(sb);
+        }
+        head.appendChild(h1r); head.appendChild(el('div', 'pt-alls', 'Every local game and every NHL, NFL, NBA, MLB, CFL and PWHL score, updated live.'));
         box.appendChild(head);
         var sc = proScores({ pro: all }, o.target, o); sc.style.display = 'block'; box.appendChild(sc);
         if (opts && opts.onDraw) opts.onDraw();
@@ -1120,7 +1126,11 @@
     function tick() { if (Date.now() - lastRun >= (live ? 60000 : 5 * 60000)) { lastRun = Date.now(); go(); } }
     tick(); setInterval(tick, 15000);
   }
-  PRO_CSS += '.pt-allh{margin:4px 0 6px}.pt-allk{color:#e8b021;font-size:11.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}' +
+  PRO_CSS += '.pt-allt{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}' +
+    '.pt-allby{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#9fb0cf}' +
+    '.pt-allby b{color:#fff;font-size:11.5px;letter-spacing:0;text-transform:none}' +
+    '.pt-allchip{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;padding:2px}.pt-allchip img{max-width:100%;max-height:100%}' +
+    '.pt-allh{margin:4px 0 6px}.pt-allk{color:#e8b021;font-size:11.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}' +
     '.pt-allh h1{margin:2px 0 2px;font-size:30px;font-weight:900;letter-spacing:.02em}.pt-alls{color:#9fb0cf;font-size:13px}' +
     '.pt-allh + .pt-scores .pt-grid .pt-card{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:8px 10px}' +
     '.pt-allh + .pt-scores .pt-grid .pt-st{order:-1;display:flex;justify-content:flex-start;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}' +

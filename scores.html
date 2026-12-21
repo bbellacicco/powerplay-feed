@@ -33,6 +33,7 @@
     text-transform: uppercase; padding: 12px 6px; cursor: pointer; white-space: nowrap; }
   .switch button { grid-column: span 1; padding-left: 4px; padding-right: 4px; }   /* computers: two rows of six */
   .switch button:last-child { grid-column: span 2; }   /* eleven tabs: the last one fills the row (two rows of six; phones, three rows of four) */
+  .switch .tipcell { display: none; }   /* phones only */
   .switch button:hover { color: #fff; background: #15305e; }
   .switch button[aria-selected="true"] { background: #fff; color: #0b1a33; box-shadow: inset 0 -3px 0 #e8b021; }
   .top { position: relative; align-items: center; gap: 10px; }
@@ -45,7 +46,13 @@
     .switch { max-width: none; }
     /* phones: four equal columns that never grow past the screen; a long name (High School) takes two lines */
     .switch { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .switch button { padding: 10px 2px; font-size: 10.5px; letter-spacing: .02em; white-space: normal; line-height: 1.15; min-width: 0; }
+    /* phones (Dec. 2026): smaller tabs, five across in two rows; the tenth cell sends an event idea (replaces the guide bar) */
+    .switch { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .switch button { padding: 7px 2px; font-size: 9.5px; letter-spacing: .02em; white-space: normal; line-height: 1.1; min-width: 0; }
+    .switch button:last-of-type { grid-column: span 1; }
+    .switch .tipcell { display: flex; align-items: center; justify-content: center; text-align: center; padding: 7px 2px; background: #0e2044; color: #e8b021;
+      font-size: 9.5px; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; line-height: 1.1; text-decoration: none; }
+    .guide { display: none !important; }   /* its sponsor moved onto Scores, its email line into the tabs */
     .top { flex-direction: column; } .sharebtn { position: static; transform: none; align-self: flex-end; }
   }
   .guide { margin: 18px 40px 0; }
@@ -110,6 +117,7 @@
       <button type="button" role="tab" data-tab="athletes">Athletes</button>
       <button type="button" role="tab" data-tab="spotlight">Spotlight</button>
       <button type="button" role="tab" data-tab="wavl">WAVL</button>
+      <a class="tipcell" href="mailto:powerplaysportsvideo@gmail.com?subject=Event%20%2F%20story%20idea%20for%20Powerplay%20Windsor" target="_blank" rel="noopener">Send an event</a>
     </div>
   </div>
   <div class="guide" id="guide"></div>
