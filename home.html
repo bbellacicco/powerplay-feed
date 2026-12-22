@@ -203,7 +203,13 @@
   .minute .mbar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 4px; background: var(--accent); }
   .minute .mright { display: inline-flex; align-items: center; gap: 10px; }
   .minute .mtime { color: #c3cde2; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  #minute { display: none !important; }   /* Dec. 22, 2026: the Sports Minute is a headline (Headlines box), not a player or a box here */
+  #minute { display: none !important; }
+  html.mopen #minute { display: flex !important; position: absolute; z-index: 60; left: 50%; transform: translateX(-50%); width: min(680px, calc(100% - 24px)); margin: 0; box-sizing: border-box;
+    box-shadow: 0 0 0 1px rgba(232,176,33,.6), 0 24px 60px rgba(0,0,0,.65); }
+  html.mopen #page { filter: blur(5px) brightness(.55); transition: filter .2s; }
+  .mclose { display: none; position: absolute; top: 8px; right: 8px; width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(11,26,51,.85); color: #fff; font-size: 14px; cursor: pointer; z-index: 2; }
+  html.mopen .mclose { display: block; }
+  html.mopen #minute .mright { padding-right: 34px; }   /* Dec. 22, 2026: the Sports Minute is a headline (Headlines box), not a player or a box here */
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
@@ -968,6 +974,7 @@ document.addEventListener('load', function (e) {
         var a = el('a'); a.href = h.url;
         if (h.url.indexOf(SITE) === 0) a.target = '_top'; else { a.target = '_blank'; a.rel = 'noopener'; }
         a.title = h.tag;
+        if (h.minute) { a.classList.add('mhead'); a.onclick = function (e) { if (window.PPMinuteOpen && window.PPMinuteOpen(a)) e.preventDefault(); }; }   // plays right here
         var lgBox = el('span', 'lg'); lgBox.style.setProperty('--tc', h.col || '#e8b021');
         var word = function () { lgBox.innerHTML = ''; lgBox.appendChild(el('b', null, h.abbr || '')); };
         if (h.logo) { var li = new Image(); li.alt = ''; li.referrerPolicy = 'no-referrer'; li.src = h.logo; li.onerror = word; lgBox.appendChild(li); } else word();
@@ -1360,7 +1367,7 @@ document.addEventListener('load', function (e) {
       if (mj && mj.url && mj.date && !isNaN(new Date(mj.date)) && Date.now() - new Date(mj.date).getTime() < 2 * 864e5) {
         var md = new Date(mj.date), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
         minuteHead = { url: SITE + 'scores-standings?strip=minute', headline: 'Your Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
-          tag: 'Sports Minute \u00b7 Powerplay', col: '#e8b021', local: true, logo: headLogo('powerplay'), abbr: 'Minute', published: mj.date };
+          tag: 'Sports Minute \u00b7 Powerplay', col: '#e8b021', local: true, minute: true, logo: headLogo('powerplay'), abbr: 'Minute', published: mj.date };
       }
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
@@ -1652,11 +1659,8 @@ document.addEventListener('load', function (e) {
   function t(s) { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   fetch(BASE + 'data/sports-minute.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.json(); }).then(function (j) {
     var d = new Date(j.date);
-    // Dec. 22, 2026 rule: the Minute is on the homepage only the morning it's made, and comes down at 1 p.m. (Toronto time); its own links still play it after that
-    function tor(x) { var p = {}; new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(x).forEach(function (q) { p[q.type] = q.value; }); return p; }
-    function live() { var n = tor(new Date()), m = tor(d); return (m.year + m.month + m.day) === (n.year + n.month + n.day) && +n.hour < 13; }
-    if (!j.url || isNaN(d) || !live()) return;
-    setInterval(function () { if (!live() && !playing) box.classList.remove('on'); }, 60000);
+    // Dec. 22, 2026: no player on the page; the Minute's headline (Headlines box) opens it right where the fan is
+    if (!j.url || isNaN(d)) return;
     au.crossOrigin = 'anonymous'; au.src = BASE + j.url; BED = j.bed || null;
     document.getElementById('mdate').innerHTML = '<span class="dlong">' + DAY[d.getDay()] + ', </span>' + MON[d.getMonth()] + ' ' + d.getDate();
     if (j.seconds) tm.textContent = t(j.seconds);
@@ -1703,6 +1707,21 @@ document.addEventListener('load', function (e) {
   }
   function stop() { clear(); au.pause(); if (bed) bed.pause(); ui(false); }
   btn.onclick = function () { if (playing) stop(); else start(); };
+  // the Sports Minute headline: the player opens over the page, centred on where the fan tapped, and starts playing
+  var mx = document.createElement('button'); mx.type = 'button'; mx.className = 'mclose'; mx.setAttribute('aria-label', 'Close the Sports Minute'); mx.innerHTML = '&#10005;'; box.appendChild(mx);
+  function mclose() { stop(); document.documentElement.classList.remove('mopen'); }
+  mx.onclick = function (e) { e.stopPropagation(); mclose(); };
+  document.addEventListener('click', function (e) { if (document.documentElement.classList.contains('mopen') && !box.contains(e.target) && !(e.target.closest && e.target.closest('.mhead'))) mclose(); }, true);
+  au.addEventListener('ended', function () { setTimeout(function () { if (!playing) document.documentElement.classList.remove('mopen'); }, 1500); });
+  window.PPMinuteOpen = function (from) {
+    if (!au.src) return false;
+    if (box.parentNode !== document.body) document.body.appendChild(box);
+    document.documentElement.classList.add('mopen');
+    var r = from.getBoundingClientRect(), y = r.top + window.pageYOffset + r.height / 2;
+    box.style.top = Math.max(10, Math.round(y - box.offsetHeight / 2)) + 'px';
+    if (!playing) start();
+    return true;
+  };
   au.onended = function () {
     started = false;
     if (!bed) { ui(false); return; }
