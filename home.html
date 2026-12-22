@@ -249,7 +249,12 @@
   .scard .pic.logo.dark .lk { color: var(--accent); }
   .scard .pic .tname { font-weight: 900; letter-spacing: .1em; font-size: 18px; color: rgba(255,255,255,.9); text-align: center; padding: 0 10px; }
   .scard .tag { position: absolute; left: 8px; top: 8px; background: rgba(8,20,40,.82); color: #fff; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 4px; }
-  .scard .tag { display: none !important; }   /* Dec. 22, 2026: no labels on the strip thumbnails (clutter); Share stays */
+  .scard .tag { display: none !important; }
+  .scard .smline { margin-top: 3px; } .scard .smline .sm { margin-top: 0; }
+  .scard .smline { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; }
+  .scard .smline .sm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .scard > .smline > .pps-btn.mini.low { position: static; flex: none; padding: 3px 8px; font-size: 10.5px; background: transparent; border-color: rgba(255,255,255,.28); }
+  .scard > .smline > .pps-btn.mini.low:hover { border-color: var(--accent); color: var(--accent); }   /* Dec. 22, 2026: no labels on the strip thumbnails (clutter); Share stays */
   .scard .tag i { display: inline-block; width: 7px; height: 7px; border-radius: 2px; margin-right: 5px; vertical-align: 0; background: var(--tc, var(--accent)); }
   .scard .play { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(0,0,0,.55); border: 2px solid #fff; }
   .scard .play::after { content: ""; position: absolute; left: 16px; top: 12px; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
@@ -650,7 +655,14 @@ document.addEventListener('load', function (e) {
   function fill(key, nodes, emptyText) {
     var row = rowEl[key]; if (!row) return; row.innerHTML = '';
     if (!nodes.length) { row.appendChild(el('div', 'empty', emptyText)); return; }
-    nodes.forEach(function (n) { row.appendChild(n); });
+    nodes.forEach(function (n) { row.appendChild(n); shareDown(n); });
+  }
+  // Dec. 22, 2026: a card's Share button sits at the bottom, beside the source and time, not on the picture
+  function shareDown(card) {
+    if (!card || !card.querySelector) return;
+    var b = card.querySelector(':scope > .pps-btn.mini'), sm = card.querySelector('.sm');
+    if (!b || !sm) return;
+    var line = el('div', 'smline'); sm.parentNode.insertBefore(line, sm); line.appendChild(sm); line.appendChild(b); b.classList.add('low');
   }
 
   // ---------- logos for stories and videos without a photo ----------
