@@ -661,7 +661,8 @@ document.addEventListener('load', function (e) {
   function shareDown(card) {
     if (!card || !card.querySelector) return;
     var b = card.querySelector(':scope > .pps-btn.mini'), sm = card.querySelector('.sm');
-    if (!b || !sm) return;
+    if (!b) return;
+    if (!sm) { sm = el('div', 'sm', ''); card.appendChild(sm); }   // a card with no source line (Community Snaps): Share still goes at the bottom
     var line = el('div', 'smline'); sm.parentNode.insertBefore(line, sm); line.appendChild(sm); line.appendChild(b); b.classList.add('low');
   }
 
