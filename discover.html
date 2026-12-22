@@ -663,7 +663,10 @@ document.addEventListener('load', function (e) {
   function t(s) { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   fetch(BASE + 'data/sports-minute.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.json(); }).then(function (j) {
     var d = new Date(j.date);
-    if (!j.url || isNaN(d) || Date.now() - d > 7 * 864e5) return;
+    // Dec. 22, 2026 rule: the Minute shows only the morning it's made, and comes down at 1 p.m. (Toronto time)
+    function tor(x) { var p = {}; new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(x).forEach(function (q) { p[q.type] = q.value; }); return p; }
+    var n = tor(new Date()), m = tor(d);
+    if (!j.url || isNaN(d) || (m.year + m.month + m.day) !== (n.year + n.month + n.day) || +n.hour >= 13) return;
     au.crossOrigin = 'anonymous'; au.src = BASE + j.url; BED = j.bed || null;
     document.getElementById('mdate').innerHTML = '<span class="dlong">' + DAY[d.getDay()] + ', </span>' + MON[d.getMonth()] + ' ' + d.getDate();
     if (j.seconds) tm.textContent = t(j.seconds);

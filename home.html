@@ -128,6 +128,10 @@
   .rhead > div:first-child { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; min-width: 0; }
   .rhead h2 { margin: 0; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 36px; line-height: .95; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
   .rhead h2 em { font-style: normal; color: var(--accent); }
+  .rhead a.tlink { text-decoration: none; color: inherit; display: inline-block; }
+  .rhead a.tlink h2 .tgo { display: inline-block; margin-left: 8px; color: var(--accent); font-size: .8em; transition: transform .15s; vertical-align: 1px; }
+  .rhead a.tlink:hover h2 .tgo { transform: translateX(4px); }
+  .rhead a.tlink:hover h2 { color: #fff; text-shadow: 0 0 14px rgba(232,176,33,.35); }
   /* "NEW" badge: gold pill with a light sweep and a soft pulse */
   .newbadge { position: relative; display: inline-flex; align-items: center; gap: 5px; overflow: hidden; vertical-align: 5px; margin-left: 10px;
     background: linear-gradient(135deg, #ffd84d, #e8b021 55%, #c98d00); color: #0b1a33; font: 900 12px/1 system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
@@ -199,7 +203,6 @@
   .minute .mbar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 4px; background: var(--accent); }
   .minute .mright { display: inline-flex; align-items: center; gap: 10px; }
   .minute .mtime { color: #c3cde2; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  #minute { display: none !important; }   /* Dec. 22, 2026: the Sports Minute is off the homepage (clutter); shared Minute links still play it on its own page */
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
@@ -339,6 +342,7 @@
     .rhead { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; row-gap: 5px; align-items: center; margin: 0 16px 10px; padding: 0 0 7px; }
     .rhead > div:first-child { display: contents; }
     .rhead h2 { grid-column: 1; grid-row: 1; font-size: clamp(24px, 7.4vw, 30px); white-space: nowrap; min-width: 0; }
+    .rhead a.tlink { grid-column: 1; grid-row: 1; min-width: 0; } .rhead a.tlink h2 .tgo { margin-left: 6px; }
     .rhead .rright { grid-column: 2; grid-row: 1; gap: 6px; }
     .rhead .by { grid-column: 1 / -1; grid-row: 2; font-size: 10px; gap: 6px; }
     .rhead .by .chip { height: 22px; padding: 2px 5px; } .rhead .by img { height: 17px; }
@@ -577,7 +581,11 @@ document.addEventListener('load', function (e) {
     var head = el('div', 'rhead'), left = el('div');
     var h2 = el('h2'), words = r.title.split(' '), goldPart = r.gold || words.slice(1).join(' ');
     h2.appendChild(document.createTextNode(r.title.slice(0, r.title.length - goldPart.length))); h2.appendChild(el('em', null, goldPart));   // last part in gold
-    left.appendChild(h2);
+    // Dec. 22, 2026: no Share or See All buttons; the title itself is the link to the full section (and its address is the one to share)
+    if (r.all) { var ta = el('a', 'tlink'); ta.href = r.all; ta.target = '_top'; ta.title = 'See all: ' + r.title;
+      ta.onclick = function () { try { localStorage.setItem('pp-tab', JSON.stringify({ tab: r.tab, t: Date.now() })); } catch (er) {} };
+      ta.appendChild(h2); h2.appendChild(el('span', 'tgo', '\u203a')); left.appendChild(ta); }
+    else left.appendChild(h2);
     if (r.by) {
       var by = el('span', 'by'), chip = el('span', 'chip' + (r.by[2] === 'dark' ? ' dark' : '')); /* 'dark': a logo made for a dark background (white lettering) */ var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
       chip.appendChild(im); by.appendChild(document.createTextNode(r.byLabel || 'Presented by ')); by.appendChild(chip); by.appendChild(el('b', null, r.by[0]));
@@ -586,10 +594,7 @@ document.addEventListener('load', function (e) {
     head.appendChild(left);
     var a = el('a', 'all', 'See all ›'); a.href = r.all || '#'; a.target = '_top'; if (!r.all) a.style.display = 'none';
     a.onclick = function () { try { localStorage.setItem('pp-tab', JSON.stringify({ tab: r.tab, t: Date.now() })); } catch (er) {} };   // the Local Sports page opens on this switch
-    var right = el('div', 'rright');
-    if (window.PPShare && (r.tab || r.share)) right.appendChild(PPShare.button({ title: r.title, url: r.share || (PPShare.link(r.tab) + '&row=' + r.key), text: (SHARE_TEXT[r.key] || r.title) + ' on Powerplay Windsor' }));
-    right.appendChild(a);
-    head.appendChild(right);
+    var right = el('div', 'rright'); a.style.display = 'none'; right.appendChild(a); head.appendChild(right);   // (kept hidden: other code may look for it)
     sec.appendChild(head);
     var wrap = el('div', 'rowwrap'), row = el('div', 'row');
     row.appendChild(el('div', 'empty', 'Loading…'));
@@ -1628,7 +1633,11 @@ document.addEventListener('load', function (e) {
   function t(s) { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   fetch(BASE + 'data/sports-minute.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.json(); }).then(function (j) {
     var d = new Date(j.date);
-    if (!j.url || isNaN(d) || Date.now() - d > 7 * 864e5) return;
+    // Dec. 22, 2026 rule: the Minute is on the homepage only the morning it's made, and comes down at 1 p.m. (Toronto time); its own links still play it after that
+    function tor(x) { var p = {}; new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(x).forEach(function (q) { p[q.type] = q.value; }); return p; }
+    function live() { var n = tor(new Date()), m = tor(d); return (m.year + m.month + m.day) === (n.year + n.month + n.day) && +n.hour < 13; }
+    if (!j.url || isNaN(d) || !live()) return;
+    setInterval(function () { if (!live() && !playing) box.classList.remove('on'); }, 60000);
     au.crossOrigin = 'anonymous'; au.src = BASE + j.url; BED = j.bed || null;
     document.getElementById('mdate').innerHTML = '<span class="dlong">' + DAY[d.getDay()] + ', </span>' + MON[d.getMonth()] + ' ' + d.getDate();
     if (j.seconds) tm.textContent = t(j.seconds);
