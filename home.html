@@ -203,6 +203,7 @@
   .minute .mbar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 4px; background: var(--accent); }
   .minute .mright { display: inline-flex; align-items: center; gap: 10px; }
   .minute .mtime { color: #c3cde2; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #minute { display: none !important; }   /* Dec. 22, 2026: the Sports Minute runs as a story (big box, then down the page), not a player here */
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
@@ -1338,7 +1339,7 @@ document.addEventListener('load', function (e) {
   // ---------- load everything ----------
   var OUR_PRO = /(red wings|maple leafs|leafs|canadiens|lions|bills|tigers|blue jays|jays|pistons|raptors|argonauts|argos|tiger-cats|ticats|sceptres|spitfires)/i;
   function load() {
-    Promise.all([getJSON('local-news.json'), getJSON('local-games.json'), getJSON('highschool.json'), getJSON('saints.json'), getJSON('network.json'), getJSON('profiles.json'), getJSON('team-logos.json'), getJSON('slideshows.json'), getJSON('featured.json')]).then(function (r) {
+    Promise.all([getJSON('local-news.json'), getJSON('local-games.json'), getJSON('highschool.json'), getJSON('saints.json'), getJSON('network.json'), getJSON('profiles.json'), getJSON('team-logos.json'), getJSON('slideshows.json'), getJSON('featured.json'), getJSON('sports-minute.json').catch(function () { return null; })]).then(function (r) {
       if (r[6] && r[6].logos) TEAM_LOGOS = r[6].logos;
       var news = r[0] || {}, lg = r[1] || {}, hs = r[2], sc = r[3], net = r[4] || {}, pf = r[5] || {};
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
@@ -1353,6 +1354,16 @@ document.addEventListener('load', function (e) {
         featItems.push({ headline: sh.title.replace(/^(game day|community) snaps:\s*/i, ''), url: sh.url, image: sh.cover, summary: sh.desc || '',
           published: sh.posted, team: 'powerplay', snaps: sh, box2: !!sh.box2, kick: snapsName(sh) + (sh.count ? ' \u00b7 ' + sh.count + ' photos' : '') });
       });
+      // the Sports Minute (Dec. 22, 2026): a story like any other. The day's Minute takes the big box when it posts, then
+      // moves down the page as newer stories go up (the box beside it, then What's New), the natural news cycle
+      var mj = r[9];
+      if (mj && mj.url && mj.date && !isNaN(new Date(mj.date))) {
+        var md = new Date(mj.date), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+        var sp = window.PP_MINUTE_SPONSOR && window.PP_MINUTE_SPONSOR.name;
+        if (Date.now() - md.getTime() < 3 * 864e5) featItems.push({ headline: 'Your Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
+          url: SITE + 'scores-standings?strip=minute', image: 'https://bbellacicco.github.io/powerplay-feed/logos/minute-card.jpg',
+          summary: 'One minute on Windsor-Essex sports. Tap to listen' + (sp ? ', presented by ' + sp : '') + '.', published: mj.date, team: 'powerplay', minute: true, kick: 'Sports Minute' });
+      }
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
       var sched = ((r[8] && r[8].featured) || []).filter(function (f) { return f.url && new Date(f.from).getTime() <= Date.now(); })
