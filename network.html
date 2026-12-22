@@ -82,6 +82,11 @@
   .play::after { content: ""; position: absolute; left: 16px; top: 12px; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
   .new { position: absolute; left: 6px; top: 6px; background: var(--accent); color: #0b1a33; font-size: 10px; font-weight: 900; letter-spacing: .08em; padding: 2px 6px; border-radius: 3px; }
   .body { padding: 8px 10px 10px; }
+  .new { display: none !important; }   /* Dec. 22, 2026: no labels on the pictures */
+  .mrow { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; margin-bottom: 3px; }
+  .mrow .meta { margin-bottom: 0; min-width: 0; }
+  .card .mrow .pps-btn.mini { flex: none; position: static !important; padding: 3px 8px; font-size: 10.5px; background: transparent; border-color: rgba(255,255,255,.28); }
+  .card .mrow .pps-btn.mini:hover { border-color: #e8b021; color: #e8b021; }
   .meta { color: var(--muted); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 3px; }
   .meta b { font-weight: 800; color: var(--accent); } .meta b.YouTube { color: var(--yt); } .meta b.Vimeo { color: var(--vimeo); }
   .hl { font-weight: 700; line-height: 1.28; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -387,17 +392,18 @@ var PPFocus = (function () {
     th.appendChild(el('div', 'play'));
     var age = Date.now() - new Date(v.p.length === 10 ? v.p + 'T12:00:00' : v.p).getTime();
     if (age < 36 * 3600e3) th.appendChild(el('div', 'new', 'NEW'));
+    var sb = null;
     if (window.PPShare) {      // Share this video: opens it on powerplaywindsor.com, playing at the top of the Network
-      var sb = PPShare.button(function () { var k = shareKey(v), yt = /^[\w-]{11}$/.test(k);
+      sb = PPShare.button(function () { var k = shareKey(v), yt = /^[\w-]{11}$/.test(k);
         return { title: v.t, url: SITE + 'scores-standings?tab=network&v=' + encodeURIComponent(k), text: v.t + ' | Powerplay Network', image: yt ? 'https://i.ytimg.com/vi/' + k + '/hqdefault.jpg' : (v.i || '') }; });
       sb.classList.add('mini'); sb.addEventListener('click', function (e) { e.stopPropagation(); });
-      th.appendChild(sb);
     }
     c.appendChild(th);
     var b = el('div', 'body'), m = el('div', 'meta');
     if (state.tab === 'pro') m.appendChild(el('b', null, v.ch)); else m.appendChild(el('b', source(v), source(v)));
     m.appendChild(document.createTextNode(' · ' + when(v.p)));
-    b.appendChild(m); b.appendChild(el('div', 'hl', v.t)); c.appendChild(b);
+    var mr = el('div', 'mrow'); mr.appendChild(m); if (sb) mr.appendChild(sb);   // Dec. 22, 2026: Share beside the source and date
+    b.appendChild(mr); b.appendChild(el('div', 'hl', v.t)); c.appendChild(b);
     c.onclick = function () { play(v, c); };
     return c;
   }

@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Graduate&display=swap" rel="stylesheet">
 <title>News | Powerplay Windsor</title>
 <script src="arrows.js"></script>
+<script src="share.js?v=4"></script>
 <!--
   The landing spot for Powerplay's stories (the Wix Blog), in the same clean style as the Home page:
     a featured story (plus two more beside it), rows by team (Spitfires, Lancers, Saints, High school,
@@ -64,6 +65,11 @@
   .pic .tag { position: absolute; left: 8px; top: 8px; background: rgba(8,20,40,.82); font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 4px; }
   .pic .tag i { display: inline-block; width: 7px; height: 7px; border-radius: 2px; margin-right: 5px; background: var(--tc, var(--accent)); }
   .card .hl { margin-top: 9px; font-weight: 700; font-size: 14.5px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
+  .pic .tag { display: none !important; }   /* Dec. 22, 2026: no labels on the pictures */
+  .card .smrow { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; margin-top: 3px; }
+  .card .smrow .sm { margin-top: 0 !important; min-width: 0; }
+  .card .smrow .pps-btn { flex: none; padding: 3px 8px; font-size: 10.5px; background: transparent; border-color: rgba(255,255,255,.28); }
+  .card .smrow .pps-btn:hover { border-color: #e8b021; color: #e8b021; }
   .card .sm { margin-top: 3px; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .empty { color: var(--muted); padding: 30px 40px; }
 
@@ -138,7 +144,8 @@
   .everyonly .tools { margin: 4px 0 16px; } .everyonly .rhead { margin-bottom: 14px; }
   .everyonly .cnt { display: none; }
   .everyonly .grid .card .pic { border-radius: 0; }
-  .everyonly .grid .card .hl, .everyonly .grid .card .sm { padding: 0 10px; }
+  .everyonly .grid .card .hl { padding: 0 10px; }
+  .everyonly .grid .card .smrow { order: 2; margin-top: 8px; padding: 0 10px; } .everyonly .grid .card .smrow .sm { padding: 0; }
   @media (max-width: 760px) { .everyonly .rhead, .everyonly .browse { padding: 0 8px; } .everyonly .grid { gap: 8px; } }
   @media (max-width: 700px) { .hubchips { padding: 0 16px; margin-top: 22px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .hubchips .chip { flex: none; } }
 </style>
@@ -233,7 +240,14 @@
     if (!opts || opts.tag !== false) { var tg = el('span', 'tag'); var i = el('i'); i.style.setProperty('--tc', TCOL[s.team]); tg.appendChild(i); tg.appendChild(document.createTextNode(TLAB[s.team])); pic.appendChild(tg); }
     a.appendChild(pic);
     a.appendChild(el('div', 'hl', s.t));
-    a.appendChild(el('div', 'sm', when(s.p)));
+    // Dec. 22, 2026: Share sits beside the date (no labels on the picture)
+    var row = el('div', 'smrow'); row.appendChild(el('div', 'sm', when(s.p)));
+    if (window.PPShare && /^https:\/\/(www\.)?powerplaywindsor\.com\//.test(s.u || '')) {
+      var sb = PPShare.button({ title: s.t, url: s.u, text: s.t + ' | Powerplay Windsor', image: s.i || '' });
+      sb.classList.add('mini'); sb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
+      row.appendChild(sb);
+    }
+    a.appendChild(row);
     return a;
   }
 
