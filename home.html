@@ -766,6 +766,15 @@ document.addEventListener('load', function (e) {
         c.appendChild(vb);
       }
     }
+    // Dec. 22, 2026: every card gets a Share button. A team's story shares its Powerplay link (its own preview, then on to
+    // the story); a national headline shares the article itself
+    if (window.PPShare && !(opts && opts.noShare) && c.tagName === 'A' && s.url && !c.querySelector('.pps-btn')) {
+      var pro = !!(opts && (opts.league || opts.tag === 'Pro')) || !s.team;
+      var surl = pro ? s.url : SITE + 'scores-standings?tab=stories&s=' + skey(s.url) + '&team=' + encodeURIComponent(s.team);
+      var xb = PPShare.button({ title: s.headline, url: surl, text: s.headline + (pro ? '' : ' | Powerplay Windsor'), image: s.image && !GENERIC_IMG.test(s.image) ? s.image : '' });
+      xb.classList.add('mini'); xb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
+      c.appendChild(xb);
+    }
     c.appendChild(pic);
     c.appendChild(el('div', 'hl', s.headline));
     c.appendChild(el('div', 'sm', (opts && opts.sub) || ago(s.published)));
