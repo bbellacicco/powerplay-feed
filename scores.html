@@ -158,6 +158,8 @@
   };
   // a shared video link (powerplaywindsor.com/scores-standings?tab=network&v=...) opens the Network with it playing
   var PLAY = (new URLSearchParams(location.search).get('play') || '').replace(/[^\w-]/g, '');
+  var GO = (new URLSearchParams(location.search).get('go') || '').toLowerCase();   // menu links: ?tab=network&go=videos|stories|coming|scores puts that section at the top
+  var GOFILE = { videos: 'network.html', network: 'network.html', stories: 'news.html', every: 'news.html', coming: 'upcoming.html', upcoming: 'upcoming.html', scores: 'scores-all.html' }[GO] || '';
   var DAYQ = (new URLSearchParams(location.search).get('day') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // ?day=calendar: Coming Up opens on the Community Calendar
   // a shared team story (powerplaywindsor.com/scores-standings?tab=stories&s=...) opens Stories > Team news with it on top
   var STORY = (new URLSearchParams(location.search).get('story') || '').replace(/[^0-9a-f]/g, '');
@@ -214,6 +216,7 @@
       var parts = PARTS[tab].slice();
       if (tab === 'scores' && PLAY) parts.sort(function (a, b) { return (b[0] === 'network.html') - (a[0] === 'network.html'); });   // a shared video: the player first
       if (tab === 'scores' && DAYQ === 'calendar') parts.sort(function (a, b) { return (b[0] === 'upcoming.html') - (a[0] === 'upcoming.html'); });   // a shared calendar: Coming Up first
+      if (tab === 'scores' && GOFILE && !PLAY) parts.sort(function (a, b) { return (b[0] === GOFILE) - (a[0] === GOFILE); });   // a menu link: that section first
       if (tab === 'stories' && STORY) parts.sort(function (a, b) { return (b[0] === 'local-news.html') - (a[0] === 'local-news.html'); });   // a shared team story: team news first
       parts.forEach(function (w) {
         var f = document.createElement('iframe');
