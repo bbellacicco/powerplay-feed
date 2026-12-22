@@ -203,7 +203,7 @@
   .minute .mbar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 4px; background: var(--accent); }
   .minute .mright { display: inline-flex; align-items: center; gap: 10px; }
   .minute .mtime { color: #c3cde2; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  #minute { display: none !important; }   /* Dec. 22, 2026: the Sports Minute runs as a story (big box, then down the page), not a player here */
+  #minute { display: none !important; }   /* Dec. 22, 2026: the Sports Minute is a headline (Headlines box), not a player or a box here */
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
@@ -1354,15 +1354,13 @@ document.addEventListener('load', function (e) {
         featItems.push({ headline: sh.title.replace(/^(game day|community) snaps:\s*/i, ''), url: sh.url, image: sh.cover, summary: sh.desc || '',
           published: sh.posted, team: 'powerplay', snaps: sh, box2: !!sh.box2, kick: snapsName(sh) + (sh.count ? ' \u00b7 ' + sh.count + ' photos' : '') });
       });
-      // the Sports Minute (Dec. 22, 2026): a story like any other. The day's Minute takes the big box when it posts, then
-      // moves down the page as newer stories go up (the box beside it, then What's New), the natural news cycle
-      var mj = r[9];
-      if (mj && mj.url && mj.date && !isNaN(new Date(mj.date))) {
+      // the Sports Minute (Dec. 22, 2026): Headlines only, never a box. It takes a local headline spot when it posts and
+      // slides down and off as newer local headlines come in
+      var mj = r[9], minuteHead = null;
+      if (mj && mj.url && mj.date && !isNaN(new Date(mj.date)) && Date.now() - new Date(mj.date).getTime() < 2 * 864e5) {
         var md = new Date(mj.date), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-        var sp = window.PP_MINUTE_SPONSOR && window.PP_MINUTE_SPONSOR.name;
-        if (Date.now() - md.getTime() < 3 * 864e5) featItems.push({ headline: 'Your Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
-          url: SITE + 'scores-standings?strip=minute', image: 'https://bbellacicco.github.io/powerplay-feed/logos/minute-card.jpg?v=2',
-          summary: 'One minute on Windsor-Essex sports. Tap to listen' + (sp ? ', presented by ' + sp : '') + '.', published: mj.date, team: 'powerplay', minute: true, kick: 'Sports Minute' });
+        minuteHead = { url: SITE + 'scores-standings?strip=minute', headline: 'Your Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
+          tag: 'Sports Minute \u00b7 Powerplay', col: '#e8b021', local: true, logo: headLogo('powerplay'), abbr: 'Minute', published: mj.date };
       }
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
@@ -1438,6 +1436,16 @@ document.addEventListener('load', function (e) {
         if (loc2.length >= 2) heads.splice(heads.indexOf(loc2[loc2.length - 1]), 1);
         heads.unshift({ url: SITE + 'scores-standings?tab=network&v=' + encodeURIComponent(vkey(spBumped.url).replace(':', '-')), headline: 'Highlights: ' + spBumped.headline,
           tag: 'Spitfires highlights \u00b7 OHL', col: '#d4202a', local: true, logo: headLogo('spitfires'), abbr: 'Spits', published: spBumped.published });
+      }
+      if (minuteHead && heads.length) {   // the Minute competes for a local spot by time, like any local headline
+        var lh = heads.filter(function (h) { return h.local; });
+        var oldest = lh.slice().sort(function (a, b) { return new Date(a.published || 0) - new Date(b.published || 0); })[0];
+        if (!oldest || lh.length < 2) heads.unshift(minuteHead);
+        else if (new Date(minuteHead.published) > new Date(oldest.published || 0)) {
+          var slots = lh.map(function (h) { return heads.indexOf(h); });
+          var keep = lh.filter(function (h) { return h !== oldest; }).concat([minuteHead]).sort(function (a, b) { return new Date(b.published || 0) - new Date(a.published || 0); });
+          slots.forEach(function (ix, n) { heads[ix] = keep[n]; });
+        }
       }
       heads = heads.filter(function (h) { return !isUsed(usedTop, h.url, h.headline); });   // last check: nothing from the top boxes repeats in Headlines
       if (top.length) buildFeat(top, heads);
