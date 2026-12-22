@@ -1,6 +1,12 @@
 {
  "slots": [
-  { "name": "", "image": "", "url": "" },
+  { "name": "Fred's Farm Fresh", "image": "ads/freds-ad.png", "bg": "#fff9ef", "url": "https://www.powerplaywindsor.com/freds-flyer" },
   { "name": "", "image": "", "url": "" }
- ]
+ ],
+ "flyers": {
+  "freds": { "name": "Fred's Farm Fresh", "logo": "ads/freds-logo.png", "image": "ads/freds-flyer.jpg",
+    "valid": "Wednesday, Dec. 16 to Tuesday, Dec. 22, 2026",
+    "address": "2144 Huron Church Rd., Windsor", "phone": "519-966-2241",
+    "hours": "Monday to Saturday 8 a.m. to 7 p.m. · Sunday 8 a.m. to 6 p.m." }
+ }
 }

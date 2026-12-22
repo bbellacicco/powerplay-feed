@@ -18,7 +18,7 @@
   html, body { margin: 0; height: 100%; background: transparent; font: 13px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
   .row { display: flex; gap: 10px; height: 100%; box-sizing: border-box; padding: 4px; }
   .ad { position: relative; flex: 1; min-width: 0; border-radius: 8px; overflow: hidden; text-decoration: none; display: flex; align-items: center; justify-content: center; }
-  .ad img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ad img { width: 100%; height: 100%; object-fit: contain; display: block; }   /* the whole ad always shows; the box takes the ad's own background colour around it */
   .ad .tag { position: absolute; top: 3px; right: 5px; font-size: 8px; font-weight: 700; letter-spacing: .1em; color: rgba(255,255,255,.75); text-transform: uppercase; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
   .open { background: #0b1a33; border: 1.5px dashed rgba(232,176,33,.75); flex-direction: column; gap: 2px; color: #f2f5fb; text-align: center; padding: 0 8px; }
   .open b { font: 400 24px/1 'Bebas Neue', Impact, sans-serif; letter-spacing: .05em; }
@@ -42,8 +42,8 @@
   function box(s) {
     var a = el('a', 'ad'); a.target = '_blank'; a.rel = 'noopener sponsored';
     if (s && s.image) {
-      a.href = s.url || '#'; if (!s.url) a.removeAttribute('href');
-      var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = /^https?:/.test(s.image) ? s.image : REPO + s.image; a.appendChild(im);
+      a.href = s.url || '#'; if (!s.url) a.removeAttribute('href'); if (/powerplaywindsor\.com/.test(s.url || '')) a.target = '_top';
+      if (s.bg) a.style.background = s.bg; var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = /^https?:/.test(s.image) ? s.image : REPO + s.image; a.appendChild(im);
       var t = el('span', 'tag'); t.textContent = 'Ad'; a.appendChild(t);
     } else {
       a.className = 'ad open'; a.href = MAIL; a.target = '_top';

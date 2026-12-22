@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, indexifembedded">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly flyer | Powerplay Windsor</title>
+<!--
+  An advertiser's weekly flyer, for its own Wix page (e.g. powerplaywindsor.com/freds-flyer).
+  flyer.html?f=freds   reads data/ads.json "flyers" > freds: {name, logo, image, valid, address, phone, hours}
+  New flyer each week: replace ads/freds-flyer.jpg and the "valid" dates.
+  Wix embed: full width, about 1,900px tall on desktop and 1,000px on phones.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: #0b1a33; color: #f2f5fb; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 16px 14px 24px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+  header img { height: 70px; width: auto; flex: none; }
+  .k { font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #e8b021; }
+  h1 { margin: 2px 0 2px; font: 400 32px/1 'Bebas Neue', Impact, sans-serif; letter-spacing: .03em; text-transform: uppercase; }
+  .valid { color: #9fb0cf; font-size: 13px; }
+  .flyer { display: block; width: 100%; height: auto; border-radius: 10px; background: #fff; box-shadow: 0 4px 20px rgba(0,0,0,.35); cursor: zoom-in; }
+  .info { margin-top: 12px; background: #10244a; border: 1px solid #1e3a6e; border-radius: 10px; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; color: #dfe6f3; }
+  .info a { color: #e8b021; font-weight: 700; text-decoration: none; }
+  .note { margin-top: 8px; color: #6f83a8; font-size: 11px; text-align: center; }
+  @media (max-width: 560px) { header img { height: 52px; } h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<div class="wrap" id="w"><div class="valid">Loading the flyer…</div></div>
+<script>
+(function () {
+  var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
+  var key = new URLSearchParams(location.search).get('f') || 'freds';
+  function u(x) { return /^https?:/.test(x) ? x : REPO + x; }
+  fetch(REPO + 'data/ads.json?t=' + Math.floor(Date.now() / 3e5), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+    var f = j.flyers && j.flyers[key], w = document.getElementById('w');
+    if (!f) { w.innerHTML = '<div class="valid">This flyer isn\u2019t available right now.</div>'; return; }
+    var esc = function (s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var tel = String(f.phone || '').replace(/\D/g, '');
+    w.innerHTML = '<header>' + (f.logo ? '<img src="' + u(f.logo) + '" alt="">' : '') + '<div><div class="k">This week\u2019s flyer</div><h1>' + esc(f.name) + '</h1><div class="valid">' + esc(f.valid) + '</div></div></header>' +
+      '<a href="' + u(f.image) + '" target="_blank" rel="noopener"><img class="flyer" src="' + u(f.image) + '?v=' + encodeURIComponent(f.valid || '') + '" alt="' + esc(f.name) + ' weekly flyer"></a>' +
+      '<div class="info">' + (f.address ? '<span>' + esc(f.address) + '</span>' : '') + (tel ? '<a href="tel:' + tel + '">' + esc(f.phone) + '</a>' : '') + (f.hours ? '<span>' + esc(f.hours) + '</span>' : '') + '</div>' +
+      '<div class="note">Tap the flyer to see it full size.</div>';
+  });
+})();
+</script>
+</body>
+</html>
