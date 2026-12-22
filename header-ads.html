@@ -8,7 +8,7 @@
 <!--
   Two ad boxes for the site header. Wix: + Add → Embed → Embed a site, paste
   https://bbellacicco.github.io/powerplay-feed/header-ads.html
-  Size it about 740 x 90 on desktop (any width works; the boxes share it). On phones the two boxes take turns.
+  Size it about 740 x 90 on desktop (any width works; the boxes share it). On phones the two boxes stack: size it about 320 x 170.
   The ads are data/ads.json: slots[0] = left box, slots[1] = right box, each {name, image, url}.
   An empty slot shows "Your ad here", which emails Buddy. Best ad picture size: 728 x 180 (4:1), or 600 x 150.
 -->
@@ -25,10 +25,9 @@
   .open b em { font-style: normal; color: #e8b021; }
   .open span { font-size: 11px; color: #9fb0cf; font-weight: 600; }
   .open:hover { border-style: solid; background: #10244a; }
-  @media (max-width: 560px) {
-    .row { padding: 2px; }
-    .ad { position: absolute; inset: 2px; opacity: 0; transition: opacity .6s; pointer-events: none; }
-    .ad.on { opacity: 1; pointer-events: auto; }
+  @media (max-width: 560px) {   /* phones: the two boxes stack, one on top of the other */
+    .row { flex-direction: column; gap: 6px; padding: 2px; }
+    .ad { flex: 1; min-height: 0; }
     .open b { font-size: 20px; } .open span { font-size: 10px; }
   }
 </style>
@@ -55,8 +54,6 @@
   fetch(REPO + 'data/ads.json?t=' + Math.floor(Date.now() / 3e5), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
     var slots = (j && j.slots) || [], row = document.getElementById('row');
     for (var i = 0; i < 2; i++) row.appendChild(box(slots[i]));
-    var ads = row.children, n = 0; ads[0].classList.add('on');
-    setInterval(function () { ads[n].classList.remove('on'); n = (n + 1) % ads.length; ads[n].classList.add('on'); }, 6000);   // phones: the two take turns (desktop shows both)
   });
 })();
 </script>
