@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, indexifembedded">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Header ads | Powerplay Windsor</title>
+<!--
+  Two ad boxes for the site header. Wix: + Add → Embed → Embed a site, paste
+  https://bbellacicco.github.io/powerplay-feed/header-ads.html
+  Size it about 740 x 90 on desktop (any width works; the boxes share it). On phones the two boxes take turns.
+  The ads are data/ads.json: slots[0] = left box, slots[1] = right box, each {name, image, url}.
+  An empty slot shows "Your ad here", which emails Buddy. Best ad picture size: 728 x 180 (4:1), or 600 x 150.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; font: 13px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .row { display: flex; gap: 10px; height: 100%; box-sizing: border-box; padding: 4px; }
+  .ad { position: relative; flex: 1; min-width: 0; border-radius: 8px; overflow: hidden; text-decoration: none; display: flex; align-items: center; justify-content: center; }
+  .ad img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ad .tag { position: absolute; top: 3px; right: 5px; font-size: 8px; font-weight: 700; letter-spacing: .1em; color: rgba(255,255,255,.75); text-transform: uppercase; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+  .open { background: #0b1a33; border: 1.5px dashed rgba(232,176,33,.75); flex-direction: column; gap: 2px; color: #f2f5fb; text-align: center; padding: 0 8px; }
+  .open b { font: 400 24px/1 'Bebas Neue', Impact, sans-serif; letter-spacing: .05em; }
+  .open b em { font-style: normal; color: #e8b021; }
+  .open span { font-size: 11px; color: #9fb0cf; font-weight: 600; }
+  .open:hover { border-style: solid; background: #10244a; }
+  @media (max-width: 560px) {
+    .row { padding: 2px; }
+    .ad { position: absolute; inset: 2px; opacity: 0; transition: opacity .6s; pointer-events: none; }
+    .ad.on { opacity: 1; pointer-events: auto; }
+    .open b { font-size: 20px; } .open span { font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="row" id="row"></div>
+<script>
+(function () {
+  var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
+  var MAIL = 'mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Advertising on Powerplay Windsor');
+  function el(t, c) { var e = document.createElement(t); if (c) e.className = c; return e; }
+  function box(s) {
+    var a = el('a', 'ad'); a.target = '_blank'; a.rel = 'noopener sponsored';
+    if (s && s.image) {
+      a.href = s.url || '#'; if (!s.url) a.removeAttribute('href');
+      var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = /^https?:/.test(s.image) ? s.image : REPO + s.image; a.appendChild(im);
+      var t = el('span', 'tag'); t.textContent = 'Ad'; a.appendChild(t);
+    } else {
+      a.className = 'ad open'; a.href = MAIL; a.target = '_top';
+      a.innerHTML = '<b>Your ad <em>here</em></b><span>Reach Windsor-Essex sports fans. Get in touch \u203a</span>';
+    }
+    return a;
+  }
+  fetch(REPO + 'data/ads.json?t=' + Math.floor(Date.now() / 3e5), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
+    var slots = (j && j.slots) || [], row = document.getElementById('row');
+    for (var i = 0; i < 2; i++) row.appendChild(box(slots[i]));
+    var ads = row.children, n = 0; ads[0].classList.add('on');
+    setInterval(function () { ads[n].classList.remove('on'); n = (n + 1) % ads.length; ads[n].classList.add('on'); }, 6000);   // phones: the two take turns (desktop shows both)
+  });
+})();
+</script>
+</body>
+</html>
