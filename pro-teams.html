@@ -140,7 +140,7 @@
     th, td, .sgrid th, .sgrid td { padding: 5px 2px; overflow: hidden; text-overflow: ellipsis; }
     th:first-child, td:first-child { width: 34%; } th, .sgrid th { font-size: 9.5px; letter-spacing: 0; white-space: normal; overflow: visible; overflow-wrap: anywhere; line-height: 1.15; vertical-align: bottom; } }
   /* phones: the team page's tab strip (News, Schedule, Standings, Stats) never runs into the next box */
-  @media (max-width: 560px) { .ttabs button { font-size: clamp(9px, 2.7vw, 11px); letter-spacing: 0; padding: 9px 1px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+  @media (max-width: 560px) { .ttabs button, .lgtabs .ttabs button { font-size: clamp(9.5px, 2.8vw, 12px); letter-spacing: 0; padding: 9px 2px; min-width: 0; overflow: visible; text-overflow: clip; white-space: normal; overflow-wrap: normal; line-height: 1.15; } .lgtabs .ttabs { width: 100%; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
   /* playoff picture (NHL wild card, NFL / NBA seeding) */
   .sd { display: inline-block; min-width: 30px; margin-right: 4px; font-size: 11px; font-weight: 900; color: var(--accent); }
   tr.cut td { border-top: 2px solid var(--accent); }
