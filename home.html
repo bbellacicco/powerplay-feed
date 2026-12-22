@@ -1366,7 +1366,7 @@ document.addEventListener('load', function (e) {
       var mj = r[9], minuteHead = null;
       if (mj && mj.url && mj.date && !isNaN(new Date(mj.date)) && Date.now() - new Date(mj.date).getTime() < 2 * 864e5) {
         var md = new Date(mj.date), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-        minuteHead = { url: SITE + 'scores-standings?strip=minute', headline: 'Your Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
+        minuteHead = { url: SITE + 'scores-standings?strip=minute', headline: 'Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
           tag: 'Sports Minute \u00b7 Powerplay', col: '#e8b021', local: true, minute: true, logo: headLogo('powerplay'), abbr: 'Minute', published: mj.date };
       }
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
