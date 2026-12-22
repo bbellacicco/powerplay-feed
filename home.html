@@ -1361,7 +1361,7 @@ document.addEventListener('load', function (e) {
         var md = new Date(mj.date), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
         var sp = window.PP_MINUTE_SPONSOR && window.PP_MINUTE_SPONSOR.name;
         if (Date.now() - md.getTime() < 3 * 864e5) featItems.push({ headline: 'Your Powerplay Sports Minute for ' + WD[md.getDay()] + ', ' + cpDate(md),
-          url: SITE + 'scores-standings?strip=minute', image: 'https://bbellacicco.github.io/powerplay-feed/logos/minute-card.jpg',
+          url: SITE + 'scores-standings?strip=minute', image: 'https://bbellacicco.github.io/powerplay-feed/logos/minute-card.jpg?v=2',
           summary: 'One minute on Windsor-Essex sports. Tap to listen' + (sp ? ', presented by ' + sp : '') + '.', published: mj.date, team: 'powerplay', minute: true, kick: 'Sports Minute' });
       }
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
