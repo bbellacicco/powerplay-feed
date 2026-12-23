@@ -15,6 +15,7 @@
     https://bbellacicco.github.io/powerplay-feed/scores-static.html
   Options: ?n=4 / ?n=5 / ?n=6  how many cards (default 6)
            ?mix=local or ?mix=pro
+           ?mini=1  the homepage's little strip under Headlines: one local score, one pro score and an All Scores tab
 -->
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -53,6 +54,20 @@ html,body{width:100%;height:84px;background:#000;overflow:hidden;font-family:Ari
   .row{font-size:10.5px;gap:8px}
   .row .t,.meta{overflow:visible;text-overflow:clip}
     }
+/* ?mini=1: under the homepage's Headlines, navy to match */
+html.mini,html.mini body{background:transparent}
+html.mini #cards{padding:0;gap:6px;overflow:hidden}
+html.mini .card{min-width:0;max-width:none;background:#10244a;border-color:#1e3a6e;border-radius:8px}
+html.mini .card:hover{border-color:#e8b021}
+html.mini .badge-final{background:#e8b021}
+html.mini .meta{color:#ffb4b4}
+html.mini .row .t{overflow:hidden;text-overflow:ellipsis}
+html.mini .alltab{flex:0 0 auto;width:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;
+  background:#e8b021;color:#0b1a33;border-radius:8px;font:900 12px/1.05 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-align:center}
+html.mini .alltab b{font-size:18px;line-height:.8;margin-top:3px}
+html.mini .alltab:hover{background:#ffd23f}
+html.mini #arrow{display:none!important}
+@media (max-width:480px){ html.mini #cards{padding:0} html.mini .card{flex:1 1 0;min-width:0} html.mini .row{font-size:11px} html.mini .badge{font-size:7px} html.mini .meta{font-size:8.5px;overflow:hidden;text-overflow:ellipsis} }
 </style>
 </head>
 <body>
@@ -75,7 +90,8 @@ var PRO = {                     // league: [ESPN path, our team abbreviations, l
   nba: ['basketball/nba', ['DET','TOR'], 'NBA'],
   mlb: ['baseball/mlb', ['DET','TOR'], 'MLB']
 };
-var mix = new URLSearchParams(location.search).get('mix') || 'all';   // local + our pro teams; ?mix=local or ?mix=pro for one only
+var mix = new URLSearchParams(location.search).get('mix') || 'all';
+var MINI = /[?&]mini=1\b/.test(location.search); if (MINI) document.documentElement.className += ' mini';   // local + our pro teams; ?mix=local or ?mix=pro for one only
 
 
 function fmt(d, o){ return new Intl.DateTimeFormat('en-CA', Object.assign({timeZone: TZ}, o)).format(d); }
@@ -244,7 +260,7 @@ function card(it){
     if (score != null) { var s = document.createElement('span'); s.className = 's'; s.textContent = score; r.appendChild(s); }
     a.appendChild(r);
   }
-  var nm = function (n) { return PHONE.matches && !it.pro ? town(n) : n; };
+  var nm = function (n) { return (PHONE.matches || MINI) && !it.pro ? town(n) : n; };
   row(nm(it.left), it.ls, done && it.ls < it.rs);
   row(nm(it.right), it.rs, done && it.rs < it.ls);
   return a;
@@ -256,6 +272,7 @@ function build(items){
   cards.innerHTML = '';
   if (!items.length) { var d = document.createElement('div'); d.className = 'empty'; d.textContent = 'Scores will appear here on game days'; cards.appendChild(d); return; }
   items.forEach(function(it){ cards.appendChild(card(it)); });
+  if (MINI) { var t = document.createElement('a'); t.className = 'alltab'; t.target = '_top'; t.href = LINK_ALL; t.innerHTML = 'All<br>Scores<b>\u203a</b>'; cards.appendChild(t); return; }
   fit(); hint();
 }
 // computers: only whole cards (a card that doesn't fit is left off, never cut in half). Phones swipe instead.
@@ -284,6 +301,10 @@ function refresh(){
       while (loc.length || pro.length) {
         out = out.concat(loc.splice(0, pro.length ? 2 : loc.length));
         if (pro.length) out.push(pro.shift());
+      }
+      if (MINI) {   // one local and one pro: the most important of each (live first, then the freshest finals, then what's next)
+        var l1 = liveL[0] || order(r[0].filter(notLive), 1)[0], p1 = liveP[0] || order(r[1].filter(notLive), 1)[0];
+        build([l1, p1].filter(Boolean)); return;
       }
       build(out.slice(0, CARDS));
     });
