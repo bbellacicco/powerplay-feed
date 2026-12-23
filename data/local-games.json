@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:12:44-05:00",
+ "updated": "2026-12-23T00:17:08-05:00",
  "today": "2026-12-23",
  "range": [
   "2026-12-20",
@@ -972,21 +972,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-22T21:30:00-05:00",
-   "status": "live",
-   "home": "Vancouver Goldeneyes",
-   "away": "Boston Fleet",
-   "home_abbr": "VAN",
-   "away_abbr": "BOS",
-   "our_score": 2,
-   "opp_score": 1,
-   "location": "Pacific Coliseum | Vancouver",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/390"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-22T19:00:00-05:00",
    "status": "final",
    "home": "Toronto Sceptres",
@@ -999,6 +984,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/389"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-22T21:30:00-05:00",
+   "status": "final",
+   "home": "Vancouver Goldeneyes",
+   "away": "Boston Fleet",
+   "home_abbr": "VAN",
+   "away_abbr": "BOS",
+   "our_score": 2,
+   "opp_score": 1,
+   "location": "Pacific Coliseum | Vancouver",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/390"
   },
   {
    "league": "pwhl",
@@ -4196,6 +4196,18 @@
     "group": "Eastern Conference",
     "teams": [
      {
+      "name": "Boston Fleet",
+      "abbr": "BOS",
+      "gp": 5,
+      "w": 4,
+      "l": 1,
+      "otl": 0,
+      "pts": 11,
+      "gf": 12,
+      "ga": 9,
+      "strk": "4W"
+     },
+     {
       "name": "Toronto Sceptres",
       "abbr": "TOR",
       "gp": 5,
@@ -4206,18 +4218,6 @@
       "gf": 21,
       "ga": 13,
       "strk": "1W"
-     },
-     {
-      "name": "Boston Fleet",
-      "abbr": "BOS",
-      "gp": 4,
-      "w": 3,
-      "l": 1,
-      "otl": 0,
-      "pts": 8,
-      "gf": 12,
-      "ga": 9,
-      "strk": "3W"
      },
      {
       "name": "Montréal Victoire",
@@ -4311,14 +4311,14 @@
      {
       "name": "Vancouver Goldeneyes",
       "abbr": "VAN",
-      "gp": 4,
+      "gp": 5,
       "w": 2,
-      "l": 2,
+      "l": 3,
       "otl": 0,
       "pts": 6,
       "gf": 7,
       "ga": 8,
-      "strk": "2L"
+      "strk": "3L"
      },
      {
       "name": "Vegas Vanguards",
