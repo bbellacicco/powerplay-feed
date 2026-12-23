@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:17:26-05:00",
+ "updated": "2026-12-23T05:32:52-05:00",
  "today": "2026-12-23",
  "range": [
   "2026-12-20",
@@ -38,8 +38,8 @@
    "count": 66
   },
   "lancers": {
-   "ok": true,
-   "count": 121
+   "ok": false,
+   "error": "The read operation timed out"
   },
   "junior": {
    "ok": true,
@@ -225,38 +225,6 @@
  ],
  "ahead": [
   {
-   "id": "lancers-6372",
-   "team": "lancers",
-   "sport": "Women's Basketball",
-   "start": "2026-12-28T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "A",
-   "opponent": "Laval Tournament",
-   "location": "Québec City, QC",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {}
-  },
-  {
-   "id": "lancers-6131",
-   "team": "lancers",
-   "sport": "Men's Hockey",
-   "start": "2026-12-29T20:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Saskatchewan Huskies",
-   "location": "Saskatoon, SK",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Saskatchewan Tournament",
-   "links": {}
-  },
-  {
    "id": "spitfires-ohl29345",
    "team": "spitfires",
    "sport": "Hockey",
@@ -276,22 +244,6 @@
    }
   },
   {
-   "id": "lancers-6130",
-   "team": "lancers",
-   "sport": "Men's Hockey",
-   "start": "2026-12-30T20:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "Calgary Dinos",
-   "location": "Saskatoon, SK",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Saskatchewan Tournament",
-   "links": {}
-  },
-  {
    "id": "spitfires-ohl29355",
    "team": "spitfires",
    "sport": "Hockey",
@@ -309,22 +261,6 @@
     "tickets": "https://wfcucentre.evenue.net/event/S27/G19",
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29355/"
    }
-  },
-  {
-   "id": "lancers-6446",
-   "team": "lancers",
-   "sport": "Men's Volleyball",
-   "start": "2027-01-02T18:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Lewis Flyers",
-   "location": "Romeoville, IL",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {}
   },
   {
    "id": "spitfires-ohl29360",
@@ -382,22 +318,6 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960978?configuration=45"
    },
    "club": "Amherstburg Admirals"
-  },
-  {
-   "id": "lancers-6447",
-   "team": "lancers",
-   "sport": "Men's Volleyball",
-   "start": "2027-01-03T15:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Loyola Ramblers",
-   "location": "Chicago, IL",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {}
   },
   {
    "id": "junior-gojhl15824",
@@ -512,77 +432,6 @@
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16828"
    },
    "club": "Leamington Flyers"
-  },
-  {
-   "id": "lancers-6475",
-   "team": "lancers",
-   "sport": "Track and Field",
-   "start": "2027-01-08T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "Can Am Classic",
-   "location": "Dennis Fairall Fieldhouse",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {}
-  },
-  {
-   "id": "lancers-6252",
-   "team": "lancers",
-   "sport": "Women's Volleyball",
-   "start": "2027-01-08T18:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Lakehead Thunderwolves",
-   "location": "Thunder Bay, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {
-    "watch": "https://oua.tv/?school=Windsor"
-   }
-  },
-  {
-   "id": "lancers-6297",
-   "team": "lancers",
-   "sport": "Women's Hockey",
-   "start": "2027-01-08T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Queen's Gaels",
-   "location": "Kingston, ON",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {
-    "watch": "https://oua.tv/?school=Windsor"
-   }
-  },
-  {
-   "id": "lancers-6232",
-   "team": "lancers",
-   "sport": "Men's Basketball",
-   "start": "2027-01-08T20:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "McMaster Marauders",
-   "location": "Toldo Lancer Centre",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {
-    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=171",
-    "watch": "https://oua.tv/?school=Windsor"
-   }
   }
  ],
  "last": [
@@ -717,193 +566,6 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960855?configuration=45"
    },
    "club": "Amherstburg Admirals"
-  },
-  {
-   "id": "lancers-6231",
-   "team": "lancers",
-   "sport": "Men's Basketball",
-   "start": "2026-11-28T20:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Western Mustangs",
-   "location": "Toldo Lancer Centre",
-   "status": "final",
-   "our_score": 68,
-   "opp_score": 80,
-   "result": "L",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6231",
-    "recap": "https://golancers.ca/news/2026/11/29/mens-basketball-mens-basketball-comes-up-short-against-western.aspx"
-   }
-  },
-  {
-   "id": "lancers-6296",
-   "team": "lancers",
-   "sport": "Women's Hockey",
-   "start": "2026-11-28T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "TMU Bold",
-   "location": "Adie Knox Arena",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6296",
-    "recap": "https://golancers.ca/news/2026/11/29/womens-hockey-womens-hockey-wins-sixth-straight-home-game.aspx"
-   }
-  },
-  {
-   "id": "lancers-6209",
-   "team": "lancers",
-   "sport": "Women's Basketball",
-   "start": "2026-11-28T18:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Western Mustangs",
-   "location": "Toldo Lancer Centre",
-   "status": "final",
-   "our_score": 78,
-   "opp_score": 81,
-   "result": "L",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6209",
-    "recap": "https://golancers.ca/news/2026/11/29/womens-basketball-lancers-edged-by-visiting-mustangs.aspx"
-   }
-  },
-  {
-   "id": "lancers-6351",
-   "team": "lancers",
-   "sport": "Men's Hockey",
-   "start": "2026-11-28T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Laurier Golden Hawks",
-   "location": "Adie Knox Arena",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 5,
-   "result": "L",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6351",
-    "recap": "https://golancers.ca/news/2026/11/28/mens-hockey-mens-hockey-closes-out-2026-with-loss-to-laurier.aspx"
-   }
-  },
-  {
-   "id": "lancers-6271",
-   "team": "lancers",
-   "sport": "Men's Volleyball",
-   "start": "2026-11-28T13:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Brock Badgers",
-   "location": "Toldo Lancer Centre",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 3,
-   "result": "L",
-   "note": "22-25, 22-25, 25-27",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6271",
-    "recap": "https://golancers.ca/news/2026/11/28/mens-volleyball-closes-out-2026-with-weekend-split.aspx"
-   }
-  },
-  {
-   "id": "lancers-6251",
-   "team": "lancers",
-   "sport": "Women's Volleyball",
-   "start": "2026-11-28T12:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Brock Badgers",
-   "location": "Toldo Lancer Centre",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 3,
-   "result": "L",
-   "note": "19-25, 18-25, 25-27",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6251",
-    "recap": "https://golancers.ca/news/2026/11/28/womens-volleyball-lancers-close-out-2026-with-pair-of-loses-to-brock.aspx"
-   }
-  },
-  {
-   "id": "lancers-6474",
-   "team": "lancers",
-   "sport": "Track and Field",
-   "start": "2026-11-20T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "Blue & Gold Meet",
-   "location": "Dennis Fairall Fieldhouse",
-   "status": "final",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "",
-   "links": {
-    "recap": "https://golancers.ca/news/2026/11/23/track-and-field-three-records-broken-one-lancer-qualifies-for-u-sports-championships-at-blue-gold-meet.aspx"
-   }
-  },
-  {
-   "id": "lancers-6503",
-   "team": "lancers",
-   "sport": "Curling",
-   "start": "2026-11-15T15:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "N",
-   "opponent": "TMU Bold",
-   "location": "Guelph, ON",
-   "status": "final",
-   "our_score": 10,
-   "opp_score": 3,
-   "result": "W",
-   "note": "Guelph Invitational - Men",
-   "links": {
-    "recap": "https://golancers.ca/news/2026/11/16/lancer-curling-competes-at-guelph-bonspiel.aspx"
-   }
-  },
-  {
-   "id": "lancers-6388",
-   "team": "lancers",
-   "sport": "Cross Country",
-   "start": "2026-11-14T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "A",
-   "opponent": "U SPORTS Championships",
-   "location": "Hamilton, ON",
-   "status": "final",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "W - 7th, M - 9th",
-   "links": {
-    "recap": "https://golancers.ca/news/2026/11/15/cross-country-quanz-alkerton-named-u-sports-all-canadians.aspx"
-   }
-  },
-  {
-   "id": "lancers-6497",
-   "team": "lancers",
-   "sport": "Football",
-   "start": "2026-11-07T13:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Western Mustangs",
-   "location": "London, ON",
-   "status": "final",
-   "our_score": 33,
-   "opp_score": 43,
-   "result": "L",
-   "note": "OUA Semi-Finals",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6497",
-    "recap": "https://golancers.ca/news/2026/11/7/lancer-football-season-ends-with-semi-final-loss-to-western.aspx"
-   }
   },
   {
    "id": "saints-cjfl45932111",
