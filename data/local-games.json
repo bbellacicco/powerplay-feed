@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T23:47:30-05:00",
- "today": "2026-12-22",
+ "updated": "2026-12-23T00:12:44-05:00",
+ "today": "2026-12-23",
  "range": [
-  "2026-12-19",
-  "2026-12-25"
+  "2026-12-20",
+  "2026-12-26"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "cfl_standings": {
    "ok": true,
@@ -111,62 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "spitfires-ohl29335",
-   "team": "spitfires",
-   "sport": "Hockey",
-   "start": "2026-12-19T19:05:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "London Knights",
-   "location": "WFCU Centre, Windsor",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29335/"
-   }
-  },
-  {
-   "id": "junior-gs2960936",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-19T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Walpole Island Wild",
-   "location": "Walpole Island Complex",
-   "status": "final",
-   "our_score": 10,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960936?configuration=45"
-   },
-   "club": "Lakeshore Canadiens"
-  },
-  {
-   "id": "junior-gs2960935",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-19T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Essex 73's",
-   "location": "Wheatley Area Arena",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 1,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960935?configuration=45"
-   },
-   "club": "Wheatley Sharks"
-  },
   {
    "id": "lancers-6512",
    "team": "lancers",
@@ -513,6 +457,25 @@
    "club": "LaSalle Vipers"
   },
   {
+   "id": "junior-gs2960998",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-06T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Blenheim Blades",
+   "location": "Wheatley Area Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960998?configuration=45"
+   },
+   "club": "Wheatley Sharks"
+  },
+  {
    "id": "junior-gs2961000",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -624,6 +587,62 @@
  ],
  "last": [
   {
+   "id": "junior-gs2960936",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-12-19T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Walpole Island Wild",
+   "location": "Walpole Island Complex",
+   "status": "final",
+   "our_score": 10,
+   "opp_score": 1,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960936?configuration=45"
+   },
+   "club": "Lakeshore Canadiens"
+  },
+  {
+   "id": "junior-gs2960935",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2026-12-19T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Essex 73's",
+   "location": "Wheatley Area Arena",
+   "status": "final",
+   "our_score": 0,
+   "opp_score": 1,
+   "result": "L",
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960935?configuration=45"
+   },
+   "club": "Wheatley Sharks"
+  },
+  {
+   "id": "spitfires-ohl29335",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2026-12-19T19:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "London Knights",
+   "location": "WFCU Centre, Windsor",
+   "status": "final",
+   "our_score": 3,
+   "opp_score": 1,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29335/"
+   }
+  },
+  {
    "id": "junior-gojhl15805",
    "team": "junior",
    "sport": "GOHL (Jr. B)",
@@ -662,25 +681,6 @@
    "club": "Chatham Maroons"
   },
   {
-   "id": "junior-gs2960901",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-18T19:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Essex 73's",
-   "location": "Atlas Tube Centre",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 4,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960901?configuration=45"
-   },
-   "club": "Lakeshore Canadiens"
-  },
-  {
    "id": "junior-ojhl16787",
    "team": "junior",
    "sport": "OJHL (Jr. A)",
@@ -698,43 +698,6 @@
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16787"
    },
    "club": "Leamington Flyers"
-  },
-  {
-   "id": "junior-gs2960891",
-   "team": "junior",
-   "sport": "PJHL (Jr. C)",
-   "start": "2026-12-16T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Walpole Island Wild",
-   "location": "Wheatley Area Arena",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960891?configuration=45"
-   },
-   "club": "Wheatley Sharks"
-  },
-  {
-   "id": "spitfires-ohl29309",
-   "team": "spitfires",
-   "sport": "Hockey",
-   "start": "2026-12-13T18:05:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Oshawa Generals",
-   "location": "Tribute Communities Centre, Oshawa",
-   "status": "final",
-   "our_score": 3,
-   "opp_score": 2,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29309/"
-   }
   },
   {
    "id": "junior-gs2960855",
@@ -964,36 +927,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-19T14:00:00-05:00",
-   "status": "final",
-   "home": "Detroit Clutch",
-   "away": "Vancouver Goldeneyes",
-   "home_abbr": "DET",
-   "away_abbr": "VAN",
-   "our_score": 1,
-   "opp_score": 2,
-   "location": "Little Caesars Arena | Detroit",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/386"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-19T19:00:00-05:00",
-   "status": "final",
-   "home": "New York Sirens",
-   "away": "Ottawa Charge",
-   "home_abbr": "NY",
-   "away_abbr": "OTT",
-   "our_score": 0,
-   "opp_score": 2,
-   "location": "Prudential Center | Newark",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/387"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-20T14:00:00-05:00",
    "status": "final",
    "home": "Minnesota Frost",
@@ -1046,9 +979,9 @@
    "home_abbr": "VAN",
    "away_abbr": "BOS",
    "our_score": 2,
-   "opp_score": 0,
+   "opp_score": 1,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "07:48 3rd",
+   "note": "Unofficial Final",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/390"
   },
@@ -1096,9 +1029,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/392"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-26T14:00:00-05:00",
@@ -1143,7 +1074,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/395"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-27T16:00:00-05:00",
@@ -1368,6 +1301,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/410"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-06T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Montréal Victoire",
+   "away": "Vegas Vanguards",
+   "home_abbr": "MTL",
+   "away_abbr": "VGS",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Place Bell | Laval",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/411"
   }
  ],
  "pro_news": [
@@ -2096,17 +2044,17 @@
   },
   {
    "league": "nhl",
-   "headline": "Maple Leafs fall to Red Wings for sixth straight loss",
-   "summary": "Kirby Dach scored his first goal as a Red Wing and added an assist as Detroit handed the Toronto Maple Leafs their sixth straight loss, 6-3 on Tuesday.",
-   "published": "2026-12-22T21:55-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/MAple-Leafs-1.jpg",
+   "headline": "Maple Leafs’ late push not enough as Bobrovsky’s woes continue",
+   "summary": "For the Maple Leafs, Tuesday’s loss marked their sixth straight, and for Sergei Bobrovsky, it meant the 38-year-old has now lost 12 straight starts. Sonny Sachdeva has more on Bobrovsky’s struggles after Toronto’s defeat",
+   "published": "2026-12-22T23:50-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177490447.jpg",
    "video": false,
    "teams": [
     "Toronto Maple Leafs"
    ],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-red-wings-for-sixth-straight-loss/",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-late-push-not-enough-as-bobrovskys-woes-continue/",
    "source": "Sportsnet"
   },
   {
@@ -2429,19 +2377,6 @@
   },
   {
    "league": "nhl",
-   "headline": "Rare home win lifts Canucks’ spirits heading into holiday break",
-   "summary": "After just their third win at home this season, the Canucks will head into a four-day Christmas break that will be a little merrier, a little brighter, for the NHL’s last-place team.",
-   "published": "2026-12-22T01:46-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Vancouver-Canucks-Jonathan-Lekkerimaki-88-celebrates-his-goal-against-the-Utah-Mammoth-with-Marco-Rossi-23.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/rare-home-win-lifts-canucks-spirits-heading-into-holiday-break/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
    "headline": "Flames’ arena to be world leader, and on time: latest Scotia Place update",
    "summary": "The project lead for Scotia Place says Calgary’s new event centre is on time, on budget and will be one of the world’s most impressive venues of its kind. Eric Francis shares the latest on the Flames’ new home.",
    "published": "2026-12-21T13:15-05:00",
@@ -2464,49 +2399,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-notebook-st-louis-finding-balance-between-accountability-trust/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada’s Brooke Henderson helps Motor City reach WTGL final",
-   "summary": "",
-   "published": "2026-12-21T22:22-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/10/brooke.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/tgl/article/canadas-brooke-henderson-helps-motor-city-reach-wtgl-final/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "mlb",
-   "headline": "Blue Jays’ Guerrero Jr. makes Dominican winter league season debut",
-   "summary": "",
-   "published": "2026-12-21T20:34-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/CP176378997.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Blue Jays"
-   ],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-guerrero-jr-makes-dominican-winter-league-season-debut/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ Poeltl, Barnes remain out vs. Wizards",
-   "summary": "Jakob Poeltl has been listed as questionable while Scottie Barnes will remain out on Tuesday night, the team announced.",
-   "published": "2026-12-21T16:48-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/Toronto-Raptors-center-Jakob-Poeltl-.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-poeltl-questionable-vs-wizards-barnes-remains-out/",
    "source": "Sportsnet"
   },
   {
@@ -2546,6 +2438,58 @@
    "sn_team_count": 0,
    "sport": "Cycling",
    "url": "https://www.sportsnet.ca/olympics/article/irish-olympian-sharpe-appeals-for-return-of-cycling-medals-stolen-from-car/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "cfl",
+   "headline": "Elks extend star Canadian defensive back Tyrell Ford through 2028",
+   "summary": "",
+   "published": "2026-12-22T10:37-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/elks.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/cfl/article/elks-extend-star-canadian-defensive-back-tyrell-ford-through-2028/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Report: Falcons planning to start QB Daniel Jones vs. Buccaneers",
+   "summary": "",
+   "published": "2026-12-22T11:42-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177231501.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-falcons-planning-to-start-qb-daniel-jones-vs-buccaneers/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Eagles to start QB Tanner McKee vs. Texans: coach Nick Sirianni",
+   "summary": "",
+   "published": "2026-12-22T09:45-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Tanner-McKee.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/eagles-to-start-qb-tanner-mckee-vs-texans-coach-nick-sirianni/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Report: Vikings sign veteran WR Darius Slayton",
+   "summary": "",
+   "published": "2026-12-22T10:41-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Darius-Slayton.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-vikings-sign-veteran-wr-darius-slayton/",
    "source": "Sportsnet"
   },
   {
@@ -4272,7 +4216,7 @@
       "otl": 0,
       "pts": 8,
       "gf": 12,
-      "ga": 8,
+      "ga": 9,
       "strk": "3W"
      },
      {
@@ -4372,7 +4316,7 @@
       "l": 2,
       "otl": 0,
       "pts": 6,
-      "gf": 6,
+      "gf": 7,
       "ga": 8,
       "strk": "2L"
      },
