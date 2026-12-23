@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:17:08-05:00",
+ "updated": "2026-12-22T21:36:26-05:00",
  "today": "2026-12-22",
  "range": [
   "2026-12-19",
@@ -249,11 +249,11 @@
    "home_away": "A",
    "opponent": "Milton Menace",
    "location": "Milton Memorial Arena, Milton, ON",
-   "status": "live",
+   "status": "final",
    "our_score": 1,
-   "opp_score": 4,
-   "result": null,
-   "note": "07:47 3rd",
+   "opp_score": 6,
+   "result": "L",
+   "note": "",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16811"
    },
@@ -1039,21 +1039,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-22T19:00:00-05:00",
-   "status": "live",
-   "home": "Toronto Sceptres",
-   "away": "New York Sirens",
-   "home_abbr": "TOR",
-   "away_abbr": "NY",
-   "our_score": 2,
-   "opp_score": 3,
-   "location": "Coca-Cola Coliseum | Toronto",
-   "note": "09:12 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/389"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-22T21:30:00-05:00",
    "status": "upcoming",
    "home": "Vancouver Goldeneyes",
@@ -1066,6 +1051,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/390"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-22T19:00:00-05:00",
+   "status": "live",
+   "home": "Toronto Sceptres",
+   "away": "New York Sirens",
+   "home_abbr": "TOR",
+   "away_abbr": "NY",
+   "our_score": 2,
+   "opp_score": 4,
+   "location": "Coca-Cola Coliseum | Toronto",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/389"
   },
   {
    "league": "pwhl",
@@ -2135,6 +2135,19 @@
   },
   {
    "league": "nhl",
+   "headline": "Stars’ Jason Robertson exits vs. Flames with lower-body injury",
+   "summary": "",
+   "published": "2026-12-22T21:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/11/SN-TEMPLATE-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/stars-jason-robertson-exits-vs-flames-with-lower-body-injury/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Maple Leafs’ Ekman-Larsson scratched vs. Red Wings",
    "summary": "",
    "published": "2026-12-22T19:04-05:00",
@@ -2172,19 +2185,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/bucks-fire-general-manager-jon-horst/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "pwhl",
-   "headline": "How the Protect College Sports Act could impact PWHL",
-   "summary": "",
-   "published": "2026-12-22T16:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/pwhl.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/pwhl/article/how-the-protect-college-sports-act-could-impact-pwhl/",
    "source": "Sportsnet"
   },
   {
@@ -3816,7 +3816,7 @@
       "l": 5,
       "otl": 2,
       "pts": 62,
-      "gf": 159,
+      "gf": 161,
       "ga": 73,
       "strk": "W2"
      },
@@ -3865,7 +3865,7 @@
       "otl": 1,
       "pts": 51,
       "gf": 140,
-      "ga": 75,
+      "ga": 77,
       "strk": "W1"
      },
      {
@@ -3919,26 +3919,26 @@
      {
       "name": "Buffalo Jr. Sabres",
       "abbr": "BUF",
-      "gp": 37,
-      "w": 9,
+      "gp": 38,
+      "w": 10,
       "l": 26,
       "otl": 2,
-      "pts": 20,
+      "pts": 22,
       "gf": 101,
       "ga": 146,
-      "strk": "L2"
+      "strk": "W1"
      },
      {
       "name": "Caledon Admirals",
       "abbr": "CAL",
-      "gp": 36,
+      "gp": 37,
       "w": 7,
-      "l": 26,
+      "l": 27,
       "otl": 3,
       "pts": 17,
       "gf": 72,
       "ga": 194,
-      "strk": "L16"
+      "strk": "L17"
      }
     ]
    }
@@ -4268,7 +4268,7 @@
       "otl": 0,
       "pts": 6,
       "gf": 9,
-      "ga": 7,
+      "ga": 8,
       "strk": "1W"
      },
      {
@@ -4291,7 +4291,7 @@
       "l": 1,
       "otl": 1,
       "pts": 6,
-      "gf": 20,
+      "gf": 21,
       "ga": 13,
       "strk": "2L"
      },
