@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:47:11-05:00",
+ "updated": "2026-12-22T21:55:38-05:00",
  "today": "2026-12-22",
  "range": [
   "2026-12-19",
@@ -1045,17 +1045,17 @@
    "away": "Boston Fleet",
    "home_abbr": "VAN",
    "away_abbr": "BOS",
-   "our_score": 1,
+   "our_score": 2,
    "opp_score": 0,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "14:53 1st",
+   "note": "09:25 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/390"
   },
   {
    "league": "pwhl",
    "start": "2026-12-22T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Toronto Sceptres",
    "away": "New York Sirens",
    "home_abbr": "TOR",
@@ -1063,7 +1063,7 @@
    "our_score": 2,
    "opp_score": 4,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/389"
   },
@@ -2082,6 +2082,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "mlb",
+   "headline": "Blue Jays’ Guerrero Jr. doubles in second Dominican winter league game",
+   "summary": "Vladimir Guerrero Jr. found his swing on Tuesday with Tigres del Licey in the Dominican Republic Professional Baseball League (LIDOM).",
+   "published": "2026-12-22T21:49-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/08/CP176789467.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Blue Jays"
+   ],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/blue-jays-guerrero-jr-doubles-in-second-dominican-winter-league-game/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "Las Vegas awarded NBA expansion team for 2029-30 season",
    "summary": "",
@@ -2144,21 +2159,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/stars-jason-robertson-exits-vs-flames-with-lower-body-injury/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Maple Leafs’ Ekman-Larsson scratched vs. Red Wings",
-   "summary": "",
-   "published": "2026-12-22T19:04-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Toronto-Maple-Leafs-Oliver-Ekman-Larsson.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-scratched-vs-red-wings/",
    "source": "Sportsnet"
   },
   {
@@ -2250,6 +2250,21 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/soccer/article/argentine-court-sentences-diego-maradonas-doctors-and-caregivers-to-3-10-years-in-prison/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Maple Leafs’ Ekman-Larsson scratched vs. Red Wings",
+   "summary": "",
+   "published": "2026-12-22T19:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Toronto-Maple-Leafs-Oliver-Ekman-Larsson.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-scratched-vs-red-wings/",
    "source": "Sportsnet"
   },
   {
@@ -2477,19 +2492,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/mahomes-struggles-mightily-in-chiefs-loss-to-patriots/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "DeVito throws TD with eight seconds left as Patriots rally to stun Chiefs",
-   "summary": "",
-   "published": "2026-12-21T23:42-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/New-England-Patriots-tight-end-Hunter-Henry.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/devito-throws-td-with-eight-seconds-left-as-patriots-rally-to-stun-chiefs/",
    "source": "Sportsnet"
   },
   {
@@ -4248,6 +4250,18 @@
     "group": "Eastern Conference",
     "teams": [
      {
+      "name": "Toronto Sceptres",
+      "abbr": "TOR",
+      "gp": 5,
+      "w": 3,
+      "l": 1,
+      "otl": 1,
+      "pts": 9,
+      "gf": 21,
+      "ga": 13,
+      "strk": "1W"
+     },
+     {
       "name": "Boston Fleet",
       "abbr": "BOS",
       "gp": 4,
@@ -4255,21 +4269,9 @@
       "l": 1,
       "otl": 0,
       "pts": 8,
-      "gf": 11,
+      "gf": 12,
       "ga": 8,
       "strk": "3W"
-     },
-     {
-      "name": "New York Sirens",
-      "abbr": "NY",
-      "gp": 3,
-      "w": 2,
-      "l": 1,
-      "otl": 0,
-      "pts": 6,
-      "gf": 9,
-      "ga": 8,
-      "strk": "1W"
      },
      {
       "name": "Montréal Victoire",
@@ -4284,16 +4286,16 @@
       "strk": "2L"
      },
      {
-      "name": "Toronto Sceptres",
-      "abbr": "TOR",
+      "name": "New York Sirens",
+      "abbr": "NY",
       "gp": 4,
       "w": 2,
-      "l": 1,
-      "otl": 1,
+      "l": 2,
+      "otl": 0,
       "pts": 6,
-      "gf": 21,
-      "ga": 13,
-      "strk": "2L"
+      "gf": 9,
+      "ga": 8,
+      "strk": "1L"
      },
      {
       "name": "Ottawa Charge",
@@ -4369,7 +4371,7 @@
       "otl": 0,
       "pts": 6,
       "gf": 6,
-      "ga": 7,
+      "ga": 8,
       "strk": "2L"
      },
      {
