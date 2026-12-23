@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:55:38-05:00",
+ "updated": "2026-12-22T22:02:42-05:00",
  "today": "2026-12-22",
  "range": [
   "2026-12-19",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 38
   },
   "club_news": {
    "ok": true,
@@ -1048,7 +1048,7 @@
    "our_score": 2,
    "opp_score": 0,
    "location": "Pacific Coliseum | Vancouver",
-   "note": "09:25 1st",
+   "note": "06:09 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/390"
   },
@@ -2070,6 +2070,21 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "Maple Leafs fall to Red Wings for sixth straight loss",
+   "summary": "Kirby Dach scored his first goal as a Red Wing and added an assist as Detroit handed the Toronto Maple Leafs their sixth straight loss, 6-3 on Tuesday.",
+   "published": "2026-12-22T21:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/MAple-Leafs-1.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-fall-to-red-wings-for-sixth-straight-loss/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Every Canadian NHL team’s prospects to watch at the world juniors",
    "summary": "At the world juniors hockey fans get a glimpse of the next generation of talent, including players who could become fixtures with their favourite teams. @ David Morassutti takes a look at the prospects from Canadian NHL ",
    "published": "2026-12-22T14:43-05:00",
@@ -2149,6 +2164,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "pwhl",
+   "headline": "Natalie Spooner scores twice, Sceptres down Sirens",
+   "summary": "Natalie Spooner scored twice, including a short-handed go-ahead goal, as the Toronto Sceptres beat the New York Sirens 4-2 on Tuesday night in the Professional Women’s Hockey League.",
+   "published": "2026-12-22T21:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sceptres-vs-Sirens.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/natalie-spooner-scores-twice-sceptres-down-sirens/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Stars’ Jason Robertson exits vs. Flames with lower-body injury",
    "summary": "",
@@ -2172,19 +2200,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/team-canada-to-wear-generic-jerseys-at-world-juniors-and-u18-womens-worlds/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Bucks fire general manager Jon Horst",
-   "summary": "The Milwaukee Bucks’ tumultuous week has taken another turn.",
-   "published": "2026-12-22T17:59-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2019/06/jon-horst.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/bucks-fire-general-manager-jon-horst/",
    "source": "Sportsnet"
   },
   {
@@ -2237,6 +2252,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/report-nike-terminates-partnership-with-kevin-durant-after-19-years/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Bucks fire general manager Jon Horst",
+   "summary": "The Milwaukee Bucks’ tumultuous week has taken another turn.",
+   "published": "2026-12-22T17:59-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2019/06/jon-horst.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/bucks-fire-general-manager-jon-horst/",
    "source": "Sportsnet"
   },
   {
@@ -3799,6 +3827,18 @@
     "group": "West Conference",
     "teams": [
      {
+      "name": "Milton Menace",
+      "abbr": "MIL",
+      "gp": 38,
+      "w": 31,
+      "l": 5,
+      "otl": 2,
+      "pts": 64,
+      "gf": 161,
+      "ga": 73,
+      "strk": "W3"
+     },
+     {
       "name": "Collingwood Blues",
       "abbr": "COL",
       "gp": 39,
@@ -3809,18 +3849,6 @@
       "gf": 207,
       "ga": 88,
       "strk": "W4"
-     },
-     {
-      "name": "Milton Menace",
-      "abbr": "MIL",
-      "gp": 37,
-      "w": 30,
-      "l": 5,
-      "otl": 2,
-      "pts": 62,
-      "gf": 161,
-      "ga": 73,
-      "strk": "W2"
      },
      {
       "name": "King Rebellion",
@@ -3861,14 +3889,14 @@
      {
       "name": "Leamington Flyers",
       "abbr": "LEA",
-      "gp": 34,
+      "gp": 35,
       "w": 25,
-      "l": 8,
+      "l": 9,
       "otl": 1,
       "pts": 51,
       "gf": 140,
       "ga": 77,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Oakville Blades",
