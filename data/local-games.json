@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:47:17-05:00",
+ "updated": "2026-12-22T19:07:09-05:00",
  "today": "2026-12-22",
  "range": [
   "2026-12-19",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 38
+   "count": 37
   },
   "club_news": {
    "ok": true,
@@ -253,7 +253,7 @@
    "our_score": 0,
    "opp_score": 0,
    "result": null,
-   "note": "20:00 1st",
+   "note": "18:25 1st",
    "links": {
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16811"
    },
@@ -272,7 +272,7 @@
    "our_score": null,
    "opp_score": null,
    "result": null,
-   "note": "",
+   "note": "In progress",
    "links": {
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960952?configuration=45"
    },
@@ -1040,15 +1040,15 @@
   {
    "league": "pwhl",
    "start": "2026-12-22T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Toronto Sceptres",
    "away": "New York Sirens",
    "home_abbr": "TOR",
    "away_abbr": "NY",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Coca-Cola Coliseum | Toronto",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/389"
   },
@@ -2082,19 +2082,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Connor McDavid, wife Lauren announce they’re expecting first child",
-   "summary": "Connor McDavid is going to be a father.",
-   "published": "2026-12-22T13:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/connor-mcdavid.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Las Vegas awarded NBA expansion team for 2029-30 season",
    "summary": "",
@@ -2122,19 +2109,6 @@
   },
   {
    "league": "other",
-   "headline": "Team Canada to wear generic jerseys at world juniors and U18 women’s worlds",
-   "summary": "",
-   "published": "2026-12-22T12:04-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sarah-Wozniewicz.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/world-juniors/article/team-canada-to-wear-generic-jerseys-at-world-juniors-and-u18-womens-worlds/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
    "headline": "How the Protect College Sports Act could wildly impact NCAA, CHL, NHL",
    "summary": "In the early hours of Sunday morning, the U.S. Senate voted to approve the Protect College Sports Act. Mike Koreen looks at how this bill could wildly impact hockey in North America.",
    "published": "2026-12-21T12:53-05:00",
@@ -2144,6 +2118,47 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/how-the-protect-college-sports-act-could-wildly-impact-ncaa-chl-nhl/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Maple Leafs’ Ekman-Larsson scratched vs. Red Wings",
+   "summary": "",
+   "published": "2026-12-22T19:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Toronto-Maple-Leafs-Oliver-Ekman-Larsson.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-scratched-vs-red-wings/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Connor McDavid, wife Lauren announce they’re expecting first child",
+   "summary": "Connor McDavid is going to be a father.",
+   "published": "2026-12-22T13:40-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/connor-mcdavid.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Team Canada to wear generic jerseys at world juniors and U18 women’s worlds",
+   "summary": "",
+   "published": "2026-12-22T12:04-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sarah-Wozniewicz.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/team-canada-to-wear-generic-jerseys-at-world-juniors-and-u18-womens-worlds/",
    "source": "Sportsnet"
   },
   {
@@ -2222,34 +2237,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-chris-kreider-returning-vs-blue-jackets/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Report: Falcons planning to start QB Daniel Jones vs. Buccaneers",
-   "summary": "",
-   "published": "2026-12-22T11:42-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177231501.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-falcons-planning-to-start-qb-daniel-jones-vs-buccaneers/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ Poeltl, Barnes remain out vs. Wizards",
-   "summary": "Jakob Poeltl has been listed as questionable while Scottie Barnes will remain out on Tuesday night, the team announced.",
-   "published": "2026-12-21T16:48-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/Toronto-Raptors-center-Jakob-Poeltl-.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-poeltl-questionable-vs-wizards-barnes-remains-out/",
    "source": "Sportsnet"
   },
   {
@@ -2348,6 +2335,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Raptors’ Poeltl, Barnes remain out vs. Wizards",
+   "summary": "Jakob Poeltl has been listed as questionable while Scottie Barnes will remain out on Tuesday night, the team announced.",
+   "published": "2026-12-21T16:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/Toronto-Raptors-center-Jakob-Poeltl-.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-poeltl-questionable-vs-wizards-barnes-remains-out/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "JuJu Watkins of USC is AP women’s college basketball player of the week",
    "summary": "",
@@ -2384,6 +2386,19 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/cfl/article/elks-extend-star-canadian-defensive-back-tyrell-ford-through-2028/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Report: Falcons planning to start QB Daniel Jones vs. Buccaneers",
+   "summary": "",
+   "published": "2026-12-22T11:42-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177231501.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-falcons-planning-to-start-qb-daniel-jones-vs-buccaneers/",
    "source": "Sportsnet"
   },
   {
@@ -2540,34 +2555,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/rangers-tye-kartye-agree-to-four-year-4-5m-extension/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Boston College suspends men’s hockey team after hazing investigation",
-   "summary": "",
-   "published": "2026-12-21T14:09-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2023/07/Hockey-Puck-Generic-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/juniors/article/boston-college-suspends-mens-hockey-team-after-hazing-investigation/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "How Maple Leafs’ Duhaime found his role: ‘He’s worked his way up the hard way’",
-   "summary": "Brandon Duhaime may be the son of a hockey player, but his passion for the profession is more nature than nurture. Luke Fox has the story.",
-   "published": "2026-12-21T08:17-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Toronto-Maple-Leafs-Brandon-Duhaime.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/how-maple-leafs-duhaime-found-his-role-hes-worked-his-way-up-the-hard-way/",
    "source": "Sportsnet"
   },
   {
