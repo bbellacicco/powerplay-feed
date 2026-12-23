@@ -305,6 +305,8 @@
   .ghost:hover { border-color: var(--accent); color: var(--accent); }
   .vplayer .cap #vshare:empty { display: none; }
   .small > .pps-btn.topshare { position: absolute; right: 10px; top: 10px; z-index: 5; padding: 6px 10px; font-size: 12px; background: rgba(11,26,51,.85); border-color: rgba(255,255,255,.4); }
+  .ov > .pps-btn.topshare.low { position: static !important; display: inline-flex; margin-top: 10px; padding: 4px 10px; font-size: 11.5px; background: rgba(11,26,51,.55); border-color: rgba(255,255,255,.35); }
+  .ov > .pps-btn.topshare.low:hover { border-color: var(--accent); color: var(--accent); }
   .big > .pps-btn.topshare { position: absolute; right: 12px; top: 12px; z-index: 5; padding: 7px 12px; font-size: 12.5px; background: rgba(11,26,51,.85); border-color: rgba(255,255,255,.4); }
   .scard { position: relative; } .scard > .pps-btn.mini { position: absolute; right: 6px; top: 6px; z-index: 4; padding: 5px 8px; font-size: 11px; background: rgba(11,26,51,.82); border-color: rgba(255,255,255,.35); }
   .vplayer .cap #vshare .pps-btn { background: var(--accent); color: #0b1a33; border-color: var(--accent); }
@@ -962,6 +964,8 @@ document.addEventListener('load', function (e) {
       if (f.summary && f.summary !== f.headline) ov.appendChild(el('p', null, f.summary));
       big.appendChild(ov);
     }
+    // Dec. 23, 2026: a top box's Share sits low, under its headline, never on the picture
+    function lowShare(box, b) { var ov = box.querySelector('.ov'); b.classList.add('low'); (ov || box).appendChild(b); }
     // share buttons on the top boxes: through a powerplaywindsor.com address (story landing, slideshow page or the video in the Network)
     function feedShare(f) {
       if (!window.PPShare) return null;
@@ -978,16 +982,16 @@ document.addEventListener('load', function (e) {
       b.classList.add('mini', 'topshare'); b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
       return b;
     }
-    var fsb = feedShare(f); if (fsb) big.appendChild(fsb);
+    var fsb = feedShare(f); if (fsb) lowShare(big, fsb);
     box.appendChild(big);
     var side = el('div', 'fside');
     items.slice(1, heads.length >= 3 ? 2 : 3).forEach(function (s) {
-      if (s.isVideo) { var vb2 = vidBox(s, 'small', 560, 320), sb2 = feedShare(s); if (sb2) vb2.appendChild(sb2); side.appendChild(vb2); return; }
+      if (s.isVideo) { var vb2 = vidBox(s, 'small', 560, 320), sb2 = feedShare(s); if (sb2) lowShare(vb2, sb2); side.appendChild(vb2); return; }
       var a = el('a', 'small'); a.href = s.url; a.target = '_top'; featImg(a, s, 560, 320);
       if (s.snaps) a.onclick = function (e) { e.preventDefault(); playShow(s.snaps, featEl); };
       if (s.post) a.onclick = function (e) { e.preventDefault(); playPost(s, featEl); };
       var o = el('div', 'ov'); o.appendChild(el('div', 'kick', s.kick || storyCat(s, 'Recent'))); o.appendChild(el('h3', null, s.headline)); a.appendChild(o);
-      var sb3 = feedShare(s); if (sb3) a.appendChild(sb3);
+      var sb3 = feedShare(s); if (sb3) lowShare(a, sb3);
       side.appendChild(a);
     });
     if (heads.length >= 3) {
