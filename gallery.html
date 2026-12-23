@@ -80,6 +80,11 @@
   .wrap:fullscreen .top { display: none; }
   .wrap:fullscreen .stage { flex: 1; aspect-ratio: auto; }
   .wrap:fullscreen .cap { min-height: 0; }
+  /* phones (iPhones have no real full screen): the same view, filling the window, on this page (never a new tab) */
+  .wrap.fs { position: fixed; inset: 0; z-index: 50; max-width: none; width: auto; height: 100%; margin: 0; display: flex; flex-direction: column; background: #000; padding: 58px 12px 12px; box-sizing: border-box; overflow: auto; }
+  .wrap.fs .gx { display: block; } .wrap.fs .top { display: none; } .wrap.fs .stage { flex: 1; aspect-ratio: auto; min-height: 0; } .wrap.fs .cap { min-height: 0; }
+  .stage img { cursor: zoom-in; } .wrap.fs .stage img, .wrap:fullscreen .stage img { cursor: zoom-out; }
+  body.alone .topr { padding-right: 52px; }   /* on its own page: Share clear of the close button */
 
   @media (max-width: 600px) {
     .wrap { padding: 10px 10px 14px; }
@@ -234,17 +239,23 @@
   $('prev').onclick = function () { go(at - 1); };
   $('next').onclick = function () { go(at + 1); };
   $('play').onclick = function () { timer ? stop() : play(); };
-  $('full').onclick = function () {
+  // Full screen: the real thing where the browser has it; on iPhones (and if it's refused) the photo fills the window right here
+  function bigView() {
     var w = $('wrap');
-    if (document.fullscreenElement) document.exitFullscreen();
-    else if (w.requestFullscreen) w.requestFullscreen().catch(function () { window.open(location.href, '_blank'); });
-    else window.open(location.href, '_blank');   // iPhone: open the slideshow on its own, full width
-  };
+    if (w.classList.contains('fs')) { w.classList.remove('fs'); $('gx').hidden = !alone; return; }
+    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    var fake = function () { w.classList.add('fs'); $('gx').hidden = false; };
+    if (w.requestFullscreen && !/iPhone|iPod/i.test(navigator.userAgent)) w.requestFullscreen().catch(fake); else fake();
+  }
+  $('full').onclick = bigView;
+  // tap the photo itself to open it big (and again to go back)
+  $('stage').addEventListener('click', function (e) { if (e.target && e.target.tagName === 'IMG') bigView(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') go(at - 1); if (e.key === 'ArrowRight') go(at + 1); });
   // the close button: leaves full screen; on its own page, goes back to where the visitor came from (or Powerplay's homepage)
   var alone = window.top === window.self;
-  if (alone) $('gx').hidden = false;
+  if (alone) { $('gx').hidden = false; document.body.classList.add('alone'); }
   $('gx').onclick = function () {
+    if ($('wrap').classList.contains('fs')) { bigView(); return; }
     if (document.fullscreenElement) { document.exitFullscreen(); return; }
     if (window.opener) { try { window.close(); } catch (e) {} }
     if (history.length > 1) history.back();
