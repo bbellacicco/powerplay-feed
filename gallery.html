@@ -83,7 +83,16 @@
   /* phones (iPhones have no real full screen): the same view, filling the window, on this page (never a new tab) */
   .wrap.fs { position: fixed; inset: 0; z-index: 50; max-width: none; width: auto; height: 100%; margin: 0; display: flex; flex-direction: column; background: #000; padding: 58px 12px 12px; box-sizing: border-box; overflow: auto; }
   .wrap.fs .gx { display: block; } .wrap.fs .top { display: none; } .wrap.fs .stage { flex: 1; aspect-ratio: auto; min-height: 0; } .wrap.fs .cap { min-height: 0; }
-  .stage img { cursor: zoom-in; } .wrap.fs .stage img, .wrap:fullscreen .stage img { cursor: zoom-out; }
+  .stage img { cursor: zoom-in; }
+  /* big view: pinch, double-tap or scroll-wheel to zoom; drag to look around */
+  .wrap.fs .stage, .wrap:fullscreen .stage { touch-action: none; }
+  .stage img.main { transform-origin: 50% 50%; will-change: transform; }
+  .stage img.main.ease { transition: opacity .35s, transform .2s ease-out; }
+  .wrap.fs .stage img.main, .wrap:fullscreen .stage img.main { cursor: zoom-in; }
+  .stage.zoomed img.main { cursor: grab !important; } .stage.zoomed.drag img.main { cursor: grabbing !important; }
+  .zhint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 4; background: rgba(0,0,0,.65); color: #fff; font: 600 12.5px/1 system-ui, sans-serif; padding: 8px 12px; border-radius: 999px; pointer-events: none; opacity: 0; transition: opacity .4s; white-space: nowrap; }
+  .zhint.on { opacity: 1; }
+  .stage.zoomed .nav { opacity: 0; pointer-events: none; }
   body.alone .topr { padding-right: 52px; }   /* on its own page: Share clear of the close button */
 
   @media (max-width: 600px) {
@@ -145,6 +154,7 @@
     if (!slides.length) return;
     at = (n + slides.length) % slides.length;
     var s = slides[at], img = $('img');
+    if (window.PPZoomReset) PPZoomReset();
     img.classList.remove('on');
     var pre = new Image();
     pre.onload = function () { img.src = pre.src; img.alt = s.head; img.classList.add('on'); $('bg').style.backgroundImage = 'url("' + pre.src + '")'; };
@@ -242,14 +252,14 @@
   // Full screen: the real thing where the browser has it; on iPhones (and if it's refused) the photo fills the window right here
   function bigView() {
     var w = $('wrap');
-    if (w.classList.contains('fs')) { w.classList.remove('fs'); $('gx').hidden = !alone; return; }
+    if (w.classList.contains('fs')) { w.classList.remove('fs'); $('gx').hidden = !alone; PPZoomReset(); return; }
     if (document.fullscreenElement) { document.exitFullscreen(); return; }
     var fake = function () { w.classList.add('fs'); $('gx').hidden = false; };
     if (w.requestFullscreen && !/iPhone|iPod/i.test(navigator.userAgent)) w.requestFullscreen().catch(fake); else fake();
   }
   $('full').onclick = bigView;
   // tap the photo itself to open it big (and again to go back)
-  $('stage').addEventListener('click', function (e) { if (e.target && e.target.tagName === 'IMG') bigView(); });
+  $('stage').addEventListener('click', function (e) { if (e.target && e.target.tagName === 'IMG' && !isBig()) bigView(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') go(at - 1); if (e.key === 'ArrowRight') go(at + 1); });
   // the close button: leaves full screen; on its own page, goes back to where the visitor came from (or Powerplay's homepage)
   var alone = window.top === window.self;
@@ -266,8 +276,80 @@
   $('stage').addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
   $('stage').addEventListener('touchend', function (e) {
     if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (zoomBusy()) return;   // zoomed in or pinching: the finger is looking around the photo, not changing it
     if (Math.abs(dx) > 40) go(at + (dx < 0 ? 1 : -1));
   }, { passive: true });
+
+  // ---------- zoom (big view): pinch, double-tap, scroll wheel, drag ----------
+  var stage = $('stage'), zimg = $('img'), Z = 1, TX = 0, TY = 0, MAXZ = 5, pinch = null, pan = null, lastTap = 0, gestured = false;
+  var hint = document.createElement('div'); hint.className = 'zhint'; hint.textContent = 'Pinch or double-tap to zoom'; stage.appendChild(hint);
+  function isBig() { return $('wrap').classList.contains('fs') || !!document.fullscreenElement; }
+  function zoomBusy() { return Z > 1.01 || gestured; }
+  function clampT() {
+    var w = stage.clientWidth, h = stage.clientHeight, mx = w * (Z - 1) / 2, my = h * (Z - 1) / 2;
+    TX = Math.max(-mx, Math.min(mx, TX)); TY = Math.max(-my, Math.min(my, TY));
+  }
+  function apply(ease) {
+    if (Z <= 1.01) { Z = 1; TX = 0; TY = 0; }
+    clampT();
+    zimg.classList.toggle('ease', !!ease);
+    zimg.style.transform = Z > 1 ? 'translate(' + TX + 'px,' + TY + 'px) scale(' + Z + ')' : '';
+    stage.classList.toggle('zoomed', Z > 1);
+  }
+  window.PPZoomReset = function () { Z = 1; TX = TY = 0; pinch = pan = null; apply(true); };
+  // zoom to z, keeping the point (px, py) (relative to the stage) where it is
+  function zoomAt(z, px, py, ease) {
+    z = Math.max(1, Math.min(MAXZ, z));
+    var r = stage.getBoundingClientRect(), cx = r.width / 2, cy = r.height / 2, k = z / Z;
+    TX = (px - cx) - (px - cx - TX) * k; TY = (py - cy) - (py - cy - TY) * k; Z = z; apply(ease);
+  }
+  function rel(t) { var r = stage.getBoundingClientRect(); return { x: t.clientX - r.left, y: t.clientY - r.top }; }
+  function dist(a, b) { return Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); }
+  // when the big view opens, say how
+  new MutationObserver(function () { if (isBig()) { hint.classList.add('on'); setTimeout(function () { hint.classList.remove('on'); }, 2600); } })
+    .observe($('wrap'), { attributes: true, attributeFilter: ['class'] });
+  document.addEventListener('fullscreenchange', function () { if (isBig()) { hint.classList.add('on'); setTimeout(function () { hint.classList.remove('on'); }, 2600); } else PPZoomReset(); });
+
+  stage.addEventListener('touchstart', function (e) {
+    if (!isBig()) return;
+    if (e.touches.length === 2) {
+      var a = e.touches[0], b = e.touches[1], m = rel({ clientX: (a.clientX + b.clientX) / 2, clientY: (a.clientY + b.clientY) / 2 });
+      pinch = { d: dist(a, b), z: Z, m: m }; pan = null; gestured = true;
+    } else if (e.touches.length === 1) {
+      var t = rel(e.touches[0]), now = Date.now();
+      if (now - lastTap < 300) { zoomAt(Z > 1 ? 1 : 2.5, t.x, t.y, true); lastTap = 0; gestured = true; e.preventDefault(); return; }   // double-tap
+      lastTap = now;
+      if (Z > 1) pan = { x: t.x, y: t.y, tx: TX, ty: TY };
+    }
+  }, { passive: false });
+  stage.addEventListener('touchmove', function (e) {
+    if (!isBig()) return;
+    if (pinch && e.touches.length === 2) {
+      e.preventDefault();
+      var a = e.touches[0], b = e.touches[1], m = rel({ clientX: (a.clientX + b.clientX) / 2, clientY: (a.clientY + b.clientY) / 2 });
+      var z = Math.max(1, Math.min(MAXZ, pinch.z * dist(a, b) / pinch.d));
+      zoomAt(z, m.x, m.y, false);
+      TX += m.x - pinch.m.x; TY += m.y - pinch.m.y; pinch.m = m; apply(false);   // and follow the fingers
+    } else if (pan && e.touches.length === 1 && Z > 1) {
+      e.preventDefault();
+      var t = rel(e.touches[0]); TX = pan.tx + (t.x - pan.x); TY = pan.ty + (t.y - pan.y); apply(false);
+    }
+  }, { passive: false });
+  stage.addEventListener('touchend', function (e) {
+    if (e.touches.length < 2) pinch = null;
+    if (!e.touches.length) { pan = null; setTimeout(function () { gestured = false; }, 0); if (Z <= 1.01) apply(true); }
+  });
+  // computers: scroll wheel (or trackpad pinch) zooms, double-click zooms in and out, drag looks around
+  stage.addEventListener('wheel', function (e) {
+    if (!isBig()) return; e.preventDefault();
+    var p = rel(e); zoomAt(Z * Math.exp(-e.deltaY * 0.0018), p.x, p.y, false);
+  }, { passive: false });
+  stage.addEventListener('dblclick', function (e) { if (!isBig()) return; var p = rel(e); zoomAt(Z > 1 ? 1 : 2.5, p.x, p.y, true); });
+  var md = null;
+  stage.addEventListener('mousedown', function (e) { if (!isBig() || Z <= 1 || e.button) return; e.preventDefault(); md = { x: e.clientX, y: e.clientY, tx: TX, ty: TY }; stage.classList.add('drag'); });
+  window.addEventListener('mousemove', function (e) { if (!md) return; TX = md.tx + e.clientX - md.x; TY = md.ty + e.clientY - md.y; apply(false); });
+  window.addEventListener('mouseup', function () { if (md) { md = null; stage.classList.remove('drag'); } });
+  window.addEventListener('resize', function () { apply(false); });
 })();
 </script>
 </body>
