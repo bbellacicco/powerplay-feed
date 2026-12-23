@@ -772,7 +772,7 @@ document.addEventListener('load', function (e) {
     // the story); a national headline shares the article itself
     if (window.PPShare && !(opts && opts.noShare) && c.tagName === 'A' && s.url && !c.querySelector('.pps-btn')) {
       var pro = !!(opts && (opts.league || opts.tag === 'Pro')) || !s.team;
-      var surl = pro ? s.url : SITE + 'scores-standings?tab=stories&s=' + skey(s.url) + '&team=' + encodeURIComponent(s.team);
+      var surl = (pro || s.url.indexOf(SITE) === 0) ? s.url : SITE + 'scores-standings?tab=stories&s=' + skey(s.url) + '&team=' + encodeURIComponent(s.team);   // a page on the site shares itself
       var xb = PPShare.button({ title: s.headline, url: surl, text: s.headline + (pro ? '' : ' | Powerplay Windsor'), image: s.image && !GENERIC_IMG.test(s.image) ? s.image : '' });
       xb.classList.add('mini'); xb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
       c.appendChild(xb);
@@ -1517,6 +1517,7 @@ document.addEventListener('load', function (e) {
         if (window.PPShare) {      // Share: the slideshow's own powerplaywindsor.com page (with its cover picture on Facebook)
           var sb2 = PPShare.button({ title: sh.title, url: sh.url, text: sh.title + ' | Powerplay Windsor', image: sh.cover });
           sb2.classList.add('mini'); sb2.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
+          [].forEach.call(c.querySelectorAll(':scope > .pps-btn'), function (o) { o.remove(); });   // one Share per card (the slideshow's own)
           c.insertBefore(sb2, c.firstChild);
         }
         return c;
@@ -1539,6 +1540,7 @@ document.addEventListener('load', function (e) {
           if (window.PPShare) {   // Share: the slideshow's own powerplaywindsor.com page (with its cover picture on Facebook)
             var sbn = PPShare.button({ title: sh.title, url: sh.url, text: sh.title + ' | Powerplay Windsor', image: sh.cover });
             sbn.classList.add('mini'); sbn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
+            [].forEach.call(c.querySelectorAll(':scope > .pps-btn'), function (o) { o.remove(); });   // one Share per card (the slideshow's own)
             c.insertBefore(sbn, c.firstChild);
           }
           return { t: new Date(when).getTime(), node: c };
