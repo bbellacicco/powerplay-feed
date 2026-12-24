@@ -53,6 +53,8 @@
   .view { position: absolute; left: 14px; right: 14px; z-index: 5; background: rgba(5,12,26,.97); border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.6);
     display: none; padding: 10px; }
   .view.on { display: block; }
+  .view:not(.fs) { left: 50%; right: auto; transform: translateX(-50%); width: min(620px, calc(100% - 12px)); }   /* Dec. 23, 2026: the in-page profile, sized like a phone screen */
+  .view:not(.fs) .stage img { margin: 0 auto; }
   .view .stage { position: relative; display: flex; align-items: center; justify-content: center; }
   .view.fs { position: fixed; inset: 0; left: 0; right: 0; top: 0 !important; border-radius: 0; padding: 0; background: #000; display: flex; flex-direction: column; box-shadow: none; }
   .view.fs .bar { padding: 10px; margin: 0; }
@@ -140,7 +142,7 @@ var PPFocus = (function () {
   <div class="morewrap" id="morewrap" hidden><h2 class="moreh">More <span>athletes</span></h2><div class="morerow" id="morerow"></div></div>
   <div class="pager" id="pager"></div>
   <div class="view" id="view" role="dialog" aria-label="Athlete profile">
-    <div class="bar"><span></span><span class="acts"><span id="ashare"></span><a id="fullsize" target="_blank" rel="noopener" href="#">Open full size &#8599;</a><button type="button" id="close">&#10005; Close</button></span></div>
+    <div class="bar"><span></span><span class="acts"><span id="ashare"></span><button type="button" id="close">&#10005; Close</button></span></div>
     <div class="stage">
       <img id="big" alt="Athlete profile">
     </div>
@@ -217,7 +219,6 @@ var PPFocus = (function () {
   function show(n) {
     cur = (n + list.length) % list.length;
     big.src = large(list[cur].img);
-    document.getElementById('fullsize').href = large(list[cur].img);
     big.onerror = function () { if (big.src !== full(list[cur].img)) big.src = full(list[cur].img); };
     document.getElementById('pos').textContent = (cur + 1) + ' of ' + list.length;
     // keep the grid page in step, so closing lands near this athlete
@@ -243,13 +244,12 @@ var PPFocus = (function () {
     var req = view.requestFullscreen || view.webkitRequestFullscreen;
     if (req && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) {
       show(n); view.classList.add('on', 'fs'); big.style.maxHeight = '';
-      try { var pr = req.call(view); if (pr && pr.catch) pr.catch(function () { view.classList.remove('on', 'fs'); toPage(n); }); }
-      catch (e) { view.classList.remove('on', 'fs'); toPage(n); }
+      try { var pr = req.call(view); if (pr && pr.catch) pr.catch(function () { view.classList.remove('on', 'fs'); open(n, cardEl); }); }
+      catch (e) { view.classList.remove('on', 'fs'); open(n, cardEl); }
       return;
     }
-    toPage(n);
+    open(n, cardEl);   // Dec. 23, 2026: no full screen here, so the profile opens right in the page (never a github.io page)
   }
-  function toPage(n) { var url = REPO + 'profile.html?i=' + n; try { window.top.location.href = url; } catch (e) { window.open(url, '_top'); } }
   function onFs() { if (!fsEl() && view.classList.contains('fs')) { view.classList.remove('fs'); close(); } }
   document.addEventListener('fullscreenchange', onFs); document.addEventListener('webkitfullscreenchange', onFs);
   function close() {
