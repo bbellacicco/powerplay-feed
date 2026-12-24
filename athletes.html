@@ -28,6 +28,9 @@
   .count { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
   .grid { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
   .grid .card { flex: 0 0 200px; scroll-snap-align: start; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; scroll-snap-align: start; }
+  .cell > .card { width: 100%; }
+  .cell > .pps-btn.mini { padding: 5px 10px; font-size: 11px; }
   /* two layers, one stacked on top of the other, scrolling sideways together */
   .grid { display: grid; grid-template-rows: repeat(2, auto); grid-auto-flow: column; grid-auto-columns: 200px; }
   .swipe { color: var(--muted); font-size: 12px; text-align: center; padding: 2px 0; }
@@ -188,13 +191,14 @@ var PPFocus = (function () {
       var img = new Image(); img.src = thumb(p.img); img.alt = ''; img.loading = 'lazy';
       img.onerror = function () { if (img.src !== full(p.img)) img.src = full(p.img); };
       c.appendChild(img);
+      // Share sits under the profile, not on it (Dec. 23, 2026)
+      var cell = el('div', 'cell'); cell.appendChild(c);
       if (window.PPShare) {
         var sb = PPShare.button(function () { return shareData(p); });
-        sb.classList.add('mini'); sb.addEventListener('click', function (e) { e.stopPropagation(); });
-        c.appendChild(sb);
+        sb.classList.add('mini'); cell.appendChild(sb);
       }
       c.onclick = function () { enlarge(n, c); };
-      box.appendChild(c);
+      box.appendChild(cell);
     });
     // computers (five across): full rows of five, at most six rows; the rest go in a sideways strip under them
     var mw = document.getElementById('morewrap'), mr = document.getElementById('morerow'); mr.innerHTML = ''; mw.hidden = true;

@@ -287,6 +287,8 @@
   .ath:hover { transform: scale(1.03); box-shadow: 0 10px 26px rgba(0,0,0,.45); }
   .ath > .pps-btn.mini { position: absolute; right: 6px; top: 6px; z-index: 3; padding: 5px 8px; font-size: 11px; background: rgba(11,26,51,.82); border-color: rgba(255,255,255,.35); }
   .fsv .bar .acts { display: flex; gap: 8px; align-items: center; } .fsv #fsshare .pps-btn { background: #e8b021; color: #0b1a33; border-color: #e8b021; padding: 7px 12px 7px 10px; }
+  .athcell { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .athcell > .pps-btn.mini { padding: 5px 10px; font-size: 11px; }
   .ath img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 
   /* video player (Network row) and full-screen profile viewer */
@@ -1641,8 +1643,10 @@ document.addEventListener('load', function (e) {
         var b = el('button', 'ath'); b.type = 'button'; b.setAttribute('aria-label', 'View athlete profile ' + (i + 1));
         var im = new Image(); im.src = pthumb(p.img); im.alt = ''; im.loading = 'lazy'; im.onerror = function () { if (im.src !== pfull(p.img)) im.src = pfull(p.img); };
         b.appendChild(im); b.onclick = function () { enlarge(i); };
-        if (window.PPShare) { var sb = PPShare.button(function () { return pshare(p); }); sb.classList.add('mini'); sb.addEventListener('click', function (e) { e.stopPropagation(); }); b.appendChild(sb); }
-        return b;
+        // Share sits under the profile, not on it (Dec. 23, 2026)
+        var cell = el('div', 'athcell'); cell.appendChild(b);
+        if (window.PPShare) { var sb = PPShare.button(function () { return pshare(p); }); sb.classList.add('mini'); cell.appendChild(sb); }
+        return cell;
       }), 'Profiles are on the way.');
     });
     // (the National scores strip is gone: every score lives on the Scores page, from the logo bar and the ticker)
