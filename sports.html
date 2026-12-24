@@ -15,6 +15,7 @@
                                the league's leaders, then its scores, games coming up and standings
   ?tab=scores|nhl|nfl|nba|mlb|cfl|pwhl   open on that tab (old ?tab=network, upcoming and updates links open Scores; ?league=nhl opens the NHL tab)
   ?tab=nhl&team=det   that team's page
+  ?m=scores|news|standings   which part of the tab opens (default: Scores)
   Each widget sizes itself to fit (nothing scrolls inside the page, which traps the finger on iPhones).
 -->
 <style>
@@ -96,7 +97,7 @@
       <button type="button" role="tab" data-tab="ncaam">NCAA BB</button>
     </div>
   </div>
-  <div class="allbar lgbar" id="allbar"><button type="button" data-m="news" aria-pressed="true">News</button><button type="button" data-m="scores" aria-pressed="false">Scores</button></div>
+  <div class="allbar lgbar" id="allbar"><button type="button" data-m="scores" aria-pressed="true">Scores</button><button type="button" data-m="news" aria-pressed="false">News</button></div>
   <div class="guide" id="guide"></div>
   <div id="panes"></div>
 <script>
@@ -110,6 +111,7 @@
   };
   // each league has its own section, like the Local Hub's: pick your team, headlines, top stories and leaders, then its scores and standings
   var LGS = ['nhl', 'nfl', 'nba', 'mlb', 'cfl', 'pwhl'];
+  var M0 = ({ scores: 'scores', news: 'news', standings: 'tables' })[(new URLSearchParams(location.search).get('m') || '').toLowerCase()] || '';   // ?m=scores|news|standings
   var TEAM = (new URLSearchParams(location.search).get('team') || '').toLowerCase().replace(/[^a-z]/g, '');   // a team's own link
   // each league tab: its scores bar, then News (big story, headlines, top stories, videos) or Standings & Stats, and a team drop-down
   LGS.forEach(function (lg) { PARTS[lg] = 'league'; });
@@ -161,10 +163,11 @@
     var pane = document.createElement('div'); pane.className = 'pane lgpane'; pane.id = 'pane-' + lg;
     var bar = document.createElement('div'); bar.className = 'lgbar';
     var bNews = document.createElement('button'), bSc = document.createElement('button'), bTab = document.createElement('button');
-    bNews.type = bSc.type = bTab.type = 'button'; bNews.textContent = 'News'; bSc.textContent = 'Scores'; bTab.textContent = 'Standings & Stats';
-    var sel = document.createElement('select'); sel.className = 'lgsel'; sel.setAttribute('aria-label', 'Pick your team');
-    var o0 = document.createElement('option'); o0.value = ''; o0.textContent = 'Your team…'; sel.appendChild(o0);
-    bar.appendChild(bNews); bar.appendChild(bSc); bar.appendChild(bTab); bar.appendChild(sel); pane.appendChild(bar);
+    // Dec. 24, 2026: every league reads the same way: Scores | News | Standings, and a drop-down to pick a team
+    bNews.type = bSc.type = bTab.type = 'button'; bNews.textContent = 'News'; bSc.textContent = 'Scores'; bTab.textContent = 'Standings';
+    var sel = document.createElement('select'); sel.className = 'lgsel'; sel.setAttribute('aria-label', 'Pick a team');
+    var o0 = document.createElement('option'); o0.value = ''; o0.textContent = 'Pick a team…'; sel.appendChild(o0);
+    bar.appendChild(bSc); bar.appendChild(bNews); bar.appendChild(bTab); bar.appendChild(sel); pane.appendChild(bar);
     var g = document.createElement('div'); g.className = 'lgguide'; pane.appendChild(g);
     var tw = document.createElement('div'); tw.className = 'lgtables'; tw.hidden = true;
     var f = document.createElement('iframe'); f.scrolling = 'no'; f.title = LGNAME[lg] + ' standings, stats and teams';
@@ -185,7 +188,7 @@
       try { f.contentWindow.postMessage({ pp: 'team', i: +sel.value }, '*'); } catch (e) {}
       mode('team'); bTab.setAttribute('aria-pressed', 'false');
     };
-    mode(TEAM && lg === startTab ? 'team' : 'news');
+    mode(TEAM && lg === startTab ? 'team' : (M0 && lg === startTab ? M0 : 'scores'));
     var go = function () { if (window.PPGuide) PPGuide.render(g, { target: '_top', mode: 'pro', league: lg }); else setTimeout(go, 300); };
     go();
     return pane;
@@ -210,6 +213,8 @@
       [].forEach.call(document.querySelectorAll('#allbar button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
     };
   });
+  (function () { var m = M0 === 'news' ? 'news' : 'scores'; document.getElementById('guide').classList.toggle('showscores', m === 'scores');
+    [].forEach.call(document.querySelectorAll('#allbar button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-m') === m)); }); })();
   // (no longer shown) Standings | Stats for any league, one league at a time
   var tablesBuilt = false;
   function buildTables() {
