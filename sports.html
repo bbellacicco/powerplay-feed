@@ -112,7 +112,9 @@
   };
   // each league has its own section, like the Local Hub's: pick your team, headlines, top stories and leaders, then its scores and standings
   var LGS = ['nhl', 'nfl', 'nba', 'mlb', 'cfl', 'pwhl'];
-  var M0 = ({ scores: 'scores', news: 'news', standings: 'tables' })[(new URLSearchParams(location.search).get('m') || '').toLowerCase()] || '';   // ?m=scores|news|standings
+  var M0 = ({ scores: 'scores', news: 'news', standings: 'tables' })[(new URLSearchParams(location.search).get('m') || '').toLowerCase()] || '';
+  // the homepage's "National scores" link hands off through the browser (Wix doesn't pass ?m= along); good for 2 minutes
+  try { var hm = JSON.parse(localStorage.getItem('pp-m') || 'null'); localStorage.removeItem('pp-m'); if (!M0 && hm && Date.now() - hm.t < 120000) M0 = ({ scores: 'scores', news: 'news', standings: 'tables' })[hm.m] || ''; } catch (e) {}   // ?m=scores|news|standings
   var TEAM = (new URLSearchParams(location.search).get('team') || '').toLowerCase().replace(/[^a-z]/g, '');   // a team's own link
   // each league tab: its scores bar, then News (big story, headlines, top stories, videos) or Standings & Stats, and a team drop-down
   LGS.forEach(function (lg) { PARTS[lg] = 'league'; });
