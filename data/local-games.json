@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T23:51:57-05:00",
- "today": "2026-12-23",
+ "updated": "2026-12-24T00:07:51-05:00",
+ "today": "2026-12-24",
  "range": [
-  "2026-12-20",
-  "2026-12-26"
+  "2026-12-21",
+  "2026-12-27"
  ],
  "teams": {
   "spitfires": {
@@ -91,19 +91,19 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "cfl_standings": {
    "ok": true,
    "count": 9
   },
   "pwhl_news": {
-   "ok": false,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "count": 30
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -111,79 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "lancers-6512",
-   "team": "lancers",
-   "sport": "Track and Field",
-   "start": "2026-12-20T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "A",
-   "opponent": "WEAC Holiday Open",
-   "location": "Dennis Fairall Fieldhouse",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Score not posted yet",
-   "links": {}
-  },
-  {
-   "id": "junior-gojhl15813",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-20T14:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Elmira Sugar Kings",
-   "location": "Dan Snyder Memorial Arena, Elmira, ON",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 5,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15813"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
-   "id": "junior-gojhl15815",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-20T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "St. Thomas Stars",
-   "location": "Chatham Memorial Arena, Chatham, ON",
-   "status": "final",
-   "our_score": 7,
-   "opp_score": 3,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15815"
-   },
-   "club": "Chatham Maroons"
-  },
-  {
-   "id": "junior-ojhl16804",
-   "team": "junior",
-   "sport": "OJHL (Jr. A)",
-   "start": "2026-12-20T18:10:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Oakville Blades",
-   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "final",
-   "our_score": 4,
-   "opp_score": 1,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
-   },
-   "club": "Leamington Flyers"
-  },
   {
    "id": "junior-ojhl16811",
    "team": "junior",
@@ -476,6 +403,25 @@
    "club": "Wheatley Sharks"
   },
   {
+   "id": "spitfires-ohl29376",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2027-01-07T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "North Bay Battalion",
+   "location": "Boart Longyear Memorial Gardens, North Bay",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://tickets.battalionhockey.com/Online/default.asp",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29376/"
+   }
+  },
+  {
    "id": "junior-gs2961000",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -512,6 +458,25 @@
     "gamecentre": "https://www.ojhl.ca/stats/game-center/16828"
    },
    "club": "Leamington Flyers"
+  },
+  {
+   "id": "junior-gs2961008",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-07T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Walpole Island Wild",
+   "location": "Walpole Island Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961008?configuration=45"
+   },
+   "club": "Amherstburg Admirals"
   },
   {
    "id": "lancers-6475",
@@ -587,6 +552,63 @@
  ],
  "last": [
   {
+   "id": "junior-ojhl16804",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2026-12-20T18:10:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Oakville Blades",
+   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 1,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16804"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
+   "id": "junior-gojhl15815",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-20T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "St. Thomas Stars",
+   "location": "Chatham Memorial Arena, Chatham, ON",
+   "status": "final",
+   "our_score": 7,
+   "opp_score": 3,
+   "result": "W",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15815"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-gojhl15813",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2026-12-20T14:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Elmira Sugar Kings",
+   "location": "Dan Snyder Memorial Arena, Elmira, ON",
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 5,
+   "result": "L",
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15813"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
    "id": "junior-gs2960936",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -641,63 +663,6 @@
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29335/"
    }
-  },
-  {
-   "id": "junior-gojhl15805",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-18T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "St. Marys Lincolns",
-   "location": "Pyramid R.C., St. Marys, ON",
-   "status": "final",
-   "our_score": 2,
-   "opp_score": 5,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15805"
-   },
-   "club": "LaSalle Vipers"
-  },
-  {
-   "id": "junior-gojhl15806",
-   "team": "junior",
-   "sport": "GOHL (Jr. B)",
-   "start": "2026-12-18T19:30:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "St. Thomas Stars",
-   "location": "Joe Thornton C.C., St. Thomas, ON",
-   "status": "final",
-   "our_score": 7,
-   "opp_score": 6,
-   "result": "W",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.gohl.ca/stats/game-center/15806"
-   },
-   "club": "Chatham Maroons"
-  },
-  {
-   "id": "junior-ojhl16787",
-   "team": "junior",
-   "sport": "OJHL (Jr. A)",
-   "start": "2026-12-17T19:10:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Collingwood Blues",
-   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
-   "status": "final",
-   "our_score": 0,
-   "opp_score": 4,
-   "result": "L",
-   "note": "",
-   "links": {
-    "gamecentre": "https://www.ojhl.ca/stats/game-center/16787"
-   },
-   "club": "Leamington Flyers"
   },
   {
    "id": "junior-gs2960855",
@@ -927,51 +892,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-20T14:00:00-05:00",
-   "status": "final",
-   "home": "Minnesota Frost",
-   "away": "Montréal Victoire",
-   "home_abbr": "MIN",
-   "away_abbr": "MTL",
-   "our_score": 3,
-   "opp_score": 5,
-   "location": "Grand Casino Arena | St. Paul",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/388"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-20T16:00:00-05:00",
-   "status": "final",
-   "home": "Toronto Sceptres",
-   "away": "San Jose Sea Lions",
-   "home_abbr": "TOR",
-   "away_abbr": "SJ",
-   "our_score": 5,
-   "opp_score": 3,
-   "location": "Coca-Cola Coliseum | Toronto",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/544"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-20T19:00:00-05:00",
-   "status": "final",
-   "home": "Seattle Torrent",
-   "away": "Vegas Vanguards",
-   "home_abbr": "SEA",
-   "away_abbr": "VGS",
-   "our_score": 1,
-   "opp_score": 4,
-   "location": "Climate Pledge Arena | Seattle",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/376"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-22T19:00:00-05:00",
    "status": "final",
    "home": "Toronto Sceptres",
@@ -1011,7 +931,7 @@
    "our_score": 0,
    "opp_score": 4,
    "location": "Climate Pledge Arena | Seattle",
-   "note": "00:00 2nd",
+   "note": "12:06 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/392"
   },
@@ -1074,9 +994,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/395"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-27T16:00:00-05:00",
@@ -1106,7 +1024,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/397"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-28T19:00:00-05:00",
@@ -1316,6 +1236,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/411"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-07T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Toronto Sceptres",
+   "away": "Vancouver Goldeneyes",
+   "home_abbr": "TOR",
+   "away_abbr": "VAN",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Coca-Cola Coliseum | Toronto",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/412"
   }
  ],
  "pro_news": [
@@ -1686,7 +1621,7 @@
    "headline": "Hughes Plays Overtime Hero for 4-3 Ottawa Win Over Detroit",
    "summary": "",
    "published": "2026-12-24T04:20:00+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/Ottawa-DET-OTW",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/CREDIT_PWHL_-_DET_at_OTT_-_Dec._23_2026_22",
    "video": false,
    "teams": [],
    "url": "https://www.thepwhl.com/en/news/2026/december/23/hughes-plays-overtime-hero-for-4-3-ottawa-win-over-detroit",
@@ -2091,19 +2026,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "pwhl",
-   "headline": "Ottawa Charge beat Detroit Clutch in overtime",
-   "summary": "",
-   "published": "2026-12-23T22:20-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/charge.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/pwhl/article/ottawa-charge-beat-detroit-clutch-in-overtime/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Gary Bettman addresses Rangers’ officiating complaint",
    "summary": "",
@@ -2143,6 +2065,34 @@
    "source": "Sportsnet"
   },
   {
+   "league": "pwhl",
+   "headline": "Ottawa Charge beat Detroit Clutch in overtime",
+   "summary": "",
+   "published": "2026-12-23T22:20-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/charge.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/ottawa-charge-beat-detroit-clutch-in-overtime/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "NBA roundup: Spurs tune up for Christmas Finals rematch in New York",
+   "summary": "Victor Wembanyama had 25 points and 16 rebounds after a dismal start, and the San Antonio Spurs opened their holiday stay in New York by beating the Brooklyn Nets 94-90 on Wednesday night.",
+   "published": "2026-12-23T22:22-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/wembanyama.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 3,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/spurs-tune-up-for-christmas-nba-finals-rematch-in-new-york-by-beating-nets/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "LeBron stays with Nike, Durant says relationship isn’t over",
    "summary": "Kevin Durant stuck with Nike sneakers Wednesday night, playing in a pair of his signature KD19 Christmas shoes in his first game since the shoe giant severed ties with the NBA star.",
@@ -2179,32 +2129,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/canadas-dort-scores-season-high-27-in-hawks-win-over-pistons/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Sophie Jovanovic becomes first female goalie to play in Ontario Junior Hockey League",
-   "summary": "",
-   "published": "2026-12-23T17:48-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/Jovanovic-Sophie.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/juniors/article/sophie-jovanovic-becomes-first-female-goalie-to-play-in-ontario-junior-hockey-league/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Tiger Woods using exemption to keep PGA Tour eligibility for 2027",
-   "summary": "",
-   "published": "2026-12-23T14:56-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-56.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Golf",
-   "url": "https://www.sportsnet.ca/pga/article/report-tiger-woods-using-exemption-to-keep-pga-tour-eligibility-for-2027/",
    "source": "Sportsnet"
   },
   {
@@ -2273,16 +2197,29 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Flames’ arena to be world leader, and on time: latest Scotia Place update",
-   "summary": "The project lead for Scotia Place says Calgary’s new event centre is on time, on budget and will be one of the world’s most impressive venues of its kind. Eric Francis shares the latest on the Flames’ new home.",
-   "published": "2026-12-21T13:15-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/download.jpg",
+   "league": "other",
+   "headline": "Sophie Jovanovic becomes first female goalie to play in Ontario Junior Hockey League",
+   "summary": "",
+   "published": "2026-12-23T17:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/Jovanovic-Sophie.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
+   "sn_team_count": 0,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/flames-arena-to-be-world-leader-and-on-time-latest-scotia-place-update/",
+   "url": "https://www.sportsnet.ca/juniors/article/sophie-jovanovic-becomes-first-female-goalie-to-play-in-ontario-junior-hockey-league/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Tiger Woods using exemption to keep PGA Tour eligibility for 2027",
+   "summary": "",
+   "published": "2026-12-23T14:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-56.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Golf",
+   "url": "https://www.sportsnet.ca/pga/article/report-tiger-woods-using-exemption-to-keep-pga-tour-eligibility-for-2027/",
    "source": "Sportsnet"
   },
   {
@@ -2478,21 +2415,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Bobrovsky’s woes continue as Maple Leafs’ late push falls short",
-   "summary": "For the Maple Leafs, Tuesday’s loss marked their sixth straight, and for Sergei Bobrovsky, it meant the 38-year-old has now lost 12 straight starts. Sonny Sachdeva has more on Bobrovsky’s struggles after Toronto’s defeat",
-   "published": "2026-12-22T23:50-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177490447.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Maple Leafs"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-late-push-not-enough-as-bobrovskys-woes-continue/",
    "source": "Sportsnet"
   },
   {
