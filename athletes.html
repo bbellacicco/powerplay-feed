@@ -191,12 +191,8 @@ var PPFocus = (function () {
       var img = new Image(); img.src = thumb(p.img); img.alt = ''; img.loading = 'lazy';
       img.onerror = function () { if (img.src !== full(p.img)) img.src = full(p.img); };
       c.appendChild(img);
-      // Share sits under the profile, not on it (Dec. 23, 2026)
+      // no Share on the cards: it's in the full view (Dec. 23, 2026)
       var cell = el('div', 'cell'); cell.appendChild(c);
-      if (window.PPShare) {
-        var sb = PPShare.button(function () { return shareData(p); });
-        sb.classList.add('mini'); cell.appendChild(sb);
-      }
       c.onclick = function () { enlarge(n, c); };
       box.appendChild(cell);
     });

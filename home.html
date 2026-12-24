@@ -1643,9 +1643,8 @@ document.addEventListener('load', function (e) {
         var b = el('button', 'ath'); b.type = 'button'; b.setAttribute('aria-label', 'View athlete profile ' + (i + 1));
         var im = new Image(); im.src = pthumb(p.img); im.alt = ''; im.loading = 'lazy'; im.onerror = function () { if (im.src !== pfull(p.img)) im.src = pfull(p.img); };
         b.appendChild(im); b.onclick = function () { enlarge(i); };
-        // Share sits under the profile, not on it (Dec. 23, 2026)
+        // no Share on the cards: it's in the full view (Dec. 23, 2026)
         var cell = el('div', 'athcell'); cell.appendChild(b);
-        if (window.PPShare) { var sb = PPShare.button(function () { return pshare(p); }); sb.classList.add('mini'); cell.appendChild(sb); }
         return cell;
       }), 'Profiles are on the way.');
     });
