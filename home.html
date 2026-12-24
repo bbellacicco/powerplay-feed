@@ -308,7 +308,7 @@
   .ghost:hover { border-color: var(--accent); color: var(--accent); }
   .vplayer .cap #vshare:empty { display: none; }
   .small > .pps-btn.topshare { position: absolute; right: 10px; top: 10px; z-index: 5; padding: 6px 10px; font-size: 12px; background: rgba(11,26,51,.85); border-color: rgba(255,255,255,.4); }
-  .fside iframe.miniscores { display: block; width: 100%; height: 62px; border: 0; flex: none; margin-top: -8px; background: transparent; grid-column: 1 / -1; }
+  .fside iframe.miniscores { display: block; width: 100%; height: 84px; border: 0; flex: none; margin-top: -8px; background: transparent; grid-column: 1 / -1; }
   .fside.hasheads { grid-template-rows: minmax(0, 1fr) auto auto; }
   @media (min-width: 701px) { .fside.hasheads .heads > a:nth-of-type(n+4) { display: none; } }   /* room for the score strip: three headlines beside the big box */
   .ov .ovfoot { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
@@ -1039,7 +1039,7 @@ document.addEventListener('load', function (e) {
         hb.appendChild(a);
       });
       side.appendChild(hb);
-      // Dec. 23, 2026: a little score strip under Headlines: one local score, one national score, and All Scores
+      // Dec. 23, 2026: a little score strip under Headlines: one local score, one national score, and a sub line: all local scores / all national scores
       var ms = document.createElement('iframe'); ms.className = 'miniscores'; ms.title = 'Scores'; ms.scrolling = 'no'; ms.loading = 'lazy';
       ms.src = 'https://bbellacicco.github.io/powerplay-feed/scores-static.html?mini=1&v=' + Math.floor(Date.now() / 6e5); side.appendChild(ms);
     }
