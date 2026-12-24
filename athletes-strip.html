@@ -114,7 +114,8 @@
     }
     toPage(n);
   }
-  function toPage(n) { var url = REPO + 'profile.html?i=' + n; try { window.top.location.href = url; } catch (e) { window.open(url, '_top'); } }
+  function toPage(n) { var url = 'https://www.powerplaywindsor.com/scores-standings?tab=athletes&p=' + encodeURIComponent(pkey(all[n] || {}));   // never a github.io page (Dec. 23, 2026)
+    try { window.top.location.href = url; } catch (e) { window.open(url, '_top'); } }
   function closeFs() { if (fsEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); fs.classList.remove('on'); }
   function onFs() { if (!fsEl()) fs.classList.remove('on'); }
   document.addEventListener('fullscreenchange', onFs); document.addEventListener('webkitfullscreenchange', onFs);
