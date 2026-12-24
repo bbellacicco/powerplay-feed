@@ -1,0 +1,40 @@
+name: World Juniors (scores, standings, news)
+
+on:
+  schedule:
+    # every 5 minutes; the script stops on its own after Jan. 7, 2027
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wjc
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Get World Juniors games and news
+        run: python scripts/scrape_wjc.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "powerplay-bot"
+          git config user.email "powerplay-bot@users.noreply.github.com"
+          git add data/wjc.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update World Juniors"
+            git pull --rebase -q || true
+            git push
+          fi

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, indexifembedded">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Juniors | Powerplay Windsor</title>
+<!--
+  The World Juniors tab of the National Hub (2027 IIHF World Junior Championship, Edmonton and Red Deer, Dec. 26 to Jan. 5).
+  Reads data/wjc.json (scripts/scrape_wjc.py, every 5 minutes on GitHub Actions).
+    News | Scores | Standings   and a Pick a team drop-down (every part follows the team picked)
+  ?m=news|scores|standings  ?team=CAN
+  Times are Windsor (Eastern) time. Canada is marked in gold.
+-->
+<style>
+  :root { --bg: #0b1a33; --card: #10244a; --line: #1e3a6e; --text: #f2f5fb; --muted: #9fb0cf; --gold: #e8b021; --red: #e2333f; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; overflow: hidden; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  .wrap { padding: 4px 0 24px; }
+  .hero { display: flex; align-items: center; gap: 14px; background: linear-gradient(90deg, #13305f, #0f2347); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 14px; }
+  .hero .ic { width: 46px; height: 46px; flex: none; border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; }
+  .hero h1 { margin: 0; font-size: 24px; font-weight: 900; letter-spacing: .02em; text-transform: uppercase; line-height: 1.05; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero .sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
+  .bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+  .bar button { font: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #cfd8ea; background: #13264d;
+    border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 8px 15px; cursor: pointer; }
+  .bar button[aria-pressed="true"] { background: #fff; color: #0b1a33; border-color: #fff; }
+  .bar select { margin-left: auto; min-width: 200px; font: inherit; font-size: 14px; font-weight: 700; color: #f2f5fb; background: #13264d; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 8px 10px; }
+  .part { display: none; } .part.on { display: block; }
+  .flag { width: 24px; height: 16px; border-radius: 2px; object-fit: cover; flex: none; background: #2a3f66; box-shadow: 0 0 0 1px rgba(255,255,255,.15); }
+  .empty { color: var(--muted); padding: 18px 4px; }
+  /* scores */
+  .days { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-bottom: 12px; padding-bottom: 2px; }
+  .days button { flex: none; font: inherit; text-align: center; color: #cfd8ea; background: #13264d; border: 1px solid rgba(255,255,255,.14); border-radius: 8px; padding: 6px 11px; cursor: pointer; }
+  .days button b { display: block; font-size: 13px; color: #fff; } .days button span { font-size: 11px; color: var(--muted); }
+  .days button[aria-pressed="true"] { background: #fff; border-color: #fff; box-shadow: inset 0 -3px 0 var(--gold); } .days button[aria-pressed="true"] b, .days button[aria-pressed="true"] span { color: #0b1a33; }
+  .dh { font-size: 13px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; margin: 14px 0 8px; } .dh span { color: var(--muted); font-weight: 600; letter-spacing: 0; text-transform: none; margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+  .g { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .g.live { border-color: var(--red); } .g.can { box-shadow: inset 3px 0 0 var(--gold); }
+  .g .top { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+  .g .top .st { color: #fff; text-transform: none; letter-spacing: .02em; white-space: nowrap; } .g.live .top .st { color: #fff; background: var(--red); border-radius: 4px; padding: 1px 6px; } .g.fin .top .st { color: var(--gold); }
+  .g .row { display: flex; align-items: center; gap: 9px; padding: 3px 0; font-size: 15px; font-weight: 800; }
+  .g .row .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .g .row .nm.tbd { color: var(--muted); font-weight: 600; font-size: 13.5px; }
+  .g .row .sc { font-size: 18px; font-weight: 900; min-width: 22px; text-align: right; }
+  .g .row.lose { color: #aab6cf; } .g .row.cn .nm { color: var(--gold); }
+  .g .vn { font-size: 11.5px; color: var(--muted); margin-top: 6px; }
+  /* standings */
+  .sgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 12px 8px; }
+  .box h3 { margin: 0 0 8px; font-size: 14px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { color: var(--muted); font-size: 11px; font-weight: 800; text-align: right; padding: 4px 4px; border-bottom: 1px solid var(--line); }
+  td { text-align: right; padding: 7px 4px; border-bottom: 1px solid rgba(255,255,255,.06); font-variant-numeric: tabular-nums; }
+  th:first-child, td:first-child { text-align: left; } td.tm { display: flex; align-items: center; gap: 8px; font-weight: 800; white-space: nowrap; }
+  td.pts { color: var(--gold); font-weight: 900; } tr.cn td.tm { color: var(--gold); } tr.pick td { background: rgba(232,176,33,.12); }
+  tr.cut td { border-bottom: 2px solid rgba(232,176,33,.55); }
+  .note { color: var(--muted); font-size: 12px; margin: 8px 2px 0; }
+  /* news */
+  .news { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .n { display: block; text-decoration: none; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .n:hover { border-color: var(--gold); } .n b { display: block; font-size: 15px; line-height: 1.3; } .n span { display: block; color: var(--muted); font-size: 12px; margin-top: 5px; }
+  .n.lead { grid-column: 1 / -1; background: linear-gradient(90deg, #17366c, var(--card)); } .n.lead b { font-size: 19px; }
+  .upd { color: var(--muted); font-size: 11.5px; margin-top: 14px; text-align: right; }
+  @media (max-width: 700px) {
+    .hero { padding: 11px 12px; gap: 10px; } .hero h1 { font-size: 19px; } .hero .ic { width: 38px; height: 38px; font-size: 21px; }
+    .bar select { margin-left: 0; flex: 1 1 100%; }
+    .sgrid, .news { grid-template-columns: 1fr; }
+    table { font-size: 12.5px; } th, td { padding-left: 2px; padding-right: 2px; }
+    .grid { grid-template-columns: 1fr 1fr; gap: 8px; } .g { padding: 8px 9px; } .g .row { font-size: 13.5px; gap: 6px; } .g .row .sc { font-size: 16px; }
+  }
+  @media (max-width: 380px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero"><div class="ic">&#127954;</div><div><h1>World <em>Juniors</em></h1><div class="sub" id="sub">IIHF World Junior Championship · Edmonton and Red Deer · Dec. 26 to Jan. 5</div></div></div>
+  <div class="bar" id="bar">
+    <button type="button" data-m="news">News</button><button type="button" data-m="scores">Scores</button><button type="button" data-m="standings">Standings</button>
+    <select id="team" aria-label="Pick a team"><option value="">Pick a team…</option></select>
+  </div>
+  <div class="part" id="p-news"></div>
+  <div class="part" id="p-scores"></div>
+  <div class="part" id="p-standings"></div>
+  <div class="upd" id="upd"></div>
+</div>
+<script>
+(function () {
+  var TEAMS = { CAN: ['Canada', 'ca'], USA: ['United States', 'us'], SWE: ['Sweden', 'se'], FIN: ['Finland', 'fi'], CZE: ['Czechia', 'cz'],
+    SUI: ['Switzerland', 'ch'], GER: ['Germany', 'de'], LAT: ['Latvia', 'lv'], SVK: ['Slovakia', 'sk'], NOR: ['Norway', 'no'] };
+  var SLOT = { A5: 'Group A, 5th', B5: 'Group B, 5th', QF: 'To be decided', SF: 'QF winner', LSF: 'Semifinal loser', WSF: 'Semifinal winner' };
+  var WORDS = { CAN: /canad/i, USA: /\bu\.?s\.?a?\b|united states|american|team usa/i, SWE: /swed/i, FIN: /finl|finn/i, CZE: /czech/i, SUI: /swiss|switzerland/i,
+    GER: /german/i, LAT: /latvia/i, SVK: /slovak/i, NOR: /norw/i };
+  var TZ = 'America/Toronto';
+  var qs = new URLSearchParams(location.search);
+  var M = ({ news: 'news', scores: 'scores', standings: 'standings' })[(qs.get('m') || '').toLowerCase()] || 'news';
+  var TEAM = (qs.get('team') || '').toUpperCase(); if (!TEAMS[TEAM]) TEAM = '';
+  var DATA = null, DAY = null;
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  function flag(code) { var i = new Image(); i.className = 'flag'; i.alt = ''; if (TEAMS[code]) i.src = 'https://flagcdn.com/w40/' + TEAMS[code][1] + '.png'; else i.style.visibility = 'hidden'; return i; }
+  function name(code) { return TEAMS[code] ? TEAMS[code][0] : (SLOT[code] || code || 'To be decided'); }
+  function dkey(iso) { return new Date(iso).toLocaleDateString('en-CA', { timeZone: TZ }); }
+  function dlabel(k, long) { var d = new Date(k + 'T12:00:00'); return d.toLocaleDateString('en-US', long ? { weekday: 'long', month: 'short', day: 'numeric' } : { month: 'short', day: 'numeric' }).replace(/\b(Jan|Feb|Aug|Sep|Oct|Nov|Dec) /, '$1. '); }
+  function wk(k) { return new Date(k + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short' }); }
+  function tm(iso) { return new Date(iso).toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }).replace('AM', 'a.m.').replace('PM', 'p.m.').replace(':00 ', ' '); }
+  function state(g) {
+    var s = String(g.status || '').toLowerCase();
+    if (/final|finish|ended|closed|complete|official/.test(s)) return 'fin';
+    if (/live|progress|running|intermission|break|period|started|ongoing/.test(s)) return 'live';
+    if (s === 'scheduled' && new Date(g.dateTime) < new Date() && (g.homeScore || g.guestScore)) return 'live';
+    return 'pre';
+  }
+  function stage(g) { return g.stage === 'Preliminary Round' ? 'Group ' + g.group : g.stage.replace(' Game', ''); }
+  function involves(g, t) { return !t || g.homeTeamCode === t || g.guestTeamCode === t; }
+  function post() { var h = Math.ceil(document.documentElement.scrollHeight); try { parent.postMessage({ pp: 'height', h: h }, '*'); } catch (e) {} }
+
+  // ---------- scores ----------
+  function card(g) {
+    var st = state(g), c = el('div', 'g ' + st + (g.homeTeamCode === 'CAN' || g.guestTeamCode === 'CAN' ? ' can' : ''));
+    var top = el('div', 'top'); top.appendChild(el('span', null, stage(g)));
+    var lab = st === 'fin' ? 'Final' + (g.shootout ? '/SO' : g.overtime ? '/OT' : '') : st === 'live' ? 'Live' + (g.period ? ' · ' + g.period : '') : tm(g.dateTime);
+    top.appendChild(el('span', 'st', lab)); c.appendChild(top);
+    [['homeTeamCode', 'homeScore', 'guestScore'], ['guestTeamCode', 'guestScore', 'homeScore']].forEach(function (k) {
+      var code = g[k[0]], r = el('div', 'row' + (code === 'CAN' ? ' cn' : '') + (st === 'fin' && g[k[1]] < g[k[2]] ? ' lose' : ''));
+      r.appendChild(flag(code)); r.appendChild(el('span', 'nm' + (TEAMS[code] ? '' : ' tbd'), name(code)));
+      if (st !== 'pre') r.appendChild(el('span', 'sc', String(g[k[1]] == null ? '' : g[k[1]])));
+      c.appendChild(r);
+    });
+    c.appendChild(el('div', 'vn', (g.venue || '').replace(' / ', ' · ') + (st === 'pre' ? '' : ' · ' + dlabel(dkey(g.dateTime)))));
+    return c;
+  }
+  function scores() {
+    var p = document.getElementById('p-scores'); p.innerHTML = '';
+    var gs = DATA.games.filter(function (g) { return involves(g, TEAM); });
+    if (TEAM) {   // the team's whole tournament, in order
+      var by = {}; gs.forEach(function (g) { (by[dkey(g.dateTime)] = by[dkey(g.dateTime)] || []).push(g); });
+      p.appendChild(el('div', 'note', name(TEAM) + "'s games. The medal round fills in once the groups are done."));
+      Object.keys(by).sort().forEach(function (k) { var h = el('div', 'dh', dlabel(k, true)); p.appendChild(h); var gr = el('div', 'grid'); by[k].forEach(function (g) { gr.appendChild(card(g)); }); p.appendChild(gr); });
+      return;
+    }
+    var days = []; DATA.games.forEach(function (g) { var k = dkey(g.dateTime); if (days.indexOf(k) < 0) days.push(k); }); days.sort();
+    var today = new Date().toLocaleDateString('en-CA', { timeZone: TZ });
+    if (!DAY) { DAY = days.filter(function (k) { return k >= today; })[0] || days[days.length - 1];
+      var live = DATA.games.filter(function (g) { return state(g) === 'live'; })[0]; if (live) DAY = dkey(live.dateTime); }
+    var bar = el('div', 'days');
+    days.forEach(function (k) {
+      var b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(k === DAY));
+      b.appendChild(el('b', null, k === today ? 'Today' : wk(k))); b.appendChild(el('span', null, dlabel(k)));
+      b.onclick = function () { DAY = k; scores(); post(); }; bar.appendChild(b);
+    });
+    p.appendChild(bar);
+    var list = DATA.games.filter(function (g) { return dkey(g.dateTime) === DAY; });
+    var h = el('div', 'dh', DAY === today ? 'Today' : dlabel(DAY, true)); h.appendChild(el('span', null, list.length + (list.length === 1 ? ' game' : ' games') + ' · Windsor time')); p.appendChild(h);
+    var gr = el('div', 'grid'); list.forEach(function (g) { gr.appendChild(card(g)); }); p.appendChild(gr);
+    setTimeout(function () { var on = bar.querySelector('[aria-pressed="true"]'); if (on) bar.scrollLeft = on.offsetLeft - 8; }, 0);
+  }
+
+  // ---------- standings (worked out from the results: 3 points a win, 2 for an OT/shootout win, 1 for an OT/shootout loss) ----------
+  function table(grp) {
+    var rows = {};
+    DATA.games.forEach(function (g) {
+      if (g.stage !== 'Preliminary Round' || g.group !== grp) return;
+      [g.homeTeamCode, g.guestTeamCode].forEach(function (t) { rows[t] = rows[t] || { t: t, gp: 0, w: 0, otw: 0, otl: 0, l: 0, gf: 0, ga: 0, pts: 0 }; });
+      if (state(g) !== 'fin') return;
+      var x = g.overtime || g.shootout;
+      [[g.homeTeamCode, g.homeScore, g.guestScore], [g.guestTeamCode, g.guestScore, g.homeScore]].forEach(function (s) {
+        var r = rows[s[0]]; r.gp++; r.gf += +s[1]; r.ga += +s[2];
+        if (s[1] > s[2]) { if (x) { r.otw++; r.pts += 2; } else { r.w++; r.pts += 3; } } else { if (x) { r.otl++; r.pts += 1; } else r.l++; }
+      });
+    });
+    return Object.keys(rows).map(function (k) { return rows[k]; }).sort(function (a, b) { return b.pts - a.pts || (b.gf - b.ga) - (a.gf - a.ga) || b.gf - a.gf || name(a.t).localeCompare(name(b.t)); });
+  }
+  function standings() {
+    var p = document.getElementById('p-standings'); p.innerHTML = '';
+    var sg = el('div', 'sgrid');
+    ['A', 'B'].forEach(function (grp) {
+      var b = el('div', 'box'); b.appendChild(el('h3', null, 'Group ' + grp));
+      var t = el('table'), hr = el('tr'); ['Team', 'GP', 'W', 'OTW', 'OTL', 'L', 'GF', 'GA', 'PTS'].forEach(function (x) { hr.appendChild(el('th', null, x)); }); t.appendChild(hr);
+      table(grp).forEach(function (r, i) {
+        var tr = el('tr', (r.t === 'CAN' ? 'cn ' : '') + (r.t === TEAM ? 'pick ' : '') + (i === 3 ? 'cut' : ''));
+        var td = el('td', 'tm'); td.appendChild(flag(r.t)); td.appendChild(el('span', null, name(r.t))); tr.appendChild(td);
+        [r.gp, r.w, r.otw, r.otl, r.l, r.gf, r.ga].forEach(function (v) { tr.appendChild(el('td', null, String(v))); });
+        tr.appendChild(el('td', 'pts', String(r.pts))); t.appendChild(tr);
+      });
+      b.appendChild(t); sg.appendChild(b);
+    });
+    p.appendChild(sg);
+    p.appendChild(el('div', 'note', 'The top four in each group go to the quarterfinals (below the gold line: out). The two fifth-place teams play the relegation game. 3 points for a win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss.'));
+    var med = DATA.games.filter(function (g) { return g.stage !== 'Preliminary Round' && involves(g, TEAM) && (!TEAM || TEAMS[g.homeTeamCode] || TEAMS[g.guestTeamCode]); });
+    if (!TEAM) med = DATA.games.filter(function (g) { return g.stage !== 'Preliminary Round'; });
+    if (med.length) {
+      p.appendChild(el('div', 'dh', 'Medal round'));
+      var gr = el('div', 'grid'); med.forEach(function (g) { gr.appendChild(card(g)); }); p.appendChild(gr);
+    }
+  }
+
+  // ---------- news ----------
+  function ago(iso) { if (!iso) return ''; var m = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000)); return m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' hours ago' : Math.round(m / 1440) + (m < 2880 ? ' day ago' : ' days ago'); }
+  function news() {
+    var p = document.getElementById('p-news'); p.innerHTML = '';
+    var list = (DATA.news || []).filter(function (n) { return !TEAM || WORDS[TEAM].test(n.title); });
+    if (!list.length) { p.appendChild(el('div', 'empty', TEAM ? 'No ' + name(TEAM) + ' headlines right now. Check back soon.' : 'World Juniors headlines are on the way.')); return; }
+    var box = el('div', 'news');
+    list.slice(0, 16).forEach(function (n, i) {
+      var a = el('a', 'n' + (i === 0 ? ' lead' : '')); a.href = n.url; a.target = '_blank'; a.rel = 'noopener';
+      a.appendChild(el('b', null, n.title)); a.appendChild(el('span', null, [n.source, ago(n.time)].filter(Boolean).join(' · ')));
+      box.appendChild(a);
+    });
+    p.appendChild(box);
+  }
+
+  function mode(m) {
+    M = m;
+    [].forEach.call(document.querySelectorAll('#bar button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-m') === m)); });
+    ['news', 'scores', 'standings'].forEach(function (k) { document.getElementById('p-' + k).classList.toggle('on', k === m); });
+    post();
+  }
+  function render() { news(); scores(); standings(); mode(M);
+    if (DATA.updated) document.getElementById('upd').textContent = 'Updated ' + new Date(DATA.updated).toLocaleString('en-US', { timeZone: TZ, month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }).replace('AM', 'a.m.').replace('PM', 'p.m.').replace(/\b(Jan|Feb|Aug|Sep|Oct|Nov|Dec) /, '$1. ') + ' · scores from the IIHF'; }
+  [].forEach.call(document.querySelectorAll('#bar button'), function (b) { b.onclick = function () { mode(b.getAttribute('data-m')); }; });
+  var sel = document.getElementById('team');
+  Object.keys(TEAMS).sort(function (a, b) { return name(a).localeCompare(name(b)); }).forEach(function (k) { var o = el('option', null, name(k)); o.value = k; sel.appendChild(o); });
+  sel.value = TEAM;
+  sel.onchange = function () { TEAM = sel.value; DAY = null; render(); };
+  function load() {
+    fetch('data/wjc.json?v=' + Math.floor(Date.now() / 60000)).then(function (r) { return r.json(); }).then(function (j) { DATA = j; render(); })
+      .catch(function () { if (!DATA) { document.getElementById('p-news').appendChild(el('div', 'empty', 'World Juniors coverage is loading. Check back in a minute.')); mode(M); } });
+  }
+  load(); setInterval(load, 120000);   // fresh scores every two minutes
+  window.addEventListener('resize', post);
+})();
+</script>
+</body>
+</html>

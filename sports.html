@@ -55,6 +55,7 @@
   .tables { margin: 22px 40px 0; }
   /* a league tab */
   .lgpane { margin: 14px 40px 0; }
+  #pane-wjc { margin: 14px 40px 0; } @media (max-width: 700px) { #pane-wjc { margin: 12px 12px 0; } }
   .lgbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 12px; }
   .lgbar button { font: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #cfd8ea; background: #13264d; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 8px 15px; cursor: pointer; }
   .lgbar button[aria-pressed="true"] { background: #fff; color: #0b1a33; border-color: #fff; }
@@ -79,7 +80,7 @@
   /* ?minute=1 (a shared Sports Minute link): the player at the top; everything else blurs while it plays */
   /* a shared link: the shared item comes first and stays sharp; the rest of the Local Hub blurs until a tap */
   /* the Pro Hub's seven tabs: one row on computers (phones: four across, like the Local Hub) */
-  @media (min-width: 561px) { .pro7 .switch { grid-template-columns: repeat(9, 1fr); } }
+  @media (min-width: 561px) { .pro7 .switch { grid-template-columns: repeat(10, 1fr); } }
   @media (max-width: 560px) { .pro7 .switch { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 </style>
 </head>
@@ -88,6 +89,7 @@
     <div class="switch" role="tablist" aria-label="Section">
       <button type="button" role="tab" data-tab="scores">All</button>
       <button type="button" role="tab" data-tab="nhl">NHL</button>
+      <button type="button" role="tab" data-tab="wjc">WJC</button>
       <button type="button" role="tab" data-tab="nfl">NFL</button>
       <button type="button" role="tab" data-tab="nba">NBA</button>
       <button type="button" role="tab" data-tab="mlb">MLB</button>
@@ -108,7 +110,9 @@
   var phone = window.innerWidth < 700;
   // each part: the widgets in it and their heights (desktop, phone)
   var PARTS = {
-    scores:  [],   // Scores: the Pro Sports Guide (our teams' games today, latest scores, coming up) right under the tabs
+    scores:  [],
+    // Dec. 24, 2026: the World Juniors (Dec. 26 to Jan. 5): News | Scores | Standings, pick a team
+    wjc:     [['wjc.html', 1300, 1700, '']],   // Scores: the Pro Sports Guide (our teams' games today, latest scores, coming up) right under the tabs
   };
   // each league has its own section, like the Local Hub's: pick your team, headlines, top stories and leaders, then its scores and standings
   var LGS = ['nhl', 'nfl', 'nba', 'mlb', 'cfl', 'pwhl'];
@@ -253,11 +257,11 @@
     });
   });
   // share button: shares whichever section is showing (its own link opens the page on that section)
-  var NAMES = { scores: 'the National Sports Guide',
+  var NAMES = { scores: 'the National Sports Guide', wjc: 'World Juniors coverage',
     nhl: 'the NHL Hub', nfl: 'the NFL Hub', nba: 'the NBA Hub', mlb: 'the MLB Hub', cfl: 'the CFL Hub', pwhl: 'the PWHL Hub', ncaaf: 'the NCAA Football Hub', ncaam: 'the NCAA Basketball Hub' };
   var current = 'scores';
   if (window.PPShare) {
-    var sb = PPShare.button(function () { return { title: NAMES[current].replace(/^the /, 'The '), url: LGS.indexOf(current) >= 0 ? 'https://www.powerplaywindsor.com/local-sports?tab=' + current : PPShare.link(current === 'scores' ? 'pro' : 'pro-' + current), text: 'Check out ' + NAMES[current] + ' on Powerplay Windsor' }; });
+    var sb = PPShare.button(function () { return { title: NAMES[current].replace(/^the /, 'The '), url: (LGS.indexOf(current) >= 0 || current === 'wjc') ? 'https://www.powerplaywindsor.com/local-sports?tab=' + current : PPShare.link(current === 'scores' ? 'pro' : 'pro-' + current), text: 'Check out ' + NAMES[current] + ' on Powerplay Windsor' }; });
     sb.classList.add('sharebtn'); document.getElementById('top').appendChild(sb);
   }
   [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.onclick = function () { show(b.getAttribute('data-tab')); }; });
