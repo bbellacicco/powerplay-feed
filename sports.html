@@ -15,7 +15,7 @@
                                the league's leaders, then its scores, games coming up and standings
   ?tab=scores|nhl|nfl|nba|mlb|cfl|pwhl   open on that tab (old ?tab=network, upcoming and updates links open Scores; ?league=nhl opens the NHL tab)
   ?tab=nhl&team=det   that team's page
-  ?m=scores|news|standings   which part of the tab opens (default: Scores)
+  ?m=scores|news|standings   which part of the tab opens (default: News)
   Each widget sizes itself to fit (nothing scrolls inside the page, which traps the finger on iPhones).
 -->
 <style>
@@ -97,7 +97,7 @@
       <button type="button" role="tab" data-tab="ncaam">NCAA BB</button>
     </div>
   </div>
-  <div class="allbar lgbar" id="allbar"><button type="button" data-m="scores" aria-pressed="true">Scores</button><button type="button" data-m="news" aria-pressed="false">News</button><button type="button" data-m="tables" aria-pressed="false">Standings &amp; Stats</button></div>
+  <div class="allbar lgbar" id="allbar"><button type="button" data-m="news" aria-pressed="true">News</button><button type="button" data-m="scores" aria-pressed="false">Scores</button><button type="button" data-m="tables" aria-pressed="false">Standings &amp; Stats</button></div>
   <div class="guide" id="guide"></div>
   <div class="tables" id="tables" hidden></div>
   <div id="panes"></div>
@@ -166,11 +166,11 @@
     var pane = document.createElement('div'); pane.className = 'pane lgpane'; pane.id = 'pane-' + lg;
     var bar = document.createElement('div'); bar.className = 'lgbar';
     var bNews = document.createElement('button'), bSc = document.createElement('button'), bTab = document.createElement('button');
-    // Dec. 24, 2026: every league reads the same way: Scores | News | Standings & Stats, and a drop-down to pick a team
+    // Dec. 24, 2026: every league reads the same way: News | Scores | Standings & Stats (opens on News), and a drop-down to pick a team
     bNews.type = bSc.type = bTab.type = 'button'; bNews.textContent = 'News'; bSc.textContent = 'Scores'; bTab.textContent = 'Standings & Stats';
     var sel = document.createElement('select'); sel.className = 'lgsel'; sel.setAttribute('aria-label', 'Pick a team');
     var o0 = document.createElement('option'); o0.value = ''; o0.textContent = 'Pick a team…'; sel.appendChild(o0);
-    bar.appendChild(bSc); bar.appendChild(bNews); bar.appendChild(bTab); bar.appendChild(sel); pane.appendChild(bar);
+    bar.appendChild(bNews); bar.appendChild(bSc); bar.appendChild(bTab); bar.appendChild(sel); pane.appendChild(bar);
     var g = document.createElement('div'); g.className = 'lgguide'; pane.appendChild(g);
     var tw = document.createElement('div'); tw.className = 'lgtables'; tw.hidden = true;
     var f = document.createElement('iframe'); f.scrolling = 'no'; f.title = LGNAME[lg] + ' standings, stats and teams';
@@ -191,7 +191,7 @@
       try { f.contentWindow.postMessage({ pp: 'team', i: +sel.value }, '*'); } catch (e) {}
       mode('team'); bTab.setAttribute('aria-pressed', 'false');
     };
-    mode(TEAM && lg === startTab ? 'team' : (M0 && lg === startTab ? M0 : 'scores'));
+    mode(TEAM && lg === startTab ? 'team' : (M0 && lg === startTab ? M0 : 'news'));
     var go = function () { if (window.PPGuide) PPGuide.render(g, { target: '_top', mode: 'pro', league: lg }); else setTimeout(go, 300); };
     go();
     return pane;
@@ -224,7 +224,7 @@
     allM = m;
     [].forEach.call(document.querySelectorAll('#allbar button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-m') === m)); });
   }
-  var allM = M0 || 'scores';
+  var allM = M0 || 'news';
   // (no longer shown) Standings | Stats for any league, one league at a time
   var tablesBuilt = false;
   function buildTables() {
