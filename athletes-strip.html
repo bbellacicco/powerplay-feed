@@ -33,6 +33,8 @@
   .card::after { content: "View profile"; position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 8px 6px; font-size: 11px; font-weight: 800; color: #fff;
     background: linear-gradient(transparent, rgba(11,26,51,.92)); text-align: left; }
   .card > .pps-btn.mini { position: absolute; right: 5px; top: 5px; z-index: 3; padding: 4px 7px; font-size: 10.5px; background: rgba(11,26,51,.82); border-color: rgba(255,255,255,.35); }
+  .cell { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 6px; scroll-snap-align: start; }
+  .cell > .pps-btn.mini { padding: 4px 9px; font-size: 10.5px; }
   .fsbar .acts { display: flex; gap: 8px; align-items: center; }
   #fsshare .pps-btn { background: var(--accent); color: #0b1a33; border-color: var(--accent); padding: 7px 12px 7px 10px; font-size: 13px; }
   .tile { flex: 0 0 auto; width: 140px; aspect-ratio: 3 / 4; border-radius: 8px; border: 2px dashed var(--line); background: var(--panel); color: var(--accent);
@@ -135,12 +137,13 @@
         img.onerror = function () { if (img.src !== full(p.img)) img.src = full(p.img); };
         c.appendChild(img);
         c.onclick = function () { enlarge(i, all); };
+        // Share sits under the profile, not on it (Dec. 23, 2026)
+        var cell = document.createElement('div'); cell.className = 'cell'; cell.appendChild(c);
         if (window.PPShare) {
           var sb = PPShare.button(function () { return shareData(p); });
-          sb.classList.add('mini'); sb.addEventListener('click', function (e) { e.stopPropagation(); });
-          c.appendChild(sb);
+          sb.classList.add('mini'); cell.appendChild(sb);
         }
-        box.appendChild(c);
+        box.appendChild(cell);
       });
       // the "More" tile: the rest are on the Athlete Profiles page
       if (all.length > list.length) {
