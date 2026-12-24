@@ -261,7 +261,7 @@
     nhl: 'the NHL Hub', nfl: 'the NFL Hub', nba: 'the NBA Hub', mlb: 'the MLB Hub', cfl: 'the CFL Hub', pwhl: 'the PWHL Hub', ncaaf: 'the NCAA Football Hub', ncaam: 'the NCAA Basketball Hub' };
   var current = 'scores';
   if (window.PPShare) {
-    var sb = PPShare.button(function () { return { title: NAMES[current].replace(/^the /, 'The '), url: (LGS.indexOf(current) >= 0 || current === 'wjc') ? 'https://www.powerplaywindsor.com/local-sports?tab=' + current : PPShare.link(current === 'scores' ? 'pro' : 'pro-' + current), text: 'Check out ' + NAMES[current] + ' on Powerplay Windsor' }; });
+    var sb = PPShare.button(function () { return { title: NAMES[current].replace(/^the /, 'The '), url: current === 'wjc' ? 'https://www.powerplaywindsor.com/local-sports?tab=nhl&team=wjc' : LGS.indexOf(current) >= 0 ? 'https://www.powerplaywindsor.com/local-sports?tab=' + current : PPShare.link(current === 'scores' ? 'pro' : 'pro-' + current), text: 'Check out ' + NAMES[current] + ' on Powerplay Windsor' }; });
     sb.classList.add('sharebtn'); document.getElementById('top').appendChild(sb);
   }
   [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.onclick = function () { show(b.getAttribute('data-tab')); }; });
@@ -276,6 +276,7 @@
   try { var h = JSON.parse(localStorage.getItem('pp-tab') || 'null'); if (h && /^pro/.test(h.tab)) { localStorage.removeItem('pp-tab'); if (!start && Date.now() - h.t < 120000) start = h.tab.replace(/^pro-?/, '') || 'scores'; } } catch (e) {}
   var oldLg = (new URLSearchParams(location.search).get('league') || '').toLowerCase();   // older links: ?league=nhl
   if (LGS.indexOf(oldLg) >= 0 && (!start || start === 'scores')) start = oldLg;
+  if (TEAM === 'wjc') { start = 'wjc'; TEAM = ''; }   // World Juniors share links (Wix only passes known tabs, so the link says ?tab=nhl&team=wjc)
   var startTab = PARTS[start] ? start : 'scores';
   show(startTab);
 })();
