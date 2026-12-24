@@ -97,8 +97,9 @@
       <button type="button" role="tab" data-tab="ncaam">NCAA BB</button>
     </div>
   </div>
-  <div class="allbar lgbar" id="allbar"><button type="button" data-m="scores" aria-pressed="true">Scores</button><button type="button" data-m="news" aria-pressed="false">News</button></div>
+  <div class="allbar lgbar" id="allbar"><button type="button" data-m="scores" aria-pressed="true">Scores</button><button type="button" data-m="news" aria-pressed="false">News</button><button type="button" data-m="tables" aria-pressed="false">Standings &amp; Stats</button></div>
   <div class="guide" id="guide"></div>
+  <div class="tables" id="tables" hidden></div>
   <div id="panes"></div>
 <script>
 (function () {
@@ -153,6 +154,8 @@
     document.getElementById('guide').style.display = tab === 'scores' ? '' : 'none';   // the Pro Sports Guide is the Scores section
     document.getElementById('allbar').style.display = tab === 'scores' ? '' : 'none';
     current = tab;
+    if (tab === 'scores') allMode(allM); else { document.getElementById('tables').hidden = true; document.getElementById('guide').hidden = false; }
+    current = tab;
     [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === tab)); });
     try { history.replaceState(null, '', '?tab=' + tab); } catch (e) {}
   }
@@ -163,8 +166,8 @@
     var pane = document.createElement('div'); pane.className = 'pane lgpane'; pane.id = 'pane-' + lg;
     var bar = document.createElement('div'); bar.className = 'lgbar';
     var bNews = document.createElement('button'), bSc = document.createElement('button'), bTab = document.createElement('button');
-    // Dec. 24, 2026: every league reads the same way: Scores | News | Standings, and a drop-down to pick a team
-    bNews.type = bSc.type = bTab.type = 'button'; bNews.textContent = 'News'; bSc.textContent = 'Scores'; bTab.textContent = 'Standings';
+    // Dec. 24, 2026: every league reads the same way: Scores | News | Standings & Stats, and a drop-down to pick a team
+    bNews.type = bSc.type = bTab.type = 'button'; bNews.textContent = 'News'; bSc.textContent = 'Scores'; bTab.textContent = 'Standings & Stats';
     var sel = document.createElement('select'); sel.className = 'lgsel'; sel.setAttribute('aria-label', 'Pick a team');
     var o0 = document.createElement('option'); o0.value = ''; o0.textContent = 'Pick a team…'; sel.appendChild(o0);
     bar.appendChild(bSc); bar.appendChild(bNews); bar.appendChild(bTab); bar.appendChild(sel); pane.appendChild(bar);
@@ -209,18 +212,24 @@
   [].forEach.call(document.querySelectorAll('#allbar button'), function (b) {
     b.onclick = function () {
       var m = b.getAttribute('data-m');
-      document.getElementById('guide').classList.toggle('showscores', m === 'scores');
-      [].forEach.call(document.querySelectorAll('#allbar button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      allMode(m);
     };
   });
-  (function () { var m = M0 === 'news' ? 'news' : 'scores'; document.getElementById('guide').classList.toggle('showscores', m === 'scores');
-    [].forEach.call(document.querySelectorAll('#allbar button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-m') === m)); }); })();
+  // All: Scores | News | Standings (standings: pick a league)
+  function allMode(m) {
+    var g = document.getElementById('guide'), t = document.getElementById('tables');
+    g.classList.toggle('showscores', m === 'scores');
+    g.hidden = m === 'tables'; t.hidden = m !== 'tables' || current !== 'scores';
+    if (m === 'tables') buildTables();
+    allM = m;
+    [].forEach.call(document.querySelectorAll('#allbar button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-m') === m)); });
+  }
+  var allM = M0 || 'scores';
   // (no longer shown) Standings | Stats for any league, one league at a time
   var tablesBuilt = false;
   function buildTables() {
     if (tablesBuilt) return; tablesBuilt = true;
     var t = document.getElementById('tables'); t.innerHTML = '';
-    var h = document.createElement('h2'); h.textContent = 'Standings & stats'; t.appendChild(h);
     var bar = document.createElement('div'); bar.className = 'lgs'; t.appendChild(bar);
     var f = document.createElement('iframe'); f.scrolling = 'no'; f.title = 'Standings and stats'; f.style.height = (phone ? 1400 : 1000) + 'px'; t.appendChild(f);
     var NM = { nhl: 'NHL', nfl: 'NFL', nba: 'NBA', mlb: 'MLB', cfl: 'CFL', pwhl: 'PWHL', ncaaf: 'NCAA FB', ncaam: 'NCAA BB' };
