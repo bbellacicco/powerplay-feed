@@ -18,7 +18,10 @@
     padding: calc(8px + env(safe-area-inset-top)) 10px 8px; background: linear-gradient(rgba(0,0,0,.75), transparent); }
   .bar button { background: rgba(11,26,51,.9); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; font: inherit; font-weight: 700; padding: 8px 14px; cursor: pointer; }
   .pos { color: #cfd8ea; font-size: 13px; }
-  .stage { position: fixed; left: 0; right: 0; top: calc(58px + env(safe-area-inset-top)); bottom: calc(66px + env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: center; touch-action: pan-y pinch-zoom; }
+  .stage { position: fixed; left: 0; right: 0; top: calc(58px + env(safe-area-inset-top)); bottom: calc(66px + env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: center; touch-action: pan-y pinch-zoom; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  /* Dec. 23, 2026: tall 2027 profiles fill the width and scroll, so the words stay big enough to read on a phone */
+  .stage.tall { align-items: flex-start; }
+  .stage.tall img { width: min(100vw, 620px); max-height: none; }
   .stage img { max-width: 100vw; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block; user-select: none; -webkit-user-drag: none; }
   /* the arrows sit in their own bar under the profile, never on top of it (Dec. 2026) */
   .foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; justify-content: center; gap: 22px;
@@ -33,7 +36,7 @@
 </head>
 <body>
   <div class="bar"><button type="button" id="back">&larr; Back</button><span class="r"><span id="pshare"></span></span></div>
-  <div class="stage" id="stage"><img id="big" alt="Athlete profile"></div>
+  <div class="stage tall" id="stage"><img id="big" alt="Athlete profile"></div>
   <div class="foot"><button class="nav prev" type="button" id="prev" aria-label="Previous profile">&#8249;</button><span class="pos" id="pos"></span><button class="nav next" type="button" id="next" aria-label="Next profile">&#8250;</button></div>
   <div class="msg" id="msg">Loading…</div>
 <script>
@@ -48,7 +51,7 @@
   function show(n) {
     if (!list.length) return;
     cur = (n + list.length) % list.length;
-    big.src = large(list[cur].img);
+    big.src = large(list[cur].img); document.getElementById('stage').scrollTop = 0;
     big.onerror = function () { if (big.src !== full(list[cur].img)) big.src = full(list[cur].img); };
     document.getElementById('pos').textContent = (cur + 1) + ' of ' + list.length;
     try { history.replaceState(null, '', '?i=' + cur + (qs.get('back') ? '&back=' + encodeURIComponent(BACK) : '')); } catch (e) {}

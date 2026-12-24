@@ -334,7 +334,9 @@
   .fsv { display: none; position: fixed; inset: 0; background: #000; z-index: 20; align-items: center; justify-content: center; }
   .fsv.on { display: flex; }
   .fsv { flex-direction: column; }
-  .fsv img { max-width: 100vw; max-height: calc(100vh - 130px); object-fit: contain; }
+  .fsv img { width: min(100vw, 620px); max-width: 100vw; height: auto; flex: none; }
+  .fsv:not(.pop) { justify-content: flex-start; overflow-y: auto; padding-top: 56px; }   /* tall profiles scroll: readable on phones */
+  .fsv:not(.pop) .bar { position: fixed; }
   /* Dec. 23, 2026: the arrows sit in a bar under the profile, never on it */
   .fsv .fsfoot { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 10px 0; color: #cfd8ea; font-weight: 700; font-size: 13px; }
   .fsv .fsfoot #fspos { min-width: 64px; text-align: center; }
