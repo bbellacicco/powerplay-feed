@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:02:25-05:00",
+ "updated": "2026-12-23T22:17:27-05:00",
  "today": "2026-12-23",
  "range": [
   "2026-12-20",
@@ -1003,15 +1003,15 @@
   {
    "league": "pwhl",
    "start": "2026-12-23T22:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Seattle Torrent",
    "away": "Boston Fleet",
    "home_abbr": "SEA",
    "away_abbr": "BOS",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Climate Pledge Arena | Seattle",
-   "note": "",
+   "note": "13:45 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/392"
   },
@@ -3621,6 +3621,18 @@
       "strk": "W2"
      },
      {
+      "name": "Newmarket Hurricanes",
+      "abbr": "NMH",
+      "gp": 36,
+      "w": 22,
+      "l": 11,
+      "otl": 3,
+      "pts": 47,
+      "gf": 114,
+      "ga": 93,
+      "strk": "W3"
+     },
+     {
       "name": "Wellington Dukes",
       "abbr": "WEL",
       "gp": 36,
@@ -3631,18 +3643,6 @@
       "gf": 145,
       "ga": 109,
       "strk": "W1"
-     },
-     {
-      "name": "Newmarket Hurricanes",
-      "abbr": "NMH",
-      "gp": 35,
-      "w": 21,
-      "l": 11,
-      "otl": 3,
-      "pts": 45,
-      "gf": 114,
-      "ga": 93,
-      "strk": "W2"
      },
      {
       "name": "Stouffville Spirit",
@@ -3844,14 +3844,14 @@
      {
       "name": "Mississauga Chargers",
       "abbr": "MIS",
-      "gp": 36,
+      "gp": 37,
       "w": 11,
-      "l": 22,
+      "l": 23,
       "otl": 3,
       "pts": 25,
       "gf": 102,
       "ga": 184,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Georgetown Raiders",
