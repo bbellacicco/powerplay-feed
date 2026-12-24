@@ -309,6 +309,11 @@
   .fside iframe.miniscores { display: block; width: 100%; height: 62px; border: 0; flex: none; margin-top: -8px; background: transparent; grid-column: 1 / -1; }
   .fside.hasheads { grid-template-rows: minmax(0, 1fr) auto auto; }
   @media (min-width: 701px) { .fside.hasheads .heads > a:nth-of-type(n+4) { display: none; } }   /* room for the score strip: three headlines beside the big box */
+  .ov .ovfoot { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+  .ov .ovfoot .kick { margin: 0; }
+  .ov .ovfoot > .pps-btn.topshare.low { margin-top: 0 !important; }
+  .ov .ovfoot > .pps-btn.topshare.low { position: static !important; display: inline-flex; padding: 4px 10px; font-size: 11.5px; background: rgba(11,26,51,.55); border-color: rgba(255,255,255,.35); }
+  .ov .ovfoot > .pps-btn.topshare.low:hover { border-color: var(--accent); color: var(--accent); }
   .ov > .pps-btn.topshare.low { position: static !important; display: inline-flex; margin-top: 10px; padding: 4px 10px; font-size: 11.5px; background: rgba(11,26,51,.55); border-color: rgba(255,255,255,.35); }
   .ov > .pps-btn.topshare.low:hover { border-color: var(--accent); color: var(--accent); }
   .big > .pps-btn.topshare { position: absolute; right: 12px; top: 12px; z-index: 5; padding: 7px 12px; font-size: 12.5px; background: rgba(11,26,51,.85); border-color: rgba(255,255,255,.4); }
@@ -969,7 +974,14 @@ document.addEventListener('load', function (e) {
       big.appendChild(ov);
     }
     // Dec. 23, 2026: a top box's Share sits low, under its headline, never on the picture
-    function lowShare(box, b) { var ov = box.querySelector('.ov'); b.classList.add('low'); (ov || box).appendChild(b); }
+    function lowShare(box, b) {
+      var ov = box.querySelector('.ov'); b.classList.add('low');
+      if (!ov) { box.appendChild(b); return; }
+      // Dec. 23, 2026: the section label (HIGH SCHOOL, OHL...) sits at the bottom, right before Share, not above the headline
+      var foot = el('div', 'ovfoot'), k = ov.querySelector(':scope > .kick');
+      if (k) foot.appendChild(k);
+      foot.appendChild(b); ov.appendChild(foot);
+    }
     // share buttons on the top boxes: through a powerplaywindsor.com address (story landing, slideshow page or the video in the Network)
     function feedShare(f) {
       if (!window.PPShare) return null;
