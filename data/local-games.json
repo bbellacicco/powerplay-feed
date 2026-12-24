@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:47:25-05:00",
+ "updated": "2026-12-23T22:02:25-05:00",
  "today": "2026-12-23",
  "range": [
   "2026-12-20",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -1002,21 +1002,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-23T19:00:00-05:00",
-   "status": "live",
-   "home": "Ottawa Charge",
-   "away": "Detroit Clutch",
-   "home_abbr": "OTT",
-   "away_abbr": "DET",
-   "our_score": 3,
-   "opp_score": 3,
-   "location": "Canadian Tire Centre | Ottawa",
-   "note": "01:55 1st OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/391"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-23T22:00:00-05:00",
    "status": "upcoming",
    "home": "Seattle Torrent",
@@ -1029,6 +1014,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/392"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-23T19:00:00-05:00",
+   "status": "live",
+   "home": "Ottawa Charge",
+   "away": "Detroit Clutch",
+   "home_abbr": "OTT",
+   "away_abbr": "DET",
+   "our_score": 3,
+   "opp_score": 4,
+   "location": "Canadian Tire Centre | Ottawa",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/391"
   },
   {
    "league": "pwhl",
@@ -2115,6 +2115,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Brooke Henderson, Motor City fall to New York in inaugural WTGL final",
+   "summary": "",
+   "published": "2026-12-23T21:47-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/10/brooke.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Golf",
+   "url": "https://www.sportsnet.ca/lpga/article/brooke-henderson-motor-city-fall-to-new-york-in-inaugural-wtgl-final/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Illness going around Broncos locker room as Bills game looms, Payton says",
    "summary": "",
@@ -2128,6 +2141,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Canada’s Dort scores season-high 27 in Hawks’ win over Pistons",
+   "summary": "Lu Dort scored a season-high 27 points and the Atlanta Hawks dominated the Detroit Pistons 129-102 on Wednesday night while shooting a season-high 59.5 per cent from the floor and 48.3 per cent from three-point range.",
+   "published": "2026-12-23T21:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/canadas-dort-scores-season-high-27-in-hawks-win-over-pistons/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Sophie Jovanovic becomes first female goalie to play in Ontario Junior Hockey League",
    "summary": "",
@@ -2138,32 +2164,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/juniors/article/sophie-jovanovic-becomes-first-female-goalie-to-play-in-ontario-junior-hockey-league/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Rams’ Davante Adams to remain out vs. Seahawks",
-   "summary": "",
-   "published": "2026-12-23T17:47-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/davante-adams.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/rams-davante-adams-to-remain-out-vs-seahawks/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "cfl",
-   "headline": "Grey Cup MVP Cody Fajardo signs one-year extension with Elks",
-   "summary": "",
-   "published": "2026-12-23T01:10-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177227287.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/cfl/article/report-grey-cup-mvp-cody-fajardo-signs-one-year-extension-with-elks/",
    "source": "Sportsnet"
   },
   {
@@ -2311,6 +2311,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Rams’ Davante Adams to remain out vs. Seahawks",
+   "summary": "",
+   "published": "2026-12-23T17:47-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/davante-adams.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/rams-davante-adams-to-remain-out-vs-seahawks/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
    "headline": "Eagles place Saquon Barkley on season-ending injured reserve",
    "summary": "",
    "published": "2026-12-23T16:27-05:00",
@@ -2333,6 +2346,19 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/maxx-crosby-turned-his-battle-with-addiction-into-a-mission-to-help-others/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "cfl",
+   "headline": "Grey Cup MVP Cody Fajardo signs one-year extension with Elks",
+   "summary": "",
+   "published": "2026-12-23T01:10-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177227287.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/cfl/article/report-grey-cup-mvp-cody-fajardo-signs-one-year-extension-with-elks/",
    "source": "Sportsnet"
   },
   {
@@ -2465,19 +2491,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/how-the-protect-college-sports-act-could-impact-pwhl/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Australian tennis player banned for using, trafficking doping substances",
-   "summary": "Australian tennis player Dayne Kelly was banned Wednesday for four years for using and trafficking doping substances, with a further two years deferred because he cooperated with a separate ongoing case.",
-   "published": "2026-12-23T11:49-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/Untitled-design-2026-07-15T120055.359.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Tennis",
-   "url": "https://www.sportsnet.ca/tennis/article/australian-tennis-player-banned-for-using-trafficking-doping-substances/",
    "source": "Sportsnet"
   },
   {
@@ -3627,7 +3640,7 @@
       "l": 11,
       "otl": 3,
       "pts": 45,
-      "gf": 113,
+      "gf": 114,
       "ga": 93,
       "strk": "W2"
      },
@@ -3837,7 +3850,7 @@
       "otl": 3,
       "pts": 25,
       "gf": 102,
-      "ga": 183,
+      "ga": 184,
       "strk": "L1"
      },
      {
@@ -4239,7 +4252,7 @@
       "l": 2,
       "otl": 1,
       "pts": 5,
-      "gf": 13,
+      "gf": 14,
       "ga": 16,
       "strk": "1L"
      },
@@ -4293,7 +4306,7 @@
       "otl": 1,
       "pts": 7,
       "gf": 12,
-      "ga": 11,
+      "ga": 12,
       "strk": "2W"
      },
      {
