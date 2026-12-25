@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T23:37:22-05:00",
- "today": "2026-12-24",
+ "updated": "2026-12-25T00:07:43-05:00",
+ "today": "2026-12-25",
  "range": [
-  "2026-12-21",
-  "2026-12-27"
+  "2026-12-22",
+  "2026-12-28"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "cfl_standings": {
    "ok": true,
@@ -148,9 +148,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960952?configuration=45"
    },
    "club": "Essex 73's"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "lancers-6372",
    "team": "lancers",
@@ -166,7 +164,9 @@
    "result": null,
    "note": "",
    "links": {}
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "lancers-6131",
    "team": "lancers",
@@ -495,6 +495,25 @@
    "links": {}
   },
   {
+   "id": "lancers-6210",
+   "team": "lancers",
+   "sport": "Women's Basketball",
+   "start": "2027-01-08T18:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "McMaster Marauders",
+   "location": "Toldo Lancer Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=171",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
    "id": "lancers-6252",
    "team": "lancers",
    "sport": "Women's Volleyball",
@@ -503,6 +522,62 @@
    "home_away": "A",
    "opponent": "Lakehead Thunderwolves",
    "location": "Thunder Bay, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "junior-gs2961011",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-08T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Essex 73's",
+   "location": "Atlas Tube Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961011?configuration=45"
+   },
+   "club": "Lakeshore Canadiens"
+  },
+  {
+   "id": "spitfires-ohl29386",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2027-01-08T19:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Sudbury Wolves",
+   "location": "Sudbury Community Arena, Sudbury",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://mpv.tickets.com/schedule/?agency=SUDV_PLAGENCY_MPV&orgid=46229#/?event=WOLVES&view=list&includePackages=false",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29386/"
+   }
+  },
+  {
+   "id": "lancers-6272",
+   "team": "lancers",
+   "sport": "Men's Volleyball",
+   "start": "2027-01-08T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Nipissing Lakers",
+   "location": "North Bay, ON",
    "status": "upcoming",
    "our_score": null,
    "opp_score": null,
@@ -529,6 +604,63 @@
    "links": {
     "watch": "https://oua.tv/?school=Windsor"
    }
+  },
+  {
+   "id": "lancers-6352",
+   "team": "lancers",
+   "sport": "Men's Hockey",
+   "start": "2027-01-08T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Toronto Varsity Blues",
+   "location": "Adie Knox Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=173",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "junior-ojhl16830",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2027-01-08T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Burlington Cougars",
+   "location": "Central Arena, Burlington, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16830"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
+   "id": "junior-gojhl15837",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-08T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Listowel Cyclones",
+   "location": "Steve Kerr M.C., Listowel, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15837"
+   },
+   "club": "LaSalle Vipers"
   },
   {
    "id": "lancers-6232",
@@ -1024,9 +1156,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/397"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-28T19:00:00-05:00",
@@ -1041,7 +1171,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/398"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-29T19:00:00-05:00",
@@ -1251,6 +1383,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/412"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-08T22:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "Ottawa Charge",
+   "home_abbr": "SEA",
+   "away_abbr": "OTT",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/413"
   }
  ],
  "pro_news": [
