@@ -20,6 +20,10 @@
   .ad { position: relative; flex: 1; min-width: 0; border-radius: 8px; overflow: hidden; text-decoration: none; display: flex; align-items: center; justify-content: center; }
   .ad img { width: 100%; height: 100%; object-fit: contain; display: block; }   /* the whole ad always shows; the box takes the ad's own background colour around it */
   .ad .tag { position: absolute; top: 3px; right: 5px; font-size: 8px; font-weight: 700; letter-spacing: .1em; color: rgba(255,255,255,.75); text-transform: uppercase; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+  .ad .badge { position: absolute; top: 6px; right: 8px; z-index: 3; font: 800 11px/1 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+    color: #fff; background: #c8102e; padding: 5px 10px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0,0,0,.3), 0 0 0 2px #fff; animation: badgepulse 1.6s ease-in-out infinite; }
+  @keyframes badgepulse { 50% { transform: scale(1.06); } }
+  .ad .tag.low { top: auto; bottom: 3px; }
   .open { background: #0b1a33; border: 1.5px dashed rgba(232,176,33,.75); flex-direction: column; gap: 2px; color: #f2f5fb; text-align: center; padding: 0 8px; }
   .open b { font: 400 24px/1 'Bebas Neue', Impact, sans-serif; letter-spacing: .05em; }
   .open b em { font-style: normal; color: #e8b021; }
@@ -52,7 +56,7 @@
   @media (max-width: 560px) {   /* phones: the two boxes stack, one on top of the other */
     .row { flex-direction: column; gap: 6px; padding: 2px; }
     .ad { flex: 1; min-height: 0; }
-    .open b { font-size: 20px; } .open span { font-size: 10px; } .open.holiday .hh { font-size: 24px; } .open.holiday .from { font-size: 8px; } .open.holiday .pill { font-size: 9px; padding: 3px 8px; margin-top: 3px; } .holly { font-size: 20px; bottom: 4px; } .holly.l { left: 6px; } .holly.r { right: 6px; } .sleigh { width: 110px; height: 20px; top: 14px; }
+    .open b { font-size: 20px; } .open span { font-size: 10px; } .open.holiday .hh { font-size: 24px; } .open.holiday .from { font-size: 8px; } .open.holiday .pill { font-size: 9px; padding: 3px 8px; margin-top: 3px; } .holly { font-size: 20px; bottom: 4px; } .holly.l { left: 6px; } .holly.r { right: 6px; } .ad .badge { font-size: 9.5px; padding: 4px 8px; top: 5px; right: 6px; } .sleigh { width: 110px; height: 20px; top: 14px; }
   }
 </style>
 </head>
@@ -69,6 +73,9 @@
       a.href = s.url || '#'; if (!s.url) a.removeAttribute('href'); if (/powerplaywindsor\.com/.test(s.url || '')) a.target = '_top';
       if (s.bg) a.style.background = s.bg; var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = /^https?:/.test(s.image) ? s.image : REPO + s.image; a.appendChild(im);
       var t = el('span', 'tag'); t.textContent = 'Ad'; a.appendChild(t);
+      // a short-term note on the ad (data/ads.json: "badge": "...", "badgeUntil": "YYYY-MM-DD", Windsor date)
+      var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
+      if (s.badge && (!s.badgeUntil || today <= s.badgeUntil)) { var bd = el('span', 'badge'); bd.textContent = s.badge; a.appendChild(bd); t.classList.add('low'); }
     } else if (s && s.holiday && (!s.until || new Date().toISOString().slice(0, 10) <= s.until)) {
       // the open slot, dressed for the holidays (data/ads.json: "holiday": true, "until": "YYYY-MM-DD")
       a.className = 'ad open holiday'; a.href = MAIL; a.target = '_top';
