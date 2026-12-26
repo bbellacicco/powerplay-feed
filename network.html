@@ -23,6 +23,7 @@
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
   .wrap { max-width: 1200px; margin: 0 auto; padding: 14px 14px 22px; }
+  @media (min-width: 701px) { .wrap { padding-left: 40px; padding-right: 40px; } .chips { margin-left: -40px; margin-right: -40px; padding-left: 40px; padding-right: 40px; } }   /* Dec. 26, 2026: the same 40px edges as every Local Hub section */
   header { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
   h1 { font-family: 'Graduate', 'Rockwell', Georgia, serif; font-weight: 400; font-size: 22px; -webkit-text-stroke: .8px currentColor; paint-order: stroke fill;
     letter-spacing: .03em; text-transform: uppercase; margin: 0; line-height: 1.1; }
