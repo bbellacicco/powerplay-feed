@@ -52,11 +52,28 @@
   .sleigh { position: absolute; z-index: 1; top: 13px; left: 0; width: 112px; height: 20px; pointer-events: none; filter: drop-shadow(0 0 4px rgba(255,233,176,.55));
     animation: fly 11s linear infinite; }
   @keyframes fly { 0% { left: 102%; transform: translateY(6px); } 25% { transform: translateY(0); } 50% { transform: translateY(7px); } 75% { transform: translateY(1px); } 100% { left: -160px; transform: translateY(6px); } }
+  /* Dec. 26, 2026: the open slot dressed for the new year (data/ads.json: "newyear": true, "until": "YYYY-MM-DD") */
+  .open.ny { position: relative; overflow: hidden; gap: 1px; padding-top: 4px; border: 2px solid #e8b021;
+    background: radial-gradient(ellipse at 50% 130%, #2a4a8a 0%, rgba(42,74,138,0) 60%), linear-gradient(170deg, #0a1430 0%, #050a1c 100%); }
+  .open.ny:hover { border-style: solid; background: radial-gradient(ellipse at 50% 130%, #34589f 0%, rgba(42,74,138,0) 60%), linear-gradient(170deg, #0d1a3d 0%, #070e26 100%); }
+  .open.ny .nyk { position: relative; z-index: 2; font: 800 10px/1 system-ui, sans-serif; letter-spacing: .28em; text-transform: uppercase; color: #ffe9b0; }
+  .open.ny .hh { position: relative; z-index: 2; font: 400 34px/1 'Bebas Neue', Impact, sans-serif; letter-spacing: .05em; color: #fff; text-shadow: 0 2px 0 rgba(0,0,0,.35), 0 0 18px rgba(255,210,63,.35); }
+  .open.ny .hh em { font-style: normal; background: linear-gradient(180deg, #fff3c2, #ffd23f 45%, #e8a10f); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .open.ny .from { position: relative; z-index: 2; font: 700 10px/1 system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #c9d6f2; }
+  .open.ny .pill { position: relative; z-index: 2; margin-top: 5px; font: 800 10.5px/1 system-ui, sans-serif; color: #0a1430; background: #ffd23f; padding: 4px 10px; border-radius: 999px; box-shadow: 0 2px 0 rgba(0,0,0,.35); }
+  .fw { position: absolute; z-index: 1; width: 4px; height: 4px; pointer-events: none; }
+  .fw i { position: absolute; left: 0; top: 0; width: 3px; height: 3px; border-radius: 50%; background: var(--c); box-shadow: 0 0 6px 1px var(--c); opacity: 0;
+    animation: burst 2.6s ease-out infinite; animation-delay: var(--d); }
+  @keyframes burst { 0% { transform: rotate(var(--a)) translateX(0); opacity: 0; } 8% { opacity: 1; } 70% { opacity: .9; } 100% { transform: rotate(var(--a)) translateX(var(--r)) translateY(10px); opacity: 0; } }
+  .conf { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+  .conf b { position: absolute; top: -10px; width: 5px; height: 9px; border-radius: 1px; background: var(--c); opacity: .85; animation: cfall linear infinite; }
+  @keyframes cfall { to { transform: translateY(170px) rotate(540deg); } }
+  @media (prefers-reduced-motion: reduce) { .fw i, .conf b { animation: none; } .fw { display: none; } }
   @media (prefers-reduced-motion: reduce) { .snow em, .lights i, .sleigh { animation: none; } .sleigh { display: none; } }
   @media (max-width: 560px) {   /* phones: the two boxes stack, one on top of the other */
     .row { flex-direction: column; gap: 6px; padding: 2px; }
     .ad { flex: 1; min-height: 0; }
-    .open b { font-size: 20px; } .open span { font-size: 10px; } .open.holiday .hh { font-size: 24px; } .open.holiday .from { font-size: 8px; } .open.holiday .pill { font-size: 9px; padding: 3px 8px; margin-top: 3px; } .holly { font-size: 20px; bottom: 4px; } .holly.l { left: 6px; } .holly.r { right: 6px; } .ad .badge { font-size: 9.5px; padding: 4px 8px; top: 5px; right: 6px; } .sleigh { width: 110px; height: 20px; top: 14px; }
+    .open b { font-size: 20px; } .open span { font-size: 10px; } .open.holiday .hh { font-size: 24px; } .open.holiday .from { font-size: 8px; } .open.holiday .pill { font-size: 9px; padding: 3px 8px; margin-top: 3px; } .holly { font-size: 20px; bottom: 4px; } .holly.l { left: 6px; } .holly.r { right: 6px; } .open.ny .hh { font-size: 24px; } .open.ny .nyk, .open.ny .from { font-size: 8px; } .open.ny .pill { font-size: 9px; padding: 3px 8px; margin-top: 3px; } .ad .badge { font-size: 9.5px; padding: 4px 8px; top: 5px; right: 6px; } .sleigh { width: 110px; height: 20px; top: 14px; }
   }
 </style>
 </head>
@@ -76,6 +93,19 @@
       // a short-term note on the ad (data/ads.json: "badge": "...", "badgeUntil": "YYYY-MM-DD", Windsor date)
       var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
       if (s.badge && (!s.badgeUntil || today <= s.badgeUntil)) { var bd = el('span', 'badge'); bd.textContent = s.badge; a.appendChild(bd); t.classList.add('low'); }
+    } else if (s && s.newyear && (!s.until || new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }) <= s.until)) {
+      // the open slot, dressed for the new year: fireworks and confetti
+      a.className = 'ad open ny'; a.href = MAIL; a.target = '_top';
+      var cols = ['#ffd23f', '#ff5a7a', '#5ad1ff', '#b48cff', '#ffffff', '#7dffb0'], fx = '';
+      [[9, 30, 0], [88, 26, 0.9], [22, 70, 1.6], [78, 68, 0.5], [50, 18, 2.1]].forEach(function (b, n) {
+        fx += '<span class="fw" style="left:' + b[0] + '%;top:' + b[1] + '%">';
+        for (var r = 0; r < 12; r++) fx += '<i style="--a:' + (r * 30) + 'deg;--r:' + (16 + (n % 3) * 5) + 'px;--c:' + cols[(n + r) % cols.length] + ';--d:' + b[2] + 's"></i>';
+        fx += '</span>';
+      });
+      var cf = ''; for (var q = 0; q < 18; q++) cf += '<b style="left:' + ((q * 5.7 + (q % 4) * 3) % 100) + '%;--c:' + cols[q % cols.length] + ';animation-delay:-' + (q * 0.6) + 's;animation-duration:' + (5 + q % 4) + 's"></b>';
+      a.innerHTML = fx + '<span class="conf">' + cf + '</span>' +
+        '<b class="hh">Happy New Year <em>2027</em></b><span class="from">from Powerplay Windsor</span>' +
+        '<span class="pill">Your ad here \u00b7 Get in touch \u203a</span>';
     } else if (s && s.holiday && (!s.until || new Date().toISOString().slice(0, 10) <= s.until)) {
       // the open slot, dressed for the holidays (data/ads.json: "holiday": true, "until": "YYYY-MM-DD")
       a.className = 'ad open holiday'; a.href = MAIL; a.target = '_top';
