@@ -71,6 +71,11 @@
   .tables iframe { display: block; width: 100%; border: 0; background: var(--bg); }
   @media (max-width: 700px) { .tables { margin: 18px 12px 0; } }
   @media (max-width: 700px) { .guide { margin: 14px 12px 0; } }
+  /* Dec. 26, 2026: one even column on wide screens, the same as the Local Hub: everything inside a centred 1200px column, 40px edges */
+  @media (min-width: 1281px) {
+    .guide, .tables, .lgpane, #pane-wjc, .allbar { max-width: 1120px; margin-left: auto !important; margin-right: auto !important; }
+    .pane > iframe { max-width: 1200px; margin-left: auto; margin-right: auto; }
+  }
   .subswitch { display: flex; justify-content: center; gap: 0; margin: 12px auto 0; width: max-content; max-width: calc(100% - 32px);
     border: 1px solid rgba(255,255,255,.16); border-radius: 3px; overflow: hidden; }
   .subswitch button { border: 0; border-radius: 0; background: transparent; color: #9fb0cf; font: inherit; font-size: 12px; font-weight: 800; letter-spacing: .08em;
