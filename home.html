@@ -148,6 +148,17 @@
   .rhead .by .chip { display: inline-flex; align-items: center; background: #fff; border-radius: 4px; padding: 3px 7px; height: 28px; }
   .rhead .by .chip.dark { background: #0a1a33; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
   .rhead .by img { height: 22px; width: auto; max-width: 78px; object-fit: contain; display: block; }
+  /* Athlete of the Week: coming soon (Dec. 26, 2026) */
+  .aotwsoon { flex: 1 0 100%; display: flex; align-items: center; gap: 22px; padding: 18px 22px; border-radius: 10px; border: 1.5px dashed rgba(232,176,33,.6);
+    background: linear-gradient(100deg, #10244a, #0b1a33); }
+  .aw-badge { flex: none; width: 150px; padding: 12px 12px 10px; background: #f3ead6; color: #1b1b1b; border: 2px solid #1b1b1b; border-radius: 4px; text-align: left; box-shadow: 4px 4px 0 rgba(0,0,0,.35); }
+  .aw-badge b { display: block; font: 900 22px/1.02 Georgia, 'Times New Roman', serif; } .aw-badge span { display: block; font: italic 13px Georgia, serif; margin-top: 6px; }
+  .aw-badge em { display: block; font-style: normal; margin-top: 4px; background: #1b1b1b; color: #f3ead6; font: 800 11px/1.2 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; padding: 5px 6px; }
+  .aotwsoon { white-space: normal; box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; } #row-aotw .rarrow { display: none !important; } #row-aotw .row { overflow: visible; }
+  .aw-tx { flex: 1; min-width: 0; } .aw-k { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .aw-h { font-family: 'Graduate', 'Rockwell', Georgia, serif; font-size: 22px; line-height: 1.15; margin: 6px 0 6px; color: #fff; }
+  .aw-p { color: #b9c6e0; font-size: 14px; } .aw-go { display: inline-block; margin-top: 10px; background: var(--accent); color: #0b1a33; font-weight: 800; font-size: 13px; padding: 8px 14px; border-radius: 999px; text-decoration: none; }
+  @media (max-width: 700px) { .aotwsoon { gap: 14px; padding: 14px; } .aw-badge { width: 104px; padding: 9px; } .aw-badge b { font-size: 16px; } .aw-badge span { font-size: 11px; } .aw-badge em { font-size: 9px; } .aw-h { font-size: 17px; } .aw-p { font-size: 13px; } }
   .rhead a.openby { text-decoration: none; border: 1px dashed rgba(232,176,33,.7); border-radius: 6px; padding: 5px 9px; }
   .rhead a.openby b { color: #e8b021 !important; } .rhead a.openby:hover { border-style: solid; }
   .rhead .by b { color: #d4dcee; font-weight: 700; text-transform: none; letter-spacing: 0; font-size: 12px; }
@@ -618,6 +629,8 @@ document.addEventListener('load', function (e) {
     { key: 'lounge', title: 'Lancers Lounge', gold: 'Lounge', by: null, all: SITE + 'scores-standings?tab=lancers', tab: 'lancers', share: SITE + 'scores-standings?strip=lounge' },
     { key: 'photos', title: 'Community Snaps', gold: 'Snaps', by: null, all: SITE + 'scores-standings?strip=photos', tab: 'photos', share: SITE + 'scores-standings?strip=photos' },
     { key: 'athletes', title: 'Athlete profiles', by: null, all: LINK.athletes, tab: 'athletes' },
+    // Athlete of the Week (Dec. 26, 2026): coming soon, sponsor spot open
+    { key: 'aotw', title: 'Athlete of the Week', gold: 'Week', by: null, all: null, tab: 'athletes' },
     { key: 'junior', title: 'Junior Hockey', gold: 'Hockey', by: null, all: SITE + 'scores-standings?tab=junior', tab: 'junior', share: SITE + 'scores-standings?strip=junior' },
     // Local scores strip dropped (Dec. 2026): the static scores bar at the top of the page covers it
     { key: 'prohead', title: 'National headlines', gold: 'headlines', by: null, all: LINK.pro, tab: 'pro' }
@@ -657,6 +670,15 @@ document.addEventListener('load', function (e) {
     l.onclick = function () { row.scrollBy({ left: -row.clientWidth * 0.8, behavior: 'smooth' }); };
     rr.onclick = function () { row.scrollBy({ left: row.clientWidth * 0.8, behavior: 'smooth' }); };
     wrap.appendChild(l); wrap.appendChild(row); wrap.appendChild(rr); sec.appendChild(wrap);
+    if (r.key === 'aotw') {   // coming soon: one panel, no arrows
+      row.innerHTML = ''; l.style.display = rr.style.display = 'none';
+      var cs = el('div', 'aotwsoon');
+      cs.innerHTML = '<div class="aw-badge"><b>Athlete<br>of the<br>Week</b><span>Presented by</span><em>Your business here</em></div>' +
+        '<div class="aw-tx"><div class="aw-k">Coming soon</div><div class="aw-h">Every week, one Windsor-Essex athlete who stood out</div>' +
+        '<div class="aw-p">Coaches and athletic directors: know an athlete who deserves it? Send us their name, school, sport and what they did.</div>' +
+        '<a class="aw-go" target="_top" href="mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Athlete of the Week nomination') + '">Nominate an athlete \u203a</a></div>';
+      row.appendChild(cs);
+    }
     // under the local scores: one tap to the National Hub's scores (NHL, NFL, NBA, MLB, CFL, PWHL, Big Ten)
     if (r.key === 'local') {
       var nat = el('a', 'natbtn'); nat.href = LINK.pro; nat.target = '_top';
