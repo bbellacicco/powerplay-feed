@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:32:00-05:00",
+ "updated": "2026-12-26T16:52:31-05:00",
  "today": "2026-12-26",
  "range": [
   "2026-12-23",
@@ -1127,21 +1127,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-26T14:00:00-05:00",
-   "status": "live",
-   "home": "Montréal Victoire",
-   "away": "Ottawa Charge",
-   "home_abbr": "MTL",
-   "away_abbr": "OTT",
-   "our_score": 2,
-   "opp_score": 2,
-   "location": "Place Bell | Laval",
-   "note": "00:59 3rd",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/393"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-26T19:00:00-05:00",
    "status": "upcoming",
    "home": "Hamilton Havoc",
@@ -1169,6 +1154,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/395"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-26T14:00:00-05:00",
+   "status": "live",
+   "home": "Montréal Victoire",
+   "away": "Ottawa Charge",
+   "home_abbr": "MTL",
+   "away_abbr": "OTT",
+   "our_score": 3,
+   "opp_score": 2,
+   "location": "Place Bell | Laval",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/393"
   },
   {
    "league": "pwhl",
@@ -2354,6 +2354,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Trent Jr. takes the court for Portland after messy finish in Milwaukee",
+   "summary": "",
+   "published": "2026-12-26T16:44-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2021/03/raptors-gary-trent-jr.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 3,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/trent-jr-takes-the-court-for-portland-after-messy-finish-in-milwaukee/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Stars’ Rantanen, Robertson out ‘a few weeks’ with injuries",
    "summary": "The Dallas Stars will be without Mikko Rantanen and Jason Robertson for a few weeks to begin the new year.",
@@ -2364,19 +2377,6 @@
    "sn_team_count": 1,
    "sport": "",
    "url": "https://www.sportsnet.ca/nhl/article/stars-rantanen-robertson-out-a-few-weeks-with-injuries/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Blazers’ Gary Trent Jr. returns to court for first time since messy Bucks exit",
-   "summary": "",
-   "published": "2026-12-26T14:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/GTJ.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/blazers-gary-trent-jr-returns-to-court-for-first-time-since-messy-bucks-exit/",
    "source": "Sportsnet"
   },
   {
@@ -4393,7 +4393,7 @@
       "l": 2,
       "otl": 1,
       "pts": 7,
-      "gf": 16,
+      "gf": 17,
       "ga": 18,
       "strk": "1W"
      },
@@ -4406,7 +4406,7 @@
       "otl": 0,
       "pts": 6,
       "gf": 12,
-      "ga": 10,
+      "ga": 11,
       "strk": "2L"
      },
      {
