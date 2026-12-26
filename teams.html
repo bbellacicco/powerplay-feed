@@ -1070,8 +1070,8 @@
     return gr;
   }
   function moreLink(box, href, txt) { var a = el('a', 'more', txt || 'Full stats \u203a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; box.appendChild(a); }
-  // the league-wide leaders (data/stats.json "leagues"): OHL, OJHL, GOHL
-  function leagueKey(t) { var l = t.league || ''; return /^OHL/i.test(l) ? 'ohl' : /OJHL/i.test(l) ? 'ojhl' : /GOHL/i.test(l) ? 'gohl' : ''; }
+  // the league-wide leaders (data/stats.json "leagues"): OHL, OJHL, GOHL, PJHL (Dec. 26, 2026)
+  function leagueKey(t) { var l = t.league || ''; return /^OHL/i.test(l) ? 'ohl' : /OJHL/i.test(l) ? 'ojhl' : /GOHL/i.test(l) ? 'gohl' : /PJHL/i.test(l) ? 'pjhl' : ''; }
   function leagueBox(key, us) {
     var L = statLeagues.filter(function (x) { return x.key === key; })[0];
     if (!L || !L.groups || !L.groups.length) return null;

@@ -857,6 +857,66 @@ def scrape_pjhl_live(now):
     return out
 
 
+# PJHL league leaders (Dec. 26, 2026): GameSheet has no league-wide feed we may use (its /api/ and _rsc routes are off-limits
+# in robots.txt), so add them up from every PJHL club's public roster page, the same pages the local clubs use.
+# About 60 pages, two seconds apart, so it runs at most every six hours; between runs the last numbers stay.
+PJHL_LEAGUE_EVERY = 6 * 3600
+
+
+def scrape_pjhl_league(now, prev):
+    if prev and prev.get("fetched") and not FIXTURES:
+        try:
+            if (now - datetime.fromisoformat(prev["fetched"])).total_seconds() < PJHL_LEAGUE_EVERY:
+                return prev
+        except ValueError:
+            pass
+    html = fetch(f"https://gamesheetstats.com/seasons/{PJHL_SEASON}/standings", "pjhl-standings.html")
+    teams = {}
+    for tid, label in re.findall(r'href="/seasons/%d/teams/(\d+)[^"]*"[^>]*>([\s\S]{0,300}?)</a>' % PJHL_SEASON, html):
+        nm = " ".join(re.sub(r"<[^>]+>", " ", label).split())
+        if nm and tid not in teams:
+            teams[tid] = nm
+    if len(teams) < 10:
+        raise RuntimeError(f"only {len(teams)} PJHL clubs found on the standings page")
+    skaters, goalies = [], []
+    for n, (tid, club) in enumerate(teams.items()):
+        if n and not FIXTURES:
+            time.sleep(2)
+        try:
+            text = _next_data(fetch(f"https://gamesheetstats.com/seasons/{PJHL_SEASON}/teams/{tid}/roster", f"pjhl-roster-{tid}.html"))
+        except Exception as ex:
+            print(f"  PJHL {club}: roster skipped - {ex}", file=sys.stderr)
+            continue
+        for r in _gs_list(text, "players"):
+            st = r.get("stats") or {}
+            gp = whole(st.get("gp")) or 0
+            if not gp:
+                continue
+            g, a = whole(st.get("g")) or 0, whole(st.get("a")) or 0
+            pts = whole(st.get("pts"))
+            skaters.append((tidy_name(f"{r.get('firstName', '')} {r.get('lastName', '')}"), club, [gp, g, a, g + a if pts is None else pts]))
+        for r in _gs_list(text, "goalies"):
+            st = r.get("stats") or {}
+            gp = whole(st.get("gp")) or 0
+            gaa = num(st.get("gaa"))
+            if not gp or gaa is None:
+                continue
+            goalies.append((tidy_name(f"{r.get('firstName', '')} {r.get('lastName', '')}"), club, gp, whole(st.get("wins")) or 0, gaa, save_pct(st.get("svpct"))))
+    if not skaters:
+        raise RuntimeError("no PJHL scorers on the roster pages")
+    skaters.sort(key=lambda x: (-x[2][3], -x[2][1], x[0]))
+    groups = [{"title": "Scoring leaders", "cols": ["Team", "GP", "G", "A", "PTS"], "key": 4,
+               "rows": [{"name": nm, "team": club, "vals": [club] + v} for nm, club, v in skaters[:LEAGUE_SHOWN]]}]
+    if goalies:
+        most = max(g[2] for g in goalies)
+        qual = [g for g in goalies if g[2] >= max(5, int(most * 0.4))]      # enough games to count, like the leagues' own lists
+        qual.sort(key=lambda x: (x[4], -x[2], x[0]))
+        if qual:
+            groups.append({"title": "Goalies", "cols": ["Team", "GP", "W", "GAA", "SV%"], "key": 3,
+                           "rows": [{"name": nm, "team": club, "vals": [club, gp, w, "%.2f" % gaa, sv]} for nm, club, gp, w, gaa, sv in qual[:5]]})
+    return {"key": "pjhl", "league": PJHL_LEAGUE, "link": PJHL_LINK, "updated": now.isoformat(), "fetched": now.isoformat(), "groups": groups}
+
+
 def scrape_pjhl(now):
     try:                                      # GameSheet's roster pages first; a hand-uploaded export if they fail
         return scrape_pjhl_live(now)
@@ -1119,9 +1179,16 @@ def main():
             print(f"::warning::League leaders for {e[1]} failed: {ex}")
             if prev_leagues.get(e[0]):
                 leagues.append(prev_leagues[e[0]])
+    try:
+        leagues.append(scrape_pjhl_league(now, prev_leagues.get("pjhl")))
+        print("  PJHL leaders: ok")
+    except Exception as ex:
+        print(f"::warning::League leaders for PJHL failed: {ex}")
+        if prev_leagues.get("pjhl"):
+            leagues.append(prev_leagues["pjhl"])
     for i, l in enumerate(leagues):
         old = prev_leagues.get(l["key"])
-        if old and {k: v for k, v in old.items() if k != "updated"} == {k: v for k, v in l.items() if k != "updated"}:
+        if old and {k: v for k, v in old.items() if k not in ("updated", "fetched")} == {k: v for k, v in l.items() if k not in ("updated", "fetched")}:
             leagues[i] = dict(l, updated=old["updated"])
     prev_pro = load_previous_file().get("pro") or {}
     pro = scrape_pro(now, prev_pro)
