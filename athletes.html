@@ -25,6 +25,8 @@
     letter-spacing: .03em; text-transform: uppercase; margin: 0; line-height: 1.15; }
   h1 span { color: var(--accent); }
   .tag { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+  /* Dec. 26, 2026: the line sits beside the title (less clutter) */
+  .titlerow { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; } .titlerow .tag { margin-top: 0; }
   .count { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
   .grid { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
   .grid .card { flex: 0 0 200px; scroll-snap-align: start; }
@@ -138,8 +140,7 @@ var PPFocus = (function () {
 <div class="wrap" id="wrap">
   <header>
     <div>
-      <h1 id="title">Athlete <span>Profiles</span></h1>
-      <div class="tag">Get to know the athletes of Windsor-Essex</div>
+      <div class="titlerow"><h1 id="title">Athlete <span>Profiles</span></h1><div class="tag">Get to know the athletes of Windsor-Essex</div></div>
       <a class="openby" href="mailto:powerplaysportsvideo@gmail.com?subject=Sponsoring%20Athlete%20Profiles%20on%20Powerplay%20Windsor" target="_top">Presented by <b>This could be you ›</b></a>
     </div>
     <div class="count" id="count"></div>
