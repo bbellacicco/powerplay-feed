@@ -863,6 +863,10 @@ def scrape_pjhl_live(now):
 PJHL_LEAGUE_EVERY = 6 * 3600
 
 
+# every PJHL club's GameSheet id, 2026-27 (522305 to 522365; from the standings page, which turns away GitHub's servers)
+PJHL_ALL_TEAMS = {str(522305 + i): n for i, n in enumerate(['Clarington Eagles', 'Georgina Ice', 'Little Britain Merchants', 'Port Perry Lumberjacks', 'Scarborough Knights', 'Schomberg Cougars', 'Uxbridge Bruins', 'Amherstview Jets', 'Frankford Huskies', 'Lakefield Chiefs', 'Napanee Raiders', 'Picton Pirates', 'Port Hope Panthers', 'Trent Hills Thunder', 'Alliston Hornets', 'Huntsville Otters', 'Innisfil Spartans', 'Midland Flyers', 'Muskoka Bears', 'Orillia Terriers', 'Penetang Kings', 'Stayner Siskins', 'Clinton Radars', 'Fergus Whalers', 'Hanover Barons', 'Kincardine Bulldogs', 'Mitchell Hawks', 'Mount Forest Patriots', 'Walkerton Capitals', 'Wingham Ironmen', 'Dundas Blues', 'Dunnville Jr. Mudcats', 'Glanbrook Rangers', 'Grimsby Peach Kings', 'Hagersville Hawks', 'Niagara Riverhawks', 'Port Dover Sailors', 'Streetsville Derbys', 'Dorchester Dolphins', 'Hespeler Shamrocks', 'New Hamburg Firebirds', 'Norwich Merchants', 'Paris Mounties', 'Tavistock Braves', 'Wellesley Applejacks', 'Amherstburg Admirals', 'Blenheim Blades', 'Dresden Kings', "Essex 73's", 'Lakeshore Canadiens', 'Mooretown Flags', 'Walpole Island Wild', 'Wheatley Sharks', 'Aylmer Spitfires', 'Exeter Hawks', 'Lucan Irish', 'Mt. Brydges Bulldogs', 'North Middlesex Stars', 'Petrolia Flyers', 'Port Stanley Sailors', 'Thamesford Trojans'])}
+
+
 def scrape_pjhl_league(now, prev):
     if prev and prev.get("fetched") and not FIXTURES:
         try:
@@ -870,14 +874,7 @@ def scrape_pjhl_league(now, prev):
                 return prev
         except ValueError:
             pass
-    html = fetch(f"https://gamesheetstats.com/seasons/{PJHL_SEASON}/standings", "pjhl-standings.html")
-    teams = {}
-    for tid, label in re.findall(r'href="/seasons/%d/teams/(\d+)[^"]*"[^>]*>([\s\S]{0,300}?)</a>' % PJHL_SEASON, html):
-        nm = " ".join(re.sub(r"<[^>]+>", " ", label).split())
-        if nm and tid not in teams:
-            teams[tid] = nm
-    if len(teams) < 10:
-        raise RuntimeError(f"only {len(teams)} PJHL clubs found on the standings page")
+    teams = dict(PJHL_ALL_TEAMS)
     skaters, goalies = [], []
     for n, (tid, club) in enumerate(teams.items()):
         if n and not FIXTURES:
