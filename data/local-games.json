@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:02:04-05:00",
+ "updated": "2026-12-26T14:21:40-05:00",
  "today": "2026-12-26",
  "range": [
   "2026-12-23",
@@ -1128,15 +1128,15 @@
   {
    "league": "pwhl",
    "start": "2026-12-26T14:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Montréal Victoire",
    "away": "Ottawa Charge",
    "home_abbr": "MTL",
    "away_abbr": "OTT",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Place Bell | Laval",
-   "note": "",
+   "note": "13:42 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/393"
   },
@@ -1838,6 +1838,17 @@
   },
   {
    "league": "pwhl",
+   "headline": "Dec. 26: Toronto at Hamilton Pregame Primer",
+   "summary": "",
+   "published": "2026-12-26T19:04:19+00:00",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/CREDIT_PWHL_-_Hamilton_at_Toronto_-_Dec._8_2026_16",
+   "video": false,
+   "teams": [],
+   "url": "https://www.thepwhl.com/en/news/2026/december/26/dec-26-toronto-at-hamilton-pregame-primer",
+   "source": "thepwhl.com"
+  },
+  {
+   "league": "pwhl",
    "headline": "Dec. 26: Ottawa at MontréAl Pregame Primer",
    "summary": "",
    "published": "2026-12-26T14:53:45+00:00",
@@ -1878,17 +1889,6 @@
    "video": false,
    "teams": [],
    "url": "https://www.thepwhl.com/en/news/2026/december/23/pwhl-player-safety-committee-announces-disciplinary-action-dec-23-2026",
-   "source": "thepwhl.com"
-  },
-  {
-   "league": "pwhl",
-   "headline": "Dec. 23: Boston at Seattle Pregame Primer",
-   "summary": "",
-   "published": "2026-12-23T21:00:39+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/260118_Torrent_vFleet1808",
-   "video": false,
-   "teams": [],
-   "url": "https://www.thepwhl.com/en/news/2026/december/23/dec-23-boston-at-seattle-pregame-primer",
    "source": "thepwhl.com"
   },
   {
@@ -2205,19 +2205,6 @@
  ],
  "more_news": [
   {
-   "league": "other",
-   "headline": "Edmonton, Red Deer hoping to finally host a normal world juniors",
-   "summary": "It would not be an Edmonton-Red Deer world juniors without some controversy. Mark Spector sets the scene as the two Northern Alberta cities ready themselves to host the highly coveted tournament once again.",
-   "published": "2026-12-22T23:01-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Reschny-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/world-juniors/article/edmonton-red-deer-hoping-to-finally-host-a-normal-world-juniors/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Landon DuPont ready to prove he’s a man amongst boys at world juniors",
    "summary": "Starting Saturday, Canada’s Landon DuPont will get a chance to do something his former NHLer dad never got to do. And he’s stoked about it. Eric Francis checks in with the potential No. 1 pick.",
@@ -2228,6 +2215,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/landon-dupont-ready-to-prove-hes-a-man-amongst-boys-at-world-juniors/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "NHL Draft prospects to watch at world junior championship",
+   "summary": "The world junior championship traditionally is dominated by players already drafted by NHL teams. But this year’s edition features more than a few young stars eligible for the next two drafts, writes Mike Koreen.",
+   "published": "2026-12-23T08:14-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/jonah-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/nhl-draft-prospects-to-watch-at-world-junior-championship/",
    "source": "Sportsnet"
   },
   {
@@ -2324,6 +2324,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Blazers’ Gary Trent Jr. returns to court for first time since messy Bucks exit",
+   "summary": "",
+   "published": "2026-12-26T14:14-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/GTJ.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/blazers-gary-trent-jr-returns-to-court-for-first-time-since-messy-bucks-exit/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Slovakia’s Tomka suspended five games at world juniors for hit from behind",
    "summary": "The IIHF has made a decision on Lukas Tomka.",
@@ -2376,21 +2389,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Bills coach on DJ Moore return: ‘Willis Reeded it’",
-   "summary": "DJ Moore fittingly strolled around after the game wearing a sparkly Santa robe, because the return of the Bills receiver seemed almost like a Christmas miracle.",
-   "published": "2026-12-25T22:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-89-1.jpg",
-   "video": false,
-   "teams": [
-    "Buffalo Bills"
-   ],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/bills-coach-on-dj-moore-return-willis-reeded-it/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Every Canadian NHL team’s prospects to watch at the world juniors",
    "summary": "At the world juniors hockey fans get a glimpse of the next generation of talent, including players who could become fixtures with their favourite teams. @ David Morassutti takes a look at the prospects from Canadian NHL ",
@@ -2414,19 +2412,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/three-players-to-watch-on-every-team-at-the-2027-world-junior-championship/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "NHL Draft prospects to watch at world junior championship",
-   "summary": "The world junior championship traditionally is dominated by players already drafted by NHL teams. But this year’s edition features more than a few young stars eligible for the next two drafts, writes Mike Koreen.",
-   "published": "2026-12-23T08:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/jonah-2.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/nhl-draft-prospects-to-watch-at-world-junior-championship/",
    "source": "Sportsnet"
   },
   {
@@ -2459,6 +2444,21 @@
   },
   {
    "league": "nfl",
+   "headline": "Bills coach on DJ Moore return: ‘Willis Reeded it’",
+   "summary": "DJ Moore fittingly strolled around after the game wearing a sparkly Santa robe, because the return of the Bills receiver seemed almost like a Christmas miracle.",
+   "published": "2026-12-25T22:37-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-89-1.jpg",
+   "video": false,
+   "teams": [
+    "Buffalo Bills"
+   ],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/bills-coach-on-dj-moore-return-willis-reeded-it/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
    "headline": "Bears, Lions clinch playoffs after Chicago edges Green Bay",
    "summary": "",
    "published": "2026-12-25T16:35-05:00",
@@ -2468,6 +2468,19 @@
    "sn_team_count": 0,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/bears-lions-clinch-playoffs-after-chicago-edges-green-bay/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Jaxon Smith-Njigba’s pursuit of history fuelling Seahawks’ playoff push",
+   "summary": "Jaxon Smith-Njigba was a difference-maker in the second half of the Seattle Seahawks’ victory over the Los Angeles Rams, with 95 receiving yards and the go-ahead touchdown.",
+   "published": "2026-12-26T14:11-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/JSN.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/jaxon-smith-njigbas-pursuit-of-history-fuelling-seahawks-playoff-push/",
    "source": "Sportsnet"
   },
   {
@@ -2572,19 +2585,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/celtics-run-win-streak-to-11-games-with-rout-of-heat/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Report: Gary Trent Jr. to sign with Trail Blazers after release from Bucks",
-   "summary": "The guard intends to sign with the Portland Trail Blazers on a minimum deal once his contract with the Milwaukee Bucks is formally terminated, ESPN’s Shams Charania reported Friday.",
-   "published": "2026-12-25T16:27-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/GTJ.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/report-gary-trent-jr-to-sign-with-trail-blazers-after-release-from-bucks/",
    "source": "Sportsnet"
   },
   {
