@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, indexifembedded">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Calendar ticker | Powerplay Windsor</title>
+<!--
+  Community Calendar ticker (Dec. 26, 2026). One thin scrolling bar for the Wix header, community events only:
+  Buddy's Google Sheet "Community Calendar" (Date, Time, Event, Sport, Location ...) plus the Community Calendar blog posts (data/calendar.json).
+  Events drop off once they're over. A tap anywhere opens Coming Up on the Community Calendar
+  (powerplaywindsor.com/scores-standings?tab=upcoming; the Calendar choice is handed over through the browser, since Wix drops extra settings).
+  Embed: <iframe src="https://bbellacicco.github.io/powerplay-feed/cal-ticker.html" style="width:100%;height:44px;border:0;display:block" scrolling="no"></iframe>
+-->
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; height: 44px; overflow: hidden; background: #0b1a33; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  a.bar { display: flex; align-items: center; height: 44px; text-decoration: none; color: #f2f5fb; border-top: 1px solid rgba(232,176,33,.35); border-bottom: 1px solid rgba(232,176,33,.35); }
+  .lab { flex: none; position: relative; z-index: 2; display: flex; align-items: center; gap: 7px; height: 100%; padding: 0 16px 0 14px; background: #e8b021; color: #0b1a33;
+    font-weight: 900; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+  .lab svg { width: 16px; height: 16px; fill: #0b1a33; }
+  .vp { position: relative; flex: 1; min-width: 0; height: 100%; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24px, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, transparent 0, #000 24px, #000 calc(100% - 24px), transparent); }
+  .track { position: absolute; left: 0; top: 0; height: 100%; display: flex; align-items: center; white-space: nowrap; will-change: transform; }
+  .it { display: inline-flex; align-items: center; gap: 9px; padding: 0 26px; font-size: 13.5px; font-weight: 600; }
+  .it .d { color: #ffd23f; font-weight: 900; letter-spacing: .04em; text-transform: uppercase; font-size: 12.5px; }
+  .it .e { color: #fff; font-weight: 800; }
+  .it .w { color: #9fb0cf; }
+  .it .s { font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #9fb0cf; border: 1px solid rgba(159,176,207,.45); border-radius: 4px; padding: 2px 5px; }
+  .dot { color: rgba(232,176,33,.7); font-size: 10px; }
+  .more { flex: none; position: relative; z-index: 2; height: 100%; display: flex; align-items: center; padding: 0 14px; font-size: 12px; font-weight: 800; color: #ffd23f; letter-spacing: .04em; white-space: nowrap; }
+  a.bar:hover .more { text-decoration: underline; }
+  @media (max-width: 560px) { .lab b { display: none; } .lab { padding: 0 14px 0 12px; } .more { display: none; } .it { font-size: 13px; padding: 0 20px; } }
+  @media (prefers-reduced-motion: reduce) { .track { position: static; overflow-x: auto; } }
+</style>
+</head>
+<body>
+<a class="bar" id="bar" href="https://www.powerplaywindsor.com/scores-standings?tab=upcoming" target="_top">
+  <span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm12 7H5v10h14zM7 11h4v4H7z"/></svg><b>Community Calendar</b></span>
+  <span class="vp"><span class="track" id="track"><span class="it"><span class="w">Loading community events…</span></span></span></span>
+  <span class="more">All events ›</span>
+</a>
+<script>
+(function () {
+  var SHEET = 'https://docs.google.com/spreadsheets/d/1oupGlwMsif0GoG896JauwvPVlyJssdFPsruEepit6iM/gviz/tq?tqx=out:csv';
+  var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
+  var MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+  var AB = ['', 'Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+  function today() { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }); }
+  function pad(n) { return ('0' + n).slice(-2); }
+  function csv(t) {
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if (q) { if (ch === '"') { if (t[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  // "December 27-29", "Feb. 4th", "2027-01-10", "1/10/2027" -> { start, end, label: "Dec. 27-29" }
+  function when(v) {
+    v = String(v || '').trim(); var t0 = today(), y = +t0.slice(0, 4), m, mo, d, d2, yr;
+    if ((m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/))) { yr = +m[1]; mo = +m[2]; d = +m[3]; }
+    else if ((m = v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/))) { yr = +m[3] < 100 ? 2000 + +m[3] : +m[3]; mo = +m[1]; d = +m[2]; }
+    else if ((m = v.match(/([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:\s*(?:-|–|to)\s*(\d{1,2})(?:st|nd|rd|th)?)?(?:,?\s+(\d{4}))?/i)) && MON[m[1].toLowerCase()]) {
+      mo = MON[m[1].toLowerCase()]; d = +m[2]; d2 = m[3] ? +m[3] : 0; yr = m[4] ? +m[4] : y;
+      if (!m[4] && (yr + '-' + pad(mo) + '-' + pad(d2 || d)) < t0 && mo < +t0.slice(5, 7) - 1) yr++;   // "Feb. 4" typed in December: next year
+    } else return null;
+    var start = yr + '-' + pad(mo) + '-' + pad(d), end = d2 && d2 > d ? yr + '-' + pad(mo) + '-' + pad(d2) : start;
+    return { start: start, end: end, label: AB[mo] + ' ' + d + (end !== start ? '-' + d2 : '') };
+  }
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  var track = document.getElementById('track'), x = 0, w = 0, raf = 0, last = 0;
+  function draw(list) {
+    track.innerHTML = '';
+    if (!list.length) list = [{ none: true }];
+    function item(e) {
+      var it = el('span', 'it');
+      if (e.none) { it.appendChild(el('span', 'e', 'Got a community sports event?')); it.appendChild(el('span', 'w', 'Send it to powerplaysportsvideo@gmail.com')); return it; }
+      it.appendChild(el('span', 'd', e.label + (e.time ? ' · ' + e.time : '')));
+      it.appendChild(el('span', 'e', e.event));
+      if (e.where) it.appendChild(el('span', 'w', e.where));
+      if (e.sport) it.appendChild(el('span', 's', e.sport));
+      return it;
+    }
+    // two copies, so it loops with no gap
+    for (var c = 0; c < 2; c++) list.forEach(function (e) { track.appendChild(item(e)); track.appendChild(el('span', 'dot', '◆')); });
+    w = track.scrollWidth / 2; x = 0;
+    if (!raf) raf = requestAnimationFrame(step);
+  }
+  function step(t) {
+    var dt = last ? Math.min(64, t - last) : 16; last = t;
+    if (w > 0 && !matchMedia('(prefers-reduced-motion: reduce)').matches) { x -= dt * 0.045; if (-x >= w) x += w; track.style.transform = 'translateX(' + x + 'px)'; }
+    raf = requestAnimationFrame(step);
+  }
+  function ampm(s) { return String(s || '').replace(/^0/, '').replace(/:00\b/, '').replace(/\s*AM\b/i, ' a.m.').replace(/\s*PM\b/i, ' p.m.'); }
+  function load() {
+    var t0 = today();
+    Promise.all([
+      fetch(SHEET + '&t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }),
+      fetch(REPO + 'data/calendar.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    ]).then(function (res) {
+      var list = [], seen = {};
+      if (res[0]) {
+        var rows = csv(res[0]), head = (rows.shift() || []).map(function (h) { return String(h).trim().toLowerCase(); });
+        var col = function (r, n) { var i = head.indexOf(n); return i >= 0 ? String(r[i] || '').trim() : ''; };
+        rows.forEach(function (r) {
+          var w2 = when(col(r, 'date')), ev = col(r, 'event');
+          if (!w2 || !ev || w2.end < t0) return;
+          list.push({ start: w2.start, label: w2.label, time: ampm(col(r, 'time')), event: ev, where: col(r, 'location'), sport: col(r, 'sport') });
+        });
+      }
+      ((res[1] && res[1].events) || []).forEach(function (e) {
+        if (!e.date || !e.headline || (e.end || e.date) < t0) return;
+        var mo = +e.date.slice(5, 7), d = +e.date.slice(8, 10);
+        list.push({ start: e.date, label: AB[mo] + ' ' + d, time: e.when || '', event: e.headline, where: e.where || '', sport: '' });
+      });
+      list = list.filter(function (e) { var k = e.start + '|' + e.event.toLowerCase(); if (seen[k]) return false; seen[k] = 1; return true; })
+        .sort(function (a, b) { return a.start < b.start ? -1 : a.start > b.start ? 1 : 0; });
+      list.forEach(function (e) { if (e.start <= t0) e.label = 'Today' === e.label ? e.label : (e.start === t0 ? 'Today' : 'On now'); });
+      draw(list);
+    });
+  }
+  // the tap opens Coming Up right on the Community Calendar (good for 2 minutes)
+  document.getElementById('bar').addEventListener('click', function () { try { localStorage.setItem('pp-day', JSON.stringify({ d: 'calendar', t: Date.now() })); } catch (e) {} });
+  load(); setInterval(load, 10 * 60 * 1000);
+  window.addEventListener('resize', function () { w = track.scrollWidth / 2; });
+})();
+</script>
+</body>
+</html>

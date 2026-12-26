@@ -308,6 +308,9 @@
     var keys = {}, list = [];
     // Dec. 2026: Coming Up starts tomorrow (today's games are with the scores above it), seven days ahead
     for (var i = 1; i <= 7; i++) { var k0 = dayKey(new Date(noon(today).getTime() + i * 864e5)); if (list.indexOf(k0) < 0) { list.push(k0); keys[k0] = 1; } }
+    if (!day) {   // a tap on the Community Calendar ticker opens right on the Community Calendar (Wix drops ?day=, so it's handed over through the browser)
+      try { var hd0 = JSON.parse(localStorage.getItem('pp-day') || 'null'); localStorage.removeItem('pp-day'); if (hd0 && hd0.d === CC && Date.now() - hd0.t < 120000) day = CC; } catch (e) {}
+    }
     if (!day) day = qs.get('day') === CC ? CC : qs.get('day') && keys[qs.get('day')] ? qs.get('day') : list[0];
     if (day !== CC && list.indexOf(day) < 0) day = list[0];
     var bar = document.getElementById('days'); bar.innerHTML = '';
