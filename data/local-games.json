@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:06:44-05:00",
+ "updated": "2026-12-25T22:32:38-05:00",
  "today": "2026-12-25",
  "range": [
   "2026-12-22",
@@ -78,8 +78,8 @@
    "count": 24
   },
   "standings_pjhl": {
-   "ok": false,
-   "error": "<urlopen error [Errno 104] Connection reset by peer>"
+   "ok": true,
+   "count": 8
   },
   "standings_pwhl": {
    "ok": true,
@@ -2279,19 +2279,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Falcons’ Bijan Robinson, Drake London out against Buccaneers",
-   "summary": "Offensive stars Bijan Robinson and Drake London will both miss Sunday’s game against the Tampa Bay Buccaneers, the team announced on Friday.",
-   "published": "2026-12-25T15:43-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/10/CP173129357.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/falcons-bijan-robinson-drake-london-out-against-buccaneers/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "NBA on Christmas Day: One key storyline for each game",
    "summary": "It wouldn’t be Christmas without some elite NBA competition, and the league loaded up this year’s contests with the top MVP candidates, a fun Finals rematch and a King’s return. Sportsnet’s Joseph Casciaro has the full p",
@@ -2367,6 +2354,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/premiers-call-out-iihf-over-jersey-dispute/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Falcons’ Bijan Robinson, Drake London out against Buccaneers",
+   "summary": "Offensive stars Bijan Robinson and Drake London will both miss Sunday’s game against the Tampa Bay Buccaneers, the team announced on Friday.",
+   "published": "2026-12-25T15:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2024/10/CP173129357.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/falcons-bijan-robinson-drake-london-out-against-buccaneers/",
    "source": "Sportsnet"
   },
   {
@@ -4447,73 +4447,6 @@
     ]
    }
   ],
-  "cjfl": [
-   {
-    "group": "CJFL Ontario Conference",
-    "cols": [
-     "W",
-     "L",
-     "T",
-     "PTS"
-    ],
-    "teams": [
-     {
-      "name": "Sault Ste. Marie Cougars",
-      "stats": [
-       "8",
-       "0",
-       "0",
-       "16"
-      ]
-     },
-     {
-      "name": "St. Clair Saints",
-      "stats": [
-       "6",
-       "2",
-       "0",
-       "12"
-      ]
-     },
-     {
-      "name": "London Beefeaters",
-      "stats": [
-       "4",
-       "4",
-       "0",
-       "8"
-      ]
-     },
-     {
-      "name": "Ottawa Sooners",
-      "stats": [
-       "4",
-       "4",
-       "0",
-       "8"
-      ]
-     },
-     {
-      "name": "Hamilton Hurricanes",
-      "stats": [
-       "2",
-       "6",
-       "0",
-       "4"
-      ]
-     },
-     {
-      "name": "Quinte Riptides",
-      "stats": [
-       "0",
-       "8",
-       "0",
-       "0"
-      ]
-     }
-    ]
-   }
-  ],
   "pjhl": [
    {
     "group": "PJHL West Stobbs",
@@ -4613,6 +4546,73 @@
       "gf": 32,
       "ga": 192,
       "strk": "L28"
+     }
+    ]
+   }
+  ],
+  "cjfl": [
+   {
+    "group": "CJFL Ontario Conference",
+    "cols": [
+     "W",
+     "L",
+     "T",
+     "PTS"
+    ],
+    "teams": [
+     {
+      "name": "Sault Ste. Marie Cougars",
+      "stats": [
+       "8",
+       "0",
+       "0",
+       "16"
+      ]
+     },
+     {
+      "name": "St. Clair Saints",
+      "stats": [
+       "6",
+       "2",
+       "0",
+       "12"
+      ]
+     },
+     {
+      "name": "London Beefeaters",
+      "stats": [
+       "4",
+       "4",
+       "0",
+       "8"
+      ]
+     },
+     {
+      "name": "Ottawa Sooners",
+      "stats": [
+       "4",
+       "4",
+       "0",
+       "8"
+      ]
+     },
+     {
+      "name": "Hamilton Hurricanes",
+      "stats": [
+       "2",
+       "6",
+       "0",
+       "4"
+      ]
+     },
+     {
+      "name": "Quinte Riptides",
+      "stats": [
+       "0",
+       "8",
+       "0",
+       "0"
+      ]
      }
     ]
    }
