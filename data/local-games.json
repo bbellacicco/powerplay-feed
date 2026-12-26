@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:47:36-05:00",
+ "updated": "2026-12-25T22:06:44-05:00",
  "today": "2026-12-25",
  "range": [
   "2026-12-22",
@@ -78,8 +78,8 @@
    "count": 24
   },
   "standings_pjhl": {
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "standings_pwhl": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 36
+   "count": 35
   },
   "club_news": {
    "ok": true,
@@ -2200,6 +2200,19 @@
   },
   {
    "league": "nba",
+   "headline": "LeBron and Bronny James guard each other on Christmas in another NBA first",
+   "summary": "Nobody has ever done family time on Christmas quite like LeBron and Bronny James did Friday.",
+   "published": "2026-12-25T22:02-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-87-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/lebron-and-bronny-james-guard-each-other-on-christmas-in-another-nba-first/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
    "headline": "Celtics run win streak to 11 games with rout of Heat",
    "summary": "",
    "published": "2026-12-25T17:29-05:00",
@@ -2237,19 +2250,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/raptors-jamison-battle-jakob-poeltl-questionable-against-magic/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Premiers call out IIHF over jersey dispute",
-   "summary": "",
-   "published": "2026-12-24T11:43-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2022/01/Canada-Hockey-Generic.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/world-juniors/article/premiers-call-out-iihf-over-jersey-dispute/",
    "source": "Sportsnet"
   },
   {
@@ -2357,6 +2357,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Premiers call out IIHF over jersey dispute",
+   "summary": "",
+   "published": "2026-12-24T11:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2022/01/Canada-Hockey-Generic.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/premiers-call-out-iihf-over-jersey-dispute/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "NFL Week 16 Pick ‘Em: Bengals look to bounce back against Colts",
    "summary": "There will be five straight days of NFL action starting Thursday that includes an incredible three-game slate on Christmas Day. Evan Davidson provides his pick for every Week 16 game.",
@@ -2445,19 +2458,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/ap-source-broncos-singleton-undergoes-ankle-surgery/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Seahawks, Rams set for Christmas Day showdown with playoff implications",
-   "summary": "The Los Angeles Rams and Seattle Seahawks will face each other twice in the final three games of the season in matchups with playoff implications.",
-   "published": "2026-12-24T18:08-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-83-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/seahawks-rams-set-for-christmas-day-showdown-with-playoff-implications/",
    "source": "Sportsnet"
   },
   {
@@ -2590,19 +2590,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/jets-david-bailey-limited-by-hamstring-appears-on-track-to-play-patriots/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Jerome Barkum, receiver who helped Jets end playoff drought, dies at 76",
-   "summary": "Jerome Barkum, a versatile wide receiver and tight end for the New York Jets whose game-winning touchdown catch in 1981 helped snap an 11-year playoff drought, has died, the team announced Thursday. He was 76.",
-   "published": "2026-12-24T13:47-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/06/Woody.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/jerome-barkum-receiver-who-helped-jets-end-playoff-drought-dies-at-76/",
    "source": "Sportsnet"
   },
   {
@@ -4460,6 +4447,73 @@
     ]
    }
   ],
+  "cjfl": [
+   {
+    "group": "CJFL Ontario Conference",
+    "cols": [
+     "W",
+     "L",
+     "T",
+     "PTS"
+    ],
+    "teams": [
+     {
+      "name": "Sault Ste. Marie Cougars",
+      "stats": [
+       "8",
+       "0",
+       "0",
+       "16"
+      ]
+     },
+     {
+      "name": "St. Clair Saints",
+      "stats": [
+       "6",
+       "2",
+       "0",
+       "12"
+      ]
+     },
+     {
+      "name": "London Beefeaters",
+      "stats": [
+       "4",
+       "4",
+       "0",
+       "8"
+      ]
+     },
+     {
+      "name": "Ottawa Sooners",
+      "stats": [
+       "4",
+       "4",
+       "0",
+       "8"
+      ]
+     },
+     {
+      "name": "Hamilton Hurricanes",
+      "stats": [
+       "2",
+       "6",
+       "0",
+       "4"
+      ]
+     },
+     {
+      "name": "Quinte Riptides",
+      "stats": [
+       "0",
+       "8",
+       "0",
+       "0"
+      ]
+     }
+    ]
+   }
+  ],
   "pjhl": [
    {
     "group": "PJHL West Stobbs",
@@ -4559,73 +4613,6 @@
       "gf": 32,
       "ga": 192,
       "strk": "L28"
-     }
-    ]
-   }
-  ],
-  "cjfl": [
-   {
-    "group": "CJFL Ontario Conference",
-    "cols": [
-     "W",
-     "L",
-     "T",
-     "PTS"
-    ],
-    "teams": [
-     {
-      "name": "Sault Ste. Marie Cougars",
-      "stats": [
-       "8",
-       "0",
-       "0",
-       "16"
-      ]
-     },
-     {
-      "name": "St. Clair Saints",
-      "stats": [
-       "6",
-       "2",
-       "0",
-       "12"
-      ]
-     },
-     {
-      "name": "London Beefeaters",
-      "stats": [
-       "4",
-       "4",
-       "0",
-       "8"
-      ]
-     },
-     {
-      "name": "Ottawa Sooners",
-      "stats": [
-       "4",
-       "4",
-       "0",
-       "8"
-      ]
-     },
-     {
-      "name": "Hamilton Hurricanes",
-      "stats": [
-       "2",
-       "6",
-       "0",
-       "4"
-      ]
-     },
-     {
-      "name": "Quinte Riptides",
-      "stats": [
-       "0",
-       "8",
-       "0",
-       "0"
-      ]
      }
     ]
    }
