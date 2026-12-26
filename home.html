@@ -148,6 +148,8 @@
   .rhead .by .chip { display: inline-flex; align-items: center; background: #fff; border-radius: 4px; padding: 3px 7px; height: 28px; }
   .rhead .by .chip.dark { background: #0a1a33; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
   .rhead .by img { height: 22px; width: auto; max-width: 78px; object-fit: contain; display: block; }
+  .rhead a.openby { text-decoration: none; border: 1px dashed rgba(232,176,33,.7); border-radius: 6px; padding: 5px 9px; }
+  .rhead a.openby b { color: #e8b021 !important; } .rhead a.openby:hover { border-style: solid; }
   .rhead .by b { color: #d4dcee; font-weight: 700; text-transform: none; letter-spacing: 0; font-size: 12px; }
   .rhead a.all { color: var(--accent); font-size: 12px; font-weight: 800; text-decoration: none; white-space: nowrap; letter-spacing: .04em; text-transform: uppercase;
     border: 1px solid var(--accent); border-radius: 4px; padding: 6px 10px; }
@@ -638,6 +640,10 @@ document.addEventListener('load', function (e) {
       var by = el('span', 'by'), chip = el('span', 'chip' + (r.by[2] === 'dark' ? ' dark' : '')); /* 'dark': a logo made for a dark background (white lettering) */ var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
       chip.appendChild(im); by.appendChild(document.createTextNode(r.byLabel || 'Presented by ')); by.appendChild(chip); by.appendChild(el('b', null, r.by[0]));
       left.appendChild(by);
+    } else if (r.key !== 'follow') {   // Dec. 26, 2026: a strip with no sponsor yet says so, and asks
+      var ob = el('a', 'by openby'); ob.href = 'mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Sponsoring ' + r.title + ' on Powerplay Windsor'); ob.target = '_top';
+      ob.appendChild(document.createTextNode('Presented by ')); ob.appendChild(el('b', null, 'This could be you \u203a'));
+      left.appendChild(ob);
     }
     head.appendChild(left);
     var a = el('a', 'all', 'See all ›'); a.href = r.all || '#'; a.target = '_top'; if (!r.all) a.style.display = 'none';

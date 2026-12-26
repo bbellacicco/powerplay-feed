@@ -91,6 +91,10 @@
     .grid { gap: 8px; grid-auto-columns: 150px; } .grid .card { flex-basis: 165px; } h1 { font-size: 19px; }
     .view { left: 6px; right: 6px; padding: 6px; } .view .nav { width: 40px; height: 40px; font-size: 18px; }
   }
+  /* Dec. 26, 2026: Athlete Profiles has no sponsor yet: the spot is offered */
+  .openby { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #9fb0cf;
+    text-decoration: none; border: 1px dashed rgba(232,176,33,.7); border-radius: 6px; padding: 5px 9px; }
+  .openby b { color: #e8b021; font-size: 12px; text-transform: none; letter-spacing: 0; } .openby:hover { border-style: solid; }
 </style>
 <script>
 /* A shared link (?focus=1, passed on by the Local Hub): the shared item stays sharp and everything around it blurs.
@@ -136,6 +140,7 @@ var PPFocus = (function () {
     <div>
       <h1 id="title">Athlete <span>Profiles</span></h1>
       <div class="tag">Get to know the athletes of Windsor-Essex</div>
+      <a class="openby" href="mailto:powerplaysportsvideo@gmail.com?subject=Sponsoring%20Athlete%20Profiles%20on%20Powerplay%20Windsor" target="_top">Presented by <b>This could be you ›</b></a>
     </div>
     <div class="count" id="count"></div>
   </header>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, indexifembedded">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad | Powerplay Windsor</title>
+<!--
+  One strip ad, like the Fred's header ad (Dec. 26, 2026). Placed through the Local Hub: ?slot=hub|spitfires|hs|saints|lancers|junior
+  data/ads.json "strips": { "<slot>": { "name", "image" (phones), "imageWide" (computers, about 11:1), "url", "bg" } }
+  A slot with no ad shows the house ad: "Your ad here", for that section's fans, with an email link.
+-->
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: transparent; overflow: hidden; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .wrap { padding: 14px 40px 6px; }
+  a.ad { position: relative; display: block; height: 90px; border-radius: 8px; overflow: hidden; text-decoration: none; }
+  a.ad picture, a.ad img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  @media (min-width: 561px) { a.ad img.wide { object-fit: cover; } }
+  .tag { position: absolute; bottom: 3px; right: 6px; font-size: 8px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.75); text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+  /* the house ad: an open spot */
+  a.open { display: flex; align-items: center; gap: 18px; padding: 0 22px; background: linear-gradient(100deg, #10244a, #0b1a33); border: 1.5px dashed rgba(232,176,33,.75); color: #f2f5fb; }
+  a.open:hover { border-style: solid; background: linear-gradient(100deg, #132b58, #0e2044); }
+  a.open .ic { flex: none; width: 52px; height: 52px; border-radius: 12px; background: rgba(232,176,33,.14); display: flex; align-items: center; justify-content: center; }
+  a.open .ic svg { width: 28px; height: 28px; fill: #e8b021; }
+  a.open .tx { flex: 1; min-width: 0; }
+  a.open b { display: block; font: 900 24px/1 system-ui, sans-serif; letter-spacing: .02em; text-transform: uppercase; } a.open b em { font-style: normal; color: #e8b021; }
+  a.open span { display: block; margin-top: 5px; font-size: 13.5px; color: #b9c6e0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  a.open i { flex: none; font-style: normal; font-weight: 800; font-size: 13px; color: #0b1a33; background: #e8b021; padding: 9px 16px; border-radius: 999px; white-space: nowrap; }
+  @media (max-width: 700px) { .wrap { padding: 12px 12px 4px; } }
+  @media (max-width: 560px) {
+    a.ad { height: auto; aspect-ratio: 3.75 / 1; } a.open { aspect-ratio: auto; height: 78px; gap: 11px; padding: 0 12px; }
+    a.open .ic { width: 40px; height: 40px; } a.open .ic svg { width: 22px; height: 22px; } a.open b { font-size: 18px; } a.open span { font-size: 11.5px; white-space: normal; } a.open i { padding: 7px 11px; font-size: 11.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap"><a class="ad" id="ad" target="_blank" rel="noopener sponsored"></a></div>
+<script>
+(function () {
+  var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
+  var SLOT = (new URLSearchParams(location.search).get('slot') || 'hub').toLowerCase();
+  var FANS = { hub: 'Windsor-Essex sports fans', spitfires: 'Windsor Spitfires fans', hs: 'high school sports families', saints: 'St. Clair Saints fans',
+    lancers: 'Windsor Lancers fans', junior: 'junior hockey fans', athletes: 'Windsor-Essex sports fans' };
+  var MAIL = 'mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Advertising on Powerplay Windsor (' + SLOT + ')');
+  var a = document.getElementById('ad');
+  function post() { try { parent.postMessage({ pp: 'height', h: Math.ceil(document.documentElement.scrollHeight) }, '*'); } catch (e) {} }
+  function src(u) { return /^https?:/.test(u) ? u : REPO + u; }
+  function house() {
+    a.className = 'ad open'; a.href = MAIL; a.target = '_top';
+    a.innerHTML = '<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l5 4V5L6 9H4a1 1 0 0 0-1 1zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span>' +
+      '<span class="tx"><b>Your ad <em>here</em></b><span>Put your business in front of ' + (FANS[SLOT] || FANS.hub) + '.</span></span><i>Get in touch \u203a</i>';
+  }
+  fetch(REPO + 'data/ads.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
+    var s = j && j.strips && j.strips[SLOT];
+    if (s && (s.image || s.imageWide)) {
+      a.href = s.url || '#'; if (s.bg) a.style.background = s.bg;
+      var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = src(s.image || s.imageWide);
+      if (s.imageWide) { var p = document.createElement('picture'), so = document.createElement('source'); so.media = '(min-width: 561px)'; so.srcset = src(s.imageWide); im.className = 'wide'; p.appendChild(so); p.appendChild(im); a.appendChild(p); }
+      else a.appendChild(im);
+      var t = document.createElement('span'); t.className = 'tag'; t.textContent = 'Ad'; a.appendChild(t);
+      im.onload = post;
+    } else house();
+    post(); setTimeout(post, 400);
+  });
+  window.addEventListener('resize', post);
+})();
+</script>
+</body>
+</html>

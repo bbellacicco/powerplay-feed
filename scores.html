@@ -133,19 +133,20 @@
   var phone = window.innerWidth < 700;
   // each part: the widgets in it and their heights (desktop, phone)
   var HUB = encodeURIComponent('https://www.powerplaywindsor.com/scores-standings');
+  // Dec. 26, 2026: a strip ad (strip-ad.html, data/ads.json "strips") under Coming Up and on top of each team section's strip
   var PARTS = {
     // Network (the first tab, was "All"; Dec. 2026): the score bar and guide header, Coming Up, then the video channel and Every story
-    scores:    [['scores-all.html', 1500, 2200, ''], ['upcoming.html', 900, 1100, ''], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],   // all scores first (ALL SCORES lands here)   // All: the score bar and guide header, then Coming Up (any of the next seven days, events on top)   // Scores: the sports guide (today's games, latest scores, coming up) right under the tabs; each team's page has its own scores, standings and stats
+    scores:    [['scores-all.html', 1500, 2200, ''], ['upcoming.html', 900, 1100, ''], ['strip-ad.html', 110, 100, '&slot=hub'], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],   // all scores first (ALL SCORES lands here)   // All: the score bar and guide header, then Coming Up (any of the next seven days, events on top)   // Scores: the sports guide (today's games, latest scores, coming up) right under the tabs; each team's page has its own scores, standings and stats
     // a part with no name of its own goes with the named part above it (Powerplay stories = What's Going On + Every story)
     // Stories (no button since Dec. 2026; shared story and quick-post links still open here): two strips stacked, Powerplay's (with its top story) and team news, then every Powerplay story
     stories:   [['home.html', 1000, 1350, '&view=hub'], ['local-news.html', 470, 570, '&other=none&lock=1'], ['news.html', 900, 1300, '&every=1']],
     // each team section: its teams up top (tap one for its page: schedule, standings, stats, news), the group's
     // results and games coming up under them, then the homepage strip
-    spitfires: [['teams.html', 1300, 1700, '&find=spitfires&solo=1'], ['home.html', 430, 430, '&view=strip&strip=spitfires']],
-    hs:        [['teams.html', 900, 1300, '&only=hs'], ['home.html', 430, 430, '&view=strip&strip=hs']],
-    saints:    [['teams.html', 900, 1300, '&only=saints'], ['home.html', 430, 430, '&view=strip&strip=saints']],
-    lancers:   [['teams.html', 900, 1300, '&only=lancers'], ['home.html', 430, 430, '&view=strip&strip=lancers'], ['home.html', 430, 430, '&view=strip&strip=lounge']],
-    junior:    [['teams.html', 900, 1300, '&only=junior'], ['home.html', 430, 430, '&view=strip&strip=junior']],
+    spitfires: [['teams.html', 1300, 1700, '&find=spitfires&solo=1'], ['strip-ad.html', 110, 100, '&slot=spitfires'], ['home.html', 430, 430, '&view=strip&strip=spitfires']],
+    hs:        [['teams.html', 900, 1300, '&only=hs'], ['strip-ad.html', 110, 100, '&slot=hs'], ['home.html', 430, 430, '&view=strip&strip=hs']],
+    saints:    [['teams.html', 900, 1300, '&only=saints'], ['strip-ad.html', 110, 100, '&slot=saints'], ['home.html', 430, 430, '&view=strip&strip=saints']],
+    lancers:   [['teams.html', 900, 1300, '&only=lancers'], ['strip-ad.html', 110, 100, '&slot=lancers'], ['home.html', 430, 430, '&view=strip&strip=lancers'], ['home.html', 430, 430, '&view=strip&strip=lounge']],
+    junior:    [['teams.html', 900, 1300, '&only=junior'], ['strip-ad.html', 110, 100, '&slot=junior'], ['home.html', 430, 430, '&view=strip&strip=junior']],
     // WAVL (Windsor Adult Volleyball League): its gym schedule and tier standings
     wavl:      [['local-games_3_3.html', 1100, 1500, '&team=wavl&other=none']],   // local-games.html goes up under this name
     // High school standings (no tab of its own): ?tab=standings&hs=ghockey opens that sport (a link in a story)
