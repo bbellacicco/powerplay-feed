@@ -593,7 +593,7 @@
       }
       box.appendChild(c);
       if (ONLY) { var gsb = groupSchedule(s[0], list); if (gsb) { if (s[0] === 'hs') { gsb.id = 'hsallsched'; if (hsPick) gsb.hidden = true; } box.appendChild(gsb); } }
-      if (s[0] === 'junior' && ONLY) ['ojhl', 'gohl'].forEach(function (k) { var lb = leagueBox(k, /leamington|lasalle|chatham/i); if (lb) box.appendChild(lb); });
+      // Dec. 26, 2026: no league leaders on the Junior Hockey landing page (OJHL and GOHL without the PJHL looked lopsided); they're on each team's page
     });
     search();
   }
