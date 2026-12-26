@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:52:31-05:00",
+ "updated": "2026-12-26T17:02:06-05:00",
  "today": "2026-12-26",
  "range": [
   "2026-12-23",
@@ -1158,7 +1158,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-26T14:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Montréal Victoire",
    "away": "Ottawa Charge",
    "home_abbr": "MTL",
@@ -1166,7 +1166,7 @@
    "our_score": 3,
    "opp_score": 2,
    "location": "Place Bell | Laval",
-   "note": "Unofficial Final",
+   "note": "OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/393"
   },
@@ -2326,16 +2326,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "mlb",
-   "headline": "Reports: Dodgers sign Canadian Abraham Toro to minor-league deal",
-   "summary": "",
-   "published": "2026-12-26T11:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/03/CP175959203.jpg",
+   "league": "pwhl",
+   "headline": "Leslie’s OT winner lifts Charge past Victoire",
+   "summary": "Rebecca Leslie scored 50 seconds into overtime as the Ottawa Charge defeated the Montreal Victoire 3-2 in a Walter Cup final rematch on Saturday at Place Bell.",
+   "published": "2026-12-26T16:56-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/leslie.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
-   "sport": "Baseball",
-   "url": "https://www.sportsnet.ca/mlb/article/reports-dodgers-sign-canadian-abraham-toro-to-minor-league-deal/",
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/leslies-ot-winner-lifts-charge-past-victoire/",
    "source": "Sportsnet"
   },
   {
@@ -2458,6 +2458,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "mlb",
+   "headline": "Reports: Dodgers sign Canadian Abraham Toro to minor-league deal",
+   "summary": "",
+   "published": "2026-12-26T11:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/03/CP175959203.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Baseball",
+   "url": "https://www.sportsnet.ca/mlb/article/reports-dodgers-sign-canadian-abraham-toro-to-minor-league-deal/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Premier League roundup: Villa wins courtesy of own goal, Brighton thrashes Fulham",
    "summary": "Leeds midfielder Ilia Gruev scored a comical own goal in his team’s 2-0 loss at Aston Villa on Saturday when he sent a back-pass straight into his own net from about 30 meters out.",
@@ -2563,19 +2576,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/rams-coach-mcvay-blames-himself-for-failed-gamble-in-loss/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Tree-mendous! Wembanyama guides Spurs past Knicks in Finals rematch",
-   "summary": "",
-   "published": "2026-12-25T15:10-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/victor-wembanyama.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/tree-mendous-wembanyama-guides-spurs-past-knicks-in-finals-rematch/",
    "source": "Sportsnet"
   },
   {
@@ -4388,26 +4388,26 @@
      {
       "name": "Ottawa Charge",
       "abbr": "OTT",
-      "gp": 6,
-      "w": 3,
+      "gp": 7,
+      "w": 4,
       "l": 2,
       "otl": 1,
-      "pts": 7,
+      "pts": 9,
       "gf": 17,
       "ga": 18,
-      "strk": "1W"
+      "strk": "2W"
      },
      {
       "name": "Montréal Victoire",
       "abbr": "MTL",
-      "gp": 4,
+      "gp": 5,
       "w": 2,
       "l": 2,
-      "otl": 0,
-      "pts": 6,
+      "otl": 1,
+      "pts": 7,
       "gf": 12,
       "ga": 11,
-      "strk": "2L"
+      "strk": "3L"
      },
      {
       "name": "New York Sirens",
