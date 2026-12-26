@@ -255,6 +255,8 @@
   .scard .smline { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; }
   .scard .smline .sm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .scard > .smline > .pps-btn.mini.low { position: static; flex: none; padding: 3px 8px; font-size: 10.5px; background: transparent; border-color: rgba(255,255,255,.28); }
+  /* Dec. 26, 2026: no Share buttons on the What's New, Community Snaps and High School Huddle strips */
+  #row-stories .scard .pps-btn, #row-photos .scard .pps-btn, #row-hs .scard .pps-btn { display: none !important; }
   .scard > .smline > .pps-btn.mini.low:hover { border-color: var(--accent); color: var(--accent); }   /* Dec. 22, 2026: no labels on the strip thumbnails (clutter); Share stays */
   .scard .tag i { display: inline-block; width: 7px; height: 7px; border-radius: 2px; margin-right: 5px; vertical-align: 0; background: var(--tc, var(--accent)); }
   .scard .play { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(0,0,0,.55); border: 2px solid #fff; }
