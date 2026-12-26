@@ -19,6 +19,7 @@
   .row { display: flex; gap: 10px; height: 100%; box-sizing: border-box; padding: 4px; }
   .ad { position: relative; flex: 1; min-width: 0; border-radius: 8px; overflow: hidden; text-decoration: none; display: flex; align-items: center; justify-content: center; }
   .ad img { width: 100%; height: 100%; object-fit: contain; display: block; }   /* the whole ad always shows; the box takes the ad's own background colour around it */
+  @media (min-width: 561px) { .ad img.wideimg { object-fit: cover; } }
   .ad .tag { position: absolute; top: 3px; right: 5px; font-size: 8px; font-weight: 700; letter-spacing: .1em; color: rgba(255,255,255,.75); text-transform: uppercase; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
   .ad .badge { position: absolute; top: 6px; right: 8px; z-index: 3; font: 800 11px/1 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; letter-spacing: .06em; text-transform: uppercase;
     color: #fff; background: #c8102e; padding: 5px 10px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0,0,0,.3), 0 0 0 2px #fff; animation: badgepulse 1.6s ease-in-out infinite; }
@@ -93,7 +94,7 @@
       var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = src(s.image);
       if (s.imageWide) {   // one ad across the whole header: the wide version on computers, the regular one on phones
         var pic = document.createElement('picture'), so = document.createElement('source'); so.media = '(min-width: 561px)'; so.srcset = src(s.imageWide);
-        pic.appendChild(so); pic.appendChild(im); pic.style.cssText = 'display:block;width:100%;height:100%'; im.style.objectFit = 'cover'; a.appendChild(pic);
+        pic.appendChild(so); pic.appendChild(im); pic.style.cssText = 'display:block;width:100%;height:100%'; im.className = 'wideimg'; a.appendChild(pic);
       } else a.appendChild(im);
       var t = el('span', 'tag'); t.textContent = 'Ad'; a.appendChild(t);
       // a short-term note on the ad (data/ads.json: "badge": "...", "badgeUntil": "YYYY-MM-DD", Windsor date)
