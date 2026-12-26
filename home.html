@@ -272,6 +272,8 @@
   .scard .smline { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; }
   .scard .smline .sm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .scard > .smline > .pps-btn.mini.low { position: static; flex: none; padding: 3px 8px; font-size: 10.5px; background: transparent; border-color: rgba(255,255,255,.28); }
+  /* Dec. 26, 2026: the What's New strip is off the homepage (its stories show in the top boxes, Headlines and the team strips); the Local Hub still uses it */
+  html:not(.hubview):not(.stripview) #row-stories { display: none !important; }
   /* Dec. 26, 2026: no Share buttons on the What's New, Community Snaps and High School Huddle strips */
   #row-stories .scard .pps-btn, #row-photos .scard .pps-btn, #row-hs .scard .pps-btn { display: none !important; }
   .scard > .smline > .pps-btn.mini.low:hover { border-color: var(--accent); color: var(--accent); }   /* Dec. 22, 2026: no labels on the strip thumbnails (clutter); Share stays */
