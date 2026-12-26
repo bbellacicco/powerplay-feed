@@ -1069,6 +1069,15 @@
     });
     return gr;
   }
+  // the OUA's own stats page for a Lancers sport: oua.ca/sports/<sport>/<season>/leaders (football: "2026"; winter sports: "2026-27")
+  function ouaLink(league) {
+    var l = String(league || '').toLowerCase(); if (l.indexOf('oua') !== 0) return '';
+    var code = /football/.test(l) ? 'fball' : /basketball/.test(l) ? (/women/.test(l) ? 'wbkb' : 'mbkb') : /hockey/.test(l) ? (/women/.test(l) ? 'whky' : 'mhky') : /volleyball/.test(l) ? (/women/.test(l) ? 'wvball' : 'mvball') : '';
+    if (!code) return '';
+    var d = new Date(), y = d.getFullYear(), fall = d.getMonth() >= 6, start = fall ? y : y - 1;
+    var season = code === 'fball' ? String(start) : start + '-' + String(start + 1).slice(-2);
+    return 'https://oua.ca/sports/' + code + '/' + season + '/leaders';
+  }
   function moreLink(box, href, txt) { var a = el('a', 'more', txt || 'Full stats \u203a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; box.appendChild(a); }
   // the league-wide leaders (data/stats.json "leagues"): OHL, OJHL, GOHL, PJHL (Dec. 26, 2026)
   function leagueKey(t) { var l = t.league || ''; return /^OHL/i.test(l) ? 'ohl' : /OJHL/i.test(l) ? 'ojhl' : /GOHL/i.test(l) ? 'gohl' : /PJHL/i.test(l) ? 'pjhl' : ''; }
@@ -1087,7 +1096,8 @@
     var wrap = el('div');
     if (st && st.groups && st.groups.length) {
       var b = el('div', 'box'); b.appendChild(el('h2', 'lgh', 'Team leaders')); b.appendChild(statTables(st.groups));
-      if (st.link) moreLink(b, st.link);
+      var oua = ouaLink(st.league);   // Dec. 26, 2026: the Lancers' link goes to the OUA's full stats for that sport
+      if (oua) moreLink(b, oua, 'OUA Full Stats \u203a'); else if (st.link) moreLink(b, st.link);
       wrap.appendChild(b);
     }
     var lk = leagueKey(t), word = (t.name || '').split(' ').pop();
