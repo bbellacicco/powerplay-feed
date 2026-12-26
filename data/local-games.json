@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:17:07-05:00",
+ "updated": "2026-12-26T11:51:37-05:00",
  "today": "2026-12-26",
  "range": [
   "2026-12-23",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -1476,6 +1476,17 @@
  "pro_news": [
   {
    "league": "cfl",
+   "headline": "Top 10 Plays by Canadians of 2026",
+   "summary": "",
+   "published": "2026-12-26T10:35:00-05:00",
+   "image": "https://images.ctfassets.net/yfsr4emgn242/2mUPHUC2hmiRHJcS8HikdD/0f8a13fc457cc936f9614a390ad95ef4/canadians.png?w=640&fm=jpg&q=70",
+   "video": true,
+   "teams": [],
+   "url": "https://www.cfl.ca/article/top-10-plays-by-canadians-of-2026",
+   "source": "CFL.ca"
+  },
+  {
+   "league": "cfl",
    "headline": "Riders extend National defensive back Jaxon Ford",
    "summary": "",
    "published": "2026-12-25T00:00:00-05:00",
@@ -1823,17 +1834,6 @@
     "Stampeders"
    ],
    "url": "https://www.cfl.ca/article/zy-alexander-s-2026-highlights",
-   "source": "CFL.ca"
-  },
-  {
-   "league": "cfl",
-   "headline": "4 receivers | 1,000+ yards each",
-   "summary": "",
-   "published": "2026-12-10T11:45:00-05:00",
-   "image": "https://images.ctfassets.net/yfsr4emgn242/7rAHSVW62yt8BwBb3K1BDA/804ee29b5835892b05e7513faf1104c4/1k_yards_thumb_v3.png?w=640&fm=jpg&q=70",
-   "video": true,
-   "teams": [],
-   "url": "https://www.cfl.ca/article/4-receivers-1-000-yards-each",
    "source": "CFL.ca"
   },
   {
@@ -2231,6 +2231,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Canadiens’ Texier draws into lineup, Dobes starts against Maple Leafs",
+   "summary": "Alexandre Texier will draw back into the lineup in place of Owen Beck for the Canadiens against the Toronto Maple Leafs (Sportsnet, Sportsnet+, 7 p.m. ET / 5 p.m. PCT), the team announced.",
+   "published": "2026-12-26T11:35-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/alexandre-texier.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/canadiens-texier-draws-into-lineup-dobes-starts-against-maple-leafs/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Allen’s deep TD pass to Moore propels Bills to huge win over Broncos",
    "summary": "",
@@ -2246,16 +2259,16 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Seahawks capitalize on Rams’ costly gamble to strengthen playoff position",
-   "summary": "Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak and the Seahawks defeated the Rams 20-13 Friday night.",
-   "published": "2026-12-25T23:41-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-91-1.jpg",
+   "league": "other",
+   "headline": "How the tenacious Dima Zhilkin ‘dictates what’s going to happen’ on the ice",
+   "summary": "Canadian junior team forward Dima Zhilkin is well aware people in the hockey community talk about him being an undersized player. It doesn’t bother the 2027 NHL Draft prospect one bit.",
+   "published": "2026-12-14T09:25-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/zhilkin-2.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/seahawks-capitalize-on-rams-costly-gamble-to-strengthen-playoff-position/",
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/how-the-tenacious-dima-zhilkin-dictates-whats-going-to-happen-on-the-ice/",
    "source": "Sportsnet"
   },
   {
@@ -2326,6 +2339,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "Seahawks capitalize on Rams’ costly gamble to strengthen playoff position",
+   "summary": "Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak and the Seahawks defeated the Rams 20-13 Friday night.",
+   "published": "2026-12-25T23:41-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-91-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/seahawks-capitalize-on-rams-costly-gamble-to-strengthen-playoff-position/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nba",
    "headline": "LeBron and Bronny James guard each other on Christmas in another NBA first",
    "summary": "Nobody has ever done family time on Christmas quite like LeBron and Bronny James did Friday.",
@@ -2353,7 +2379,7 @@
   },
   {
    "league": "nba",
-   "headline": "Shai Gigeous-Alexander scores 38 points, Thunder top Timberwolves",
+   "headline": "Shai Gilgeous-Alexander scores 38 points, Thunder top Timberwolves",
    "summary": "Shai Gilgeous-Alexander had 38 points and seven assists and Jared McCain added 31 to help the Thunder hold off the Timberwolves 114-107 Friday night.",
    "published": "2026-12-25T23:05-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-90-1.jpg",
@@ -2362,19 +2388,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/shai-gigeous-alexander-scores-38-points-thunder-top-timberwolves/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Nikola Jokic, Jamal Murray shine, Nuggets beat Warriors",
-   "summary": "",
-   "published": "2026-12-26T01:17-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/murray.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/nikola-jokic-jamal-murray-shine-nuggets-beat-warriors/",
    "source": "Sportsnet"
   },
   {
@@ -2440,6 +2453,19 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/lebron-james-leads-76ers-past-lakers-guards-bronny-in-l-a-return/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Nikola Jokic, Jamal Murray shine, Nuggets beat Warriors",
+   "summary": "",
+   "published": "2026-12-26T01:17-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/murray.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/nikola-jokic-jamal-murray-shine-nuggets-beat-warriors/",
    "source": "Sportsnet"
   },
   {
@@ -2627,17 +2653,17 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Report: Nuggets, DeRozan working towards potentially parting ways",
+   "league": "nfl",
+   "headline": "LIONS DAILY: Updated NFC playoff picture: Detroit clinches spot for 3rd time in 4 years",
    "summary": "",
-   "published": "2026-12-24T18:46-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/DeMar.jpg",
+   "published": "2026-12-26T11:30-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/ax6msgxhu9xz1mpazfpt.jpg",
    "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/report-nuggets-derozan-working-towards-potentially-parting-ways/",
-   "source": "Sportsnet"
+   "teams": [
+    "Detroit Lions"
+   ],
+   "url": "https://www.detroitlions.com/news/lions-daily-updated-nfc-playoff-picture-detroit-clinches-spot-for-3rd-time-in-4-years",
+   "source": "Team site"
   },
   {
    "league": "nfl",
@@ -2819,19 +2845,6 @@
     "Detroit Lions"
    ],
    "url": "https://www.detroitlions.com/news/lions-daily-it-s-time-to-believe-the-lions-can-accomplish-everything-they-already-do",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "TWENTYMAN: Week 15 observations",
-   "summary": "Tim Twentyman shares his observations from the Detroit Lions' Week 15 victory over the Minnesota Vikings.",
-   "published": "2026-12-21T07:00-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/lqkmgrtqy9iufwitilhp.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Lions"
-   ],
-   "url": "https://www.detroitlions.com/news/detroit-lions-week-15-observations-branch-gibbs-mcneill-wagner",
    "source": "Team site"
   },
   {
