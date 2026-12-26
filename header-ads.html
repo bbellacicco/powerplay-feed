@@ -9,7 +9,7 @@
   Two ad boxes for the site header. Wix: + Add → Embed → Embed a site, paste
   https://bbellacicco.github.io/powerplay-feed/header-ads.html
   Size it about 740 x 90 on desktop (any width works; the boxes share it). On phones the two boxes stack: size it about 320 x 170.
-  The ads are data/ads.json: slots[0] = left box, slots[1] = right box, each {name, image, url}.
+  The ads are data/ads.json: slots[0] = left box, slots[1] = right box, each {name, image, url}. "boxes": 1 = slots[0] alone across the whole header (use imageWide).
   An empty slot shows "Your ad here", which emails Buddy. Best ad picture size: 728 x 180 (4:1), or 600 x 150.
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,13 @@
     var a = el('a', 'ad'); a.target = '_blank'; a.rel = 'noopener sponsored';
     if (s && s.image) {
       a.href = s.url || '#'; if (!s.url) a.removeAttribute('href'); if (/powerplaywindsor\.com/.test(s.url || '')) a.target = '_top';
-      if (s.bg) a.style.background = s.bg; var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = /^https?:/.test(s.image) ? s.image : REPO + s.image; a.appendChild(im);
+      if (s.bg) a.style.background = s.bg;
+      var src = function (u) { return /^https?:/.test(u) ? u : REPO + u; };
+      var im = new Image(); im.alt = s.name || 'Advertisement'; im.src = src(s.image);
+      if (s.imageWide) {   // one ad across the whole header: the wide version on computers, the regular one on phones
+        var pic = document.createElement('picture'), so = document.createElement('source'); so.media = '(min-width: 561px)'; so.srcset = src(s.imageWide);
+        pic.appendChild(so); pic.appendChild(im); pic.style.cssText = 'display:block;width:100%;height:100%'; im.style.objectFit = 'cover'; a.appendChild(pic);
+      } else a.appendChild(im);
       var t = el('span', 'tag'); t.textContent = 'Ad'; a.appendChild(t);
       // a short-term note on the ad (data/ads.json: "badge": "...", "badgeUntil": "YYYY-MM-DD", Windsor date)
       var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
@@ -125,7 +131,8 @@
   }
   fetch(REPO + 'data/ads.json?t=' + Math.floor(Date.now() / 3e5), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
     var slots = (j && j.slots) || [], row = document.getElementById('row');
-    for (var i = 0; i < 2; i++) row.appendChild(box(slots[i]));
+    var n = (j && j.boxes) || 2;   // "boxes": 1 = one ad across the whole header
+    for (var i = 0; i < n; i++) row.appendChild(box(slots[i]));
   });
 })();
 </script>
