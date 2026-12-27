@@ -459,6 +459,7 @@
   /* while the Sports Minute plays, everything else blurs */
   html.mplaying .page > *:not(#minute) { filter: blur(6px) brightness(.6); transition: filter .3s; pointer-events: none; }
   .page > * { transition: filter .3s; }
+  #vframe.brief { display: none; }   /* a brief has no picture: the headline and its words only */
 </style>
 <script>try{if(window.top!==window.self)document.documentElement.className+=' inwix';}catch(e){document.documentElement.className+=' inwix';}
 /* ?view=hub: the Local Hub's Stories section (What's Going On + Latest stories only) */
@@ -970,7 +971,7 @@ document.addEventListener('load', function (e) {
       var tag = s.team === 'powerplay' ? [storyCat(s, 'Local'), 'Powerplay', '#e8b021'] : (LOCAL_TAG[s.team] || ['Local', s.club || '', '#e8b021']);
       if (s.team === 'junior') tag = ['Junior', (s.club || '').replace(/^(Windsor|St\. Clair)\s+/, ''), tag[2]];
       var vk = isVid(s) || s.video ? vkey(s.url).replace(':', '-') : '';   // a Powerplay video: its own page on the site (it plays there)
-      out.push({ url: vk ? SITE + 'scores-standings?tab=network&v=' + vk : s.url, headline: s.headline, tag: tag[0] + (tag[1] ? ' \u00b7 ' + tag[1] : ''), col: tag[2], local: true, logo: headLogo(s.team, s.club), abbr: tag[1] || tag[0], published: s.published });
+      out.push({ url: vk ? SITE + 'scores-standings?tab=network&v=' + vk : s.url, headline: s.headline, tag: tag[0] + (tag[1] ? ' \u00b7 ' + tag[1] : ''), col: tag[2], local: true, logo: headLogo(s.team, s.club), abbr: tag[1] || tag[0], published: s.published, story: s.post ? s : null });
       return out.length >= 2;
     });
     // the story that just dropped out of the big box falls into Headlines (second slot) for its first 3 hours there
@@ -1086,6 +1087,7 @@ document.addEventListener('load', function (e) {
         var a = el('a'); a.href = h.url;
         if (h.url.indexOf(SITE) === 0) a.target = '_top'; else { a.target = '_blank'; a.rel = 'noopener'; }
         a.title = h.tag;
+        if (h.story) a.onclick = function (e) { e.preventDefault(); playPost(h.story, document.getElementById('feat')); };   // a quick post or brief opens right here
         if (h.minute) { a.classList.add('mhead'); a.onclick = function (e) { if (window.PPMinuteOpen && window.PPMinuteOpen(a)) e.preventDefault(); }; }   // plays right here
         var lgBox = el('span', 'lg'); lgBox.style.setProperty('--tc', h.col || '#e8b021');
         var word = function () { lgBox.innerHTML = ''; lgBox.appendChild(el('b', null, h.abbr || '')); };
@@ -1157,15 +1159,15 @@ document.addEventListener('load', function (e) {
   // Game Day Snaps slideshows play in the same pop-up, below the strip heading
   // a quick post from the phone sheet (photo + a few words): opens right here, over the box it was tapped in
   function playPost(s, at) {
-    var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic');
+    var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic'); fr.classList.remove('brief');
     var emb = s.video && vidEmbed(s.video);
     if (emb) {   // a video quick post (the phone sheet's Video column): the video plays, with your copy under it
       vp.classList.add('on');   // shown full size first, so the video picks a sharp quality
       var vf = document.createElement('iframe'); requestAnimationFrame(function () { vf.src = emb; }); vf.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture'; vf.allowFullscreen = true; vf.title = s.headline; fr.appendChild(vf);
-    } else {
+    } else if (s.image) {
       fr.classList.add('pic');
       var im = new Image(); im.src = s.image; im.alt = s.headline; fr.appendChild(im);
-    }
+    } else fr.classList.add('brief');   // a brief (phone sheet row with no picture): just the headline and the words
     document.getElementById('vtitle').textContent = s.headline;
     document.getElementById('vext').style.display = 'none';
     vcur = s; document.getElementById('vshare').style.display = '';
