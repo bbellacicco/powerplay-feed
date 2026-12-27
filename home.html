@@ -1869,6 +1869,11 @@ document.addEventListener('load', function (e) {
   au.ontimeupdate = function () { if (au.duration) { fill.style.width = (100 * au.currentTime / au.duration) + '%'; tm.textContent = t(au.currentTime) + ' / ' + t(au.duration); } };
   bar.onclick = function (e) { if (!au.duration) { if (!playing) start(); return; } var r = bar.getBoundingClientRect(); au.currentTime = au.duration * Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)); started = true; };
 })();
+  // a tap on any Powerplay post: remembered (2 hours) so Around Windsor-Essex under that post doesn't show it again
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="/post/"]');
+    if (a) try { localStorage.setItem('pp-read', JSON.stringify({ u: a.href, t: Date.now() })); } catch (x) {}
+  }, true);
 </script>
 </body>
 </html>

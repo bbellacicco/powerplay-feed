@@ -309,6 +309,18 @@ document.addEventListener('load', function (e) {
   function wixFill(u, w, h) { var m = String(u || '').match(/^(https:\/\/static\.wixstatic\.com\/media\/[^/]+)/); return m ? m[1] + '/v1/fill/w_' + w + ',h_' + h + ',al_c,q_80/photo.jpg' : u; }
   function pickOne(list, n) { list = list.slice(0, n); return list.length ? list[Math.floor(Math.random() * list.length)] : null; }   // a different one most visits
   function setTab(tab) { try { localStorage.setItem('pp-tab', JSON.stringify({ tab: tab, t: Date.now() })); } catch (e) {} }
+  function postSlug(u) { var m = String(u || '').match(/\/post\/([^?#\/]+)/); try { return m ? decodeURIComponent(m[1]).toLowerCase() : ''; } catch (e) { return m ? m[1].toLowerCase() : ''; } }
+  var READ = (function () {
+    var q = (location.search.match(/[?&]read=([^&]+)/) || [])[1];
+    if (q) { try { q = decodeURIComponent(q); } catch (e) {} return postSlug(q.indexOf('/post/') >= 0 ? q : '/post/' + q.replace(/^\/+/, '')); }
+    try { var r = JSON.parse(localStorage.getItem('pp-read') || 'null'); if (r && Date.now() - r.t < 2 * 3600e3) return postSlug(r.u); } catch (e) {}
+    return '';
+  })();
+  // a tap on any Powerplay post from this panel: remembered, so the panel under that post skips it
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="/post/"]');
+    if (a) try { localStorage.setItem('pp-read', JSON.stringify({ u: a.href, t: Date.now() })); } catch (x) {}
+  }, true);
   function link(a, url, tab) {
     a.href = url;
     if (url.indexOf(SITE) === 0) { a.target = '_top'; if (tab) a.addEventListener('click', function () { setTab(tab); }); }
@@ -501,6 +513,9 @@ document.addEventListener('load', function (e) {
       return c.length > 0 && c.every(function (x) { return /charit|cheque|check presentation|fundrais|impact stor|volunteer/i.test(x); });
     }
     var stories = (news && news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); }).sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+    // the story the fan is reading right now (Dec. 27, 2026): never shown back to them in these boxes or headlines.
+    // Known from ?read=<post address> (set by the blog post page), or from the story they just tapped on the site
+    if (READ) stories = stories.filter(function (s) { return postSlug(s.url) !== READ; });
     var ppStories = stories.filter(function (s) { return s.team === 'powerplay' && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com\/post\//.test(s.url); });
     // newest Powerplay videos (news feed has exact times; the Network list fills in)
     var vids = stories.filter(function (s) { return s.team === 'powerplay' && isVid(s); }).map(function (s) { return { headline: s.headline, url: s.url, image: s.image, published: s.published }; });
