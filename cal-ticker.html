@@ -77,6 +77,17 @@
     var start = yr + '-' + pad(mo) + '-' + pad(d), end = d2 && d2 > d ? yr + '-' + pad(mo) + '-' + pad(d2) : start;
     return { start: start, end: end, label: AB[mo] + ' ' + d + (end !== start ? '-' + d2 : '') };
   }
+
+  // data/calendar-extra.json (Dec. 27, 2026): items added outside the sheet; a weekly one ("every": "Saturday", from, until) shows its next date only
+  function nextDay(e, t0) {
+    if (e.date) return e.date;
+    var W = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'], wd = W.indexOf(String(e.every || '').toLowerCase());
+    if (wd < 0) return '';
+    var d = new Date((e.from > t0 ? e.from : t0) + 'T12:00:00');
+    while (d.getDay() !== wd) d.setDate(d.getDate() + 1);
+    var k = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    return e.until && k > e.until ? '' : k;
+  }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   var track = document.getElementById('track'), x = 0, w = 0, raf = 0, last = 0;
   function draw(list) {
@@ -106,7 +117,8 @@
     var t0 = today();
     Promise.all([
       fetch(SHEET + '&t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }),
-      fetch(REPO + 'data/calendar.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      fetch(REPO + 'data/calendar.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch(REPO + 'data/calendar-extra.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
     ]).then(function (res) {
       var list = [], seen = {};
       if (res[0]) {
@@ -122,6 +134,11 @@
         if (!e.date || !e.headline || (e.end || e.date) < t0) return;
         var mo = +e.date.slice(5, 7), d = +e.date.slice(8, 10);
         list.push({ start: e.date, label: AB[mo] + ' ' + d, time: e.when || '', event: e.headline, where: e.where || '', sport: '' });
+      });
+      ((res[2] && res[2].events) || []).forEach(function (e) {
+        var dk = nextDay(e, t0); if (!dk || !e.event) return;
+        var mo = +dk.slice(5, 7), d = +dk.slice(8, 10);
+        list.push({ start: dk, label: AB[mo] + ' ' + d, time: e.time || '', event: e.event, where: e.location || '', sport: e.sport || '' });
       });
       list = list.filter(function (e) { var k = e.start + '|' + e.event.toLowerCase(); if (seen[k]) return false; seen[k] = 1; return true; })
         .sort(function (a, b) { return a.start < b.start ? -1 : a.start > b.start ? 1 : 0; });

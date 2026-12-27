@@ -185,6 +185,18 @@
     }
     return '';
   }
+
+  // data/calendar-extra.json (Dec. 27, 2026): items added outside the sheet; a weekly one ("every": "Saturday", from, until) shows its next date only
+  function nextDay(e, t0) {
+    if (e.date) return e.date;
+    var W = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'], wd = W.indexOf(String(e.every || '').toLowerCase());
+    if (wd < 0) return '';
+    var d = new Date((e.from > t0 ? e.from : t0) + 'T12:00:00');
+    while (d.getDay() !== wd) d.setDate(d.getDate() + 1);
+    var k = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    return e.until && k > e.until ? '' : k;
+  }
+  var ccExtra = [];
   function loadCC() {
     return fetch(CC_SHEET + '&t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }).then(function (t) {
       if (!t) return ccEvents;
@@ -198,6 +210,15 @@
       }).filter(function (e) { return e.date && e.headline && !evOver(e, today); })
         .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
       return ccEvents;
+    }).then(function () {
+      return fetch('https://bbellacicco.github.io/powerplay-feed/data/calendar-extra.json?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (x) {
+        var t0 = dayKey(new Date());
+        ccExtra = ((x && x.events) || []).map(function (e) {
+          return { date: nextDay(e, t0), when: e.time || '', headline: e.event, sport: e.sport || '', where: e.location || '', details: e.details || '', url: e.link || '', image: e.picture || '', sheet: true };
+        }).filter(function (e) { return e.date && e.headline && !evOver(e, t0); });
+        ccEvents = (ccEvents || []).concat(ccExtra).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+        return ccEvents;
+      });
     });
   }
   // a Google Drive photo link ("Anyone with the link") shows as a picture
