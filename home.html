@@ -1614,8 +1614,24 @@ document.addEventListener('load', function (e) {
         if (wp) { postOpened = true; setTimeout(function () { playPost(wp, document.getElementById('feat')); }, 400); }
       }
       // Game Day Snaps (game reports in pictures): newest first; tap one and it plays right here
-      var shows = (r[7] && r[7].slideshows) || [];
-      fill("photos", shows.slice(0, /\bgridview\b/.test(document.documentElement.className) ? 60 : 12).map(function (sh, n) {   // a See All page shows them all
+      var allShows = (r[7] && r[7].slideshows) || [];
+      // Dec. 27, 2026 rule: a Community Snaps set goes in ONE strip, picked by its lead (cover) photo's caption:
+      // the Spitfires, high school, the Lancers, the Saints or junior hockey; anything else stays in Community Snaps
+      var snapsHome = function (sh) {   // the lead caption decides; for a game report that names no group there, its title does
+        var h = snapsTest(' ' + (sh.desc || '') + ' ');
+        if (h !== 'photos' || /\band more\b/i.test(sh.title)) return h;   // a mixed set ("... and more") led by a community photo stays in Community Snaps
+        return snapsTest(' ' + sh.title.replace(/^(game day|community) snaps:\s*/i, '') + ' ');   // otherwise the team in its title
+      };
+      var snapsTest = function (x) {
+        if (SPITS_RX.test(x)) return 'spitfires';
+        if (THEME.highschool.test(x) || /red raiders|st\.? joe'?s\b/i.test(x)) return 'hs';
+        if (THEME.lancers.test(x)) return 'lancers';
+        if (THEME.saints.test(x)) return 'saints';
+        if (THEME.junior.test(x)) return 'junior';
+        return 'photos';
+      };
+      var shows = allShows.filter(function (sh) { return snapsHome(sh) === 'photos'; });
+      fill("photos", (/\bgridview\b/.test(document.documentElement.className) ? allShows : shows).slice(0, /\bgridview\b/.test(document.documentElement.className) ? 60 : 12).map(function (sh, n) {   // a See All page shows them all
         var c = storyCard({ headline: sh.title.replace(/^(game day|community) snaps:\s*/i, '') + ' \u00b7\u00a0' + cpDate(new Date(sh.date + 'T12:00:00')).replace(' ', '\u00a0'), url: sh.url, image: sh.cover, published: sh.date + 'T12:00:00', team: 'powerplay' },
           {});
         var sm = c.querySelector('.sm'); if (sm) sm.remove();   // just who's playing under the picture
@@ -1672,12 +1688,15 @@ document.addEventListener('load', function (e) {
         var v = isVid(x) || x.video, pp = x.team === 'powerplay';
         return { t: new Date(x.published).getTime(), node: storyCard(x, v ? { play: true, tag: 'Video', sub: (x.source || 'Video') + ' \u00b7 ' + ago(x.published), tile: 'Spitfires' }
           : { tag: pp ? 'Powerplay' : 'Spitfires', sub: (pp ? 'Powerplay Windsor' : 'Windsor Spitfires') + ' \u00b7 ' + ago(x.published), tile: 'Spitfires' }) };
-      }).concat(shows.filter(function (sh) { return SPITS_RX.test(' ' + sh.title + ' ' + (sh.desc || '') + ' '); }).slice(0, 4).map(function (sh) {
+      }).concat(allShows.filter(function (sh) { return snapsHome(sh) === 'spitfires'; }).slice(0, 4).map(function (sh) {
         var c = storyCard({ headline: sh.title, url: sh.url, image: sh.cover, published: sh.posted || sh.date + 'T12:00:00', team: 'powerplay' }, { tag: snapsName(sh), sub: snapsName(sh) + ' \u00b7 ' + ago(sh.posted || sh.date + 'T12:00:00'), tile: 'Spitfires' });
         c.onclick = function (e) { e.preventDefault(); playShow(sh, c.closest('section')); };
         return { t: new Date(sh.posted || sh.date + 'T12:00:00').getTime(), node: c };
       })).sort(function (a, b) { return b.t - a.t; }).slice(0, 20).map(function (x) { return x.node; });
       fill('spitfires', spCards, 'Spitfires stories are on the way.');
+      // Dec. 27, 2026 rule: never the same post in two strips. Its own team's strip wins; otherwise the first strip it fits, in page order
+      var keyOf = function (x) { return isVid(x) || x.video ? vidId(x.url) : x.url; }, claimed = {}, lists = {};
+      spItems.forEach(function (x) { claimed[keyOf(x)] = 'spitfires'; });
       [['lancers', 'Lancers', THEME.lancers, 'Lancers stories are on the way.'],
        ['lounge', 'Lancers', THEME.lancers, 'Student stories and videos are on the way.'],
        ['shout', 'Shout Out', /(?!)/, 'Shout-outs are on the way.'],
@@ -1700,9 +1719,21 @@ document.addEventListener('load', function (e) {
           if (ct.length) return ct.indexOf(t[0]) >= 0;
           return t[2].test(' ' + x.headline + ' ' + (x.summary || '') + ' ' + (x.cats || '') + ' ');
         }).filter(function (x) { var k = isVid(x) || x.video ? vidId(x.url) : x.url; if (seenT[k]) return false; seenT[k] = 1; return true; })
-          .sort(function (a, b) { return new Date(b.published) - new Date(a.published); }).slice(0, 25);
+          .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+        lists[t[0]] = list;
+      });
+      var stripOrder = ['lancers', 'lounge', 'shout', 'saints', 'hs', 'junior'], ownTeam = { lancers: 'lancers', saints: 'saints', hs: 'highschool', junior: 'junior' };
+      stripOrder.forEach(function (k) { (lists[k] || []).forEach(function (x) { var q = keyOf(x); if (x.team === ownTeam[k] && !claimed[q]) claimed[q] = k; }); });   // own team first
+      stripOrder.forEach(function (k) { (lists[k] || []).forEach(function (x) { var q = keyOf(x); if (!claimed[q]) claimed[q] = k; }); });                       // then page order
+      [['lancers', 'Lancers', THEME.lancers, 'Lancers stories are on the way.'],
+       ['lounge', 'Lancers', THEME.lancers, 'Student stories and videos are on the way.'],
+       ['shout', 'Shout Out', /(?!)/, 'Shout-outs are on the way.'],
+       ['saints', 'Saints', THEME.saints, 'Saints Nation stories are on the way.'],
+       ['hs', 'High school', THEME.highschool, 'High school stories are on the way.'],
+       ['junior', 'Junior', THEME.junior, 'Junior hockey stories are on the way.']].forEach(function (t) {
+        var list = (lists[t[0]] || []).filter(function (x) { return claimed[keyOf(x)] === t[0]; }).slice(0, 25);
         // Game Day Snaps about them
-        var snapsT = shows.filter(function (sh) { return t[0] !== 'lounge' && t[2].test(' ' + sh.title + ' ' + (sh.desc || '') + ' ') && !(t[0] === 'junior' && SPITS_RX.test(' ' + sh.title + ' ' + (sh.desc || '') + ' ')); }).slice(0, 4).map(function (sh) {
+        var snapsT = allShows.filter(function (sh) { return snapsHome(sh) === t[0]; }).slice(0, 4).map(function (sh) {
           var c = storyCard({ headline: sh.title, url: sh.url, image: sh.cover, published: sh.posted || sh.date + 'T12:00:00', team: 'powerplay' }, { tag: snapsName(sh), sub: snapsName(sh) + ' \u00b7 ' + ago(sh.posted || sh.date + 'T12:00:00'), tile: t[1] });
           c.onclick = function (e) { e.preventDefault(); playShow(sh, c.closest('section')); };
           return { t: new Date(sh.posted || sh.date + 'T12:00:00').getTime(), node: c };
