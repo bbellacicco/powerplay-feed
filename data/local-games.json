@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:03:07-05:00",
+ "updated": "2026-12-26T19:21:37-05:00",
  "today": "2026-12-26",
  "range": [
   "2026-12-23",
@@ -1128,30 +1128,30 @@
   {
    "league": "pwhl",
    "start": "2026-12-26T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Hamilton Havoc",
    "away": "Toronto Sceptres",
    "home_abbr": "HAM",
    "away_abbr": "TOR",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 1,
+   "opp_score": 1,
    "location": "TD Coliseum | Hamilton",
-   "note": "",
+   "note": "13:39 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/394"
   },
   {
    "league": "pwhl",
    "start": "2026-12-26T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Vegas Vanguards",
    "away": "Boston Fleet",
    "home_abbr": "VGS",
    "away_abbr": "BOS",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "T-Mobile Arena | Las Vegas",
-   "note": "",
+   "note": "11:47 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/395"
   },
@@ -2235,19 +2235,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "UFC’s best of 2026: Wild finishes, Gaethje and Grasso’s legacy years",
-   "summary": "Now that the UFC’s 2026 calendar has concluded, it’s time to look back at the 43 events and judge the top performances. Sportsnet’s Adam Martin picks the best from a wild year in the Octagon.",
-   "published": "2026-12-26T08:28-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Gaethje.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "MMA",
-   "url": "https://www.sportsnet.ca/ufc/article/ufcs-best-of-2026-wild-finishes-gaethje-and-grassos-legacy-years/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Tanev to return for Maple Leafs, Stolarz to start vs. Canadiens",
    "summary": "Stolarz will start in Saturday’s game against the Montreal Canadiens as both teams return from the holiday break. (Watch on Sportsnet and Sportsnet+, 7 p.m. ET).",
@@ -2459,6 +2446,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/kane-expected-to-return-to-blackhawks-lineup-vs-flyers-byram-remains-out/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "UFC’s best of 2026: Wild finishes, Gaethje and Grasso’s legacy years",
+   "summary": "Now that the UFC’s 2026 calendar has concluded, it’s time to look back at the 43 events and judge the top performances. Sportsnet’s Adam Martin picks the best from a wild year in the Octagon.",
+   "published": "2026-12-26T08:28-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Gaethje.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "MMA",
+   "url": "https://www.sportsnet.ca/ufc/article/ufcs-best-of-2026-wild-finishes-gaethje-and-grassos-legacy-years/",
    "source": "Sportsnet"
   },
   {
@@ -4359,8 +4359,8 @@
       "l": 1,
       "otl": 1,
       "pts": 9,
-      "gf": 21,
-      "ga": 13,
+      "gf": 22,
+      "ga": 14,
       "strk": "1W"
      },
      {
@@ -4407,8 +4407,8 @@
       "l": 2,
       "otl": 1,
       "pts": 3,
-      "gf": 7,
-      "ga": 16,
+      "gf": 8,
+      "ga": 17,
       "strk": "1W"
      }
     ]
