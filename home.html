@@ -1637,12 +1637,7 @@ document.addEventListener('load', function (e) {
         var sm = c.querySelector('.sm'); if (sm) sm.remove();   // just who's playing under the picture
         // no NEW badge on Community Snaps (dropped Dec. 2026)
         c.onclick = function (e) { e.preventDefault(); playShow(sh, c.closest('section')); };
-        if (window.PPShare) {      // Share: the slideshow's own powerplaywindsor.com page (with its cover picture on Facebook)
-          var sb2 = PPShare.button({ title: sh.title, url: sh.url, text: sh.title + ' | Powerplay Windsor', image: sh.cover });
-          sb2.classList.add('mini'); sb2.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
-          [].forEach.call(c.querySelectorAll(':scope > .pps-btn'), function (o) { o.remove(); });   // one Share per card (the slideshow's own)
-          c.insertBefore(sb2, c.firstChild);
-        }
+        [].forEach.call(c.querySelectorAll('.pps-btn'), function (o) { o.remove(); });   // Dec. 26-27, 2026: no Share buttons on the Community Snaps strip cards
         return c;
       }), 'Game reports in pictures are on the way.');
       // Powerplay Network: newest YouTube/Vimeo videos
