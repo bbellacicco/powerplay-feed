@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:32:38-05:00",
+ "updated": "2026-12-26T21:52:19-05:00",
  "today": "2026-12-26",
  "range": [
   "2026-12-23",
@@ -1133,27 +1133,12 @@
    "away": "Toronto Sceptres",
    "home_abbr": "HAM",
    "away_abbr": "TOR",
-   "our_score": 2,
+   "our_score": 3,
    "opp_score": 2,
    "location": "TD Coliseum | Hamilton",
-   "note": "05:00 1st OT",
+   "note": "Unofficial Final",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/394"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-26T19:00:00-05:00",
-   "status": "live",
-   "home": "Vegas Vanguards",
-   "away": "Boston Fleet",
-   "home_abbr": "VGS",
-   "away_abbr": "BOS",
-   "our_score": 1,
-   "opp_score": 1,
-   "location": "T-Mobile Arena | Las Vegas",
-   "note": "03:23 1st OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/395"
   },
   {
    "league": "pwhl",
@@ -1169,6 +1154,21 @@
    "note": "OT",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/393"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-26T19:00:00-05:00",
+   "status": "final",
+   "home": "Vegas Vanguards",
+   "away": "Boston Fleet",
+   "home_abbr": "VGS",
+   "away_abbr": "BOS",
+   "our_score": 1,
+   "opp_score": 2,
+   "location": "T-Mobile Arena | Las Vegas",
+   "note": "OT",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/395"
   },
   {
    "league": "pwhl",
@@ -4310,14 +4310,14 @@
      {
       "name": "Boston Fleet",
       "abbr": "BOS",
-      "gp": 6,
+      "gp": 7,
       "w": 4,
       "l": 2,
-      "otl": 0,
-      "pts": 11,
+      "otl": 1,
+      "pts": 12,
       "gf": 13,
-      "ga": 15,
-      "strk": "1L"
+      "ga": 16,
+      "strk": "2L"
      },
      {
       "name": "Toronto Sceptres",
@@ -4421,6 +4421,18 @@
       "strk": "1L"
      },
      {
+      "name": "Vegas Vanguards",
+      "abbr": "VGS",
+      "gp": 5,
+      "w": 3,
+      "l": 2,
+      "otl": 0,
+      "pts": 7,
+      "gf": 10,
+      "ga": 12,
+      "strk": "1W"
+     },
+     {
       "name": "Vancouver Goldeneyes",
       "abbr": "VAN",
       "gp": 5,
@@ -4431,18 +4443,6 @@
       "gf": 7,
       "ga": 8,
       "strk": "3L"
-     },
-     {
-      "name": "Vegas Vanguards",
-      "abbr": "VGS",
-      "gp": 4,
-      "w": 2,
-      "l": 2,
-      "otl": 0,
-      "pts": 5,
-      "gf": 9,
-      "ga": 12,
-      "strk": "2L"
      },
      {
       "name": "San Jose Sea Lions",
