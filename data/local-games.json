@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T23:47:23-05:00",
- "today": "2026-12-26",
+ "updated": "2026-12-27T00:07:35-05:00",
+ "today": "2026-12-27",
  "range": [
-  "2026-12-23",
-  "2026-12-29"
+  "2026-12-24",
+  "2026-12-30"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "cfl_standings": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "club_news": {
    "ok": true,
@@ -142,9 +142,7 @@
    "result": null,
    "note": "Saskatchewan Tournament",
    "links": {}
-  }
- ],
- "ahead": [
+  },
   {
    "id": "spitfires-ohl29345",
    "team": "spitfires",
@@ -179,7 +177,9 @@
    "result": null,
    "note": "Saskatchewan Tournament",
    "links": {}
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "spitfires-ohl29355",
    "team": "spitfires",
@@ -753,6 +753,118 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961028?configuration=45"
    },
    "club": "Amherstburg Admirals"
+  },
+  {
+   "id": "lancers-6211",
+   "team": "lancers",
+   "sport": "Women's Basketball",
+   "start": "2027-01-10T14:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Western Mustangs",
+   "location": "London, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "spitfires-ohl29398",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2027-01-10T14:07:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Soo Greyhounds",
+   "location": "GFL Memorial Gardens, Sault Ste. Marie, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://gflgardens.evenue.net/events/GH",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29398/"
+   }
+  },
+  {
+   "id": "lancers-6233",
+   "team": "lancers",
+   "sport": "Men's Basketball",
+   "start": "2027-01-10T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Western Mustangs",
+   "location": "London, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "junior-ojhl16843",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2027-01-10T16:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Buffalo Jr. Sabres",
+   "location": "Lecom Harborcenter, Buffalo, NY",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16843"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
+   "id": "junior-gojhl15850",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-10T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "St. Marys Lincolns",
+   "location": "Chatham Memorial Arena, Chatham, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15850"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-gs2961043",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-10T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Blenheim Blades",
+   "location": "Blenheim Memorial Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961043?configuration=45"
+   },
+   "club": "Amherstburg Admirals"
   }
  ],
  "last": [
@@ -1097,36 +1209,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-23T19:00:00-05:00",
-   "status": "final",
-   "home": "Ottawa Charge",
-   "away": "Detroit Clutch",
-   "home_abbr": "OTT",
-   "away_abbr": "DET",
-   "our_score": 3,
-   "opp_score": 4,
-   "location": "Canadian Tire Centre | Ottawa",
-   "note": "OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/391"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-23T22:00:00-05:00",
-   "status": "final",
-   "home": "Seattle Torrent",
-   "away": "Boston Fleet",
-   "home_abbr": "SEA",
-   "away_abbr": "BOS",
-   "our_score": 0,
-   "opp_score": 5,
-   "location": "Climate Pledge Arena | Seattle",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/392"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-26T14:00:00-05:00",
    "status": "final",
    "home": "Montréal Victoire",
@@ -1244,9 +1326,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/400"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-30T22:00:00-05:00",
@@ -1261,7 +1341,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/401"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2026-12-31T17:00:00-05:00",
@@ -1471,6 +1553,51 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/415"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-10T14:00:00-05:00",
+   "status": "upcoming",
+   "home": "New York Sirens",
+   "away": "Hamilton Havoc",
+   "home_abbr": "NY",
+   "away_abbr": "HAM",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Prudential Center | Newark",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/416"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-10T17:00:00-05:00",
+   "status": "upcoming",
+   "home": "Vegas Vanguards",
+   "away": "Ottawa Charge",
+   "home_abbr": "VGS",
+   "away_abbr": "OTT",
+   "our_score": null,
+   "opp_score": null,
+   "location": "T-Mobile Arena | Las Vegas",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/417"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-10T20:30:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "Montréal Victoire",
+   "home_abbr": "SEA",
+   "away_abbr": "MTL",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/418"
   }
  ],
  "pro_news": [
@@ -2208,6 +2335,21 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "Why Nylander took Marchenko’s spot next to Matthews",
+   "summary": "Jim Hiller is making it clear to his wingers. If you want to play alongside Auston Matthews — far and away the Toronto Maple Leafs’ best line driver — you need to earn it.",
+   "published": "2026-12-26T23:53-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/nylander.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/why-nylander-took-marchenkos-spot-on-matthews-line/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Bolduc scores in overtime as Canadiens top Maple Leafs",
    "summary": "Zachary Bolduc scored a 2:44 of overtime as the Montreal Canadiens edged the Toronto Maple Leafs 3-2 on Saturday at the Bell Centre.",
    "published": "2026-12-26T22:21-05:00",
@@ -2232,21 +2374,6 @@
    "sn_team_count": 0,
    "sport": "",
    "url": "https://www.sportsnet.ca/nhl/article/canada-rides-raucous-home-crowd-to-dominant-win-in-world-juniors-opener/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ poor shooting lets double-digit halftime lead slip away vs. Magic",
-   "summary": "Desmond Bane had 29 points, and Anthony Black had 18 points with seven rebounds to spark Orlando to a 94-84 comeback win over Toronto on Saturday night.",
-   "published": "2026-12-26T22:03-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/IQ-Suggs.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/rj-barrett/article/raptors-poor-shooting-lets-double-digit-halftime-lead-slip-away-vs-magic/",
    "source": "Sportsnet"
   },
   {
@@ -2354,6 +2481,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Raptors’ poor shooting lets double-digit halftime lead slip away vs. Magic",
+   "summary": "Desmond Bane had 29 points, and Anthony Black had 18 points with seven rebounds to spark Orlando to a 94-84 comeback win over Toronto on Saturday night.",
+   "published": "2026-12-26T22:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/IQ-Suggs.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/rj-barrett/article/raptors-poor-shooting-lets-double-digit-halftime-lead-slip-away-vs-magic/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Morgan Barron scores short-handed goal to lift Jets over scuffling Wild",
    "summary": "",
@@ -2429,6 +2571,47 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Pascal Siakam leads Pacers past Jazz",
+   "summary": "Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah’s comeback attempt to slip past the Jazz 118-114 on Saturday.",
+   "published": "2026-12-26T20:16-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/06/Siakam-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/pascal-siakam-leads-pacers-past-jazz/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Lakers star Luka Doncic doubtful against Grizzlies Sunday",
+   "summary": "",
+   "published": "2026-12-26T20:52-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/luka-3.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/lakers-star-luka-doncic-doubtful-against-grizzlies-sunday/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Pistons’ Cade Cunningham to miss at least two more weeks",
+   "summary": "",
+   "published": "2026-12-26T17:32-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Untitled-design-1-copy-2-1.jpg",
+   "video": false,
+   "teams": [
+    "Detroit Pistons"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/pistons-cade-cunningham-to-miss-at-least-two-more-weeks/",
    "source": "Sportsnet"
   },
   {
@@ -2551,70 +2734,29 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Senators back at it after long holiday break",
-   "summary": "For Tim Stutzle and the Ottawa Senators, the Christmas break offered a welcome opportunity to rest and recover after a whirlwind trip to Germany that left them with memories to last a lifetime.",
-   "published": "2026-12-26T14:39-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Stutzle.jpg",
+   "league": "other",
+   "headline": "UFC’s best of 2026: Wild finishes, Gaethje and Grasso’s legacy years",
+   "summary": "Now that the UFC’s 2026 calendar has concluded, it’s time to look back at the 43 events and judge the top performances. Sportsnet’s Adam Martin picks the best from a wild year in the Octagon.",
+   "published": "2026-12-26T08:28-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Gaethje.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/senators-back-in-action-sunday-after-nearly-a-week-off-over-the-holidays/",
+   "sn_team_count": 0,
+   "sport": "MMA",
+   "url": "https://www.sportsnet.ca/ufc/article/ufcs-best-of-2026-wild-finishes-gaethje-and-grassos-legacy-years/",
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Blackhawks’ Kane expected to return vs. Flyers, Byram remains out",
-   "summary": "Kane is expected to play Sunday when the Blackhawks host the Philadelphia Flyers. However, Chicago will remain without defenceman Bowen Byram, who will not be available for the matchup.",
-   "published": "2026-12-26T14:44-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/07/kane.jpg",
+   "league": "nfl",
+   "headline": "NFL Week 16 Pick ‘Em: Panthers’ momentum will carry them past Steelers",
+   "summary": "There will be five straight days of NFL action starting Thursday that includes an incredible three-game slate on Christmas Day. Evan Davidson provides his pick for every Week 16 game.",
+   "published": "2026-12-24T08:15-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Bryce.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/kane-expected-to-return-to-blackhawks-lineup-vs-flyers-byram-remains-out/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Pascal Siakam leads Pacers past Jazz",
-   "summary": "Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah’s comeback attempt to slip past the Jazz 118-114 on Saturday.",
-   "published": "2026-12-26T20:16-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2025/06/Siakam-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/pascal-siakam-leads-pacers-past-jazz/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Lakers star Luka Doncic doubtful against Grizzlies Sunday",
-   "summary": "",
-   "published": "2026-12-26T20:52-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/luka-3.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/lakers-star-luka-doncic-doubtful-against-grizzlies-sunday/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Pistons’ Cade Cunningham to miss at least two more weeks",
-   "summary": "",
-   "published": "2026-12-26T17:32-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/01/Untitled-design-1-copy-2-1.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Pistons"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/pistons-cade-cunningham-to-miss-at-least-two-more-weeks/",
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-16-pick-em-texans-look-to-take-advantage-of-shorthanded-eagles/",
    "source": "Sportsnet"
   },
   {
