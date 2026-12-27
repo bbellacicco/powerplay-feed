@@ -67,9 +67,9 @@
    "venue": "Edmonton / Rogers Place",
    "homeTeamCode": "LAT",
    "guestTeamCode": "CZE",
-   "status": "scheduled",
-   "homeScore": 0,
-   "guestScore": 0,
+   "status": "completed",
+   "homeScore": 1,
+   "guestScore": 4,
    "overtime": false,
    "shootout": false
   },
@@ -81,9 +81,9 @@
    "venue": "Red Deer / WP Centrium",
    "homeTeamCode": "SVK",
    "guestTeamCode": "SWE",
-   "status": "scheduled",
-   "homeScore": 0,
-   "guestScore": 0,
+   "status": "inPlay",
+   "homeScore": 1,
+   "guestScore": 2,
    "overtime": false,
    "shootout": false
   },
@@ -401,7 +401,7 @@
    "shootout": false
   }
  ],
- "phase": "scheduled",
+ "phase": "inPlay",
  "groups": [
   {
    "key": "A",
@@ -481,15 +481,15 @@
     {
      "rank": 1,
      "teamCode": "CZE",
-     "gamesPlayed": 1,
-     "wins": 1,
+     "gamesPlayed": 2,
+     "wins": 2,
      "overtimeWins": 0,
      "overtimeLosses": 0,
      "losses": 0,
-     "goalsFor": 8,
-     "goalsAgainst": 3,
-     "goalDifference": 5,
-     "points": 3
+     "goalsFor": 12,
+     "goalsAgainst": 4,
+     "goalDifference": 8,
+     "points": 6
     },
     {
      "rank": 2,
@@ -506,6 +506,19 @@
     },
     {
      "rank": 3,
+     "teamCode": "LAT",
+     "gamesPlayed": 1,
+     "wins": 0,
+     "overtimeWins": 0,
+     "overtimeLosses": 0,
+     "losses": 1,
+     "goalsFor": 1,
+     "goalsAgainst": 4,
+     "goalDifference": -3,
+     "points": 0
+    },
+    {
+     "rank": 4,
      "teamCode": "SUI",
      "gamesPlayed": 1,
      "wins": 0,
@@ -518,7 +531,7 @@
      "points": 0
     },
     {
-     "rank": 4,
+     "rank": 5,
      "teamCode": "NOR",
      "gamesPlayed": 1,
      "wins": 0,
@@ -529,204 +542,191 @@
      "goalsAgainst": 8,
      "goalDifference": -5,
      "points": 0
-    },
-    {
-     "rank": 0,
-     "teamCode": "LAT",
-     "gamesPlayed": 0,
-     "wins": 0,
-     "overtimeWins": 0,
-     "overtimeLosses": 0,
-     "losses": 0,
-     "goalsFor": 0,
-     "goalsAgainst": 0,
-     "goalDifference": 0,
-     "points": 0
     }
    ]
   }
  ],
  "news": [
   {
-   "title": "Slovakia's Timo Kazda Is A Name To Watch At The World Juniors, 2027 NHL Draft",
-   "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFVSQzNrSkNJWjJvdUZNM2NHWG80VUFTcmgwdEhMWVF3YVVKRHpfZm1UTkNjd2p0M29CbGFpSkMzTGVTWmx0aWNmdTR3ckxGdHA4cERCUkpGOWxkNVhwMWE4UDdtcE93ZFJXS0lqeTR5V2dreVlWajY3dUE2RWxOOW5kaEowNERURkNFTHc3Ym9DcWFWZFgwU2pIMDZhSGZheXNzTjNXa2RJUloxOVA1dGEwdFRWc1la?oc=5",
-   "time": "2026-12-27T17:04:41+00:00"
+   "title": "Landon DuPont excels in World Juniors debut; Canada looking to grow as a team",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2FrdHdsWk1KNUxRQlFIZUZTT3Q2S3lfWkpIOW5pWDl2eUFiYkktTnB6WEJuVjVaN05rSnZfQzl3dDRGZl9hYnhXNkNGd2xBSTNPSkwxbWJaYmliX0tnWXhyQXRZemNCX2VkaWhLT2lUUkVrV0pMTE44cUFTWTFBV21XQ01DYmdibzNqM3JqY19tQzd2dUl0RE8zNFU5RmM?oc=5",
+   "time": "2026-12-27T21:20:27+00:00"
   },
   {
-   "title": "Canucks prospect Malhotra has solid start for Canada at World Juniors",
+   "title": "2027 World Junior Championship schedule, results",
    "source": "NHL.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTVhaejUzTUt2MDkzaXhDUTVMUXpyaGFFbm1PRjNwODkwbHFZdU0yMHd1bHdHUndqQVdFM0tQTUxXRUtlTlcxU2ZoX0hCc01yLWJEUGRGSERCdlpiWUpxcVRyLVhwRkREYUQxYmd5Q2toRVpDc3NpLUg2eDlQX29qbGNmR1NsSE9CM2RCd0RxU1VJOC1KQTF1QlpKNl9JVmtZRDM1SHlIbWtxNEQ2QnZvS1BPTERFcDdxLWU5TkwzN2RsSm05NzhPY1YyMWg?oc=5",
-   "time": "2026-12-27T16:43:46+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDN6cU1TdE5KWW1nUXRLWkRZbUhNeGdjdjl4eGFYVXJhWjdUTUtVZS1lNE1US2JhSk4wYWk2YURFcnFlcGUtaWdJUmlTbV9FMlcyazA1Rnd5OWZHMkk1T3NROXlZQzE1M0Y2TkEwZngyajAzVTdGSWR1dDJpbmhCSFNxRE9tZG9OemNRTnhRY3QzbWIzamZPM1E3VW5DalRrNVdzTWo5Y2piVE9UR1daUTFjNElWVnl6cWc?oc=5",
+   "time": "2026-12-27T21:09:48+00:00"
   },
   {
-   "title": "Missing Maple Leaf on Team Canada jerseys sparks backlash at World Juniors: 'What an embarrassment'",
-   "source": "Yahoo News Canada",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeXBlSWZWcWNVTUdzZWlYa3ZXWW94QkJaV0NYZGtNZnNUenU3YnhoanMtMV9ERG5UdWE3U1FzcFlPbFdPd1l0T243LXNsQkpRVXlFTkstTG1FSWhGOWhkNVNyem44b056VTEtVnlZaEh6RWszRHFuRnhQSlBWVkx3czBHQ3pzUE1rSS1FX2d0SHMxaE9ucmdFTVE4dGFGemxPM1o1VXdPajA4ajJaVlJ2UkpOR1pSZVk0SU5WN0w1QVJUUGRkVWFZNlFGX055bEtiVEZ3?oc=5",
-   "time": "2026-12-27T16:43:42+00:00"
+   "title": "World Junior Championship roundup: Czechia defeats Latvia for second win",
+   "source": "NHL.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWNCT1hzS0Q2eVJJRmpoYm5GdDZRY1lyQVVBQkhEUXNOelRmdm5hTi1fRXlTSjJ6RHg3TTRnaEtmTXBlMVRXbFRrWWttR0QxcWZwMEg2dWxaM045eXlKb2tBeFlLVmU5THl3N1pXNFotaGJpM1hRNFhXdnVTMVhrcGowY2lfZEN2bHZQb2MzWkxhaHV1UHdzVlpqVDFvbkRxdkJJ?oc=5",
+   "time": "2026-12-27T21:04:39+00:00"
   },
   {
-   "title": "Today’s World Juniors Referees and Linespersons – 12/27/26",
-   "source": "Scouting The Refs",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0JEUExQX2cyS1JmQzloSUhMTWFDZm14LWliZnFWX2ZDdkNtYlJyUDI3VUxFZWxDUG51QS11QWpBV2p4cFpTSXI4aXJfTW1PM180MTVNcmpkUi1OUWN5THEydll2X2VFaFhuZ0h0dWp3cFpTeHU2bE9oYkhYbGJlSWFBT09IRUlYOHJjbWJUNm9QRmtOT01qOFF3dU5ITkU?oc=5",
-   "time": "2026-12-27T16:41:52+00:00"
-  },
-  {
-   "title": "Canucks Prospects: Braeden Cootes hat trick just part of good news at World Juniors",
-   "source": "The Province",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRm12OGp5YXU2bFNpQ3FMUW5UbFM4b19PYkpwcktwTVVqWjZvQk0zLThaaW1McjJ3eW5wRVJ2SENZZFoyS1JrWEhZSjBzRW5wVEF2UmRwbTgyaXZrU2FxTW81aElkMXJ1M3hYdHc2WFk1QnRhbkt1NXYweU80cjhuNnpIYldHaWpHUXY5Y3BNYjhqSVN6MlFQRGJzTk1KdUFQYTQtX1Ffclg1UEQ0aW5hUHhzdkxtblFoTWVDOUdyeTFGR24waVFPUEhFT0IzMUYyR18xY3B3?oc=5",
-   "time": "2026-12-27T16:37:46+00:00"
-  },
-  {
-   "title": "Canada aims to continue strong World Juniors start against Latvia on TSN",
-   "source": "TSN",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEQ3Zlo4YWhZaThlSUdsdjdMR2FFODM3VFllX2psOWVNb3VPWUhNaU1xRkpUU1J1VDZuX0NUS1dIQW0tMktGLWZwdzhLSUxEWDRvcTF1QzgxNkRNbnlTMkZ4TG15YU1fa2dLZUVxUk11azdfMVVoVVBUaVAxVFc3azVrNk1YQmljbl9wa1VIeVQ4S01LVjcwSmxiWDluV29qNTNrREFGdHRqbkdrdHhTcl9nS3E?oc=5",
-   "time": "2026-12-27T16:37:34+00:00"
-  },
-  {
-   "title": "World Juniors Day 1: How Red Wings Prospects Performed in Tournament Opener",
+   "title": "Chasing Chips: Chase Reid Is Hunting NCAA, World Junior Championship Glory",
    "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT014eHg0R0lPaHJ5dTlqSkpjdTBoQmZyVVR2ZmZVY29XNWN0MFMxUm5jQVh4LTJtYWw5SC01anEwUGIwLXRuaExxcmhfSXFSMnI5aGliRjRhTTMtUUhpV3gtdl9rRUNuY05YNkY4a1lTN1pzT2F5bEdEMmJhVm9OVG9FNzU4NDI2ZU1EQ0tId0xBSUhtUXE4QzdJU1EtVzNpS09tYzd1R0YtR1B2MWxOZ0MtZG51T0x4V2ZYNFJjQmpYNmpkcVA2MFhWa05XbFk?oc=5",
-   "time": "2026-12-27T16:30:15+00:00"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDFicGpoYzNQeEJTSXVfUnpVVVNwSTF1LXM5ZWM2WDBIdjcwRll5dG1HUmxVYmEzeDFlRWFQNS1oSHpVWTZtZXBNejVQU1FjbXBLYjVjRlRZRFpuZWNpeVZWRjhaMVhoeUhwVGM5SDRsdVpFS29SVHg3MGJ2RnFrS3dhMWN0UUNDbm1EdVZMX0hzRTdla0RsSVdmT2pYOUIxSnZ1ZjlCREFsaDJhRFA0QzBqaUFLZw?oc=5",
+   "time": "2026-12-27T21:01:15+00:00"
   },
   {
-   "title": "WHL Quick Hits | Team Canada members name their dream World Juniors teammate",
-   "source": "Canadian Hockey League",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkRHR29FRkNpeDV4MTJFTlllTDlWRnVsNnNWR1QyaUl3Y0lXbGYyUG9VaGoyNE9KZFVEc2d5VldEakFCejJna1JGWTZwTDgyUEtRQnl1WUVZYWdGUUlHMVYtX1NDTDNNdWF1R1lIeXlhbE5UODZSTjFHMmpCUkRFaExOUW1aYndqd3hIX3JhSnJva3ZzQkdnbFlXS3RQckts?oc=5",
-   "time": "2026-12-27T16:25:41+00:00"
+   "title": "World Juniors 2027 Slovakia vs Sweden Live Hockey Update 2027",
+   "source": "ElliotLakeToday.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlQtN1R5cC13cUFfU3hWMGZzSVhHNHZydGptWW90dVRqVzE0ay03WlVvVDVOb1ExOUdtejBkdjdUYk0wckpQSHJVcnVXUGpGem1HTl92ZFlkX1J6eGtjMmxSOENWVkZ6d0RuNW54X3U4ekF6N3ZHNXF4X2N3UXF5QQ?oc=5",
+   "time": "2026-12-27T20:45:56+00:00"
   },
   {
-   "title": "Johnson on DuPont's World Juniors debut: 'He came as advertised'",
-   "source": "TSN",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlN5SWxoeVI1a1MySkE2cmhvajBhQkxadmtEd3RuZlcyVllRZkx4S01CZHFIcUNuVnRjNTJGM1EtdTU2XzdiV19Ea3RLalI2ZHUyMzMzaFc0cUVqTHJEbVVILVFpQkN5ZnFDVGVjT1hiT29aVFhkXy1GM1FOMHhrUU9HaXQwTHVxRTVfWlIza2I5RENQWkxDUXRLNjRPZw?oc=5",
-   "time": "2026-12-27T16:07:20+00:00"
+   "title": "Slovakia vs Sweden Live Hockey Update World Juniors 2027",
+   "source": "FlamboroughToday.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVi1fUFhiWV9CMXFhTDB5Y21Eb0V2bkw5SVRNUm9iQkg5RlRSbjhidnRlVEtUY3ZTYS03TUI2aEh0YjdESW1UUlhEQTBmZ1VRcTM3R01UYWxESGxjdkxhaXV5Q05hb2xhWEZvN2lobTRoYkR4TEs0eWNuSE9MZ19ZZXpB?oc=5",
+   "time": "2026-12-27T20:45:54+00:00"
   },
   {
-   "title": "2027 World Junior Championship recap: Day 1",
-   "source": "Flames Nation",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakxqSVFlb3prQVZkRFJYWFY0alBWUGhuaFpfQlRIclRHcV9TejNldEtHeU5jcW9pTEtuU21QYm45NkdDZHo0VzJFcTVmS0RRZjJJYUYzb3VlWmxuTjRnSzdUNkxISDY2aFVObzNldWdzRmJaV0JwV3lTQjFuOFVxXzFkZ3lhcjlBbGtQYmNnSEkxOFdxUUhQamM0clB2MnhtVEhZ?oc=5",
-   "time": "2026-12-27T16:00:00+00:00"
+   "title": "[LIVE]* World Juniors 2027 Slovakia vs Sweden Live Hockey Update 2027",
+   "source": "BurlingtonToday.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXFuUnRSbnF2LUtFS3hVVjJWUkdGS2EyZkZ4U29OTW90ZDlnNWkwZW51Mkh1OWFPY0FfdHEzTnRxc29WTjZoamNCNmxwdjV0SkJ0ZG5fdzlQUFp3dGZnVXRGUEJLRUo0bGlNdUdzU1JDalJFd3Q2WE85OGFQMTRPSg?oc=5",
+   "time": "2026-12-27T20:43:56+00:00"
+  },
+  {
+   "title": "Down on the Farm – O’Brien debuts, Kraken World Juniors preview",
+   "source": "Sound Of Hockey",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEUzQ1J5bmJuYWdHeUcxbHdSRXV1VHRlOExMbWlkOTExanpvUHFpNTlBR3dLMlFzT0VuS0pOWjVIUFR5bEYwb1J5RjlibUdmZGRPTkIzVXpwODhnWUdBMlVjNktOZkN2ckVJa0l4TFBMQm00d0NtUVNMUW9pRm5GREUyWHZXQnh1SEhtOXUxd0lNODlXVzNqMmxvajUtQdIBowFBVV95cUxQdUdFMVNPWTlLa2hyR0VhUmNycTFRLU5BVFc5dG9NRE9OMjI4anpfS0Itd2cyRFhZX1RtNjBJN2FjYlRpM3p0V2pQajRfQW1PaUc5U3hZaWppT1dFcjZ3TEx6NS1aeUsyT3pXMklFSTB1MnRSdmc3dldMdFRETXRNb1A1SE50Rkp1NDRxRTBMU1d3R3B3bUxzcTFsMl9PNkJrM3Bn?oc=5",
+   "time": "2026-12-27T20:14:03+00:00"
+  },
+  {
+   "title": "A preview of the Calgary Flames prospects at the 2027 World Junior Championship",
+   "source": "The Win Column",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaG1oaFM5RDBST1dXSU45TGVadGdzd1hYZDdfcVZMSFZuUzQ5MFlkY2RZZXZfWGZqSEY3MlhiU1p4X1NKM25QaFVyV3ctRVdZcW42Uy1WRG45RU1NV0Y2NmIxcERlVV9HQ0JReVJXMTNSSUtKeWtsNXlLWEg0VGFHZkZqa19pUFJvSEVXWXloZzl0dnNuMW83YkttNm5fR01rU3cyVV9saENyX1VnYzdxNm04ZHNRZw?oc=5",
+   "time": "2026-12-27T20:13:57+00:00"
+  },
+  {
+   "title": "Slovakia vs Sweden Live Update Hockey – World Junior Championship 2027",
+   "source": "FlamboroughToday.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWRCaWtINkhpUUp1U0VreDBhTlJrcW5Yd05hNTdwdS1zSnVYaDFVVnFqT0lxdWZEOWpUamdIb2lSMUFmeTZRWGRoejJjS1ZvbGowRk42anlsdUFYalZGRW1mVzdNXzIzVE1sSHhZZ3A0V2FOenBlcHktVWVQMFRLM0tR?oc=5",
+   "time": "2026-12-27T20:07:50+00:00"
+  },
+  {
+   "title": "[FREE]* World Juniors 2027 Slovakia vs Sweden Live Hockey Update",
+   "source": "FlamboroughToday.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnBTdU84S3hlZFUzR3BWakhlNXZvSkJ4OUFXT1ljRDNqcUZfU3NIcWFpdC1wWjk1enl5VTNVa215NU1vVmw0MFdHeUd5X0l0TDIzTUpld2djOTBfSHlucHU4RGppRU1Fb3RGd0hjZ0dBUFRFWFI0UkJOd3RPajBPd0pB?oc=5",
+   "time": "2026-12-27T20:05:51+00:00"
+  },
+  {
+   "title": "UND players tally assists on opening day of World Juniors",
+   "source": "Grand Forks Herald",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHh1Q3M0Q0FwZTRfOVgySVNENk9HSEJjakdSVXhMSFFhVkJFTU5lUF9hMWZoVGhGekVfVmdfZ1lhTFRtV21YM3J6UWVheFBkeklPQXBfMEY3aTlGX2xWN2gyLXNOV2NNUFlSNEVjenNIS2Flejg2TnhabVJxZFdZM1hyUlFqczY5WkNjcHdVdHZSUmVQVFpBNnRPVnZUZVVTb0NDTGRvTnJMRklv?oc=5",
+   "time": "2026-12-27T20:02:18+00:00"
+  },
+  {
+   "title": "Cootes scores three as Canucks prospects shine on day one of World Juniors",
+   "source": "Canucks Army",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTVLUnBZcUpUc2NVZE4xcE5XU0haR29oZll4dGg2QmhFUVp1OWdxR0J2aUxlRWRhMGtjd0dSVzktSlYzNFJIb3k1V3dEbkJtVjFUYzdlaHRCY0d3OXpRUVB6azRXWUlNSTdiV0Y2dnpBdFFTRTJYZTgwS1JQOUp0RlRKSEttZFdkek16UjNaanRRQXBuQi16UzdkMUxhVWtWdDRRRVNldzB0RTBYZHg1blhYSHExMW5yMjNPaS1seC1jb0Q3Q044?oc=5",
+   "time": "2026-12-27T19:48:00+00:00"
+  },
+  {
+   "title": "Early World Juniors Group Stage Updates and IIHF Laments",
+   "source": "All About The Jersey",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1J1ZDFtd2JudGlIRHdKSDNWVm91N2tYYy1FNm9rNmF0NnpYV0JYeHdfNzhSUk9aYUlJclB3TzdqWGhBV2JjY19icDVmSnhQa0FMOTNZbm1tZFFoXy1LRDhJaVZXNXI2NnJuTDFONjdXcC1Uc3N5QXNKY0JZSE5ldm9LZ0xndXBTai1pSjd5R2ZyVFlxZGpzdE1VWjV2VUtuUV9hRkNVS01hdldsbUVDZDZDOEF0Q01n?oc=5",
+   "time": "2026-12-27T18:43:40+00:00"
+  },
+  {
+   "title": "Rangers defensive prospect Sean Barnhill makes an unexpected impact in World Juniors debut",
+   "source": "Markerzone.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpbVFLNHVvbG1hNEdnanJxXzJHbHNSZzRwbnVaRDV5TUtlcklkdDRtdmFpQWw0UmV4aEM5eGJYUWtiSjgwYmNweUM4RFY2M2dtdWduZHRPU1VMRTVOYk9xWA?oc=5",
+   "time": "2026-12-27T18:31:27+00:00"
+  },
+  {
+   "title": "Team Switzerland all bark, no bite in effort to intimidate Team Canada at world juniors",
+   "source": "Toronto Sun",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWEg4R3cybi1qckthRTlfdHg4U0lfRmpDRk1PdDZ6V19vUjhRd3A5ZXRYLXhJbDh1dEJJQm5VMkRJRTVpMWVpR0tCXzlwZDNLSDItdVVKazI0empiSnR4d0tyelZNMW40M2hmTmxtQUNLTFBfQ0p0UWp5MXNjSVpORm1LOE9YanVzUnhxNjVuaw?oc=5",
+   "time": "2026-12-27T18:17:21+00:00"
+  },
+  {
+   "title": "Calgary Flames 2027 World Juniors Roundup: Day One",
+   "source": "Flame for Thought",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWc0U21LYUNSTjNjbnlxRHNXanpObHhfTUhRZmVxVDB1R3psZ0l0a0pyRDVwRWNqNE9WUnQwdFYyS2tjN2VVNGt6SkJ2N2pYYmx3VjNFUUxxQWFrRmFqNzVBUkp2Wm5jc01SdTlPT3Q5YlhlcWRsUEEzb0paUHU0Yzk5QkFKWEQ4NlltczBfM2lWaGFh?oc=5",
+   "time": "2026-12-27T18:08:39+00:00"
+  },
+  {
+   "title": "[LIVE]* World Juniors 2027 Latvia vs Czechia Live Hockey Update",
+   "source": "ElliotLakeToday.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0Z3TjFCME5HRWtIcVdDc0JJMW4zejEwOF9QMHB6S2JtMmd3Z2RGN2xKekFxUnYzM09BVG80MG1FQTctdFFia2NjSzlReGtBVzNhS3ZoaGhnc2J6SHNoYXBqel9WRGZXV1dQdC1QWWxvMWhIM2RkZ2J6RGs1TzBJbw?oc=5",
+   "time": "2026-12-27T18:04:29+00:00"
+  },
+  {
+   "title": "Frost Fest brings free winter fun to Red Deer during World Juniors",
+   "source": "CentralAlbertaOnline.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTI2a3dxX2dhTnZ0RlV5WS1oLTJidk9Cd2hWcWxZcnoxdHhtQ09FM24xQ1lwbVlmMkQtWC02RVcyWTB4MWVIMFlyOVFSOW84dkNsS3NXVWY1eXN4QWNidjIzNnEyeTZPUHkydUJUMjZodjdBUzUwWHBYd2p0TnRCT2NSZlY3aFBGakFMSlJINHlkQ0dQc1JOamtXTkxKNkZGTGJUNmlvMEZ0Tnp2?oc=5",
+   "time": "2026-12-27T18:03:40+00:00"
+  },
+  {
+   "title": "[FREE]*Latvia vs Czechia Live Hockey – World Juniors 2027",
+   "source": "ElliotLakeToday.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONHVZZDJidFdlWWtRd3lhWmtPVFNXX2N0ZC1fMVVvSTVZSHlJMUNCRDZub1dCXzJVWlJSSzhKRzJaTDlINzJhNXVqRE5kWnVTVWh6dS1sNzRQeVFnVUZidGNZTEV5engwREFHUTVvWGRzN2lqWk9DTHpJRmxtNlVPOQ?oc=5",
+   "time": "2026-12-27T18:02:30+00:00"
+  },
+  {
+   "title": "Vancouver Canucks prospects take over opening day at the World Juniors",
+   "source": "Markerzone.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wRUhsZEVyLTEwbmVXQlRYTklINklvZ3hCdk9fTUNDN0Z3VzN5djVEZXNTb0w0YmhlNldYMjR3VUJwRk8yeW1qZlhUcENaLTNxNW5xYXNYVldIT0xCdUhVVQ?oc=5",
+   "time": "2026-12-27T17:51:20+00:00"
   },
   {
    "title": "Canucks Coffee: What scouts make of Malhotra-Cootes at World Juniors",
    "source": "The Province",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFEteXlRM19aRGk2WlYzdUNvZHJMcTVQam5jVS0tSEtlX2tqRnN4VFFoNUtiMEt0VDhzdkhtbm5KbkR2enliaXlybEFnZk1zNFVja3pkSmdYY0RKd1k1TjBVYTRWX1A2eURtTVc1cXlvblFhWnhDMW9zMUZnQlhfX19jOHZNOW1qWmpMTXgxZGpXR3BTWmJXVW5yVkhIX3JkQkk4amRfd3FvZw?oc=5",
-   "time": "2026-12-27T15:47:32+00:00"
+   "time": "2026-12-27T17:40:07+00:00"
   },
   {
-   "title": "World Juniors 2027 | Canucks Edge Flames on Goals in Draft Race",
-   "source": "HockeyBuzz.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWVTZzFHWHF0M2ktTHU1WVhpQlBKbDNRZFRPQ1NtRUY5MXZUbVZKTmIwYUxtWnNRVmh1Z3hNTkhlOXEzY3dZLWV1eDNpNVZMbjBPVFh4QUN5ZUJxN2Y2MDVLLU45Nk95SG93d3J3N1BVT0JlV3dycS1JVlE2RWVaWnhIVEhLRl9qb1E3eWlyV0Nmdw?oc=5",
-   "time": "2026-12-27T15:38:36+00:00"
+   "title": "Meet the Team: Germany, Latvia, Norway and Switzerland's rosters at the 2027 World Juniors",
+   "source": "Elite Prospects",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLXJlTlhMN2FxYjl1c1Q0bTY2Tkl4UW5vUkdCVF9jMnplWnVnS3NaXzNvb1A2TkROUHA5RVVXMUlwMXVMa001RU9lX0RpXzJEQXZ6ak9Sam9lSElrUHFnLVVjemM0T1pmX0tUR0ZUdjRTbFV6RXZSZ05ETF9FRkVEM05ycThVYjVSclJJVVhJb1ptb00zVldtN1Nkem05QzJuUjI0WTR6TlpaaEVrUjVaTHVn?oc=5",
+   "time": "2026-12-27T17:39:01+00:00"
   },
   {
-   "title": "World juniors hockey schedule, results, USA roster and how to watch",
-   "source": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFFGN1JyemxfT1EtdVpaQ2ZVZkZ4c252WTFVMWF0R2hsVnhaT3VuVEdYTkNvTS1QbzRuc3FjdWdCR1drUEZydG9jZ0dod1NwLXVPUm10N0NwVnprU3Bpb2VYcEFBb2FYTUQzeGYwWUE1Y09VNFNlRXlJOC00Q3Z1VWZSbk9YVklreFdvMjNCQndvV3ZHZ1ktYTZSYU5zZk4ta1pVeTVBR3ctdkIyNnk4M1Vra2FyLXpRU2lERlE2WQ?oc=5",
-   "time": "2026-12-27T15:21:00+00:00"
+   "title": "World Juniors: Cihar Shines on Day 1, Plus Previewing Four Kings Prospects in Action on Day 2",
+   "source": "MayorsManor.com - LA Kings News",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3p3cVJsQ3JHNUlDWEp1aUJhV0tOU3NLMElGVjAzMld6UmdoTkVCZzdBSVQyNk8zVU5NVUhOWUZfVmVmMjVaQU5xbjdJc01NSHRVcW9qZjcxT045R09wamI1QXUxYjJBazlSX3JjMFpSLVoxeXJ0eWo3SHRyUmlxcDVIc0E4SnBiRGk2NE9FUlQ?oc=5",
+   "time": "2026-12-27T17:36:49+00:00"
   },
   {
-   "title": "Lucian Bernat to play for Team Slovakia at World Junior Championship",
-   "source": "Owen Sound Sun-Times",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGxnMnNHbjFaLVMzTXpQeWE1akJ0ZXVxTHVRWlhSeWpGazJXTWExTXRoQUdiX1ljaGhQMGVQeEpXVkR6Y0wyM1JveEt5V0dITVJBQVdCYkFUZDRUenROR0drSUdIWEd1MjJGTDFfZTJJa1E3UHNqNkhuVDliajhIRE1Nc2I3TzNUYXgxSmUycWotTUJ4bmNrOG1JZTlXc3drTlFiTEpfV0NOWDNJcE9z?oc=5",
-   "time": "2026-12-27T15:12:00+00:00"
-  },
-  {
-   "title": "Canucks Rundown: Takeaways From Canucks Vs. Flames, Cootes Starts World Juniors With a Bang",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlQ3MUhXMEZuXzNmTDFMNjh1eGpGcG1LWExsQ3JjYTRyVm5yNlp3M2lhV3JmLUM1andoM1VsdEl1QjlwaV9NeE0wU3JEaXBWX25wUmJiV09UOEdZZjNKcVc1aml2UmRmRDFueHFTZ0NZYjJHT1hhMWowNDJwbFRtUHYybzJtM2J1Y0loR21LMV8zRzQ?oc=5",
-   "time": "2026-12-27T15:00:00+00:00"
-  },
-  {
-   "title": "Rangers prospects Barnhill, Eriksen score in 2027 World Juniors openers",
-   "source": "Forever Blueshirts",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWNjNzVqdzF3TXB6TzNydEQxenc5QnhMMEFBNUFnaEdxckhhMC14X0l4SzVTTTBwbmk4SUE3QW9NVDluWERXVDNYcGxnOW5GMnBYY1otRm9NOWNiTlhPaDhraVVfTGJnVDA4SE5BRGtvQnk4SldRTlp4eDZkTHE5THdtZVpHcFgwTF9YbnFRaU40RXNUUVpyU1pYQjFaMUE?oc=5",
-   "time": "2026-12-27T14:57:50+00:00"
-  },
-  {
-   "title": "DuPont, Carels shine as Canada’s defense overwhelms Switzerland at World Juniors",
-   "source": "Daily Faceoff",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2RGV3FKTEd5WHNmY3ZYOG13OVNuUUtQSUNUYTFFUWx5ckhGbS1NSlduLWlaeXhVMWFmV25xdWtLY3lPZGhNdk9hRHRwOGtSbmZRYndnVGgzWk9uaExfWXdwYzhXOEQ0NVhiMExQMXBUbXlITzM0b3FiajdUR0lfSk5DT01sUVJHQjdzVlpBUFZsSjhXODljcmF4c0ktNy1DeDEzYzh2Uzd5RXZVdVE?oc=5",
-   "time": "2026-12-27T14:55:00+00:00"
-  },
-  {
-   "title": "Q and A: Flames GM Craig Conroy on standout prospects, roster decisions",
-   "source": "Sportsnet.ca",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG91TGRpeDVibmQwd3Q5ZUl6UjhKaGhtU1QwYWk4ckFsVGt2U21CWWtrWjV5a2ZNa2dUbk1PVXB0bmN3b2NJU0hmTEhJOUl0eW5EZ01vMVBZWEpkVW9vQkJHQUo5T0Y1UTZOaVBkaGNUWnZWcWhsaTdrZUVtRzlZRnc1ajdYdERULW1RZXYwNWZJUDlaZ3g3eU1tYWxWRHRvQVN5dGktSlVrd2s?oc=5",
-   "time": "2026-12-27T14:52:00+00:00"
-  },
-  {
-   "title": "Canada beats Switzerland in World Juniors opener",
-   "source": "CTV News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEV0MUMwSERrcy1GN0JuQmRlbjNBd2xpWDBQbHgxYnhXLVZLRFB4dWQ3dmtkV0VKRkdGTU90Vk54b2NISXBfOUduTTNibVU1Wm43ODg4VG9HUkZLeFJpaTJmclgxbTd3UFRJQVNSZVVWcFc3UElzOGdyamlUWWVpNTJacFZpQUJycGU0cDFKRlEtNjJYNG9YNDh2elJKQXJIdk5Z?oc=5",
-   "time": "2026-12-27T14:45:18+00:00"
-  },
-  {
-   "title": "2027 World Juniors Day 2 Preview: Action Is Just Getting Started",
-   "source": "The Hockey Writers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVNFRVFlZy1jTG95V2ZkbzFJa2ZTNEJwZzRjOEhYWWxqdV85UENXa1FvT0ZDNTJrTWh6MWtmSlFCVlF5VkgwN3lqQ1pUcDVfVWRmQXhvc0c3NGhGNDIwdUdTSDljYVd5Mk1pN3FKaU5acC1PbFBuU1dfZGVGd0F0VUpDalEtNTNvY05uMmNHckFRUmN0UHZUbw?oc=5",
-   "time": "2026-12-27T14:45:00+00:00"
-  },
-  {
-   "title": "On Tap: Day 2 of 2027 World Junior Championship",
-   "source": "NHL.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTkpqV29GQXRTXzh1X3FNakRodXF6OE1oSXVjVkVjUV9qS3N3WFhyc2lvUVZPWVBXR3JWMWJzUjdtVEs4cmlYMk9BVTltR0hoZUN6a3piTk04dHE1UWJTbGQ5Mk5DckxGTER4bXlCaWU0X2wzNkxzWUhfaDFWSWphY1pSVVJjZnlmYmFtcy1yQU9xSUk?oc=5",
-   "time": "2026-12-27T14:18:53+00:00"
-  },
-  {
-   "title": "Canadiens defense prospect Carlos Handel impresses at the World Juniors",
-   "source": "Markerzone.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rdElsYlZEZER3RF9CQldLS0kxdXpERXJhbThNWlQ3WFhKcmU2UVpVeVgyck42RWczS3htRHZsemhkQ3VZMFRSUzVodnB3Y2dqbDNwVEdWcVY4eHRCMTJCUw?oc=5",
-   "time": "2026-12-27T13:55:40+00:00"
-  },
-  {
-   "title": "Capitals prospect Oliver Suvanto scores early for Finland at World Juniors",
-   "source": "Markerzone.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbDlHSDJubE04MlFMVzNpcG9IZkJ2WXdpd08ydjBRZ2NXSklaQVBWTHhISUoxUzJBekNKS09QME1pS18zYzU4YnViemdnQUNTV0xNYnptbExMRzdTdmtVZQ?oc=5",
-   "time": "2026-12-27T13:34:45+00:00"
-  },
-  {
-   "title": "World Juniors 2027: Händel Gets Two Assists, Canada Wins",
-   "source": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UUmdsS2l0ZW90ZUdUWVJiYkZkVFpTRHotOW51Q2ZSSHpLVE93ekJWYWE3YTdTZmJzSE9z?oc=5",
-   "time": "2026-12-27T13:30:00+00:00"
-  },
-  {
-   "title": "Trevor Zegras Stole the Show at 2021 World Juniors",
-   "source": "The Hockey Writers",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTFJSzJNUEhsdE5ORUxYbXVPVEx1enVSREw0LTBmTlVxRnA2am5US3dFc1FLTFFzcm1mVHljd2dnQm0ybTNGLVJGcUQ0ekYtZU5DbC1YTm96SFFOd3JYLWsteFdibU94Nnh3MVFNbFc4M3Ewbk90TGFVUVhaamMyUGlGczFDN3M?oc=5",
-   "time": "2026-12-27T13:25:00+00:00"
-  },
-  {
-   "title": "Canada's focus at world juniors is on the ice, not its jerseys",
-   "source": "CTV News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2QzM0prS21UZm5Ud2VBYTlYZUVMZDBuSDdhWXNsYUJtb2FQU3h0RjN6Zm90a0ZHdm90X2g2OHotZDQwYi1tX2Z0SmYtVThpU3ViM19DV1F1UWlEbHNVM05DcGkxRUl4QVdSVXpja3NkeWFDa3R1NlFFdmRwMVBEZDVsNXFWN19fRnVvcVpPZFBsMTJzRVc3T2J6RWt6eXZu?oc=5",
-   "time": "2026-12-27T12:48:30+00:00"
-  },
-  {
-   "title": "World Juniors in Red Deer a showcase for European NHL prospects",
-   "source": "Red Deer Advocate",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2xmYmtUektad2VGcHQ3XzU0RzRyR2dqb1RLbWIzcGJXbVpLdXp0eFFYbXFzSmRIM1h4SU5CQ1ZDVDk3V2xQNHBadzRJSlEtcmlVLXFkMlhSZjRhbGVVQnFsZ21pc3I3eEI3dng3cHhhNDdRampIdkhwTmxWSDZqOWVIM3VJUXVVdEhSM25tVzZ6OThFQXZid09hbHY2dzM0MFc0RWJB?oc=5",
-   "time": "2026-12-27T12:32:10+00:00"
-  },
-  {
-   "title": "Two Canucks prospects make an impact in head-to-head World Juniors clash",
-   "source": "Markerzone.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZS0R5SVVjN3ZvNFdHWUpmc3ZPNk9iN0tHVy1NN2lxOThRQnRIWnlhOVJJOE94QTBRMldUeHMxOXVKeS0zbTRBYko4aG9ZWk1vMFJ3ZnFsb05qV3lHZ2Q4MA?oc=5",
-   "time": "2026-12-27T12:04:59+00:00"
-  },
-  {
-   "title": "Maple Leafs' IIHF 2027 World Junior Championship Report: Tinus Luc Koblar Starts With A Bang",
+   "title": "World Juniors Day 1 Recap: Winnipeg's Swedish Trio Fall to Rival Finland",
    "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS0lndEVRTXpHU29OLTNnMTE4dzlwSWVUSzZFTGVkSGQxZFVPUzUyRV8tYlBCOFEyUThoQ0JjOHdtUUZHT1NqQmZuNDVMRkxXem9BZEFLbDJ3QnN6YlJaVnk2NDZKejJHbFBJV2tQWGJsRmxGZm5ObERXM3JwS0F5WXU2WWFhTlVJUlNvNEJDSEZFWUJrTVdEcW9tRkJHS2lwT2dEaXpGMXViTGZnVW1menFtU3drenlWNHRSTW1PbjdSOUtudmFXaGI0Xy0tTHNXbW50b0w4XzFyNl80bGxORkxyQlFpRnM?oc=5",
-   "time": "2026-12-27T12:04:46+00:00"
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOalp4UGlidjk4SXdGcmZCVzI0MExwRzM2RjYxYkZmNTNpZ2ViY2xrZlRYaUV6Y0JZTzdpcVF1aHV4Wk9LcHVJbHFBSTRqSjRVanIxVTFqbFViOGs0NEUzSnRxX1JvRWxGbWVZd1VEN1lSZnh6aEFGWWxMUUJJcFpNUEFyOWxVTU9iRk9qbzBwY01FWkgxLUZTRTN4dVcycWh4VldqdGtDY1pTd0loVmVidG80dVNlYjBLZnVZNG10MktscHJ5?oc=5",
+   "time": "2026-12-27T17:36:26+00:00"
   },
   {
-   "title": "WHLers At The 2027 World Juniors: Day 1 Recap",
+   "title": "Video - World Juniors Day 1 Recap: Winnipeg's Swedish Trio Fall to Rival Finland",
    "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVNtMnFnbkZLZEU1NHhJcnYtMDQ0bGJYOEo0R25OSGRSUlFZUmlIWHJBQmJFX0Z4NUd5X245ejRhMmZ0amlSal9NaHduVG9yWXRBbVhNcGZpRHo5NENMcE94SDBnOXdEYURJS285UjUtNUhKQ2tBdHJuS252b2tWalBUVTZfYVNEcXZZ?oc=5",
-   "time": "2026-12-27T12:02:47+00:00"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOEFULUtaUWxRZmhERUZhZlFQYmdwTTlnM0ZJQzdNbTd6Si1BdDdYc2NuUGlGeUhtcXEtSkNyUVF0RlhET1JacGxLajlIeDlyVkJISkZWUDFzUER1Vm53blllMlhBRnJnckg0eWM5MHFYcUxZZWU1ZEdjVzVRT3NaQWw1Q2ZfQUhLeHlQNlJOcFZJM0d0Z1pVLUFuek55QmhHYU5IU3ZuNzh4Z1FyQjJBcjBwckF3clZnOWFWOA?oc=5",
+   "time": "2026-12-27T17:35:25+00:00"
+  },
+  {
+   "title": "World Juniors Jersey Dispute: Who's to Blame?",
+   "source": "Inside The Rink",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14SkpRVVFjaWVyeFlWaFdRRWV2ZnQtcWpydGg2Vk9DZ3Y4enJOWm54N25PMWE0M1pGR0M1SkdHbHVCOG9iSHBhZEJmUFpOaGRJZXY4aHVaMDEybTA1S01xZ19WQ2lHQU01TFpsanpWZDNRaUlK?oc=5",
+   "time": "2026-12-27T17:28:22+00:00"
+  },
+  {
+   "title": "World Junior Championship Predictions: Team Sweden vs Team Slovakia – December 27",
+   "source": "Last Word On Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUdMZkY2QW4wWUxiNHYtT21wNTJfeUdFWEdiNDBPZC0xY3RjWV9jbkgwZ1dPSDZIdjZPT3lXYWtFNGtQN09ha3RWVXFTN0JNMUhXclJUT2J5RHJDaW9rWGRUeVVjbEdyN2NUTXZhM3AzQWx1ZEtBdEZqdTc2V1BJR2pRSGt0ZndKOC1BM1Bn?oc=5",
+   "time": "2026-12-27T17:27:21+00:00"
+  },
+  {
+   "title": "Team USA's Ethan Wyttenbach Proving Doubters Wrong, Evokes Johnny Gaudreau Comparisons",
+   "source": "FloHockey",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON05GelMxci1CdlF1aXh3eXM0dXMwU3RNYUl3MXdrb1BrUFd4QzdNNjVpZnBaYzNCNFU0V0E1Mmlva2JodmI3U0d5OTJ1LWIyQXJ6eHg4X1JXUEVWSWVvUmViQWNsNHhfd1hKRkszZGRBNjZEWGNhdHNtLWZLS0lSdm5MeEltblRxY09mbGQ4SEQ?oc=5",
+   "time": "2026-12-27T17:20:00+00:00"
+  },
+  {
+   "title": "Slovakia's Timo Kazda Is A Name To Watch At The World Juniors, 2027 NHL Draft",
+   "source": "The Hockey News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmVrSGZ0XzRob2V4MWtQdGZaZUxqVGtPaDE2S3RCZGZKYTR4T3lWNFFEcUJiZWpJLS1LbmdSYTlfS0I2b21FOEplbVFjd0ZZSjNRVmdzcER4ZFZ4RWRNUUZyU2pCcl93MDc1ZnItYloxQ3ZaUDk3SnNhU0RaNHVoZDVOVUd4NnVxeG1nMUNHM0pzTlpwSUZhLTNUbTRSemMxRHFCSHY4NzgwS09sd21rTU8weWxDMTdSOWc?oc=5",
+   "time": "2026-12-27T17:03:16+00:00"
   }
  ],
- "updated": "2026-12-27T17:21:28.665252+00:00"
+ "updated": "2026-12-27T21:30:46.026434+00:00"
 }
