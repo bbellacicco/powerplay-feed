@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:25:08-05:00",
+ "updated": "2026-12-27T18:47:13-05:00",
  "today": "2026-12-27",
  "range": [
   "2026-12-24",
@@ -58,8 +58,8 @@
    "count": 0
   },
   "cfl": {
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "cfl_news": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -1281,6 +1281,141 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/397"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-28T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Detroit Clutch",
+   "away": "Toronto Sceptres",
+   "home_abbr": "DET",
+   "away_abbr": "TOR",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Little Caesars Arena | Detroit",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/398"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-29T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Montréal Victoire",
+   "away": "Hamilton Havoc",
+   "home_abbr": "MTL",
+   "away_abbr": "HAM",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Place Bell | Laval",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/399"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-29T22:00:00-05:00",
+   "status": "upcoming",
+   "home": "Vegas Vanguards",
+   "away": "New York Sirens",
+   "home_abbr": "VGS",
+   "away_abbr": "NY",
+   "our_score": null,
+   "opp_score": null,
+   "location": "T-Mobile Arena | Las Vegas",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/400"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-30T22:00:00-05:00",
+   "status": "upcoming",
+   "home": "San Jose Sea Lions",
+   "away": "Boston Fleet",
+   "home_abbr": "SJ",
+   "away_abbr": "BOS",
+   "our_score": null,
+   "opp_score": null,
+   "location": "SAP Center | San Jose",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/401"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-26T14:00:00-05:00",
+   "status": "final",
+   "home": "Montréal Victoire",
+   "away": "Ottawa Charge",
+   "home_abbr": "MTL",
+   "away_abbr": "OTT",
+   "our_score": 3,
+   "opp_score": 2,
+   "location": "Place Bell | Laval",
+   "note": "OT",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/393"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-26T19:00:00-05:00",
+   "status": "final",
+   "home": "Vegas Vanguards",
+   "away": "Boston Fleet",
+   "home_abbr": "VGS",
+   "away_abbr": "BOS",
+   "our_score": 1,
+   "opp_score": 2,
+   "location": "T-Mobile Arena | Las Vegas",
+   "note": "OT",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/395"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-26T19:00:00-05:00",
+   "status": "final",
+   "home": "Hamilton Havoc",
+   "away": "Toronto Sceptres",
+   "home_abbr": "HAM",
+   "away_abbr": "TOR",
+   "our_score": 3,
+   "opp_score": 2,
+   "location": "TD Coliseum | Hamilton",
+   "note": "OT",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/394"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-27T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "Minnesota Frost",
+   "home_abbr": "SEA",
+   "away_abbr": "MIN",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/397"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-27T16:00:00-05:00",
+   "status": "live",
+   "home": "San Jose Sea Lions",
+   "away": "New York Sirens",
+   "home_abbr": "SJ",
+   "away_abbr": "NY",
+   "our_score": 1,
+   "opp_score": 3,
+   "location": "SAP Center | San Jose",
+   "note": "Unofficial Final",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/396"
   },
   {
    "league": "pwhl",
@@ -2542,6 +2677,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "‘You don’t quit’: Malhotra’s meteoric rise continues with Canada at world juniors",
+   "summary": "",
+   "published": "2026-12-27T18:27-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/malhotra.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/you-dont-quit-malhotras-meteoric-rise-continues-with-canada-at-world-juniors/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Sabres’ Josh Norris likely to miss time with injury, says coach",
    "summary": "",
@@ -2762,32 +2910,6 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/morgan-barron-scores-short-handed-goal-to-lift-jets-over-scuffling-wild/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "NHL roundup: Thompson, Doan lead Sabres past Devils for seventh straight win",
-   "summary": "Tage Thompson had two goals and two assists, Josh Doan added two goals and an assist and the Buffalo Sabres beat the New Jersey Devils 5-1 Saturday night.",
-   "published": "2026-12-26T21:54-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-93-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/thompson-doan-lead-sabres-past-devils-for-seventh-straight-win/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Panthers roll past Lightning in another penalty-laden Battle of Florida",
-   "summary": "",
-   "published": "2026-12-26T21:00-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/1cf42c91fa789d4ca6d80e30323b2fb43bf85cfa070180f7f4495dc37377d5cd.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/panthers-roll-past-lightning-in-another-penalty-laden-battle-of-florida/",
    "source": "Sportsnet"
   },
   {
