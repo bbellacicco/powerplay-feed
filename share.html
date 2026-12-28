@@ -47,7 +47,10 @@
 (function () {
   var q = new URLSearchParams(location.search);
   var url = q.get('u') || 'https://www.powerplaywindsor.com/', title = q.get('t') || 'Powerplay Windsor', pic = q.get('i') || '';
-  if (!/^https:\/\/(www\.)?powerplaywindsor\.com\//.test(url) && !/^https:\/\/bbellacicco\.github\.io\//.test(url)) url = 'https://www.powerplaywindsor.com/';   // only our own links
+  // Dec. 27, 2026: any https link shares as itself (a national headline shares the article; share.powerplaywindsor.com
+  // pages share with their own picture). Before, anything not on www.powerplaywindsor.com was swapped for the homepage
+  if (!/^https:\/\/[^\s"<>]+$/.test(url)) url = 'https://www.powerplaywindsor.com/';
+  var ours = /^https:\/\/([\w-]+\.)?powerplaywindsor\.com\//.test(url);
   var $ = function (id) { return document.getElementById(id); };
   $('title').textContent = title; $('link').textContent = url.replace(/^https:\/\//, '');
   if (/^https:\/\//.test(pic)) { $('pic').src = pic; $('pic').hidden = false; $('pic').onerror = function () { this.hidden = true; }; }
@@ -55,7 +58,7 @@
   var e = encodeURIComponent;
   $('fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + e(url);
   $('sms').href = 'sms:?&body=' + e(title + ' ' + url);
-  $('back').href = url;
+  $('back').href = ours ? url : 'https://www.powerplaywindsor.com/';
   if (!navigator.share) { $('native').style.display = 'none'; $('note').textContent = ''; }
   else {
     // on iPhones Facebook's own share link opens the app and closes right away; the phone's share list
