@@ -762,7 +762,7 @@ document.addEventListener('load', function (e) {
       sec.appendChild(nat);
     }
     // its own spot right above What's New: follow Powerplay on social media
-    if (r.key === 'stories' && window.PPShare) {
+    if (false && r.key === 'stories' && window.PPShare) {   // Dec. 28, 2026: the follow icons moved to the Wix menu bar (social.html)
       var band = el('section', 'followband'); band.id = 'row-follow';
       band.appendChild(PPShare.follow(false));   // just the icons: people know them
       document.getElementById('rows').appendChild(band);
