@@ -52,6 +52,7 @@
       if (!/(^|\.)powerplaywindsor\.com$/.test(x.hostname)) return u;
       if (/^\/post\//.test(path)) return (MAP.posts || {})['https://www.powerplaywindsor.com' + path] || u;
       if (path === '/scores-standings') {
+        if (q.get('post')) return (MAP.quick || {})[q.get('post')] || u;   // a quick post or brief: its own picture (or Local Headline card)
         if (q.get('s')) return (MAP.stories || {})[q.get('s')] || u;
         if (q.get('v') && q.get('tab') !== 'spotlight') return (MAP.videos || {})[q.get('v')] || u;
         if (q.get('p')) return (MAP.athletes || {})[q.get('p')] || u;
