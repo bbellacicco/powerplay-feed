@@ -460,7 +460,9 @@
   html.mplaying .page > *:not(#minute) { filter: blur(6px) brightness(.6); transition: filter .3s; pointer-events: none; }
   .page > * { transition: filter .3s; }
   #vframe.brief { display: none; }
-  .vplayer:has(#vframe.brief) .vx { display: none; }   /* a brief has no picture to close over: its Close button is enough */   /* a brief has no picture: the headline and its words only */
+  .vplayer:has(#vframe.brief) .vx { display: none; }
+  .vplayer:has(#vframe.brief) .cap { flex-wrap: wrap; }   /* a brief's headline is its whole picture: show all of it */
+  .vplayer:has(#vframe.brief) .cap .t { flex: 1 1 100%; white-space: normal; overflow: visible; font-size: 17px; line-height: 1.25; }   /* a brief has no picture to close over: its Close button is enough */   /* a brief has no picture: the headline and its words only */
 </style>
 <script>try{if(window.top!==window.self)document.documentElement.className+=' inwix';}catch(e){document.documentElement.className+=' inwix';}
 /* ?view=hub: the Local Hub's Stories section (What's Going On + Latest stories only) */
@@ -1088,7 +1090,7 @@ document.addEventListener('load', function (e) {
         var a = el('a'); a.href = h.url;
         if (h.url.indexOf(SITE) === 0) a.target = '_top'; else { a.target = '_blank'; a.rel = 'noopener'; }
         a.title = h.tag;
-        if (h.story) a.onclick = function (e) { e.preventDefault(); playPost(h.story, document.getElementById('feat')); };   // a quick post or brief opens right here
+        if (h.story) a.onclick = function (e) { e.preventDefault(); playPost(h.story, this); };   // a quick post or brief opens right where the fan tapped
         if (h.minute) { a.classList.add('mhead'); a.onclick = function (e) { if (window.PPMinuteOpen && window.PPMinuteOpen(a)) e.preventDefault(); }; }   // plays right here
         var lgBox = el('span', 'lg'); lgBox.style.setProperty('--tc', h.col || '#e8b021');
         var word = function () { lgBox.innerHTML = ''; lgBox.appendChild(el('b', null, h.abbr || '')); };
