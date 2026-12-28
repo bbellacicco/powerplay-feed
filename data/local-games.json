@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:47:13-05:00",
+ "updated": "2026-12-28T13:02:59-05:00",
  "today": "2026-12-28",
  "range": [
   "2026-12-25",
@@ -46,8 +46,8 @@
    "count": 326
   },
   "saints": {
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 9
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 6
   },
   "pwhl": {
    "ok": true,
@@ -1185,6 +1185,24 @@
    "links": {
     "boxscore": "https://golancers.ca/boxscore.aspx?id=6497",
     "recap": "https://golancers.ca/news/2026/11/7/lancer-football-season-ends-with-semi-final-loss-to-western.aspx"
+   }
+  },
+  {
+   "id": "saints-cjfl45932111",
+   "team": "saints",
+   "sport": "Football",
+   "start": "2026-10-10T00:00:00-04:00",
+   "time_tbd": true,
+   "home_away": "H",
+   "opponent": "London Beefeaters",
+   "location": "Acumen Stadium, Windsor, ON, Canada",
+   "status": "final",
+   "our_score": 19,
+   "opp_score": 26,
+   "result": "L",
+   "note": "CJFL",
+   "links": {
+    "gamecentre": "https://www.cjfl.org/game/show/45932111"
    }
   }
  ],
