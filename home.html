@@ -49,14 +49,19 @@
   .subbar .sbic svg { width: 18px; height: 18px; stroke: #0b1a33; }
   .subbar .sbt { flex: 1; min-width: 0; font-size: 15px; font-weight: 700; line-height: 1.25; }
   .subbar .sbt b { font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .03em; color: var(--accent); vertical-align: -1px; }
-  .subbar .sbt span { color: var(--muted); font-weight: 600; }
+  .subbar .sbt span { color: var(--muted); font-weight: 600; } .subbar .sbt .sm { display: none; }
   .subbar .sbbtn { flex: none; background: var(--accent); color: #0b1a33; border-radius: 6px; padding: 9px 16px; font-weight: 800; font-size: 14px; white-space: nowrap; }
   .subbar:hover { border-color: var(--accent); } .subbar:hover .sbbtn { background: #fff; }
   @media (max-width: 700px) {
-    .subbar { margin: 12px 16px 0; gap: 10px; padding: 8px 8px 8px 10px; }
-    .subbar .sbic { width: 28px; height: 28px; } .subbar .sbic svg { width: 15px; height: 15px; }
-    .subbar .sbt { font-size: 12.5px; } .subbar .sbt b { font-size: 18px; } .subbar .sbt span { display: block; }
-    .subbar .sbbtn { padding: 8px 11px; font-size: 13px; }
+    /* phones (Dec. 28, 2026): one thin line */
+    .subbar { margin: 10px 16px 0; gap: 8px; padding: 5px 5px 5px 9px; border-radius: 8px; }
+    .subbar .sbic { width: 22px; height: 22px; } .subbar .sbic svg { width: 12px; height: 12px; }
+    .subbar .sbt { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .subbar .sbt b { font-size: 16px; }
+    .subbar .sbt .lg { display: none; } .subbar .sbt .sm { display: inline; }
+  }
+  @media (max-width: 420px) {
+    .subbar .sbt .sm { display: none; }   /* small phones: just the name and the button */
+    .subbar .sbbtn { padding: 6px 10px; font-size: 12px; border-radius: 5px; }
     html.subbaron:not(.hubview):not(.stripview):not(.insports) .feat { padding-top: 10px; }
   }
   /* ---------- top stories: one big feature + two beside it (same as the News page) ---------- */
@@ -529,7 +534,7 @@ document.addEventListener('load', function (e) {
 
   <a class="subbar" id="subbar" href="https://www.powerplaywindsor.com/subscribe" target="_top">
     <span class="sbic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
-    <span class="sbt"><b>Powerplay Weekly</b> <span>Local sports in your inbox, free every Monday</span></span>
+    <span class="sbt"><b>Powerplay Weekly</b> <span class="lg">Local sports in your inbox, free every Monday</span><span class="sm">Free every Monday</span></span>
     <span class="sbbtn">Subscribe</span>
   </a>
   <div class="hubtitle"><h1>What&rsquo;s <span>Going On</span></h1><div class="n">The newest stories, videos and Game Day Snaps</div></div>
