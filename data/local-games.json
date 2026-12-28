@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:37:53-05:00",
+ "updated": "2026-12-28T12:47:13-05:00",
  "today": "2026-12-28",
  "range": [
   "2026-12-25",
@@ -46,8 +46,8 @@
    "count": 326
   },
   "saints": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "highschool": {
    "ok": false,
@@ -86,8 +86,8 @@
    "count": 12
   },
   "standings_cjfl": {
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "pwhl": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "club_news": {
    "ok": true,
@@ -1185,24 +1185,6 @@
    "links": {
     "boxscore": "https://golancers.ca/boxscore.aspx?id=6497",
     "recap": "https://golancers.ca/news/2026/11/7/lancer-football-season-ends-with-semi-final-loss-to-western.aspx"
-   }
-  },
-  {
-   "id": "saints-cjfl45932111",
-   "team": "saints",
-   "sport": "Football",
-   "start": "2026-10-10T00:00:00-04:00",
-   "time_tbd": true,
-   "home_away": "H",
-   "opponent": "London Beefeaters",
-   "location": "Acumen Stadium, Windsor, ON, Canada",
-   "status": "final",
-   "our_score": 19,
-   "opp_score": 26,
-   "result": "L",
-   "note": "CJFL",
-   "links": {
-    "gamecentre": "https://www.cjfl.org/game/show/45932111"
    }
   }
  ],
@@ -2401,19 +2383,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Stars incensed after missed high-stick call in overtime loss to Canadiens",
-   "summary": "",
-   "published": "2026-12-27T23:09-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177512468.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/stars-incensed-after-missed-high-stick-call-in-overtime-loss-to-canadiens/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "pwhl",
    "headline": "Marie-Philip Poulin named CP’s female athlete of year",
    "summary": "",
@@ -2441,15 +2410,15 @@
   },
   {
    "league": "nhl",
-   "headline": "McDavid scores OT winner, extends point streak as Oilers beat Blue Jackets",
+   "headline": "Stars incensed after missed high-stick call in overtime loss to Canadiens",
    "summary": "",
-   "published": "2026-12-27T21:01-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177512239.jpg",
+   "published": "2026-12-27T23:09-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177512468.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 2,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-ot-winner-extends-points-streak-as-oilers-beat-blue-jackets/",
+   "url": "https://www.sportsnet.ca/nhl/article/stars-incensed-after-missed-high-stick-call-in-overtime-loss-to-canadiens/",
    "source": "Sportsnet"
   },
   {
@@ -2463,6 +2432,34 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-juraj-slafkovsky-dylan-larkin-both-out-four-to-six-weeks/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Raptors recall guard Jaden Bradley from G League",
+   "summary": "The Toronto Raptors may be looking to the G League for a spark.",
+   "published": "2026-12-28T10:33-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/jaden-bradley.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/raptors-recall-guard-jaden-bradley-from-g-league/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Capitals’ Roy, Chychrun game-time decisions against Oilers",
+   "summary": "",
+   "published": "2026-12-28T12:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/matt-roy.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/capitals-roy-chychrun-game-time-decisions-against-oilers/",
    "source": "Sportsnet"
   },
   {
@@ -2492,21 +2489,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Raptors recall guard Jaden Bradley from G League",
-   "summary": "The Toronto Raptors may be looking to the G League for a spark.",
-   "published": "2026-12-28T10:33-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/jaden-bradley.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-recall-guard-jaden-bradley-from-g-league/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Gerard Gallant’s road from Summerside, P.E.I., to the Maple Leafs bench",
    "summary": "",
@@ -2519,6 +2501,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/gerard-gallants-road-from-summerside-p-e-i-to-the-maple-leafs-bench/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "McDavid scores OT winner, extends point streak as Oilers beat Blue Jackets",
+   "summary": "",
+   "published": "2026-12-27T21:01-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177512239.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-ot-winner-extends-points-streak-as-oilers-beat-blue-jackets/",
    "source": "Sportsnet"
   },
   {
