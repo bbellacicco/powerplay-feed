@@ -10,7 +10,7 @@
   The homepage no longer carries them.
   Wix: Add Elements > Embed Code > Embed HTML > Website address, paste
     https://bbellacicco.github.io/powerplay-feed/social.html
-  and make the box about 150 wide x 34 tall (the icons shrink or grow to fit the box).
+  and make the box about 150 wide x 34 tall (the icons shrink or grow to fit the box; a narrow, tall box shows them two by two).
   Options (add after .html):  ?align=left | center | right   (default center)
                               &bg=0b1a33                       (background colour; default see-through)
                               &size=30                         (largest icon size in pixels, 16 to 56; default 30)
@@ -23,6 +23,7 @@
   .pps-follow { gap: var(--gap, 10px) !important; flex-wrap: nowrap !important; }
   .pps-follow a { width: var(--s, 36px); height: var(--s, 36px); padding: 0 !important; justify-content: center; border-radius: 50% !important; gap: 0 !important;
     background: #13264d !important; border: 1px solid rgba(255,255,255,.16) !important; transition: transform .12s; }
+  body.two .pps-follow { display: grid !important; grid-template-columns: repeat(2, var(--s, 30px)); }
   .pps-follow a:hover { transform: scale(1.08); }
   .pps-follow a span { display: none; }
   .pps-follow a svg { width: calc(var(--s, 36px) * .46) !important; height: calc(var(--s, 36px) * .46) !important; }
@@ -38,9 +39,13 @@
     var bg = (q.get('bg') || '').replace(/[^0-9a-f]/gi, ''); if (bg.length === 3 || bg.length === 6) document.documentElement.style.background = document.body.style.background = '#' + bg;
     // Dec. 28, 2026: the icons fit whatever box Wix gives them (small enough to sit next to the menu); ?size= caps them
     var cap = parseInt(q.get('size'), 10); if (!(cap >= 16 && cap <= 56)) cap = 30;
+    // a narrow, tall box (beside the phone menu button) gets the icons two by two; a wide one gets them in a row
     var fit = function () {
-      var s = Math.floor(Math.min(cap, innerHeight * .86, (innerWidth - 8) / 4.75)); if (s < 14) s = 14;
-      document.body.style.setProperty('--s', s + 'px'); document.body.style.setProperty('--gap', Math.max(4, Math.round(s * .25)) + 'px');
+      var W = innerWidth - 4, H = innerHeight - 4;
+      var row = Math.min(H * .9, W / 4.75), grid = Math.min(H / 2.3, W / 2.3);
+      var two = grid > row * 1.15, s = Math.floor(Math.min(cap, two ? grid : row)); if (s < 12) s = 12;
+      document.body.classList.toggle('two', two);
+      document.body.style.setProperty('--s', s + 'px'); document.body.style.setProperty('--gap', Math.max(3, Math.round(s * .25)) + 'px');
     };
     fit(); addEventListener('resize', fit);
     if (window.PPShare) document.body.appendChild(PPShare.follow(false));
