@@ -723,13 +723,21 @@ document.addEventListener('load', function (e) {
       row.innerHTML = ''; l.style.display = rr.style.display = 'none';
       var cs = el('div', 'aotwsoon');
       var AW_BODY = 'Athlete of the Week nomination\n\nName:\n\nSchool:\n\nSport:\n\nWhy this athlete is being nominated:\n\n\n(A photo of the athlete helps. Nominations close Sunday at 9 p.m.)\n';
+      // Dec. 28, 2026: on phones the Gmail web link opens the Gmail app with a blank email, so phones get the app's own compose link
+      var AW_SU = 'Athlete of the Week nomination', AW_TO = 'powerplaysportsvideo@gmail.com';
+      var AW_Q = 'to=' + AW_TO + '&subject=' + encodeURIComponent(AW_SU) + '&body=' + encodeURIComponent(AW_BODY);
+      var AW_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var AW_AND = /Android/i.test(navigator.userAgent);
+      var AW_GMAIL = AW_IOS ? 'googlegmail://co?' + AW_Q
+        : AW_AND ? 'intent://co?' + AW_Q + '#Intent;scheme=googlegmail;package=com.google.android.gm;S.browser_fallback_url=' + encodeURIComponent('mailto:' + AW_TO + '?subject=' + encodeURIComponent(AW_SU) + '&body=' + encodeURIComponent(AW_BODY)) + ';end'
+        : 'https://mail.google.com/mail/?view=cm&to=' + AW_TO + '&su=' + encodeURIComponent(AW_SU) + '&body=' + encodeURIComponent(AW_BODY);
       cs.innerHTML = '<div class="aw-badge"><b>Athlete<br>of the<br>Week</b><span>Presented by</span><em class="aw-sp"><img src="img/scarehouse-logo.png" alt="Scarehouse Windsor"></em></div>' +
         '<div class="aw-tx"><div class="aw-k">Coming soon</div><div class="aw-h">Every week, one Windsor-Essex athlete who stood out</div>' +
         '<div class="aw-p">Coaches and athletic directors: know an athlete who deserves it? Send us their name, school, sport and what they did.</div>' +
         '<div class="aw-when"><span><b>Nominations close</b> Sunday at 9 p.m.</span><span><b>Winner announced</b> Wednesdays</span></div>' +
         '<button type="button" class="aw-go">Nominate an athlete \u203a</button>' +
         '<div class="aw-how" hidden>Email <b>powerplaysportsvideo@gmail.com</b> with:<ul class="aw-list"><li><b>Name</b></li><li><b>School</b></li><li><b>Sport</b></li><li><b>Why</b> this athlete is being nominated</li></ul>A photo helps too.' +
-        '<span class="aw-btns"><a target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&to=powerplaysportsvideo@gmail.com&su=' + encodeURIComponent('Athlete of the Week nomination') + '&body=' + encodeURIComponent(AW_BODY) + '">Open Gmail</a>' +
+        '<span class="aw-btns"><a class="aw-gm" target="' + ((AW_IOS || AW_AND) ? '_top' : '_blank') + '" rel="noopener" href="' + AW_GMAIL + '">Open Gmail</a>' +
         '<a target="_top" href="mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Athlete of the Week nomination') + '&body=' + encodeURIComponent(AW_BODY) + '">Open my email app</a>' +
         '<button type="button" class="aw-copy">Copy the address</button></span></div></div>';
       row.appendChild(cs);
