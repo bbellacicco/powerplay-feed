@@ -41,7 +41,7 @@
   /* ---------- Dec. 28, 2026: Powerplay Weekly signup bar at the very top (homepage only) ----------
      The signup form itself is the Wix one in the site footer. The button opens powerplaywindsor.com/subscribe,
      a short Wix page where that footer form sits right under the header. Turn the bar on/off: SUBBAR_ON below. */
-  .subbar { display: none; align-items: center; gap: 14px; margin: 16px 40px 0; padding: 10px 12px 10px 16px; border-radius: 10px;
+  .subbar { display: none; align-items: center; gap: 14px; margin: 18px 40px 6px; padding: 10px 12px 10px 16px; border-radius: 10px;
     background: linear-gradient(90deg, #132b57 0%, #0e2044 100%); border: 1px solid #1e3a6e; border-left: 4px solid var(--accent); text-decoration: none; color: var(--text); }
   html.subbaron:not(.hubview):not(.stripview):not(.insports) .subbar { display: flex; }
   html.subbaron:not(.hubview):not(.stripview):not(.insports) .feat { padding-top: 14px; }
@@ -54,7 +54,7 @@
   .subbar:hover { border-color: var(--accent); } .subbar:hover .sbbtn { background: #fff; }
   @media (max-width: 700px) {
     /* phones (Dec. 28, 2026): one thin line */
-    .subbar { margin: 10px 16px 0; gap: 8px; padding: 5px 5px 5px 9px; border-radius: 8px; }
+    .subbar { margin: 12px 16px 4px; gap: 8px; padding: 5px 5px 5px 9px; border-radius: 8px; }
     .subbar .sbic { width: 22px; height: 22px; } .subbar .sbic svg { width: 12px; height: 12px; }
     .subbar .sbt { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .subbar .sbt b { font-size: 16px; }
     .subbar .sbt .lg { display: none; } .subbar .sbt .sm { display: inline; }
@@ -259,6 +259,8 @@
   html.mopen #minute .mright { padding-right: 34px; }   /* Dec. 22, 2026: the Sports Minute is a headline (Headlines box), not a player or a box here */
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
+  iframe.calticker { display: block; width: calc(100% - 80px); height: 44px; border: 0; margin: 0 40px 14px; border-radius: 6px; overflow: hidden; }
+  @media (max-width: 700px) { iframe.calticker { width: calc(100% - 32px); margin: 0 16px 12px; height: 32px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
     border-radius: 12px; background: linear-gradient(100deg, #132b57, #0f2247); border: 1px solid rgba(255,255,255,.1); }
   .followband h2 { margin: 0; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
@@ -534,13 +536,14 @@ document.addEventListener('load', function (e) {
   <button class="sicon" type="button" id="sopen" aria-label="Search Powerplay Windsor"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
   <!-- Dec. 22, 2026: the Local Teams logo strip is off the homepage (clutter); the menu now opens every section -->
 
+  <div class="hubtitle"><h1>What&rsquo;s <span>Going On</span></h1><div class="n">The newest stories, videos and Game Day Snaps</div></div>
+  <div class="feat" id="feat"></div>
+  <!-- Dec. 28, 2026: the Powerplay Weekly bar sits under the top stories and headlines -->
   <a class="subbar" id="subbar" href="https://www.powerplaywindsor.com/subscribe" target="_top">
     <span class="sbic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
     <span class="sbt"><b>Powerplay Weekly</b> <span class="lg">Local sports in your inbox, free every Monday</span><span class="sm">Free every Monday</span></span>
     <span class="sbbtn">Subscribe</span>
   </a>
-  <div class="hubtitle"><h1>What&rsquo;s <span>Going On</span></h1><div class="n">The newest stories, videos and Game Day Snaps</div></div>
-  <div class="feat" id="feat"></div>
 
   <section class="minute" id="minute" aria-label="Powerplay Sports Minute">
     <button class="mplay" id="mplay" type="button" aria-label="Play the Powerplay Sports Minute"><img src="https://bbellacicco.github.io/powerplay-feed/logos/pp-icon.png" alt=""><span class="mbadge" id="mbadge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
@@ -690,6 +693,9 @@ document.addEventListener('load', function (e) {
   var rowEl = {};
   ROWS.forEach(function (r) {
     var sec = el('section'); sec.id = 'row-' + r.key;
+    if (r.key === 'spitfires') {   // Dec. 28, 2026: the Community Calendar ticker sits on top of the Windsor Spitfires strip
+      var tk = el('iframe', 'calticker'); tk.src = REPO + 'cal-ticker.html'; tk.title = 'Community Calendar'; tk.setAttribute('scrolling', 'no'); tk.loading = 'lazy'; sec.appendChild(tk);
+    }
     var head = el('div', 'rhead'), left = el('div');
     var h2 = el('h2'), words = r.title.split(' '), goldPart = r.gold || words.slice(1).join(' ');
     h2.appendChild(document.createTextNode(r.title.slice(0, r.title.length - goldPart.length))); h2.appendChild(el('em', null, goldPart));   // last part in gold
