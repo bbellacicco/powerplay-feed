@@ -459,7 +459,8 @@
   /* while the Sports Minute plays, everything else blurs */
   html.mplaying .page > *:not(#minute) { filter: blur(6px) brightness(.6); transition: filter .3s; pointer-events: none; }
   .page > * { transition: filter .3s; }
-  #vframe.brief { display: none; }   /* a brief has no picture: the headline and its words only */
+  #vframe.brief { display: none; }
+  .vplayer:has(#vframe.brief) .vx { display: none; }   /* a brief has no picture to close over: its Close button is enough */   /* a brief has no picture: the headline and its words only */
 </style>
 <script>try{if(window.top!==window.self)document.documentElement.className+=' inwix';}catch(e){document.documentElement.className+=' inwix';}
 /* ?view=hub: the Local Hub's Stories section (What's Going On + Latest stories only) */
@@ -1164,7 +1165,7 @@ document.addEventListener('load', function (e) {
     if (emb) {   // a video quick post (the phone sheet's Video column): the video plays, with your copy under it
       vp.classList.add('on');   // shown full size first, so the video picks a sharp quality
       var vf = document.createElement('iframe'); requestAnimationFrame(function () { vf.src = emb; }); vf.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture'; vf.allowFullscreen = true; vf.title = s.headline; fr.appendChild(vf);
-    } else if (s.image) {
+    } else if (s.image && !s.brief) {   // a brief's Local Headline picture is for its card and for sharing; it opens as words
       fr.classList.add('pic');
       var im = new Image(); im.src = s.image; im.alt = s.headline; fr.appendChild(im);
     } else fr.classList.add('brief');   // a brief (phone sheet row with no picture): just the headline and the words
@@ -1486,7 +1487,7 @@ document.addEventListener('load', function (e) {
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
         .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
       // top stories: Powerplay's three newest written stories with a real photo (Community Calendar write-ups too: Buddy, Dec. 2026)
-      var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
+      var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !s.brief && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
         .filter(function (s) { var k = s.headline.toLowerCase().replace(/[^a-z0-9]+/g, ''); if (seenH[k]) return false; seenH[k] = 1; return true; });
       // Game Day Snaps share the big box's rhythm: a new slideshow takes the box when it's newer than the latest story,
       // until a newer story (or slideshow) is posted. "posted" comes from publish.py (when the slideshow first went up).
