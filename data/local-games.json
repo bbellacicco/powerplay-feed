@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T23:47:20-05:00",
- "today": "2026-12-27",
+ "updated": "2026-12-28T00:14:05-05:00",
+ "today": "2026-12-28",
  "range": [
-  "2026-12-24",
-  "2026-12-30"
+  "2026-12-25",
+  "2026-12-31"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 9
+   "count": 11
   },
   "cfl_standings": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "club_news": {
    "ok": true,
@@ -177,9 +177,7 @@
    "result": null,
    "note": "Saskatchewan Tournament",
    "links": {}
-  }
- ],
- "ahead": [
+  },
   {
    "id": "spitfires-ohl29355",
    "team": "spitfires",
@@ -198,7 +196,9 @@
     "tickets": "https://wfcucentre.evenue.net/event/S27/G19",
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29355/"
    }
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "lancers-6446",
    "team": "lancers",
@@ -1341,9 +1341,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/401"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2026-12-31T17:00:00-05:00",
@@ -1373,7 +1371,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/403"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2027-01-02T12:00:00-05:00",
@@ -2440,6 +2440,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "Trevor Lawrence throws two TDs in return as Jaguars hang on to beat Cowboys",
+   "summary": "",
+   "published": "2026-12-28T00:00-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-66.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/trevor-lawrence-throws-two-tds-in-return-as-jaguars-hang-on-to-beat-cowboys/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "World juniors roundup: Jets prospect Boumedienne shines in Sweden win",
    "summary": "",
@@ -2489,19 +2502,6 @@
    "sn_team_count": 2,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/senators-lose-to-islanders-in-first-game-since-german-trip/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Canucks place Pettersson on injured reserve, recall Fix-Wolansky from AHL",
-   "summary": "Forward Elias Pettersson was placed on the injured reserve, retroactive to Dec. 16, after previously being listed as day-to-day, the team announced Sunday.",
-   "published": "2026-12-27T12:16-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-design-4.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/canucks-place-pettersson-on-injured-reserve-recall-fix-wolansky-from-ahl/",
    "source": "Sportsnet"
   },
   {
@@ -2570,16 +2570,29 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "‘You don’t quit’: Malhotra’s meteoric rise continues with Canada at world juniors",
+   "league": "nhl",
+   "headline": "NHL roundup: Carlsson’s three points power Ducks over Avalanche",
    "summary": "",
-   "published": "2026-12-27T18:27-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/malhotra.jpg",
+   "published": "2026-12-27T23:45-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/Anaheim-Ducks-center-Leo-Carlsson.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-carlssons-three-points-power-ducks-over-avalanche/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Canucks place Pettersson on injured reserve, recall Fix-Wolansky from AHL",
+   "summary": "Forward Elias Pettersson was placed on the injured reserve, retroactive to Dec. 16, after previously being listed as day-to-day, the team announced Sunday.",
+   "published": "2026-12-27T12:16-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Untitled-design-4.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/world-juniors/article/you-dont-quit-malhotras-meteoric-rise-continues-with-canada-at-world-juniors/",
+   "url": "https://www.sportsnet.ca/nhl/article/canucks-place-pettersson-on-injured-reserve-recall-fix-wolansky-from-ahl/",
    "source": "Sportsnet"
   },
   {
@@ -2649,19 +2662,6 @@
   },
   {
    "league": "nfl",
-   "headline": "Jets soar past Patriots as Cade Klubnik steps in for injured Geno Smith",
-   "summary": "Rookie Cade Klubnik threw two touchdown passes after stepping in for the injured Geno Smith, New York’s defence dominated all game and the Jets rolled past the New England Patriots 34-0 on Sunday for their second shutout",
-   "published": "2026-12-27T16:30-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/cade-1-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/jets-soar-past-patriots-as-cade-klubnik-steps-in-for-injured-geno-smith/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
    "headline": "Report: Bears’ Monangai suffers MCL sprain, avoids severe injury",
    "summary": "After suffering a scary injury against the Green Bay Packers on Christmas Day, running back Kyle Monangai has avoided an ACL or meniscus injury and is only dealing with an MCL sprain, ESPN’s Ian Rapoport reported Sunday.",
    "published": "2026-12-27T09:40-05:00",
@@ -2687,19 +2687,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Report: Buccaneers RB Bucky Irving not expected to return this season",
-   "summary": "",
-   "published": "2026-12-27T08:46-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Buccaneers-and-Cowboys.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-buccaneers-rb-bucky-irving-not-expected-to-return-this-season/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Premier League roundup: Man U climbs out of last, Chelsea’s Pedro nets hat trick",
    "summary": "The Brazil striker scored a hat-trick but then had to leave the field with a right-knee injury in the 66th minute of Chelsea’s 3-1 win at Coventry in the Premier League on Sunday.",
@@ -2710,6 +2697,19 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/premier-league/article/premier-league-roundup-chelseas-pedro-injured-but-nets-hat-trick-to-beat-coventry/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "NBA Roundup: Reaves scores 40 while playing through illness, Lakers beat Grizzlies",
+   "summary": "",
+   "published": "2026-12-27T23:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-1-8.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/nba-roundup-reaves-scores-40-while-playing-through-illness-lakers-beat-grizzlies/",
    "source": "Sportsnet"
   },
   {
@@ -2738,6 +2738,19 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/raptors-jamison-battle-questionable-vs-pelicans/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "76ers’ Joel Embiid returns from injury vs. Clippers",
+   "summary": "",
+   "published": "2026-12-27T20:50-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-10-5.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/76ers-joel-embiid-to-return-from-injury-vs-clippers/",
    "source": "Sportsnet"
   },
   {
