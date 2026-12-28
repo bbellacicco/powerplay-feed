@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:02:21-05:00",
+ "updated": "2026-12-28T03:02:11-05:00",
  "today": "2026-12-28",
  "range": [
   "2026-12-25",
@@ -106,8 +106,11 @@
    "count": 31
   },
   "club_news": {
-   "ok": true,
-   "count": 55
+   "ok": false,
+   "count": 55,
+   "errors": {
+    "Detroit Tigers": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   }
   }
  },
  "games": [
@@ -3067,201 +3070,6 @@
   },
   {
    "league": "mlb",
-   "headline": "Tigers’ Top 5 third basemen: Beck’s take",
-   "summary": "",
-   "published": "2026-11-15T22:00-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/aymuggyhb5rnf1v76wzz",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-all-time-best-third-basemen",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Here are the breakout prospects of the year -- one for each team",
-   "summary": "",
-   "published": "2026-12-27T15:38-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797030828/mlb/cmxxesj7wfgumccomatx",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/one-breakout-prospect-from-each-mlb-club-2026",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-   "summary": "",
-   "published": "2026-12-02T00:05-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/why-is-there-a-lockout-in-mlb-2026-27",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Best gift each team has ever received",
-   "summary": "",
-   "published": "2026-12-25T10:00-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ykrkphocm5btgtxecgo5",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/best-gift-for-every-mlb-team",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Solve today's Tigers trivia puzzle",
-   "summary": "",
-   "published": "2026-02-03T10:17-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xln5n7nphxi63vdjzw6x",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Tigers no-hitter history",
-   "summary": "MLB.com looks back at every no-hitter in Tigers franchise history",
-   "published": "2026-12-24T09:30-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/aurpdemgmydrmq9au7uv",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-no-hitters",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Tigers’ Top 5 second basemen: Beck's take",
-   "summary": "",
-   "published": "2026-12-21T11:49-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/y2sq7nrybep1a26rjcx5",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-second-basemen-all-time-best",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "These 2026 Draft picks could break out in 2027",
-   "summary": "",
-   "published": "2026-12-22T23:38-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bbazb7yrrosxhte0cbqr",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/these-2026-draft-picks-could-break-out-in-2027",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "10 top moments from Al Kaline's career",
-   "summary": "",
-   "published": "2026-12-19T00:05-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/e6spspnq0lpgko8o2ian",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/al-kaline-top-moments",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "2026 by the numbers: The Year in Prospects",
-   "summary": "",
-   "published": "2026-12-20T18:55-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/m2hluggtpqzzvilzwruh",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/mlb-pipeline-2026-by-the-numbers",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "The best Minor League promos of 2026 -- one from every organization",
-   "summary": "",
-   "published": "2026-12-19T19:45-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/best-minor-league-promos-from-every-farm-system-in-2026",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "From Ruth to Cruz: 10 hitters who made life miserable for the Tigers",
-   "summary": "",
-   "published": "2026-12-18T14:01-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j7abvaxlo8h9s6hkj0r6",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/greatest-hitters-against-tigers-in-history",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Here are Tigers' best homegrown Draft picks",
-   "summary": "",
-   "published": "2026-12-17T12:33-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/g0xmvmv5w2kuwfuajnap",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-best-homegrown-draft-picks",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "Tigers, Red Wings help to make kids' holiday wishes come true",
-   "summary": "",
-   "published": "2026-12-15T08:52-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yn6niq18njrhhksa7uqp",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/tigers-red-wings-annual-holiday-kids-shopping-spree",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
-   "headline": "The youngest ranked pitching prospect in each farm system",
-   "summary": "",
-   "published": "2026-12-16T19:23-05:00",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/r4c5x3dxzfbovcd4jzj8",
-   "video": false,
-   "teams": [
-    "Detroit Tigers"
-   ],
-   "url": "https://www.mlb.com/tigers/news/youngest-ranked-pitching-prospect-on-each-team-2026",
-   "source": "Team site"
-  },
-  {
-   "league": "mlb",
    "headline": "Blue Jays’ Top 5 third basemen: Matheson’s take",
    "summary": "",
    "published": "2026-11-15T16:18-05:00",
@@ -3453,6 +3261,201 @@
     "Toronto Blue Jays"
    ],
    "url": "https://www.mlb.com/bluejays/news/best-first-basemen-in-blue-jays-history",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Tigers’ Top 5 third basemen: Beck’s take",
+   "summary": "",
+   "published": "2026-11-15T22:00-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/aymuggyhb5rnf1v76wzz",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-all-time-best-third-basemen",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Here are the breakout prospects of the year -- one for each team",
+   "summary": "",
+   "published": "2026-12-27T15:38-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797030828/mlb/cmxxesj7wfgumccomatx",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/one-breakout-prospect-from-each-mlb-club-2026",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "FAQ on CBA negotiations between MLB and MLBPA",
+   "summary": "",
+   "published": "2026-12-02T00:05-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/why-is-there-a-lockout-in-mlb-2026-27",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Best gift each team has ever received",
+   "summary": "",
+   "published": "2026-12-25T10:00-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ykrkphocm5btgtxecgo5",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/best-gift-for-every-mlb-team",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Solve today's Tigers trivia puzzle",
+   "summary": "",
+   "published": "2026-02-03T10:17-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xln5n7nphxi63vdjzw6x",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Tigers no-hitter history",
+   "summary": "MLB.com looks back at every no-hitter in Tigers franchise history",
+   "published": "2026-12-24T09:30-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/aurpdemgmydrmq9au7uv",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-no-hitters",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Tigers’ Top 5 second basemen: Beck's take",
+   "summary": "",
+   "published": "2026-12-21T11:49-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/y2sq7nrybep1a26rjcx5",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-second-basemen-all-time-best",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "These 2026 Draft picks could break out in 2027",
+   "summary": "",
+   "published": "2026-12-22T23:38-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bbazb7yrrosxhte0cbqr",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/these-2026-draft-picks-could-break-out-in-2027",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "10 top moments from Al Kaline's career",
+   "summary": "",
+   "published": "2026-12-19T00:05-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/e6spspnq0lpgko8o2ian",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/al-kaline-top-moments",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "2026 by the numbers: The Year in Prospects",
+   "summary": "",
+   "published": "2026-12-20T18:55-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/m2hluggtpqzzvilzwruh",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/mlb-pipeline-2026-by-the-numbers",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "The best Minor League promos of 2026 -- one from every organization",
+   "summary": "",
+   "published": "2026-12-19T19:45-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/best-minor-league-promos-from-every-farm-system-in-2026",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "From Ruth to Cruz: 10 hitters who made life miserable for the Tigers",
+   "summary": "",
+   "published": "2026-12-18T14:01-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j7abvaxlo8h9s6hkj0r6",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/greatest-hitters-against-tigers-in-history",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Here are Tigers' best homegrown Draft picks",
+   "summary": "",
+   "published": "2026-12-17T12:33-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/g0xmvmv5w2kuwfuajnap",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-best-homegrown-draft-picks",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "Tigers, Red Wings help to make kids' holiday wishes come true",
+   "summary": "",
+   "published": "2026-12-15T08:52-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yn6niq18njrhhksa7uqp",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/tigers-red-wings-annual-holiday-kids-shopping-spree",
+   "source": "Team site"
+  },
+  {
+   "league": "mlb",
+   "headline": "The youngest ranked pitching prospect in each farm system",
+   "summary": "",
+   "published": "2026-12-16T19:23-05:00",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/r4c5x3dxzfbovcd4jzj8",
+   "video": false,
+   "teams": [
+    "Detroit Tigers"
+   ],
+   "url": "https://www.mlb.com/tigers/news/youngest-ranked-pitching-prospect-on-each-team-2026",
    "source": "Team site"
   }
  ],
