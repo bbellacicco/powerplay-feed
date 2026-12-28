@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:47:08-05:00",
+ "updated": "2026-12-27T21:03:00-05:00",
  "today": "2026-12-27",
  "range": [
   "2026-12-24",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 32
+   "count": 33
   },
   "club_news": {
    "ok": true,
@@ -1260,10 +1260,10 @@
    "away": "Minnesota Frost",
    "home_abbr": "SEA",
    "away_abbr": "MIN",
-   "our_score": 1,
-   "opp_score": 1,
+   "our_score": 2,
+   "opp_score": 2,
    "location": "Climate Pledge Arena | Seattle",
-   "note": "00:00 2nd",
+   "note": "14:36 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/397"
   },
@@ -2333,6 +2333,19 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "McDavid scores OT winner, extends point streak as Oilers beat Blue Jackets",
+   "summary": "",
+   "published": "2026-12-27T21:01-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177511249.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-ot-winner-extends-points-streak-as-oilers-beat-blue-jackets/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Canadiens’ Juraj Slafkovsky, Dylan Larkin both out four to six weeks",
    "summary": "",
    "published": "2026-12-27T18:13-05:00",
@@ -2342,19 +2355,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-juraj-slafkovsky-dylan-larkin-both-out-four-to-six-weeks/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Mahomes throws 2 TD passes, Chiefs shut down 49ers in bounce-back win",
-   "summary": "",
-   "published": "2026-12-27T19:44-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/123cdabc15ff891956009431fd3c88ffe13c79c37a320c5e835b6c3e68217774.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/mahomes-throws-2-td-passes-chiefs-shut-down-49ers-in-bounce-back-win/",
    "source": "Sportsnet"
   },
   {
@@ -2410,6 +2410,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nfl",
+   "headline": "Mahomes throws 2 TD passes, Chiefs shut down 49ers in bounce-back win",
+   "summary": "",
+   "published": "2026-12-27T19:44-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/123cdabc15ff891956009431fd3c88ffe13c79c37a320c5e835b6c3e68217774.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/mahomes-throws-2-td-passes-chiefs-shut-down-49ers-in-bounce-back-win/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Canucks place Pettersson on injured reserve, recall Fix-Wolansky from AHL",
    "summary": "Forward Elias Pettersson was placed on the injured reserve, retroactive to Dec. 16, after previously being listed as day-to-day, the team announced Sunday.",
@@ -2420,19 +2433,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canucks-place-pettersson-on-injured-reserve-recall-fix-wolansky-from-ahl/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Broncos clinch playoff spot with Patriots loss",
-   "summary": "",
-   "published": "2026-12-27T17:33-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-14-4.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/broncos-clinch-playoff-spot-with-patriots-loss/",
    "source": "Sportsnet"
   },
   {
@@ -2593,6 +2593,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Broncos clinch playoff spot with Patriots loss",
+   "summary": "",
+   "published": "2026-12-27T17:33-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-14-4.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/broncos-clinch-playoff-spot-with-patriots-loss/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
    "headline": "Jets soar past Patriots as Cade Klubnik steps in for injured Geno Smith",
    "summary": "Rookie Cade Klubnik threw two touchdown passes after stepping in for the injured Geno Smith, New York’s defence dominated all game and the Jets rolled past the New England Patriots 34-0 on Sunday for their second shutout",
    "published": "2026-12-27T16:30-05:00",
@@ -2686,7 +2699,20 @@
   },
   {
    "league": "nba",
-   "headline": "76ers’ LeBron James sitting out vs. Clippers with lower back sciatica",
+   "headline": "76ers’ Joel Embiid to return from injury vs. Clippers",
+   "summary": "",
+   "published": "2026-12-27T20:50-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-10-5.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/76ers-joel-embiid-to-return-from-injury-vs-clippers/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "76ers’ LeBron James sits out vs. Clippers with lower back sciatica",
    "summary": "LeBron James is sitting out the Philadelphia 76ers’ game at the Los Angeles Clippers on Sunday night.",
    "published": "2026-12-27T19:18-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-18.jpg",
@@ -2736,19 +2762,6 @@
    "sn_team_count": 1,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/rj-barrett/article/raptors-poor-shooting-lets-double-digit-halftime-lead-slip-away-vs-magic/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "other",
-   "headline": "Canada rides raucous home crowd to dominant win in world juniors opener",
-   "summary": "Canada’s 2027 world juniors began exactly the way one would expect — with a dominant win over Switzerland, in front of a raucous, sold-out Rogers Place in Edmonton.",
-   "published": "2026-12-26T23:13-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-57.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "",
-   "url": "https://www.sportsnet.ca/nhl/article/canada-rides-raucous-home-crowd-to-dominant-win-in-world-juniors-opener/",
    "source": "Sportsnet"
   },
   {
@@ -4539,8 +4552,8 @@
       "l": 1,
       "otl": 0,
       "pts": 12,
-      "gf": 22,
-      "ga": 7,
+      "gf": 23,
+      "ga": 8,
       "strk": "4W"
      },
      {
@@ -4551,8 +4564,8 @@
       "l": 2,
       "otl": 0,
       "pts": 9,
-      "gf": 13,
-      "ga": 12,
+      "gf": 14,
+      "ga": 13,
       "strk": "2W"
      },
      {
