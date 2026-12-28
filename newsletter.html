@@ -65,6 +65,18 @@
   .foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; }
   .foot a { flex: 1 1 150px; text-align: center; text-decoration: none; font-weight: 800; font-size: 14px; padding: 10px 12px; border-radius: 999px; border: 1px solid var(--accent); }
   .foot a.main { background: var(--accent); color: #0b1a33; }
+  /* partners strip (Dec. 28, 2026): a thin row of sponsor logos above the first story */
+  .partners { display: flex; align-items: center; gap: 12px; flex-wrap: nowrap; justify-content: center; margin: 18px 0 0; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); overflow: hidden; }
+  .partners .pl { font-size: 9px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .partners a { display: inline-flex; align-items: center; gap: 5px; color: var(--text); text-decoration: none; font-size: 11px; font-weight: 800; white-space: nowrap; }
+  .partners img { width: 22px; height: 22px; object-fit: contain; border-radius: 4px; background: #fff; padding: 2px; flex: none; }
+  .partners { gap: 10px; padding: 6px 12px; } .partners a { font-size: 10.5px; }
+  @media (max-width: 700px) { .partners a span { display: none; } .partners img { width: 30px; height: 30px; } .partners { gap: 14px; } }   /* phones: logos only, one thin row */
+  h2 .by { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 10px; letter-spacing: .1em; color: var(--muted); text-decoration: none; }
+  h2 .by img { width: auto; max-width: 64px; height: 22px; object-fit: contain; border-radius: 4px; background: #fff; padding: 2px; }
+  h2 .by b { color: var(--text); font-size: 12px; letter-spacing: .02em; text-transform: none; }
+  h2 .by { white-space: nowrap; } h2:has(.by) { white-space: nowrap; }
+  @media (max-width: 520px) { h2 .by b { display: none; } }   /* phones: the logo says it */
   .empty { color: var(--muted); padding: 40px 0; text-align: center; }
   @media (max-width: 480px) {
     .wrap { padding: 16px 12px 22px; }
@@ -122,7 +134,14 @@
   function draw(n) {
     var h = '<div class="mast"><div class="kick">Powerplay Windsor</div><h1>Powerplay <span>Weekly</span></h1><div class="dates">' + esc(n.range) + '</div></div>';
     if (n.lead) h += '<p class="lead">' + md(n.lead) + '</p>';
+    var logoHtml = function (p) { return '<img src="' + esc(/^https?:/.test(p.logo) ? p.logo : 'logos/' + p.logo) + '" alt="" onerror="this.remove()">'; };
+    var partnersDone = false;
     (n.sections || []).forEach(function (s) {
+      if (s.cards && !partnersDone && n.partners && n.partners.length) {   // the partners strip sits right above the first story
+        partnersDone = true;
+        h += '<div class="partners"><span class="pl">Partners</span>' + n.partners.map(function (p) {
+          return '<a' + (p.url ? ' href="' + esc(p.url) + '" target="_blank" rel="noopener"' : '') + ' title="' + esc(p.name) + '">' + logoHtml(p) + '<span>' + esc(p.name) + '</span></a>'; }).join('') + '</div>';
+      }
       h += '<h2 style="--c:' + esc(s.color || '#e8b021') + '">' + esc(s.head) + (s.link ? '<a href="' + esc(s.link) + '" target="_blank" rel="noopener">More ›</a>' : '') + '</h2>';
       if (s.cards) {
         h += '<div class="cards">';
@@ -145,7 +164,8 @@
       h += '</div>';
     });
     if (n.coming && n.coming.length) {
-      h += '<h2>Coming up</h2><div class="games">';
+      var cs = n.coming_sponsor;
+      h += '<h2>Coming up' + (cs ? '<a class="by"' + (cs.url ? ' href="' + esc(cs.url) + '" target="_blank" rel="noopener"' : '') + '>Presented by ' + logoHtml(cs) + '<b>' + esc(cs.name) + '</b></a>' : '') + '</h2><div class="games">';
       n.coming.forEach(function (g) {
         var inner = '<div class="d">' + esc(g[0]) + (g[2] ? '<small>' + esc(g[2]) + '</small>' : '') + '</div><div><b>' + esc(g[1]) + '</b>' + (g[3] ? '<span>' + esc(g[3]) + '</span>' : '') + '</div>';
         h += g[4] ? '<a class="gm" href="' + esc(g[4]) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div class="gm">' + inner + '</div>';
