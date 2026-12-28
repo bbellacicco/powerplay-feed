@@ -259,8 +259,9 @@
   html.mopen #minute .mright { padding-right: 34px; }   /* Dec. 22, 2026: the Sports Minute is a headline (Headlines box), not a player or a box here */
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
+  #rows > #row-spitfires { margin-top: 14px; }   /* Dec. 28, 2026: the ticker sits right under the Powerplay Weekly bar */
   iframe.calticker { display: block; width: calc(100% - 80px); height: 44px; border: 0; margin: 0 40px 14px; border-radius: 6px; overflow: hidden; }
-  @media (max-width: 700px) { iframe.calticker { width: calc(100% - 32px); margin: 0 16px 12px; height: 32px; } }
+  @media (max-width: 700px) { #rows > #row-spitfires { margin-top: 12px; } iframe.calticker { width: calc(100% - 32px); margin: 0 16px 12px; height: 32px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
     border-radius: 12px; background: linear-gradient(100deg, #132b57, #0f2247); border: 1px solid rgba(255,255,255,.1); }
   .followband h2 { margin: 0; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: .03em; text-transform: uppercase; color: #fff; }

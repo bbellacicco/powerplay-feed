@@ -10,10 +10,10 @@
   The homepage no longer carries them.
   Wix: Add Elements > Embed Code > Embed HTML > Website address, paste
     https://bbellacicco.github.io/powerplay-feed/social.html
-  and make the box about 200 wide x 44 tall.
+  and make the box about 150 wide x 34 tall (the icons shrink or grow to fit the box).
   Options (add after .html):  ?align=left | center | right   (default center)
                               &bg=0b1a33                       (background colour; default see-through)
-                              &size=36                         (icon size in pixels, 24 to 56)
+                              &size=30                         (largest icon size in pixels, 16 to 56; default 30)
 -->
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -36,7 +36,13 @@
     var q = new URLSearchParams(location.search);
     var al = q.get('align'); if (al === 'left' || al === 'right') document.body.className = al;
     var bg = (q.get('bg') || '').replace(/[^0-9a-f]/gi, ''); if (bg.length === 3 || bg.length === 6) document.documentElement.style.background = document.body.style.background = '#' + bg;
-    var s = parseInt(q.get('size'), 10); if (s >= 24 && s <= 56) { document.body.style.setProperty('--s', s + 'px'); document.body.style.setProperty('--gap', Math.round(s * .28) + 'px'); }
+    // Dec. 28, 2026: the icons fit whatever box Wix gives them (small enough to sit next to the menu); ?size= caps them
+    var cap = parseInt(q.get('size'), 10); if (!(cap >= 16 && cap <= 56)) cap = 30;
+    var fit = function () {
+      var s = Math.floor(Math.min(cap, innerHeight * .86, (innerWidth - 8) / 4.75)); if (s < 14) s = 14;
+      document.body.style.setProperty('--s', s + 'px'); document.body.style.setProperty('--gap', Math.max(4, Math.round(s * .25)) + 'px');
+    };
+    fit(); addEventListener('resize', fit);
     if (window.PPShare) document.body.appendChild(PPShare.follow(false));
   })();
 </script>
