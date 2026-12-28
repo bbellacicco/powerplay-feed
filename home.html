@@ -1509,6 +1509,9 @@ document.addEventListener('load', function (e) {
           tag: 'Sports Minute \u00b7 Powerplay', col: '#e8b021', local: true, minute: true, logo: headLogo('powerplay'), abbr: 'Minute', published: mj.date };
       }
       featItems.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+      // Powerplay Weekly (Dec. 28, 2026): the new issue leads the big box for 24 hours after it's posted, even when newer stories come in
+      var wk = featItems.filter(function (s) { return /^Powerplay Weekly\b/i.test(s.headline) && Date.now() - new Date(s.published).getTime() < 864e5; })[0];
+      if (wk) { featItems.splice(featItems.indexOf(wk), 1); featItems.unshift(wk); }
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
       var sched = ((r[8] && r[8].featured) || []).filter(function (f) { return f.url && new Date(f.from).getTime() <= Date.now(); })
         .sort(function (a, b) { return new Date(b.from) - new Date(a.from); })[0];
