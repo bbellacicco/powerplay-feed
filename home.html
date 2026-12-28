@@ -993,6 +993,7 @@ document.addEventListener('load', function (e) {
     var k = [], s = String(u || ''), m = s.match(/[?&]v=(vimeo-\d+|[\w-]{11})(?![\w-])/) || s.match(/(?:youtu\.be\/|\/shorts\/)([\w-]{11})/);
     if (m) k.push(/^vimeo-/.test(m[1]) ? 'vm:' + m[1].slice(6) : 'yt:' + m[1]);
     else if ((m = s.match(/vimeo\.com\/(?:video\/)?(\d+)/))) k.push('vm:' + m[1]);
+    else if ((m = s.match(/[?&]post=([\w-]+)/))) k.push('p:' + m[1]);   // a quick post or brief: its own id (they all share one page)
     else if (s) k.push('u:' + s.toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, ''));
     var t = String(h || '').toLowerCase().replace(/^(highlights|game day snaps|community snaps):\s*/, '').replace(/[^a-z0-9]+/g, '');
     if (t.length > 12) k.push('h:' + t);
@@ -1005,7 +1006,7 @@ document.addEventListener('load', function (e) {
     var out = [], seenTeam = {}, recent = Date.now() - 4 * 86400e3;
     // local: newest written stories, two different teams.
     // Lancers: men's hockey comes first when there's a men's hockey story from the last two days
-    var cand = stories.filter(function (s) { return !isUsed(used, s.url, s.headline) && !s.archive && ((!isVid(s) && !s.video) || s.team === 'powerplay') && s.team !== 'highschool'; });   // Powerplay's own videos count; team videos (the UWindsor student ones too) stay in their strips
+    var cand = stories.filter(function (s) { return !isUsed(used, s.url, s.headline) && !s.archive && ((!isVid(s) && !s.video) || s.team === 'powerplay') && !s.hl && s.team !== 'highschool'; });   // Powerplay's own videos count; team videos (the UWindsor student ones too) stay in their strips
     var isMensHockey = function (s) { var t = (s.sport || '') + ' ' + s.headline; return /hockey/i.test(t) && !/women/i.test(t); };
     var lanMen = cand.filter(function (s) { return s.team === 'lancers' && isMensHockey(s) && Date.now() - new Date(s.published).getTime() < 2 * 86400e3; })[0];
     if (lanMen) cand = cand.map(function (s) { return s.team === 'lancers' && s !== lanMen && !seenTeam.lanSwap ? (seenTeam.lanSwap = 1, lanMen) : s; })
@@ -1045,6 +1046,13 @@ document.addEventListener('load', function (e) {
     }).sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
     // slot 1: the newest story about one of our teams (last day and a half);
     // slot 2: the newest big-league story (NHL, NFL, MLB, NBA) — it changes through the day as news breaks
+    // Dec. 28, 2026: posts from the sheet's Headlines tab (hl) sit right under the local headlines, each one knocking out a
+    // national headline (one national always stays). Two days at most, like every headline
+    stories.filter(function (s) { return s.hl && !isUsed(used, s.url, s.headline) && !out.some(function (o) { return o.url === s.url; }) && Date.now() - new Date(s.published).getTime() < 2 * 86400e3; })
+      .slice(0, Math.max(0, 3 - out.length)).forEach(function (s) {
+        var lt = s.team === 'powerplay' ? [storyCat(s, 'Local'), 'Powerplay', '#e8b021'] : (LOCAL_TAG[s.team] || ['Local', s.club || '', '#e8b021']);
+        out.push({ url: s.url, headline: s.headline, tag: lt[0] + (lt[1] ? ' \u00b7 ' + lt[1] : ''), col: lt[2], local: false, hl: true, logo: headLogo(s.team, s.club), abbr: lt[1] || lt[0], published: s.published, story: s });
+      });
     var fresh = Date.now() - 36 * 3600e3, got = 0, need = 4 - out.length;
     var proItem = function (x, t) {
       return t ? { url: x.url, headline: x.headline, tag: x.league.toUpperCase() + ' \u00b7 ' + t, col: LEAGUE_COL[x.league], logo: ESPN_TEAM[t] ? 'https://a.espncdn.com/i/teamlogos/' + ESPN_TEAM[t] + '.png' : '', abbr: t }
@@ -1545,7 +1553,7 @@ document.addEventListener('load', function (e) {
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
         .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
       // top stories: Powerplay's three newest written stories with a real photo (Community Calendar write-ups too: Buddy, Dec. 2026)
-      var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !s.brief && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
+      var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !s.brief && !s.hl && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
         .filter(function (s) { var k = s.headline.toLowerCase().replace(/[^a-z0-9]+/g, ''); if (seenH[k]) return false; seenH[k] = 1; return true; });
       // Game Day Snaps share the big box's rhythm: a new slideshow takes the box when it's newer than the latest story,
       // until a newer story (or slideshow) is posted. "posted" comes from publish.py (when the slideshow first went up).
@@ -1667,7 +1675,7 @@ document.addEventListener('load', function (e) {
       // Powerplay's roundups (Powerplay Weekly, Powerplay Update) mention everyone: they're never a Spitfires story
       var ROUNDUP_RX = /^\s*powerplay (weekly|update)\b/i;
       var aboutSpits = function (x) { if (ROUNDUP_RX.test(x.headline || '')) return false; return x.team === 'spitfires' || x.spits || SPITS_RX.test(' ' + x.headline + ' ' + (x.summary || '') + ' ' + (x.cats || '') + ' '); };
-      var rowStories = stories.filter(function (s) { return s.team === 'powerplay' && !s.archive && !isVid(s) && !aboutSpits(s) && !featUrls[s.url] && (!lastTop || s.url !== lastTop.url); });
+      var rowStories = stories.filter(function (s) { return s.team === 'powerplay' && !s.hl && !s.archive && !isVid(s) && !aboutSpits(s) && !featUrls[s.url] && (!lastTop || s.url !== lastTop.url); });
       var leadStory = lastTop && lastTop.team === 'powerplay' && !aboutSpits(lastTop) ? lastTop : null;   // just left the big box: stays up front a while longer
       var storyNode = function (s) { return storyCard(s, { tag: 'Powerplay', sub: (s.club || 'Powerplay') + ' · ' + ago(s.published) }); };
       // a shared quick post (?post=<id>, passed on by the Local Hub): it opens as soon as the page loads
@@ -1724,7 +1732,7 @@ document.addEventListener('load', function (e) {
       (net.local || []).forEach(function (v) { if (!haveV3[vidId(v.u)]) allV.push({ headline: v.t, url: v.u, image: v.i, published: v.p.length === 10 ? v.p + 'T00:00:00' : v.p, source: v.s, video: true, team: 'powerplay' }); });
       // the OHL's Spitfires game highlights (from its YouTube channel) go in Junior Hockey
       (net.pro || []).forEach(function (v) { if (v.sp && v.u && !haveV3[vidId(v.u)]) { haveV3[vidId(v.u)] = 1; allV.push({ headline: 'Highlights: ' + v.t.replace(/^OHL Highlights:\s*/i, '').replace(/\s+@\s+/, ' at ').replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?,?\s+\d{4}\s*$/i, ''), url: v.u, image: v.i, published: v.p, source: 'OHL', video: true, team: 'spitfires' }); } });
-      var pool = stories.filter(function (s) { return !isVid(s); }).concat(allV);
+      var pool = stories.filter(function (s) { return !isVid(s) && !s.hl; }).concat(allV);   // Headlines-tab posts (hl): Headlines only, no strips (Dec. 28, 2026)
       // Windsor Spitfires: everything about them, newest first: the club's news, game stories and OHL highlights,
       // plus Powerplay's own Spitfires stories, videos and Game Day Snaps
       var seenS = {};
