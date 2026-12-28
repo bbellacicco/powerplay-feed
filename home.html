@@ -1147,7 +1147,9 @@ document.addEventListener('load', function (e) {
       if (i % 2) { var a = el('a', null, part); a.href = part.replace(/[).,]+$/, ''); a.target = '_blank'; a.rel = 'noopener'; txt.appendChild(a); }
       else txt.appendChild(document.createTextNode(part));
     });
-    box.hidden = false; box.classList.add('clip'); more.textContent = 'Show more';
+    box.hidden = false; more.textContent = 'Show more';
+    if (s.post) { box.classList.remove('clip'); more.style.display = 'none'; return; }   // a quick post or brief: the whole write-up, no Show more
+    box.classList.add('clip');
     requestAnimationFrame(function () { more.style.display = txt.scrollHeight > txt.clientHeight + 2 ? '' : 'none'; });
     more.onclick = function () { var c = box.classList.toggle('clip'); more.textContent = c ? 'Show more' : 'Show less'; };
   }
