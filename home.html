@@ -186,7 +186,7 @@
   .aw-sp { padding: 6px !important; } .aw-sp img { display: block; width: 100%; height: auto; }
   .aw-when { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; color: #fff; font-size: 13px; } .aw-when b { color: var(--accent); font-weight: 800; }
   .aw-tx { flex: 1; min-width: 0; } button.aw-go { border: 0; cursor: pointer; font-family: inherit; }
-  .aw-how { margin-top: 10px; color: #dfe5f1; font-size: 13.5px; } .aw-how b { color: #fff; }
+  .aw-how { overflow-wrap: anywhere; margin-top: 10px; color: #dfe5f1; font-size: 13.5px; } .aw-how b { color: #fff; } .aw-list { margin: 6px 0 6px 18px; padding: 0; } .aw-list li { margin: 2px 0; }
   .aw-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
   .aw-btns a, .aw-btns button { font: 700 12.5px system-ui, sans-serif; color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 6px 12px; text-decoration: none; cursor: pointer; }
   .aw-btns a:hover, .aw-btns button:hover { border-color: var(--accent); color: var(--accent); } .aw-k { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
@@ -722,14 +722,15 @@ document.addEventListener('load', function (e) {
     if (r.key === 'aotw') {   // coming soon: one panel, no arrows
       row.innerHTML = ''; l.style.display = rr.style.display = 'none';
       var cs = el('div', 'aotwsoon');
+      var AW_BODY = 'Athlete of the Week nomination\n\nName:\n\nSchool:\n\nSport:\n\nWhy this athlete is being nominated:\n\n\n(A photo of the athlete helps. Nominations close Sunday at 9 p.m.)\n';
       cs.innerHTML = '<div class="aw-badge"><b>Athlete<br>of the<br>Week</b><span>Presented by</span><em class="aw-sp"><img src="img/scarehouse-logo.png" alt="Scarehouse Windsor"></em></div>' +
         '<div class="aw-tx"><div class="aw-k">Coming soon</div><div class="aw-h">Every week, one Windsor-Essex athlete who stood out</div>' +
         '<div class="aw-p">Coaches and athletic directors: know an athlete who deserves it? Send us their name, school, sport and what they did.</div>' +
         '<div class="aw-when"><span><b>Nominations close</b> Sunday at 9 p.m.</span><span><b>Winner announced</b> Wednesdays</span></div>' +
         '<button type="button" class="aw-go">Nominate an athlete \u203a</button>' +
-        '<div class="aw-how" hidden>Email <b>powerplaysportsvideo@gmail.com</b> with the athlete\u2019s name, school, sport, what they did and a photo.' +
-        '<span class="aw-btns"><a target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&to=powerplaysportsvideo@gmail.com&su=' + encodeURIComponent('Athlete of the Week nomination') + '">Open Gmail</a>' +
-        '<a target="_top" href="mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Athlete of the Week nomination') + '">Open my email app</a>' +
+        '<div class="aw-how" hidden>Email <b>powerplaysportsvideo@gmail.com</b> with:<ul class="aw-list"><li><b>Name</b></li><li><b>School</b></li><li><b>Sport</b></li><li><b>Why</b> this athlete is being nominated</li></ul>A photo helps too.' +
+        '<span class="aw-btns"><a target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&to=powerplaysportsvideo@gmail.com&su=' + encodeURIComponent('Athlete of the Week nomination') + '&body=' + encodeURIComponent(AW_BODY) + '">Open Gmail</a>' +
+        '<a target="_top" href="mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Athlete of the Week nomination') + '&body=' + encodeURIComponent(AW_BODY) + '">Open my email app</a>' +
         '<button type="button" class="aw-copy">Copy the address</button></span></div></div>';
       row.appendChild(cs);
       // Dec. 26, 2026: a plain email link does nothing on computers with no email app set up, so the button shows the address and ways to send
