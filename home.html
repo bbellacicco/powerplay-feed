@@ -1705,6 +1705,10 @@ document.addEventListener('load', function (e) {
           // Windsor Lancers story, not a Saints Nation or High School Huddle one because the write-up mentions them
           var ct = catStrips(x);
           if (ct.length) return ct.indexOf(t[0]) >= 0;
+          // a quick post or brief whose Team names a team outside these strips (e.g. Detroit Clutch, pro) stays out of them:
+          // a mention in the write-up (Juodikis, a Sandwich Secondary grad) doesn't make it a high school story (Dec. 28, 2026)
+          if (x.post && x.cats && !t[2].test(' ' + x.cats + ' ')) return false;
+          if (/^Powerplay (Weekly|Update)\b/i.test(x.headline)) return false;   // the newsletter covers everyone: no team strip
           return t[2].test(' ' + x.headline + ' ' + (x.summary || '') + ' ' + (x.cats || '') + ' ');
         }).filter(function (x) { var k = isVid(x) || x.video ? vidId(x.url) : x.url; if (seenT[k]) return false; seenT[k] = 1; return true; })
           .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
