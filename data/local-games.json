@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:47:09-05:00",
+ "updated": "2026-12-28T22:02:09-05:00",
  "today": "2026-12-28",
  "range": [
   "2026-12-25",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "club_news": {
    "ok": true,
@@ -1285,7 +1285,7 @@
   {
    "league": "pwhl",
    "start": "2026-12-28T19:00:00-05:00",
-   "status": "live",
+   "status": "final",
    "home": "Detroit Clutch",
    "away": "Toronto Sceptres",
    "home_abbr": "DET",
@@ -1293,7 +1293,7 @@
    "our_score": 3,
    "opp_score": 4,
    "location": "Little Caesars Arena | Detroit",
-   "note": "Unofficial Final",
+   "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/398"
   },
@@ -2296,6 +2296,19 @@
   }
  ],
  "more_news": [
+  {
+   "league": "other",
+   "headline": "Oilers have four-game win streak snapped in loss to Capitals",
+   "summary": "",
+   "published": "2026-12-28T21:57-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177518822.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-have-four-game-win-streak-snapped-in-loss-to-capitals/",
+   "source": "Sportsnet"
+  },
   {
    "league": "nhl",
    "headline": "Why Gerard Gallant and Maple Leafs are a match",
@@ -3767,26 +3780,26 @@
      {
       "name": "Flint Firebirds",
       "abbr": "FLNT",
-      "gp": 33,
-      "w": 19,
+      "gp": 34,
+      "w": 20,
       "l": 12,
       "otl": 2,
-      "pts": 40,
+      "pts": 42,
       "gf": 131,
       "ga": 106,
-      "strk": "L3"
+      "strk": "W1"
      },
      {
       "name": "Saginaw Spirit",
       "abbr": "SAG",
-      "gp": 34,
+      "gp": 35,
       "w": 14,
-      "l": 15,
+      "l": 16,
       "otl": 5,
       "pts": 33,
       "gf": 124,
       "ga": 133,
-      "strk": "W1"
+      "strk": "L1"
      },
      {
       "name": "Sarnia Sting",
@@ -4422,14 +4435,14 @@
      {
       "name": "Toronto Sceptres",
       "abbr": "TOR",
-      "gp": 6,
+      "gp": 7,
       "w": 4,
-      "l": 1,
+      "l": 2,
       "otl": 1,
       "pts": 11,
       "gf": 27,
       "ga": 19,
-      "strk": "2W"
+      "strk": "1L"
      },
      {
       "name": "Ottawa Charge",
@@ -4511,14 +4524,14 @@
      {
       "name": "Detroit Clutch",
       "abbr": "DET",
-      "gp": 4,
-      "w": 2,
+      "gp": 5,
+      "w": 3,
       "l": 0,
       "otl": 2,
-      "pts": 8,
+      "pts": 11,
       "gf": 16,
       "ga": 15,
-      "strk": "1L"
+      "strk": "1W"
      },
      {
       "name": "San Jose Sea Lions",
