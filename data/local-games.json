@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:52:32-05:00",
+ "updated": "2026-12-28T19:02:15-05:00",
  "today": "2026-12-28",
  "range": [
   "2026-12-25",
@@ -99,7 +99,7 @@
   },
   "pwhl_news": {
    "ok": true,
-   "count": 28
+   "count": 27
   },
   "sportsnet": {
    "ok": true,
@@ -1285,15 +1285,15 @@
   {
    "league": "pwhl",
    "start": "2026-12-28T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "live",
    "home": "Detroit Clutch",
    "away": "Toronto Sceptres",
    "home_abbr": "DET",
    "away_abbr": "TOR",
-   "our_score": null,
-   "opp_score": null,
+   "our_score": 0,
+   "opp_score": 0,
    "location": "Little Caesars Arena | Detroit",
-   "note": "",
+   "note": "20:00 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/398"
   },
@@ -1961,6 +1961,17 @@
   },
   {
    "league": "pwhl",
+   "headline": "PWHL Weekly Notebook: Dec. 28, 2026",
+   "summary": "",
+   "published": "2026-12-28T23:00:00+00:00",
+   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/League-WeeklyNotebook",
+   "video": false,
+   "teams": [],
+   "url": "https://www.thepwhl.com/en/news/2026/december/28/pwhl-weekly-notebook-dec-28-2026",
+   "source": "thepwhl.com"
+  },
+  {
+   "league": "pwhl",
    "headline": "Dec. 28: Toronto at Detroit Pregame Primer",
    "summary": "",
    "published": "2026-12-28T19:31:41+00:00",
@@ -2009,17 +2020,6 @@
   },
   {
    "league": "pwhl",
-   "headline": "San Jose Defeats New York 3-1 for First Ever Home Win",
-   "summary": "",
-   "published": "2026-12-28T01:06:41+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_225/q_auto/f_auto/12.27.2026_Postgame_Notes_Header",
-   "video": false,
-   "teams": [],
-   "url": "https://www.thepwhl.com/en/news/2026/december/27/san-jose-defeats-new-york-3-1-for-first-ever-home-win",
-   "source": "thepwhl.com"
-  },
-  {
-   "league": "pwhl",
    "headline": "Sceptres Place Renata Fast on Ltir",
    "summary": "",
    "published": "2026-12-21T22:00:00+00:00",
@@ -2029,17 +2029,6 @@
     "Toronto Sceptres"
    ],
    "url": "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/21/sceptres-place-renata-fast-on-ltir",
-   "source": "thepwhl.com"
-  },
-  {
-   "league": "pwhl",
-   "headline": "PWHL Weekly Notebook: Dec. 21, 2026",
-   "summary": "",
-   "published": "2026-12-21T22:00:00+00:00",
-   "image": "https://res.cloudinary.com/pwhl-low/image/upload/ar_1.7777777777777777,c_auto,w_446/q_auto/f_auto/League-WeeklyNotebook",
-   "video": false,
-   "teams": [],
-   "url": "https://www.thepwhl.com/en/news/2026/december/21/pwhl-weekly-notebook-dec-21",
    "source": "thepwhl.com"
   },
   {
@@ -2448,6 +2437,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "other",
+   "headline": "Bold soccer predictions for 2027: Will Davies’ Bayern tenure come to an end?",
+   "summary": "What will the next 12 months bring? Here are five bold predictions for 2027.",
+   "published": "2026-12-28T11:41-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Alphonso-Davies.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Soccer",
+   "url": "https://www.sportsnet.ca/soccer/article/bold-soccer-predictions-for-2027-will-alphonso-davies-bayern-tenure-come-to-an-end/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nhl",
    "headline": "Maple Leafs’ merciful firing of Jim Hiller puts focus on John Chayka",
    "summary": "The reign of Jim Hiller as head coach of the Maple Leafs will go down an unmitigated disaster, even if it ended — mercifully, late Sunday night — before the first season of his three-year contract reached the halfway mar",
@@ -2729,17 +2731,17 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Bold soccer predictions for 2027: Will Davies’ Bayern tenure come to an end?",
-   "summary": "What will the next 12 months bring? Here are five bold predictions for 2027.",
-   "published": "2026-12-28T11:41-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Alphonso-Davies.jpg",
+   "league": "nfl",
+   "headline": "Gibbs named to 2027 Pro Bowl",
+   "summary": "Detroit Lions running back Jahmyr Gibbs has been named to the 2027 Pro Bowl.",
+   "published": "2026-12-28T18:55-05:00",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/qokxjrwztu3ogza8lwpy.jpg",
    "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Soccer",
-   "url": "https://www.sportsnet.ca/soccer/article/bold-soccer-predictions-for-2027-will-alphonso-davies-bayern-tenure-come-to-an-end/",
-   "source": "Sportsnet"
+   "teams": [
+    "Detroit Lions"
+   ],
+   "url": "https://www.detroitlions.com/news/gibbs-named-to-2027-pro-bowl",
+   "source": "Team site"
   },
   {
    "league": "nfl",
@@ -2921,19 +2923,6 @@
     "Detroit Lions"
    ],
    "url": "https://www.detroitlions.com/news/10-takeaways-from-petzing-sheppard-fipp-goff-mcneill-white",
-   "source": "Team site"
-  },
-  {
-   "league": "nfl",
-   "headline": "LIONS DAILY: Linebackers believe they can push improved defense even further",
-   "summary": "",
-   "published": "2026-12-24T10:00-05:00",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/kpw3cequkadzwiwitfyf.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Lions"
-   ],
-   "url": "https://www.detroitlions.com/news/lions-daily-linebackers-believe-they-can-push-improved-defense-even-further",
    "source": "Team site"
   },
   {
