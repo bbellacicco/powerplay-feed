@@ -123,9 +123,9 @@
    "venue": "Red Deer / WP Centrium",
    "homeTeamCode": "SVK",
    "guestTeamCode": "USA",
-   "status": "scheduled",
-   "homeScore": 0,
-   "guestScore": 0,
+   "status": "completed",
+   "homeScore": 3,
+   "guestScore": 4,
    "overtime": false,
    "shootout": false
   },
@@ -137,9 +137,9 @@
    "venue": "Edmonton / Rogers Place",
    "homeTeamCode": "CAN",
    "guestTeamCode": "LAT",
-   "status": "scheduled",
-   "homeScore": 0,
-   "guestScore": 0,
+   "status": "completed",
+   "homeScore": 8,
+   "guestScore": 1,
    "overtime": false,
    "shootout": false
   },
@@ -423,15 +423,15 @@
     {
      "rank": 2,
      "teamCode": "USA",
-     "gamesPlayed": 1,
-     "wins": 1,
+     "gamesPlayed": 2,
+     "wins": 2,
      "overtimeWins": 0,
      "overtimeLosses": 0,
      "losses": 0,
-     "goalsFor": 6,
-     "goalsAgainst": 3,
-     "goalDifference": 3,
-     "points": 3
+     "goalsFor": 10,
+     "goalsAgainst": 6,
+     "goalDifference": 4,
+     "points": 6
     },
     {
      "rank": 3,
@@ -449,14 +449,14 @@
     {
      "rank": 4,
      "teamCode": "SVK",
-     "gamesPlayed": 1,
+     "gamesPlayed": 2,
      "wins": 0,
      "overtimeWins": 0,
      "overtimeLosses": 0,
-     "losses": 1,
-     "goalsFor": 2,
-     "goalsAgainst": 5,
-     "goalDifference": -3,
+     "losses": 2,
+     "goalsFor": 5,
+     "goalsAgainst": 9,
+     "goalDifference": -4,
      "points": 0
     },
     {
@@ -480,6 +480,19 @@
    "rows": [
     {
      "rank": 1,
+     "teamCode": "CAN",
+     "gamesPlayed": 2,
+     "wins": 2,
+     "overtimeWins": 0,
+     "overtimeLosses": 0,
+     "losses": 0,
+     "goalsFor": 15,
+     "goalsAgainst": 4,
+     "goalDifference": 11,
+     "points": 6
+    },
+    {
+     "rank": 2,
      "teamCode": "CZE",
      "gamesPlayed": 2,
      "wins": 2,
@@ -490,19 +503,6 @@
      "goalsAgainst": 4,
      "goalDifference": 8,
      "points": 6
-    },
-    {
-     "rank": 2,
-     "teamCode": "CAN",
-     "gamesPlayed": 1,
-     "wins": 1,
-     "overtimeWins": 0,
-     "overtimeLosses": 0,
-     "losses": 0,
-     "goalsFor": 7,
-     "goalsAgainst": 3,
-     "goalDifference": 4,
-     "points": 3
     },
     {
      "rank": 3,
@@ -533,14 +533,14 @@
     {
      "rank": 5,
      "teamCode": "LAT",
-     "gamesPlayed": 1,
+     "gamesPlayed": 2,
      "wins": 0,
      "overtimeWins": 0,
      "overtimeLosses": 0,
-     "losses": 1,
-     "goalsFor": 1,
-     "goalsAgainst": 4,
-     "goalDifference": -3,
+     "losses": 2,
+     "goalsFor": 2,
+     "goalsAgainst": 12,
+     "goalDifference": -10,
      "points": 0
     }
    ]
@@ -548,185 +548,185 @@
  ],
  "news": [
   {
-   "title": "Top 2027 NHL Draft prospect Max Calce out of World Juniors with broken wrist: Sources",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2hLMHcwWVJUdjJhSGR3dHlkdnZCQU9OaWdlem9aN1FybGRPcGlfLXJkQTdIMjR3ck5aZlRPZ3R0Z0RHbkgwaWplVFlfenIxajVQWnpmSU5GR2JTTkFtZ2lENHg5VExtWFRzYVA2Z1BLaklOTnpxTVhlcEhFbHNxcV9XRHJ1YUFpZ1MxUjN0a3JzU1BDM2c?oc=5",
-   "time": "2026-12-28T19:22:16+00:00"
-  },
-  {
-   "title": "Today’s World Juniors Referees and Linespersons – 12/28/26",
-   "source": "Scouting The Refs",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTk4ckF5M0MxT2U3VmN0VEUzQlZpT1JzV0lPQ19xY25uRHJhejMxOHFaM2txTXJXdk04OWJITXo1VlVZMmZQS1JHN2paczFSSDEySkUxNUpVNzZtbTQxMm1iMUxvb29DRllRLUxtQ244RFcycVh0YW5kRk1oN0xDcWJLdmZhY1BtRGoxdTVMSWgzb3Bzb2NmSkdCZ1B5SkE?oc=5",
-   "time": "2026-12-28T19:08:04+00:00"
-  },
-  {
-   "title": "(+!LIVESTREAMs@^/FREE++)!*IIHF World Junior Championship Live free World Juniors Hockey December, 29, 2026",
-   "source": "Buttondown",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2gwUncyaGZsLVNOLV8xcGxJeGR5STd5dzJWYVJyMHg3WnRaMkw0Vm1jd1dEWXM5Smx0TFprREl6YmZnQWNsVWpwWWNWV2JhcU81M2s4UlJrVWtxTDI0dlZ1VElEWTAxV091bkY2Q0pDbkYwaUhHbjh5X0R6ekt0b2R2b1JkZkVnN0hPUHdmMllkMUhRTWZsbA?oc=5",
-   "time": "2026-12-28T18:59:46+00:00"
-  },
-  {
-   "title": "Team Canada defeats Switzerland 7-3 in World Juniors opener",
-   "source": "Global News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFk0TkNNU1JaSmdfc3o4VlJUblc2YUNRc2twcmladEZ0QV9INXotRDg4c1ZHVVpRSUJfR3F1Zm4wdm9HV2tUenNpUTh1eENpSUZjNU5tUTlqRnNmeFc1SFdKWHBvVVZFSUZPbmZYbDhkRzVHVWVXdDE3ZVUzU3c1V0hvSjVETDBfX0hvX2FQTXZlZw?oc=5",
-   "time": "2026-12-28T18:58:46+00:00"
-  },
-  {
-   "title": "[Free]* Canada vs Latvia Live Hockey 2027 IIHF World Junior Championship",
-   "source": "Buttondown",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5Gd0RQZW5SVENKUmVReTZHMlBZU1M5ZjlnSk82cV9CVktBejk2QktLd2pWTVRjV0ZPOVdiRDE2d3Y1QmNPUVFDckt0ZlAteExFUjFVSlZYbVk4M3FRLV9BbERDakp5RW5vdXU0QXRZR2xuYnVnQ0FvYTlzWFMzY1FWdmFCdW9RcnlTOEgtck8?oc=5",
-   "time": "2026-12-28T18:53:41+00:00"
-  },
-  {
-   "title": "Canada vs Latvia Live Hockey | 2027 World Junior Championship",
-   "source": "NWONewsWatch.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FSGFUbmdMNFhmRVppX3lmWFMwUTI4bzhxLWlGM1BUZE4yc29FVHliUWNuRVhRSktwN1VwaUpQU1NueEtaZVpFd1kxYWlsWE1kdUNzN3hPZHBCeGlHNnFvMFlYT3ZFTGtxdWNKX1FGSGlWYXg0aTZrQzNMNVg?oc=5",
-   "time": "2026-12-28T18:39:34+00:00"
-  },
-  {
-   "title": "Braeden Cootes | Road to World Juniors",
-   "source": "Canadian Hockey League",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZSFZKRWNLNXZFaGFJSlpINWlwYnotWno1NUk1R2R6NlR6YlBmUjVzR3Fpa2hXdjRwbjQwaUVwQUZJU3Roekl3Qkh3REJjSFl4MWRwSEh1THJVWi1wU1FTOGh2YzdjbmRkZWRqSERB?oc=5",
-   "time": "2026-12-28T18:19:05+00:00"
-  },
-  {
-   "title": "Swiss centre Neuenschwander a world juniors standout at just 17",
-   "source": "Edmonton Journal",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNERseS1DSEJ0d1J3U2FwcGU0dW5xMDJfQmRibzJjSzkxUEJSVWpjRnBYQUJUTGZXX2o1aGNmcEFRVzEybjM0QXJMeXJwdFRHMmpmNWs5WnFXQXRKR0ROWFlGMloxaE9UZ180OXlJRV95ZU1tWkRuUERPbDNsUU1ONFVMUmhuXzdpVERBSGM2R2dVSjhITGs1UFkwOFk?oc=5",
-   "time": "2026-12-28T18:08:31+00:00"
-  },
-  {
-   "title": "[LIVE.FREE)2027 World Junior Championship LIVE STREAMS On TV Channel",
-   "source": "Buttondown",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlJRd3ZZT0ozYURISklfU0tXMXhReFdlSXBSaEdPdVdzaTJfRXo1ajE1ZHNlZ1p4LS1TeDNtZUJ3aXBqOFM5VUt0NWRzWGxGNWxQQlhxemxOdm5uVUw0X2V4SGNDSGVTOVNNcWJxdTV1d1dKRDltZ1diZHpSblZBQmZuMHJ6Mlh5VTJ4S2pPMktSclZfVV9v?oc=5",
-   "time": "2026-12-28T18:05:32+00:00"
-  },
-  {
-   "title": "World Juniors: Kings Prospect Notes from Day 2, Plus Update on Brzustewicz and Monday’s Big USA Game",
-   "source": "MayorsManor.com - LA Kings News",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQODV1VTdvNk5zVjh4Nl9wZWdrOU1PRVVfMkUwZHUxbTRBY05sREh0OUpxdUtZaXZfaE5pSS1GZUx4NnNqeXBLOHdVY1YwcjZocU1LY1lXTGJpLS1FN3RQVGxiRmV5aG5kak1weEVvcHk4RmZmcHRCUE53MEUtamhra3RjTFZraksta3NKd2g1bUZzd0xHQUF3N0w4eUU2YkVVMklhQ3FiWjdwQ25CTmlFdElEY293VXZxSkhNSUJFTjA2TGRja3Z4QmpB?oc=5",
-   "time": "2026-12-28T17:59:18+00:00"
-  },
-  {
-   "title": "World Juniors Preview: Canada vs. Latvia",
-   "source": "Hockey Canada",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3MDJWek4yZktTMHljOFFMQUxmeWxna3Y4OHRqRnpIc282UXlNMy1LUExHekp5My15bS0tV2V3Z1gyRjZnTk5JcWgxc092XzRHcjFtbEp6TmtuZjdDSGM5VFlhSjdXWTlmUkxFTkhiU0wzT19tRjRXc1JB?oc=5",
-   "time": "2026-12-28T17:31:55+00:00"
-  },
-  {
-   "title": "Brantford Bulldogs centre Max Calce ruled out for remainder of World Juniors",
-   "source": "CTV News",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWxjM3RjWFdRU1hYTEJpU29CWWEwa0VydHYtQWMwNk02WTZtYkwxOUxybWU5c1NVaXZXaGVhV2hwcU5hQ3R1Q003N0FkQjc5bFVEeWRTc0tiR19hTjItQllWTmhCMEtGVmlMb0g2VGg4UUdnS3E4U3I3c2U1aTBDZFBCYVJoM2QyeGV6aXhEdERFMzJhWkJPdW1fSHBQLTBWNVNyekpTcWtMZUZlWjl1Rl8xNXJzcnJYOWZGSHB5XzhESzhL?oc=5",
-   "time": "2026-12-28T17:08:33+00:00"
-  },
-  {
-   "title": "iN DISCUSSION: Why are the Americans still allowed to play at the World Juniors?",
-   "source": "iNFOnews.ca",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmFHazBmc3dvSXdIVWpBZGJvQjc2M2tqQTVFQ19NYXJiMTRzdjM4OXFOc0E2ZDRicFo5aUIzck5YS0dmQTdCc1RMbGNtaVRuREhqVEl6VjBsbms3d3VwdGtwOTNDUGVMOGllRFFRejI5SlFUdU5lQWNIS3NsbDM1UUhyS0JqRmcxWmxEM1lwQ2I5aFoxd0tPdGE0SW5aSU1Bb0RSQ2RsdFZJTXgyb2xtVTFn?oc=5",
-   "time": "2026-12-28T17:08:29+00:00"
-  },
-  {
-   "title": "WHLers At The 2027 World Juniors: Day 2 Recap",
-   "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0JJWWhkb0dKWEE4YnJCZllNUmx3d2c0cHJGVUVpdVRlOEFhZnhob0IyYjBBcmNaZGltNDFJQm8zWmZlM3lCQlJKT1BEVHVNMnB2cVNQRFFScUFEMGY1M0UwVFVVWUVrV294SzlWYTV3eXlBQUg3bk5XSU1pVnRLeWpPSnB4Q0tuRnYw?oc=5",
-   "time": "2026-12-28T16:42:39+00:00"
-  },
-  {
-   "title": "Video - WHLers At The 2027 World Juniors: Day 2 Recap",
-   "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1NYZ2Q3ejBVMGxWaVNaZnpva3FmQ25IamI5X2FYRlVKbDZwOVc5bk9KT2YtaUZ3YTJRMnRScmt5UGpWeUtuUWFnYzF1cnB1SnFXYm1rWE5aaVRxamtZdEFsVGZwLV91WW03RGJWMkVCcU5fYm15NjNxTW1JcDhtLUtRdnhDRmM?oc=5",
-   "time": "2026-12-28T16:41:37+00:00"
-  },
-  {
-   "title": "Intriguing Players To Watch At The World Juniors",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjEyWk1zVXc1OGx2OU1LZkZRcVpfVkl3X1I3VndOVHhSSUxldU13VVNjR21UWWVMUXVuZ2RKNGMwVmxCbGg3c0lWLTlERVIzTUZWNmxiemdhTEtrX1lwODBPT2N1dk5zWEJsWmRqWlFGSEJQUF9VMWJXbDh1T1dyQmNqZS1pcWE3MlZRRV9aZnc2XzBPSWZDaw?oc=5",
-   "time": "2026-12-28T16:41:37+00:00"
-  },
-  {
-   "title": "Boston College Men's Hockey's Finnish Duo Lighting up IIHF World Junior Championship",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1dCcDZqTXM1MlZGOExJSUE2X0tldEplNUNkT2hNN1VTYUpHSnBUeXk5STZPVlRYajhwRFk2ajI4eUZvYnpwTGJjY3JJVXlBWmUwcVdMZEZTWWs3Q3NLc2hVLW5iQVlST0NHT2MzUUl6Rl94cHRYbWZ1TEFudDcxbXBuQnRQOFVkNy12UkE4S29zaUU2WkE1emc1V1VkcEJ3REk0dTNUcWstcUJHTVdwbTZUUHZQODhLMFB0endNT2ltQQ?oc=5",
-   "time": "2026-12-28T16:41:15+00:00"
-  },
-  {
-   "title": "Germany's Max Calce ruled out for remainder of World Juniors",
+   "title": "WJC takeaways: Canada's Maddox Schultz, 16, delivers historic hat trick",
    "source": "Sportsnet.ca",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHVpcWlHbmlieE1CTElNRmlHRmwtdnpfb3JialF5bUJCWjZPbHpYT3dCWGJYUDVMWWVwRXNYVDJmY1RhcGZvY2pSVFVkRWpSdmJQNFVNVWlJOFR6RS1MNG1JcFY2NmZqSnNDR19TdHZaTmNWUzF5R2QwVjR2Y0xkQUpTOWh4TU9ZdTB3am9kdUdwdFoxSU9nZkxZYVpXRkZ2Wlh0SUdPeHRoS2M?oc=5",
-   "time": "2026-12-28T16:41:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNElnTC1MOERuMVFvZElkMGlrWVlOQ2tCV0NxaUlEX2lWV2FYS3pnMFpndkxhbXRlcFpIb1poN1F0X21kM1dqRElRTmllcFpfajdoNVhRQTlzaXdWcWhlaTZsNGdEM01xS2VtYjJ3dXJhaDZnNmRPTURYQV8xY1JIOFBGWWZMaDEyaEhDZ1NzNXpCY1ZkZW03THdoN0ZLcTBVc3hST2dxMzhLZThMRkx5QjNGTTY3dw?oc=5",
+   "time": "2026-12-29T02:18:00+00:00"
+  },
+  {
+   "title": "Schultz hat trick, Hamilton six points as Canada routs Latvia 8-1 at the World Juniors — Provectus Media",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLMW1RamY1emkwTUpkUFY3NlZaTWNFZHA1V3VGVWlZeDZyRnVBYnVmMkNqNTQyNkxjNV9Z?oc=5",
+   "time": "2026-12-29T02:13:13+00:00"
+  },
+  {
+   "title": "Schultz has hat trick as Canada routs Latvia at world juniors",
+   "source": "Sportsnet.ca",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVNZVGpUbWY1ZmZQNy1FdFBDR3J6M0RBSDBWSjgwYW10blpoZXlveTBScE5xVHZkYnVlOERfQ0pBTS05WWlZX25PaUl5V0FlTS1aWG92M3ZuWFZYbWprZ1hPWW0wNmpPRWVEa2ZsRER1WWNRWXlrc3h3WHFOSDROaGFiMnJtRi1CWkxVajJzYXhOeFJ2UTI3YUd0aEVWZWZCNGtWdDJPWkd4MTBaNGc?oc=5",
+   "time": "2026-12-29T02:07:00+00:00"
+  },
+  {
+   "title": "Schultz, Hamilton star for Canada in 8-1 drubbing over Latvia at World Juniors",
+   "source": "650 CKOM",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXNwUEVZdHA1MEFKWHp6dkxrcHZYdVUzNUZIOFpSTVlyTlc3ckJRbDNzeGpjYTdwTDQ4dkxmNUZuZFV0a1lIdXViWjI2dHJ2bmxFOV90YmZMUWJqZEZ6Y2FsclZVVjk1U2REaXROOGVSWl9KaFA1VEVXOHI4cnk2T3dlN0pnSm93WlJrbGdxdUV4TkRHV1pJcUhHbWs?oc=5",
+   "time": "2026-12-29T02:04:00+00:00"
+  },
+  {
+   "title": "Canucks At The 2027 World Juniors: Malhotra Registers Third Point Of The Tournament, Canada And USA Collect Second Wins",
+   "source": "The Hockey News",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVzJKbHhHYmlvVDd6MGJDS3B5aHlXaVVfZ1FlZVRkR3UtbnZXWmNoMUJVQUQ4UmRsU3p0Sk1Pa0tTQnk2bTQtb29RM202THdBZ0otNzJuX1VZN001LWNaWDFMWjNkS3ZrY1Nuc0UyVWthei0xZDk5eTVCdl8yQTh5X1NIYWs4UF9fa3Zvek1FenhqTG1kNmdxWjQwazRDNHBoQXVBZXBrQjc1UnpHaUQtTDYzcGV0SThLQXlwbXhibkFlZXJTYkpJSjAyYmxGdWdDS0ZhZWhkM3o5Ni1kLXp1UnhCUmd3YnNHOEFaYTZHbVVrbkJnVzlVdlgzT0d2N1d4NlhHSw?oc=5",
+   "time": "2026-12-29T02:02:17+00:00"
+  },
+  {
+   "title": "Canucks at World Juniors: 2028 Draft prospect Maddox Schultz scores hat-trick in Canada’s win over Latvia; Malhotra picks up assist",
+   "source": "Canucks Army",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3Q1Nm0yUXBaV1F6a3lRbE5qcmprVFlOMnR3QVpMSkROZ0R2LUVLVEE3YXZVbHVFcjg1WE1DU25QY0VLUkpYUGpNODhMVENZd00yaWtVVG5wZVpnVGF2eEhROEZfakJIeno1X1d0Rzd6WXJxQjlucF9xV1V5TG5wLU9NT3hmRWdnZXpFZXlldkE5YjJEal9lcWo4ZkxndVFpYWFMN1o5MC14N3BpLTM0NVd6bWhjYktKa0tpWE02dnVjaDN2MEhmNkR6ZTZLYm9vd1d2dTYyT3VIRDBicFB6amY2Ry0?oc=5",
+   "time": "2026-12-29T01:58:00+00:00"
+  },
+  {
+   "title": "Maddox Schultz becomes third 16-year-old to score hat trick at World Juniors",
+   "source": "Daily Faceoff",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUElEaW1Wa1JlTDkzV1pDeTIyeFJNLWVpeWRENEJkUjNwWGl4UHZpQXVLcjBsbzRqb2JBLUNRRHBfWEtBQWtjNkU0aWFDa0gxREhNMDBEUnV2clhnVE1Kc1BGMzlsNnFpeTQxakpmQVNjN3pwTHliNjR3MHNqSGdVakxfc3UxcXhfN3dRS29FckRWQUF4NzlSTTdtUXROb0hFbFp5dWhEOWJZWFJqNmFj?oc=5",
+   "time": "2026-12-29T01:55:00+00:00"
+  },
+  {
+   "title": "Canada defeats Latvia for second straight win at World Juniors",
+   "source": "Victoria Buzz",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xZWpSd3ZSZHZMTlZKcDVVNGdwT3k3VmJJc2diTC1DUGExY1F2NzhqbjR5OF9ucDI1RlZVTHp5MllPaERPejZBRl9Wc0Z2MHlGdnR3Y2N2QzF5U19aMkVrSEl5ZFhQUHJHV1JncWw0ZmFoMDhTZHBTNEtVa2ZiRm8?oc=5",
+   "time": "2026-12-29T01:54:48+00:00"
+  },
+  {
+   "title": "Rangers prospects Chrenko, Barnhill shine in World Juniors showdown",
+   "source": "Forever Blueshirts",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWdfbE5hV0Q2V2wxcEgwckU4RjhuMFdfbzc2dEp3Y0FvR09SdHRzNlRibTl6WHF4UHdrVFh2bk1KZ3JONjd6bW9aYVlHWURWVC1lQzNPWlU0RmdfTW1LMnJxNklaenpWZUFJYlB1WG5sWGdaMjR6enMtX3h5NE1RcTUtaUFHZGhoWFc4WjAtWXFCU3VOUF9fRGp3MlZaeW5hM01vUEc3WEdBWW5sbFA3cV9STWU?oc=5",
+   "time": "2026-12-29T01:50:25+00:00"
+  },
+  {
+   "title": "Canada’s third line flattens Latvia, USA squeaks by Slovakia: World Juniors takeaways",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEF6WUItRVNsMjZxZWJlY2hubDlfNzVpSS15UmtWYlkxYUx4SGN6dGJQM3ZhbGVpNy1ld1AwZ2JCR2tEdVdVQVU0dzMxaTVtd082bTV4dnBKSzQ3Q3M3ZDJXX21KaFRiRm1CT01oczNKNGh2SHlrMmZ3TTRFSnJlYks1bE9vR0FaV3hSMzVkS1FKWjBuLW93?oc=5",
+   "time": "2026-12-29T01:49:00+00:00"
+  },
+  {
+   "title": "2027 World Juniors Three Stars: Hamilton, Lawrence, Schultz shine on Day 3",
+   "source": "Daily Faceoff",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFhqMllHSmlXMHpyWnViNTVLTngyYWxITkUySkVrMzlPVlRaNUlCRG9WeHlMTW1nQXRNbEVWTGVpU281Skt3cWcyYTJybXVlZ0VKQ19NYWhNVkM4aWZBaGwxQlI5dzBmLWJuSFBEcU5lVDBtRW1BdWhOdmlucmtjZEFBa0JGT3ZQaGtPSXBPV2dXN1BCUmJyOTlkRTNnZFJlZTJfSjByMkp1SzZfU0pYS2hR?oc=5",
+   "time": "2026-12-29T01:47:00+00:00"
+  },
+  {
+   "title": "2027 World Juniors: Hamilton, Lawrence highlight top standouts from Canada vs. Latvia",
+   "source": "Daily Faceoff",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdE9VNWxJWkRRdExrSnV5el9lbW80SUNHMVNyNEpGWEhDUkNCUHNjcnMycmVOVnR4eWZuVGF1QjRRTU5QQ1JDNTlEZXJ5T1FLbzhDNWh0N1hvT2twcmVuM2VXd0FuWVg2UjUwNzg0b3hyb3FDMFluS0cyMk5KUFVseGg3MTRJN2lYZmlrajlMNWV2Y2E0VmJqeFBlaFZ5eVEyNjFPRkVsb0pMY0tNNXVYcFFPbURDM0U?oc=5",
+   "time": "2026-12-29T01:47:00+00:00"
   },
   {
    "title": "2027 World Junior Championship schedule, results",
    "source": "NHL.com",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDN6cU1TdE5KWW1nUXRLWkRZbUhNeGdjdjl4eGFYVXJhWjdUTUtVZS1lNE1US2JhSk4wYWk2YURFcnFlcGUtaWdJUmlTbV9FMlcyazA1Rnd5OWZHMkk1T3NROXlZQzE1M0Y2TkEwZngyajAzVTdGSWR1dDJpbmhCSFNxRE9tZG9OemNRTnhRY3QzbWIzamZPM1E3VW5DalRrNVdzTWo5Y2piVE9UR1daUTFjNElWVnl6cWc?oc=5",
-   "time": "2026-12-28T16:40:52+00:00"
+   "time": "2026-12-29T01:41:36+00:00"
   },
   {
-   "title": "Canadiens Prospect Looking Good At World Junior Championship",
-   "source": "The Hockey News",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeklWWjRDUnJJREhKM3k4aG8xREJZazFCajlUbkswSXJtbTctT19PSU15ZXVXSjNGaDdOTlVlSjlEZDE2cFBpcHhPczZMaEVfQmtmNks2VTV2d0poN3hUQWRRZWdBb296X05uRmlWWGYyaFFZSlJwZUhEd0tobWtrS0tTcjU0Rm5LUUVDOVJPbUcxWVVxY3o5emwxa0xIdUw4R1hDRUwyTkpqam1YcUlDQWVBdDRGRC1Dc0FnSl9B?oc=5",
-   "time": "2026-12-28T16:32:38+00:00"
+   "title": "Cullen's late power-play goal lifts United States to 4-3 win over Slovakia at world juniors",
+   "source": "Penticton Herald",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2ZrcEhxTjc0V01hUEUwd2oyZEJkQjZBZ0p4WF9mMXBlMjhSN0RfOHQ2andRZGoySUFUYnhPRnMweFJSRlN1RHhuVWN1NjBmVDFaa1B0MVY4UXBKLWRsbFY4Y1FUejJrODl6YV9TZ3UxMFpjRXVVb181alNWNkdpdHd1cnhmbVdLeS1XT041c0tXN3JkYjFYODMxakw4eFZ6ZnJ5OHR3?oc=5",
+   "time": "2026-12-29T00:59:25+00:00"
   },
   {
-   "title": "Gould: Calgary Flames prospect Ethan Wyttenbach scores big in World Juniors debut",
-   "source": "Yahoo News Canada",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGNzYzJoN0pPbVVONnlkTnBMMGxadlJfQUQzcnNabDBuTVJXOHRoQmNnUkVZQUQ1TThMZjNEVG01UWNtX3VHZ0lEMUF5c0Z6SXdNR245YldCM1BXZ0pkVXVscTJRUlJ3NmZXNUN0R0dZSi1YemFDQ2lsRE5MMzI4ajJn?oc=5",
-   "time": "2026-12-28T16:26:17+00:00"
+   "title": "Today’s World Juniors Referees and Linespersons – 12/28/26",
+   "source": "Scouting The Refs",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTk4ckF5M0MxT2U3VmN0VEUzQlZpT1JzV0lPQ19xY25uRHJhejMxOHFaM2txTXJXdk04OWJITXo1VlVZMmZQS1JHN2paczFSSDEySkUxNUpVNzZtbTQxMm1iMUxvb29DRllRLUxtQ244RFcycVh0YW5kRk1oN0xDcWJLdmZhY1BtRGoxdTVMSWgzb3Bzb2NmSkdCZ1B5SkE?oc=5",
+   "time": "2026-12-29T00:54:35+00:00"
   },
   {
-   "title": "NHL Draft prospect Max Calce to miss remainder of 2027 World Juniors",
-   "source": "Daily Faceoff",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkJieGRNMHRyVEpGcG1ZRlkyanBCZ3BtUkhBMkFDTjd1eXdQWW5TYVZheDB6ZXltdmM1d194d25vWEtZVnltWDNEZndETUFTRXMzbzl5S0VXUVBOWDl6WDV1bTJXM3JhODVscUE5OGwyMTFjeFZDZHJNbVg5bkJOUnhBX2hVUXpoeDlJZXd5NGFkSDh6cUlZa1U1ZWRxdDd2b0dmc0FCLVg1dmdfLWNvUQ?oc=5",
-   "time": "2026-12-28T16:25:00+00:00"
+   "title": "Cullen's late power-play goal lifts U.S. at world junior hockey championship",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkRfb014N0tCaWRtVUpsNUpJeTVSbDQtNnQ0UVFMUDVvYUFuSkwtbGwtNzU1dkpDbE85Y0lqWlBnOVRsVW1oeHFwdWlQVGVUcE5HN0pmYUh6b1dhX2NjdC0zeDYyenBYMkpEV1ExM2F4cWViUTNNQk50QWtXN1JwUWNNZkxGTHhfTHNUWkxhOVphemZQSjhKejVpNDBobUpsRm9Tb1o0ZDZJTDJmRWxv?oc=5",
+   "time": "2026-12-29T00:49:00+00:00"
   },
   {
-   "title": "Neuenschwander embracing leadership role for Switzerland at World Juniors",
-   "source": "NHL.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2ttYnFwNUlZTlJFYkxyMjl1c0w4TllIWmpiakxUYzlBbTVMdW53REtscF9TWlRmaHJTLVBnQXM4LVUyRjNtVUU4bHVSV0QyY3pLbDl2MHFyd21PMzJhVTd5LWJiQTdYWmlJRmZCbVFIV090eU1ZRUxCN0M1UUhhVi1oYm56VzdiR2tGOElITlZFTEhkTGtFMDI0Y2hQN3lVQ1dTR1d3UnNOMUpwbzgyZXhKbDlFMVU?oc=5",
-   "time": "2026-12-28T16:14:11+00:00"
+   "title": "Canada leads Latvia after second period at World Juniors",
+   "source": "TSN",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXZQSHI4UTQxdEx1d3pyU0ZGLWxlRDFGWENGeHhGYmgwTDVCRS05TEtkdWFvYUQ2c2JjU1RxcDI4WEFUWTVnclFNQThKZ1JLTGlobXlKLWxjSVVGMGlQeDU1YlVTYkkxODVnbmhiaGV3YktuNWszQkRtb0JpekdpaWtuel82d0wwWVdXSUJ6ekJlRFRUdFoyeG9UcDA1dEk?oc=5",
+   "time": "2026-12-29T00:46:00+00:00"
   },
   {
-   "title": "World Juniors 2027: Everything you need to know about the remaining games in Alberta",
-   "source": "LakelandToday.ca",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDRrN0t0SnJDcnpLd01vbzFRMUZyZ2xLTklLbmtpUjJCZWo1a3ZiVHJoX1lMeDB6eXFHSzM0aDdEaGhyVjZ2ZjJxeXJ2OXBQOFZrQkRfREw3cFFpS1BfYUZvSTVsV282Rldzc0NUZU8zMjVJTmJYb1A0OW5valhna0RzQ3ZzMjhfeC1icE9jQWxZU2d6NFhjLXJ1NE9EMnBBdXlzNUx3QTJXLXdYdldLRXFNbVJCaHEzc1M1T0tidlloTFB6ajdUbWZLc1ZtaC1vak43UzhB?oc=5",
-   "time": "2026-12-28T16:06:54+00:00"
-  },
-  {
-   "title": "How Flames prospects performed at the 2027 World Juniors – Day 2 of round robin",
-   "source": "Flames Nation",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzFTVHVTamFKSmpkS0V4dGpoNm1YZjdrV2dKWFhRVHI0cjRYMlFHOHNjTDlXR09UdGFRcDFrTWhYbnZZaTZtNFpUQXJId25qdWJTNDRFU3dweXFwUzBuYlZRelFRVUlRLUMzWDlzNndSQlVHMGQwU25fQXhyemRmbm1TVzFKRnloYzZXTGg0RV8xd2lmM1Zfdm53LWRTeEc0SVpLSW0zZlFzQQ?oc=5",
-   "time": "2026-12-28T15:57:00+00:00"
-  },
-  {
-   "title": "3 Takeaways From Finland’s 5-2 Win Over Germany at World Juniors",
-   "source": "The Hockey Writers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHp5aFVRbHM0NUg5WlFyZ3RQaU5CY0xFTWI3TXhMaVBURjRNNVNHdW5uNVlYYmlaa2RCb2xUVDlkdXJQVXY2ellpTnJSbVFGUURVcDdtUzRuVHJDOVZCbExXQl9Ycm04em9KYnR5S2ZFUmRNX1ZXOTg3V3J1Ui1hQTdjQUNKSnBjYW0ybVhZcno3Q1czUWVUZw?oc=5",
-   "time": "2026-12-28T15:35:00+00:00"
-  },
-  {
-   "title": "2027 World Junior Championship Team Latvia Final Roster",
-   "source": "The Hockey Writers",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWs2N2dkTHljQzJXY2FWY2lUTUd0aFZ0VXNUN1ZyanFDdzVnOW55TEFWcWZBUENPaWJCTEM5NHcxb282YWNOaV90QnpoMVBlUmZGUXNXOXZjd0xOUXpidFBDQVlFa1lNUjBEaXZFTXBLUkpOTWc1cmdEY3ZwX3ViOEVnYjd2dWEzYjd6YmhR?oc=5",
-   "time": "2026-12-28T15:15:00+00:00"
-  },
-  {
-   "title": "On Tap: Day 3 of 2027 World Junior Championship",
-   "source": "NHL.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZG9CYXZpbjA2UUQ4N2RwSV8xLUhzZFh5TUxTbzhDSW9oTEhBYlVOcHNsNVluY21uQ2FGYWZhU3o3VzRwVkNNdDVncE1BS2lONTdnMmpzdkRLNGpfeVpqNXhiMnRmWHRpaFVpTDRVV09zSGIyVThjUVEwRWJMd1E0TUd4ZG1sLUh5dXVhV2EtazNQTnFXU1FCSHFYT0R6OWN5aG1WWTBWRXVsVnluYlRxNm9JWnhpYTZPNzJ3bVJn?oc=5",
-   "time": "2026-12-28T15:10:10+00:00"
-  },
-  {
-   "title": "World Juniors Schedule For Today: When To Watch Canada vs Latvia, USA vs Slovakia",
-   "source": "FloHockey",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1VudXl2M3NLNnB4aTE1Z0JfaEpTLUNlRy1fZTJleExPZmlwdDlOQnlfYTRJamR4cXZtODZZOGhNZFFPcGtOd0kzcGxJTG4yVEJyd3RQV0RuRW41aWZHeGRrcTNOMEhDU1VZdnR4bXJXOGRuWk1SMk5CZzBEUlRzSGtLYkRrYXZmSHByX2VuVk9mZ3hSSXQxTFhZTUJWc1VKckxxajF4WjI?oc=5",
-   "time": "2026-12-28T15:00:00+00:00"
-  },
-  {
-   "title": "Goal: Nemec. Assist: Equipment manager",
+   "title": "Fruhauf happy to be coaching",
    "source": "IIHF",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUHBUczhpM3Q4dHJBNVlMUU9PRndkTXNpazBLa0IzZ3lTWTJvVUlZNGo5enBLWnpGNWVqcG02ZTFMOG1EVlVLZUYwNldCMWV0cC1IQ0QzN0hJWU1OSE14d2VPZEdaZHhsdzRsOGZuZ0pIaktzYU56VktoSmFvOWVtaU1udw?oc=5",
-   "time": "2026-12-28T14:57:06+00:00"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XanQyeEllbV9BNzRFQ3haaXU0b1pqVkFOWnA5bkJ4eUdoVXVDYkhiSmdUNDdCUUw0Y2xtbVNLbF8zRk9LUVQ2NWpnSjlSQUhod1U2aTFndE1tOGJrLWJLalFlZmQ3dDdQeF9pQWVxYnZPWW9IU1VfUQ?oc=5",
+   "time": "2026-12-29T00:35:51+00:00"
+  },
+  {
+   "title": "Viktor Klingsell: Jets Prospect Chasing World Juniors Gold",
+   "source": "Inside The Rink",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HTjFfRE5hX0xNM1o5S182azBDUU5GVTUwNFNvTVc4TU95bWtSTXI4ZmxZdXM3N2RuUWZxOFM0V2lWd1R2RDVORjBqQkl5ZHdhVnVFSlZCTjVObS1jajBtdUpmOW5UeFdEM3JxanprWi1iMEUyb2F6bGtNWQ?oc=5",
+   "time": "2026-12-29T00:29:59+00:00"
+  },
+  {
+   "title": "Late heroics lift USA past Slovakia in electric World Juniors showdown in Red Deer",
+   "source": "rdnewsnow.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdlFOUlVwakRtX21jUnowOVBiNzZYa2FrNG9JYk9HR1NMX3hIa0pjLXlpUFRXcERQWXZwamJ6S09uUG41U1RnRWU4eFBNT0JaZHdnN3BnOXRYMFVVVk9LMFUtUGYxQVFCN0VoSEtlb0VTTGRQSWFwNmZrYTVLZzhrSFJxcENEWllrXzc4RWlWQVhnYlhOUnFjZUxZMzlZM2xyLVNxSUkyXzhiejl5aFB6cGZpbG1kamc?oc=5",
+   "time": "2026-12-29T00:27:50+00:00"
+  },
+  {
+   "title": "Canada vs Latvia World Juniors 2027 Live: Score Updates, TSN & NHL Network Coverage",
+   "source": "Oakville News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SSzZJcTNjYkhRbE91c0p3R0VnV2tDVVhrY3J4TkNTZEI0aGw0QUU4ODVoLXgyLVlSc1M3V3FvcVlTSTNKNEpwdnpuOUREQlhFWmhJRU80c3cyM0dmeDFWd0FlaG9MYkQ1VDQ2NFlDcTZiVWQzU1VJZThJU0Q?oc=5",
+   "time": "2026-12-29T00:18:39+00:00"
+  },
+  {
+   "title": "How Flames prospects performed at the 2027 World Juniors – Day 3 of round robin",
+   "source": "Flames Nation",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGtVY3Q2MlNxT0hSVktvRFZtcjhDZTlJci1lWkpmamNfcU5LWHczczRFOVdic0hLOUtEaGJpaEYxZXlmdlBHOTM2NExQdUtWV01ab1JEbG9DbmZuT2VwaW8tSzhiZElHSUk4X3ZFdTluUW9zV281S2ZyQVFVNzBQMnlzYm1lclBhWG11RUQ5Yk93ZjNtQmdpWjRZemxmYml6RVZJSA?oc=5",
+   "time": "2026-12-29T00:15:00+00:00"
+  },
+  {
+   "title": "World juniors hockey results, schedule, USA roster and how to watch",
+   "source": "Central Oregon Daily",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ3pyVFVsczhKcjNidDY3ZVp4T05ESGhlbDZJamY0eVVEc2I5T0F3VG9idGJieEhrZDF2SDJKNk9vdnRHUExJZGczRjNOeDEzcjlkRWltWFk0c1JOYmR0WUZpUFVxSFlfT2g1cXBxcDFuc3pIeHhQZGF0am4zVFFpeTIwb3hhZEhzQ1lEbUZoX0VNa19zV2x6Qjc3bnJtckRYU1pkZHRPTF9FM3lTRHlLdGFuWUYwQ29TcU9SeHhiOC1CZHRpWERlQXVhSmlFYzAydFlKN1pCSEh2WTd0N3BHdE1TR2p4RW5vbkRHMUNB?oc=5",
+   "time": "2026-12-29T00:13:12+00:00"
+  },
+  {
+   "title": "World Junior Championship roundup: Cullen breaks tie late in third for United States",
+   "source": "NHL.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TTmc4TFlEcU15ZlJKdmR0QXg1cTZmYnZIU1F1dEpGbHlUSUF4WS16VEJLY3FFTFdZb3hxN2VPY3VWeDFITThpSG9fMUFZUWZRZE44YmRKbUEwR2psU1Yxcy1JbGota0xLamM4aWN4UEx3M0JlZ0tmLQ?oc=5",
+   "time": "2026-12-29T00:07:43+00:00"
+  },
+  {
+   "title": "~!@#updates:Canada vs Latvia World Juniors 2027 Live: Score Updates, Period Stats, TSN & NHL Network",
+   "source": "TimminsToday.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMmZpS2pNWF85MTJ5OVdCNmZwUVc0SmhEZDREemY4MjdrdmtiaE9hQnhQT01HdG9LeXU5TmNVLUUzZlNQVmlEckhPSzBXYXNMcTNNU00tcWdSZkd1LUZEUXgwRjFvQS12TmRweXA5d1duMC1YN0I0a29QM2xybWY2dXowMnRaTExwUGoyaWlaUDhFNU9s?oc=5",
+   "time": "2026-12-29T00:04:16+00:00"
+  },
+  {
+   "title": "~!@#updates*Canada vs Latvia World Juniors 2027 Live: TSN, NHL Network Coverage & Box Score",
+   "source": "TimminsToday.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHlra2ZaQW45aE8xSFlBV1BqUG1jNFZEQ2pKaWV1R1YxVms3ckx3VzNRWjczSmF1TXd1TVpFY3h3Qm1pQkxleFY5U3p5S2xUSDJ3R2JNOEVES1VLYjdHd3BvMlRoQ3U1LXU4enE1OUVTamVKVlFwOTVydjdnMmV3V3VLeTlEZmZYTUs1S05iQkNOdzc1?oc=5",
+   "time": "2026-12-29T00:04:16+00:00"
+  },
+  {
+   "title": "Canada leads Latvia after first period at World Juniors",
+   "source": "TSN",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVJkQlFBVkVtYnZKUUk1MG1HSlFJMWFVWFBpcnUzQnZDVnYwaDdvQ2dwc0JHa3NPZVppU1RpUnBDM080b3pLX1l3cHItd184bkw4SGE5aGFCd0tydEUtU1VvWVlha1p4RjgtMTkwNFJoa0lKbU5XSXR3TU1fbFNmbnBWTFB5cTdBTVZ1MjdGQVJwWURTWUdKTm9DS0x1QQ?oc=5",
+   "time": "2026-12-28T23:47:04+00:00"
+  },
+  {
+   "title": "Team Canada vs Latvia World Juniors 2027: Live Score, Lineups",
+   "source": "Pique Newsmagazine",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU05STGRlV3dQS0pXajN3ZmU4S24tcGtlMmZxemI4ZFBiYVlySWRjMm5fMU5qeG4xcGlEcjBWUzZmTlAtTFBPX1JCaDNlZmktOGU0dGZLQkJKVkdydFc2ZjRiSVR3YVppUW8yeGk3aFJ5SHZBYmFCT0h6bUNTRHlqSkp2MA?oc=5",
+   "time": "2026-12-28T23:44:37+00:00"
+  },
+  {
+   "title": "Gatineau-born goalie representing Canada at World Juniors with what he calls 'his superpower'",
+   "source": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WM1RRUUVLeTBwaHVNUXYyODZXejNMcXZxcHdpYmpjVUUyT0tHdUhQcXVmS0FwTFZxV1hEN1c0LVlDWXM4S2dmR2dJcDFDNnJDOGx5UFY5dEpEcWUtc3Z5ek5HOVRKQ0xHdlVmdQ?oc=5",
+   "time": "2026-12-28T23:37:11+00:00"
+  },
+  {
+   "title": "Lowe on his Stanley Cup experience, Hiller out as head coach and Hockey Canada at the IIHF World Juniors",
+   "source": "TSN",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXlDM25RbE9PYXQ1VGNMUEVsWVB4aVhWcnp3T0NyemM4WW85b0I5YVlmY0ZSangyN0dUM0RVY2tfd0x6aWZWeXFQajlocDRudnB4WnI5YXBKUFhNdTFFM01VQU94bEN6VTVoWDdmamhONk9mMmFJWk1kbldIX296bWZGb3p2eEVWM0VBdHc1bU5JMThGUHhsMFdxQlk3OUJ2Umc2aGFKeldNbXFOcDFwNkRCNlZ3MmU1T3VTOFNoU0FHTHdBUTEwYm01S3VlNEY2NWJrTWF2T000ZGF2NWFxV3hISW0?oc=5",
+   "time": "2026-12-28T23:24:06+00:00"
   }
  ],
- "updated": "2026-12-28T19:37:05.274757+00:00"
+ "updated": "2026-12-29T02:36:15.989897+00:00"
 }
