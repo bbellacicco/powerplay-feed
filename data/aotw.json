@@ -1,5 +1,5 @@
 {
- "note": "Athlete of the Week winners, newest first. post = the id of its Headlines post (add-stories.txt 'headline' line); card = the 4x5 graphic.",
+ "note": "Athlete of the Week winners, newest first. post = the id of its Headlines post (add-stories.txt 'headline' line); card = the 4x5 graphic. teaser = the 1200x630 Facebook graphic, shown beside the card while there are few winners.",
  "winners": [
   {
    "date": "2026-12-30",
@@ -9,7 +9,8 @@
    "grade": "Grade 11",
    "hook": "UWindsor Invitational all-star, 24 points a game, a game-high 33 at Kennedy",
    "post": "dfca3903",
-   "card": "data/aotw/2026-12-30-aleks-ryglewicz.jpg"
+   "card": "data/aotw/2026-12-30-aleks-ryglewicz.jpg",
+   "teaser": "data/aotw/2026-12-30-aleks-ryglewicz-fb.jpg"
   }
  ]
 }
