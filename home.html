@@ -532,9 +532,9 @@
   .tbar .tl img { height: 28px; width: 28px; object-fit: contain; }
   .tbar .tl.cl img { height: 24px; width: 24px; margin-left: -8px; background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; border: 2px solid #0f2148; }
   .tbar .tl.cl img:first-child { margin-left: 0; }
-  .tbar b { font-size: 13.5px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+  .tbar b { font-size: 13.5px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; display: block; max-width: 100%; }
   html.stripview .tbar, html.hubview .tbar, html.insports .tbar { display: none; }
-  @media (max-width: 700px) { .tbar { gap: 4px; padding: 8px 10px 0; } .tbar a { flex-direction: column; padding: 6px 2px 5px; gap: 3px; border-radius: 8px; } .tbar .tl, .tbar .tl img { height: 22px; } .tbar .tl img { width: 22px; } .tbar .tl.cl img { height: 17px; width: 17px; margin-left: -5px; padding: 1px; } .tbar b { font-size: 10.5px; letter-spacing: 0; } }
+  @media (max-width: 700px) { .tbar { gap: 4px; padding: 8px 10px 0; } .tbar a { flex-direction: column; padding: 6px 2px 5px; gap: 3px; border-radius: 8px; } .tbar .tl, .tbar .tl img { height: 22px; } .tbar .tl img { width: 22px; } .tbar .tl.cl img { height: 17px; width: 17px; margin-left: -5px; padding: 1px; } .tbar b { font-size: 11px; letter-spacing: -.01em; font-family: 'Avenir Next Condensed', 'Roboto Condensed', 'Arial Narrow', system-ui, sans-serif; font-stretch: condensed; font-weight: 700; } }
   /* Dec. 30, 2026: the nominate tag at the end of an Athlete of the Week write-up */
   .awtag { margin: 18px 0 2px; padding: 14px 16px; border-radius: 8px; border: 1px solid rgba(232,176,33,.45); background: rgba(232,176,33,.08); line-height: 1.45; }
   .awtag b { color: #e8b021; }
@@ -588,6 +588,18 @@ document.addEventListener('load', function (e) {
     <a href="https://www.powerplaywindsor.com/scores-standings?tab=lancers" target="_top" data-tab="lancers" style="--c:#3b8ee8"><span class="tl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/lancers-logo.png" alt="" onerror="this.remove()"></span><b>Lancers</b></a>
     <a href="https://www.powerplaywindsor.com/scores-standings?tab=junior" target="_top" data-tab="junior" style="--c:#0891b2"><span class="tl cl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/junior/essex-73s.png" alt="" onerror="this.remove()"><img src="https://bbellacicco.github.io/powerplay-feed/logos/jr-lasalle-vipers.png" alt="" onerror="this.remove()"><img src="https://bbellacicco.github.io/powerplay-feed/logos/jr-leamington-flyers.png" alt="" onerror="this.remove()"></span><b>Jr. Hockey</b></a>
   </nav>
+  <script>
+    // Dec. 30, 2026: squeeze a tab's word until it fits its tab (phones, big text settings)
+    (function () {
+      function fit() {
+        document.querySelectorAll('#tbar a b').forEach(function (b) {
+          b.style.fontSize = ''; var a = b.parentNode, room = a.clientWidth - 6, fs = parseFloat(getComputedStyle(b).fontSize);
+          while (b.scrollWidth > room && fs > 7) { fs -= .5; b.style.fontSize = fs + 'px'; }
+        });
+      }
+      fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    })();
+  </script>
 <script>
 // the team bar remembers the tab like the strips' titles do, so the Local Hub opens on it
 [].forEach.call(document.querySelectorAll('#tbar a'), function (a) { a.addEventListener('click', function () { try { localStorage.setItem('pp-tab', JSON.stringify({ tab: a.getAttribute('data-tab'), t: Date.now() })); } catch (e) {} }); });
