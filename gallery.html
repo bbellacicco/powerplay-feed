@@ -69,6 +69,8 @@
   .spon b { color: #fff; font-size: 14px; letter-spacing: .02em; text-transform: none; }
   .cap .credit { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
   .cap p { margin: 0; color: #d4dcee; font-size: 15.5px; line-height: 1.55; }
+  .clink { display: inline-block; margin-top: 10px; background: #e8b021; color: #0b1a33; font-weight: 800; font-size: 14px; padding: 8px 14px; border-radius: 6px; text-decoration: none; }
+  .clink[hidden] { display: none; }
   .msg { padding: 60px 20px; text-align: center; color: var(--muted); }
 
   /* a way out: in full screen, and when the slideshow is open on its own (iPhones open it in a new tab) */
@@ -125,7 +127,7 @@
   <div class="matchup" id="matchup"></div>
   <div class="thumbs" id="thumbs"></div>
   <div class="spon" id="spon" hidden></div>
-  <div class="cap" id="cap"><h2 id="head"></h2><div class="credit" id="credit"></div><p id="desc"></p></div>
+  <div class="cap" id="cap"><h2 id="head"></h2><div class="credit" id="credit"></div><p id="desc"></p><a id="clink" class="clink" target="_top" hidden></a></div>
 </div>
 <script>
 (function () {
@@ -136,7 +138,7 @@
   var slides = [], at = 0, timer = null, SECONDS = 5;
   var $ = function (id) { return document.getElementById(id); };
 
-  // captions.txt:  title: ...  /  credit: ...  /  photo.jpg | Headline | Write-up | (optional) credit for this photo
+  // captions.txt:  title: ...  /  credit: ...  /  photo.jpg | Headline | Write-up | (optional) credit for this photo | (optional) powerplaywindsor.com link | (optional) link label
   function parse(txt) {
     var meta = { title: '', credit: 'Powerplay Windsor', date: '' }, out = [];
     txt.split(/\r?\n/).forEach(function (line) {
@@ -145,7 +147,7 @@
       if (m) { meta[m[1].toLowerCase()] = m[2].trim(); return; }
       var p = line.split('|').map(function (x) { return x.trim(); });
       if (!/\.(jpe?g|png|webp)$/i.test(p[0])) return;
-      out.push({ file: p[0], head: p[1] || '', desc: p[2] || '', credit: p[3] || '' });
+      out.push({ file: p[0], head: p[1] || '', desc: p[2] || '', credit: p[3] || '', link: /^https:\/\/(www\.)?powerplaywindsor\.com\//.test(p[4] || '') ? p[4] : '', label: p[5] || '' });
     });
     return { meta: meta, slides: out };
   }
@@ -163,6 +165,7 @@
     $('head').textContent = s.head;
     $('credit').textContent = '©' + (s.credit || meta.credit);
     $('desc').textContent = s.desc;
+    var cl = $('clink'); cl.hidden = !s.link; if (s.link) { cl.href = s.link; cl.textContent = (s.label || (/tab=network/.test(s.link) ? 'Watch it' : 'Read the story')) + ' \u203a'; }   // Dec. 30, 2026: a photo can link to its story or video
     [].forEach.call($('thumbs').children, function (b, i) { b.classList.toggle('on', i === at); });
     var t = $('thumbs').children[at]; if (t && t.scrollIntoView) t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
     new Image().src = base + encodeURIComponent(slides[(at + 1) % slides.length].file);   // the next photo is ready when it's tapped
