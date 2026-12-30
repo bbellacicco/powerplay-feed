@@ -394,6 +394,20 @@
   .small > .pps-btn.topshare { position: absolute; right: 10px; top: 10px; z-index: 5; padding: 6px 10px; font-size: 12px; background: rgba(11,26,51,.85); border-color: rgba(255,255,255,.4); }
   .fside iframe.miniscores { display: block; width: 100%; height: 84px; border: 0; flex: none; margin-top: -8px; background: transparent; grid-column: 1 / -1; }
   .fside.hasheads { grid-template-rows: minmax(0, 1fr) auto auto; }
+  /* Dec. 30, 2026 (computers): the big box shows its whole picture, with the headline and write-up underneath (no text over the picture) */
+  @media (min-width: 701px) {
+    .feat { height: auto; align-items: start; }
+    .big { background: none; overflow: visible; height: auto !important; }
+    .big::after { display: none; }
+    .big .fimg { position: relative !important; inset: auto !important; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #081428; }
+    .big .fimg img { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .big .fimg .fbg { display: block !important; object-fit: cover; filter: blur(16px) brightness(.55); transform: scale(1.15); }
+    .big .fimg .fmain { object-fit: contain; }
+    .big .ov { position: static; padding: 14px 2px 0; }
+    .big h2 { font-size: 30px; }
+    .big p { -webkit-line-clamp: 3; font-size: 15px; }
+    .fside { align-self: stretch; }
+  }
   /* Dec. 27, 2026: four headlines beside the big box on desktop too, same as the phone */
   .ov .ovfoot { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
   .big .pps-btn, .small .pps-btn { display: none !important; }
@@ -1173,6 +1187,20 @@ document.addEventListener('load', function (e) {
     for (var k = 0; got < need && k < bigPool.length; k++) {
       var x = bigPool[(turn + k) % bigPool.length];
       if (!out.some(function (o) { return o.url === x.url; })) { out.push(proItem(x, fanTeam(x))); got++; }
+    }
+    // Dec. 30, 2026 (computers): the big box's write-up sits under its picture, so the Headlines column has room for two more:
+    // the next-newest local stories from the last two days, or more national headlines if there aren't any
+    if (window.innerWidth > 700) {
+      var more = stories.filter(function (s) { return !s.archive && !isVid(s) && !/sports minute/i.test(s.headline) && !isUsed(used, s.url, s.headline) && !out.some(function (o) { return o.url === s.url; }) &&
+        Date.now() - new Date(s.published).getTime() < 2 * 86400e3; }).slice(0, 2);
+      more.forEach(function (s) {
+        var lt = s.team === 'powerplay' ? [storyCat(s, 'Local'), 'Powerplay', '#e8b021'] : (LOCAL_TAG[s.team] || ['Local', s.club || '', '#e8b021']);
+        out.push({ url: s.url, headline: s.headline, tag: lt[0] + (lt[1] ? ' \u00b7 ' + lt[1] : ''), col: lt[2], local: true, extra: true, logo: headLogo(s.team, s.club), abbr: lt[1] || lt[0], published: s.published, story: s.post ? s : null });
+      });
+      for (var k2 = 0; more.length + k2 < 2 && k2 < bigPool.length; k2++) {
+        var x2 = bigPool[(turn + 3 + k2) % bigPool.length];
+        if (!out.some(function (o) { return o.url === x2.url; })) out.push(proItem(x2, fanTeam(x2)));
+      }
     }
     return out;
   }
