@@ -41,6 +41,7 @@
   .pane { display: none; }
   .pane.on { display: block; }
   .pane iframe { display: block; width: 100%; border: 0; background: var(--bg); }
+  .pane iframe.adunder { margin: 0 0 16px; }
   /* Dec. 26, 2026: one even column on wide screens: every section lines up on the same 1200px centre column */
   .pane > iframe, #teambar, #minuteframe { max-width: 1200px; margin-left: auto !important; margin-right: auto !important; }
   @media (min-width: 1281px) { .guide { max-width: 1120px; margin-left: auto !important; margin-right: auto !important; } }
@@ -274,7 +275,9 @@
     // the National Hub's layout (scores bar, big story and headlines, top stories, videos; or every game day by day), drawn right in the page
     var lbox = document.createElement('div'); lbox.className = 'lgbox';
     pane.appendChild(lbox);
-    whenGuide(function () { PPGuide.render(lbox, { mode: 'local', group: cfg.group, target: '_top' }); });
+    var AD = null;   // Dec. 30, 2026 (Buddy): the strip ad sits under the big story and headlines, not above the score line
+    var placeAd = function (lnews) { if (!AD) return; lnews = lnews || lbox.querySelector('.pt-news'); if (!lnews) return; var top = lnews.querySelector('.pt-top'); if (top && top.nextSibling !== AD) lnews.insertBefore(AD, top.nextSibling); else if (!top && AD.parentNode !== lnews) lnews.insertBefore(AD, lnews.firstChild); };
+    whenGuide(function () { PPGuide.render(lbox, { mode: 'local', group: cfg.group, target: '_top', afterTop: placeAd }); });
     function mk(w, m) {
       var f = document.createElement('iframe');
       var src = REPO + w[0] + V + w[3] + ((tab === 'scores') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' && w[0] !== 'scores-all.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + '&in=sports';
@@ -283,7 +286,8 @@
       f.src = src; f.title = w[0].replace(/[_.].*$/, ''); f.scrolling = 'no';
       f.style.height = (phone ? w[2] : w[1]) + 'px';
       f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; f.loading = 'eager';
-      if (m === 'news') pane.insertBefore(f, lbox); else pane.appendChild(f);   // News: the ad / Sports Minute above the layout; Scores: Coming Up below it
+      if (m === 'news' && w[0] === 'strip-ad.html') { AD = f; f.classList.add('adunder'); pane.insertBefore(f, lbox); placeAd(); }
+      else if (m === 'news') pane.insertBefore(f, lbox); else pane.appendChild(f);   // News: the ad / Sports Minute above the layout; Scores: Coming Up below it
       return f;
     }
     function open(m) {   // build a part the first time it is opened

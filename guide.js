@@ -1118,6 +1118,7 @@
       box.appendChild(proTicker(d, o.target, o.group === 'all' ? o : Object.assign(o, { league: o.group })));
       var lnews = el('div', 'pt-news'); box.appendChild(lnews);
       var ltp = locTop(o); if (ltp) lnews.appendChild(ltp);
+      if (o.afterTop) try { o.afterTop(lnews); } catch (e) {}   // Dec. 30, 2026: the strip ad goes under the big story and headlines
       var lss = locStoryStrip(o, lnews); if (lss) lnews.appendChild(lss);
       var lvs = o.videos === false ? null : proVideoStrip(o, locVideos(o)); if (lvs) lnews.appendChild(lvs);
       if (!ltp && !lss && !lvs) lnews.appendChild(el('div', 'pt-none', 'Stories are on the way.'));
