@@ -184,6 +184,16 @@
   .aw-badge b { display: block; font: 900 22px/1.02 Georgia, 'Times New Roman', serif; } .aw-badge span { display: block; font: italic 13px Georgia, serif; margin-top: 6px; }
   .aw-badge em { display: block; font-style: normal; margin-top: 4px; background: #1b1b1b; color: #f3ead6; font: 800 11px/1.2 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; padding: 5px 6px; }
   .aotwsoon { white-space: normal; box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; } #row-aotw .rarrow { display: none !important; } #row-aotw .row { overflow: visible; }
+  #row-aotw .row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .aw-win { flex: 1 1 420px; min-width: 0; max-width: 100%; box-sizing: border-box; display: flex; gap: 18px; align-items: stretch; text-align: left; cursor: pointer; font-family: inherit; color: var(--text);
+    background: linear-gradient(135deg, #f6eedb, #e6d6b2); border: 0; border-radius: 10px; padding: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+  .aw-win img { width: 168px; height: auto; align-self: center; border-radius: 4px; flex: none; box-shadow: 3px 3px 0 rgba(0,0,0,.35); }
+  .aw-wt { display: flex; flex-direction: column; justify-content: center; gap: 6px; min-width: 0; color: #1c1a17; white-space: normal; flex: 1; }
+  .aw-wt .aw-k { color: #b3121c; } .aw-wt b { font: 900 30px/1.02 system-ui, sans-serif; color: #1c1a17; }
+  .aw-ws { font: italic 15px Georgia, serif; } .aw-wh { font-size: 14px; color: #3d3a33; }
+  .aw-wt .aw-go { align-self: flex-start; background: #1c1a17; color: #f6eedb; }
+  .aw-win + .aotwsoon { flex: 1 1 380px; width: auto; }
+  @media (max-width: 700px) { .aw-win { flex-basis: 100%; gap: 12px; padding: 10px; } .aw-win img { width: 116px; } .aw-wt b { font-size: 23px; } .aw-ws { font-size: 13px; } .aw-wh { font-size: 12.5px; } }
   .aw-sp { padding: 6px !important; } .aw-sp img { display: block; width: 100%; height: auto; }
   .aw-when { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; color: #fff; font-size: 13px; } .aw-when b { color: var(--accent); font-weight: 800; }
   .aw-tx { flex: 1; min-width: 0; } button.aw-go { border: 0; cursor: pointer; font-family: inherit; }
@@ -690,7 +700,7 @@ document.addEventListener('load', function (e) {
     { key: 'lounge', title: 'Lancers Lounge', gold: 'Lounge', by: null, all: SITE + 'scores-standings?tab=lancers', tab: 'lancers', share: SITE + 'scores-standings?strip=lounge' },
     { key: 'photos', title: 'Community Snaps', gold: 'Snaps', by: null, all: SITE + 'scores-standings?strip=photos', tab: 'photos', share: SITE + 'scores-standings?strip=photos' },
     // Athlete of the Week (Dec. 26, 2026): coming soon, sponsor spot open
-    { key: 'aotw', title: 'Athlete of the Week', gold: 'Week', by: null, all: null, tab: 'athletes' },
+    { key: 'aotw', title: 'Athlete of the Week', gold: 'Week', by: ['Scarehouse Windsor', 'logos/scarehouse.png'], all: null, tab: 'athletes' },
     { key: 'athletes', title: 'Athlete profiles', by: null, all: LINK.athletes, tab: 'athletes' },
     { key: 'junior', title: 'Junior Hockey', gold: 'Hockey', by: null, all: SITE + 'scores-standings?tab=junior', tab: 'junior', share: SITE + 'scores-standings?strip=junior' },
     // Local scores strip dropped (Dec. 2026): the static scores bar at the top of the page covers it
@@ -756,6 +766,24 @@ document.addEventListener('load', function (e) {
         '<a target="_top" href="mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Athlete of the Week nomination') + '&body=' + encodeURIComponent(AW_BODY) + '">Open my email app</a>' +
         '<button type="button" class="aw-copy">Copy the address</button></span></div></div>';
       row.appendChild(cs);
+      // Dec. 30, 2026: the week's winner (data/aotw.json) sits first; the nominate panel stays beside it
+      getJSON('aotw.json').then(function (j) {
+        var w = j && j.winners && j.winners[0]; if (!w) return;
+        cs.querySelector('.aw-k').textContent = 'Nominations open';
+        cs.querySelector('.aw-h').textContent = 'Who should be next?';
+        var card = el('button', 'aw-win'); card.type = 'button';
+        card.innerHTML = '<img alt="">' + '<span class="aw-wt"><span class="aw-k">This week\u2019s winner \u00b7 ' + w.date.replace(/^(\d+)-(\d+)-(\d+)$/, function (m, y, mo, d) { return ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'][+mo - 1] + ' ' + (+d); }) + '</span>' +
+          '<b></b><span class="aw-ws"></span><span class="aw-wh"></span><span class="aw-go">Read why \u203a</span></span>';
+        card.querySelector('img').src = REPO + w.card;
+        card.querySelector('b').textContent = w.name;
+        card.querySelector('.aw-ws').textContent = [w.school, w.sport, w.grade].filter(Boolean).join(' \u00b7 ');
+        card.querySelector('.aw-wh').textContent = w.hook || '';
+        card.onclick = function () {
+          var st = (window.__ppStories || []).filter(function (x) { return x.post === w.post; })[0];
+          if (st) playPost(st, card); else window.open(REPO + w.card, '_blank');
+        };
+        row.insertBefore(card, cs);
+      }).catch(function () {});
       // Dec. 26, 2026: a plain email link does nothing on computers with no email app set up, so the button shows the address and ways to send
       cs.querySelector('.aw-go').onclick = function () { var h = cs.querySelector('.aw-how'); h.hidden = !h.hidden; };
       cs.querySelector('.aw-copy').onclick = function () { var b = this;
@@ -1561,6 +1589,7 @@ document.addEventListener('load', function (e) {
       var news = r[0] || {}, lg = r[1] || {}, hs = r[2], sc = r[3], net = r[4] || {}, pf = r[5] || {};
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
         .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+      window.__ppStories = stories;   // the Athlete of the Week strip opens its winner's post from here
       // top stories: Powerplay's three newest written stories with a real photo (Community Calendar write-ups too: Buddy, Dec. 2026)
       var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !s.brief && !s.hl && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
         .filter(function (s) { var k = s.headline.toLowerCase().replace(/[^a-z0-9]+/g, ''); if (seenH[k]) return false; seenH[k] = 1; return true; });
