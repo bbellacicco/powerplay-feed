@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T23:47:12-05:00",
- "today": "2026-12-29",
+ "updated": "2026-12-30T00:07:33-05:00",
+ "today": "2026-12-30",
  "range": [
-  "2026-12-26",
-  "2027-01-01"
+  "2026-12-27",
+  "2027-01-02"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "cfl_standings": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -198,9 +198,7 @@
     "tickets": "https://wfcucentre.evenue.net/event/S27/G19",
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29355/"
    }
-  }
- ],
- "ahead": [
+  },
   {
    "id": "lancers-6446",
    "team": "lancers",
@@ -273,7 +271,9 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960978?configuration=45"
    },
    "club": "Amherstburg Admirals"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "lancers-6447",
    "team": "lancers",
@@ -886,6 +886,44 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961047?configuration=45"
    },
    "club": "Essex 73's"
+  },
+  {
+   "id": "junior-gojhl15854",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-13T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "St. Thomas Stars",
+   "location": "Vollmer Culture R.C., LaSalle, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15854"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
+   "id": "junior-gs2961050",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-13T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Dresden Kings",
+   "location": "Wheatley Area Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961050?configuration=45"
+   },
+   "club": "Wheatley Sharks"
   }
  ],
  "last": [
@@ -1230,51 +1268,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-26T14:00:00-05:00",
-   "status": "final",
-   "home": "Montréal Victoire",
-   "away": "Ottawa Charge",
-   "home_abbr": "MTL",
-   "away_abbr": "OTT",
-   "our_score": 3,
-   "opp_score": 2,
-   "location": "Place Bell | Laval",
-   "note": "OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/393"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-26T19:00:00-05:00",
-   "status": "final",
-   "home": "Hamilton Havoc",
-   "away": "Toronto Sceptres",
-   "home_abbr": "HAM",
-   "away_abbr": "TOR",
-   "our_score": 3,
-   "opp_score": 2,
-   "location": "TD Coliseum | Hamilton",
-   "note": "OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/394"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-26T19:00:00-05:00",
-   "status": "final",
-   "home": "Vegas Vanguards",
-   "away": "Boston Fleet",
-   "home_abbr": "VGS",
-   "away_abbr": "BOS",
-   "our_score": 1,
-   "opp_score": 2,
-   "location": "T-Mobile Arena | Las Vegas",
-   "note": "OT",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/395"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-27T16:00:00-05:00",
    "status": "final",
    "home": "San Jose Sea Lions",
@@ -1326,10 +1319,10 @@
    "away": "New York Sirens",
    "home_abbr": "VGS",
    "away_abbr": "NY",
-   "our_score": 1,
-   "opp_score": 1,
+   "our_score": 2,
+   "opp_score": 2,
    "location": "T-Mobile Arena | Las Vegas",
-   "note": "00:00 2nd",
+   "note": "10:58 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/400"
   },
@@ -1392,9 +1385,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/403"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2027-01-02T12:00:00-05:00",
@@ -1424,7 +1415,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/405"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2027-01-03T14:00:00-05:00",
@@ -1634,6 +1627,36 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/419"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-13T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "Boston Fleet",
+   "away": "New York Sirens",
+   "home_abbr": "BOS",
+   "away_abbr": "NY",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Agganis Arena | Boston",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/420"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-13T22:00:00-05:00",
+   "status": "upcoming",
+   "home": "San Jose Sea Lions",
+   "away": "Vegas Vanguards",
+   "home_abbr": "SJ",
+   "away_abbr": "VGS",
+   "our_score": null,
+   "opp_score": null,
+   "location": "SAP Center | San Jose",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/421"
   }
  ],
  "pro_news": [
@@ -2609,6 +2632,19 @@
   },
   {
    "league": "nba",
+   "headline": "Cooper Flagg has 39-point triple-double as Mavericks beat Heat",
+   "summary": "Cooper Flagg scored 39 points in his second career triple-double, and the Dallas Mavericks hung on for a 115-99 victory over the Miami Heat on Tuesday night after losing most of a 26-point lead in the second half.",
+   "published": "2026-12-29T23:47-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-2026-12-29T234250.153.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/cooper-flagg-has-39-point-triple-double-as-mavericks-beat-heat/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
    "headline": "Canada’s Alexander-Walker steps up in fourth, Hawks beat Bulls",
    "summary": "",
    "published": "2026-12-29T22:11-05:00",
@@ -2618,21 +2654,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/canadas-alexander-walker-steps-up-in-fourth-hawks-beat-bulls/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Raptors’ Scottie Barnes third in Eastern Conference all-star fan voting",
-   "summary": "The Toronto Raptors star has received the third-most votes among Eastern Conference players in the first round of fan voting for NBA All-Star 2027, the league announced Tuesday.",
-   "published": "2026-12-29T13:15-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177406990.jpg",
-   "video": false,
-   "teams": [
-    "Toronto Raptors"
-   ],
-   "sn_team_count": 1,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/raptors-scottie-barnes-third-in-eastern-conference-all-star-fan-voting/",
    "source": "Sportsnet"
   },
   {
@@ -2742,19 +2763,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Devils’ Luke Hughes out vs. Mammoth with lower-body injury",
-   "summary": "Looking to snap their four-game losing skid on Tuesday, the New Jersey Devils will be shorthanded defensively.",
-   "published": "2026-12-29T14:59-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-11-6.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/devils-luke-hughes-out-vs-mammoth-with-lower-body-injury/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nfl",
    "headline": "Jerry Jones says changes are coming for Cowboys, won’t specify what",
    "summary": "While Jerry Jones still isn’t getting specific, the owner and general manager of the Dallas Cowboys says change is coming after a second consecutive losing season under coach Brian Schottenheimer.",
@@ -2795,17 +2803,15 @@
   },
   {
    "league": "nfl",
-   "headline": "Lions’ Branch doing ‘good,’ avoided serious injury",
-   "summary": "Although the Detroit Lions have lost several players to season-ending injuries, they finally received a positive injury update.",
-   "published": "2026-12-29T13:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-10-6.jpg",
+   "headline": "Giants’ McCarthy out weeks with broken thumb",
+   "summary": "QB J.J. McCarthy has suffered a fractured thumb and, according to a report from ESPN’s Adam Schefter on Tuesday, he may require surgery, sidelining him for multiple weeks.",
+   "published": "2026-12-29T11:43-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/jj.jpg",
    "video": false,
-   "teams": [
-    "Detroit Lions"
-   ],
+   "teams": [],
    "sn_team_count": 1,
    "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/lions-branch-doing-good-avoided-serious-injury/",
+   "url": "https://www.sportsnet.ca/nfl/article/report-giants-mccarthy-may-require-surgery-for-fractured-thumb/",
    "source": "Sportsnet"
   },
   {
@@ -4579,8 +4585,8 @@
       "l": 3,
       "otl": 0,
       "pts": 6,
-      "gf": 11,
-      "ga": 12,
+      "gf": 12,
+      "ga": 13,
       "strk": "2L"
      }
     ]
@@ -4644,8 +4650,8 @@
       "l": 2,
       "otl": 0,
       "pts": 7,
-      "gf": 11,
-      "ga": 13,
+      "gf": 12,
+      "ga": 14,
       "strk": "1W"
      },
      {
