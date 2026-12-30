@@ -72,6 +72,14 @@
     .grid { grid-template-columns: 1fr 1fr; gap: 8px; } .g { padding: 8px 9px; } .g .row { font-size: 13.5px; gap: 6px; } .g .row .sc { font-size: 16px; }
   }
   @media (max-width: 380px) { .grid { grid-template-columns: 1fr; } }
+  /* Dec. 30, 2026: on phones the standings use the three-letter team codes so every column (GA, PTS) fits */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  td.tm .ab { display: none; }
+  @media (max-width: 560px) {
+    td.tm .fn { display: none; } td.tm .ab { display: inline; letter-spacing: .02em; }
+    table { font-size: 13px; } th { font-size: 10.5px; padding: 4px 1px; } td { padding: 7px 1px; } td.tm { gap: 6px; }
+    .box { overflow-x: auto; }
+  }
 </style>
 </head>
 <body>
@@ -180,7 +188,7 @@
       var t = el('table'), hr = el('tr'); ['Team', 'GP', 'W', 'OTW', 'OTL', 'L', 'GF', 'GA', 'PTS'].forEach(function (x) { hr.appendChild(el('th', null, x)); }); t.appendChild(hr);
       table(grp).forEach(function (r, i) {
         var tr = el('tr', (r.t === 'CAN' ? 'cn ' : '') + (r.t === TEAM ? 'pick ' : '') + (i === 3 ? 'cut' : ''));
-        var td = el('td', 'tm'); td.appendChild(flag(r.t)); td.appendChild(el('span', null, name(r.t))); tr.appendChild(td);
+        var td = el('td', 'tm'); td.appendChild(flag(r.t)); td.appendChild(el('span', 'fn', name(r.t))); td.appendChild(el('span', 'ab', r.t)); tr.appendChild(td);
         [r.gp, r.w, r.otw, r.otl, r.l, r.gf, r.ga].forEach(function (v) { tr.appendChild(el('td', null, String(v))); });
         tr.appendChild(el('td', 'pts', String(r.pts))); t.appendChild(tr);
       });
