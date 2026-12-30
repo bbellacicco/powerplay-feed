@@ -684,6 +684,8 @@ document.addEventListener('load', function (e) {
     if (THEME.junior.test(c) && !/spitfires/i.test(c)) out.push('junior');
     return out;
   }
+  // Athlete of the Week goes up at 1 p.m. on its Wednesday (Windsor time): before then it stays off the site
+  function awAtOf(w) { var mo = +w.date.slice(5, 7); return new Date(w.date + 'T13:00:00' + (mo >= 4 && mo <= 10 ? '-04:00' : '-05:00')).getTime(); }
   function isVid(s) { return s.source === 'YouTube' || s.source === 'Vimeo'; }
   function openUrl(u) { if (u.indexOf(SITE) === 0) { try { top.location.href = u; } catch (e) { location.href = u; } } else window.open(u, '_blank', 'noopener'); }
 
@@ -768,7 +770,7 @@ document.addEventListener('load', function (e) {
       row.appendChild(cs);
       // Dec. 30, 2026: the week's winner (data/aotw.json) sits first; the nominate panel stays beside it
       getJSON('aotw.json').then(function (j) {
-        var w = j && j.winners && j.winners[0]; if (!w) return;
+        var ws = ((j && j.winners) || []).filter(function (x) { return Date.now() >= awAtOf(x); }), w = ws[0]; if (!w) return;   // this week's goes up at 1 p.m. Wednesday
         cs.querySelector('.aw-k').textContent = 'Nominations open';
         cs.querySelector('.aw-h').textContent = 'Who should be next?';
         var card = el('button', 'aw-win'); card.type = 'button';
@@ -1584,11 +1586,13 @@ document.addEventListener('load', function (e) {
   // ---------- load everything ----------
   var OUR_PRO = /(red wings|maple leafs|leafs|canadiens|lions|bills|tigers|blue jays|jays|pistons|raptors|argonauts|argos|tiger-cats|ticats|sceptres|spitfires)/i;
   function load() {
-    Promise.all([getJSON('local-news.json'), getJSON('local-games.json'), getJSON('highschool.json'), getJSON('saints.json'), getJSON('network.json'), getJSON('profiles.json'), getJSON('team-logos.json'), getJSON('slideshows.json'), getJSON('featured.json'), getJSON('sports-minute.json').catch(function () { return null; })]).then(function (r) {
+    Promise.all([getJSON('local-news.json'), getJSON('local-games.json'), getJSON('highschool.json'), getJSON('saints.json'), getJSON('network.json'), getJSON('profiles.json'), getJSON('team-logos.json'), getJSON('slideshows.json'), getJSON('featured.json'), getJSON('sports-minute.json').catch(function () { return null; }), getJSON('aotw.json').catch(function () { return null; })]).then(function (r) {
       if (r[6] && r[6].logos) TEAM_LOGOS = r[6].logos;
       var news = r[0] || {}, lg = r[1] || {}, hs = r[2], sc = r[3], net = r[4] || {}, pf = r[5] || {};
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
         .sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+      var awW = r[10] && r[10].winners && r[10].winners[0];
+      if (awW && awW.post && Date.now() < awAtOf(awW)) stories = stories.filter(function (s) { return s.post !== awW.post; });   // not up until 1 p.m.
       window.__ppStories = stories;   // the Athlete of the Week strip opens its winner's post from here
       // top stories: Powerplay's three newest written stories with a real photo (Community Calendar write-ups too: Buddy, Dec. 2026)
       var seenH = {}, featItems = stories.filter(function (s) { return s.team === 'powerplay' && !s.brief && !s.hl && !isVid(s) && s.image && !GENERIC_IMG.test(s.image) && /powerplaywindsor\.com/.test(s.url); })
@@ -1612,6 +1616,13 @@ document.addEventListener('load', function (e) {
       // Powerplay Weekly (Dec. 28, 2026): the new issue leads the big box for 24 hours after it's posted, even when newer stories come in
       var wk = featItems.filter(function (s) { return /^Powerplay Weekly\b/i.test(s.headline) && Date.now() - new Date(s.published).getTime() < 864e5; })[0];
       if (wk) { featItems.splice(featItems.indexOf(wk), 1); featItems.unshift(wk); }
+      // Dec. 30, 2026: Athlete of the Week takes the big box at 1 p.m. on its Wednesday (Windsor time), for 24 hours
+      var aw = r[10] && r[10].winners && r[10].winners[0];
+      if (aw && aw.post) {
+        var awAt = awAtOf(aw);
+        var awPost = stories.filter(function (s) { return s.post === aw.post; })[0];
+        if (awPost && Date.now() >= awAt && Date.now() < awAt + 864e5) var awLead = awPost;
+      }
       // scheduled top story (featured.txt): from its time, an older story takes the big box until a newer story is posted
       var sched = ((r[8] && r[8].featured) || []).filter(function (f) { return f.url && new Date(f.from).getTime() <= Date.now(); })
         .sort(function (a, b) { return new Date(b.from) - new Date(a.from); })[0];
@@ -1667,6 +1678,7 @@ document.addEventListener('load', function (e) {
       else if (schedTop) top.splice(1, 0, schedTop);
       // "box: second" in captions.txt: that set sits in the box beside the big box, never the big box itself
       if (top.length > 1 && top[0].box2) { var b2 = top.shift(); top.splice(1, 0, b2); }
+      if (awLead) top = [awLead].concat(top.filter(function (x) { return x.post !== awLead.post; }));   // Athlete of the Week: Wednesdays 1 p.m., 24 hours
       top = top.slice(0, 3);
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
       var usedTop = {}; top.slice(0, 2).forEach(function (s) { markUsed(usedTop, s.url, s.headline); });   // videos too
