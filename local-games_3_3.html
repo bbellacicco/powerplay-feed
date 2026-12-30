@@ -178,6 +178,10 @@
   .sponsor { margin-top: 3px; }
   footer { margin-top: 26px; opacity: .8; }
   @media (max-width: 700px) { .wrap { padding: 20px 16px 24px; } h1 { font-size: 21px; } }
+  /* ?bare=scores|ss (the new Local Hub): the hub's own News | Scores | Standings & Stats bar does the switching */
+  html.bare #xlink { display: none !important; }
+  html.bare-scores .views { display: none !important; }
+  html.bare-ss #v-games { display: none !important; }
 </style>
 </head>
 <body>
@@ -207,6 +211,7 @@
   (function () { var o = new URLSearchParams(location.search).get('other'); if (o === 'none') document.getElementById('xlink').style.display = 'none'; else if (o) document.getElementById('xlink').href = o; })();
 (function () {
   var qs = new URLSearchParams(location.search);
+  if (/^(scores|ss)$/.test(qs.get('bare') || '')) document.documentElement.classList.add('bare', 'bare-' + qs.get('bare'));
   var state = {
     // ?current=no (the Local Hub): no 'Current Scores' switch, opens on All
     team: qs.get('team') || (qs.get('current') === 'no' ? 'all' : 'latest'),   // opens on Latest Scores
@@ -367,6 +372,10 @@
   // Lancers and St. Clair: one tab each, with a sport picker (men's and women's tables share a sport)
   var ST_LEAGUES = [['ohl', 'OHL'], ['ojhl', 'OJHL'], ['gohl', 'GOHL'], ['pjhl', 'PJHL'],
     ['lancers', 'Lancers'], ['saints', 'St. Clair'], ['hs', 'High School'], ['wavl', 'WAVL']];
+  // ?lg=ojhl,gohl,pjhl (the new Local Hub): only those leagues' standings (one league: no league buttons)
+  var STKEEP = (qs.get('st') || '').replace(/[^a-z]/g, '');   // ?st=lancers (the new Local Hub): the Stats view is just that group's clubs
+  function statsOK() { return !!statsData && (!STKEEP || statsData.teams.some(function (t) { return t.team === STKEEP; })); }
+  var LGKEEP = (qs.get('lg') || '').split(',').filter(Boolean); if (LGKEEP.length) ST_LEAGUES = ST_LEAGUES.filter(function (l) { return LGKEEP.indexOf(l[0]) >= 0; });
   var COLLEGE = {
     lancers: { org: 'OUA', site: 'https://oua.ca', sports: [
       ['fball', 'Football', ['oua'], 'fball'], ['bsb', 'Baseball', ['oua_bsb'], 'bsb'], ['sball', 'Softball', ['oua_sball'], 'sball'],
@@ -416,8 +425,9 @@
   function isOurClub(name) { return OUR_CLUBS.some(function (c) { return (name || '').indexOf(c) >= 0; }); }
 
   function views() {
-    if (view === 'stats' && !statsData) view = 'games';
-    document.getElementById('v-stats').style.display = statsData ? '' : 'none';
+    if (view === 'stats' && !statsOK()) view = document.documentElement.classList.contains('bare-ss') ? 'standings' : 'games';
+    document.getElementById('v-stats').style.display = statsOK() ? '' : 'none';
+    if (document.documentElement.classList.contains('bare-ss')) document.querySelector('.views').style.display = statsOK() ? '' : 'none';   // Standings alone needs no switch
     [['games', 'v-games'], ['standings', 'v-standings'], ['stats', 'v-stats']].forEach(function (v) {
       var b = document.getElementById(v[1]);
       b.setAttribute('aria-pressed', String(view === v[0]));
@@ -578,12 +588,14 @@
   }
   function renderStandings() {
     var bar = document.getElementById('teams'); bar.innerHTML = ''; bar.style.display = '';
+    if (LGKEEP.length && ST_LEAGUES.every(function (l) { return l[0] !== standLeague; })) standLeague = ST_LEAGUES[0][0];
     ST_LEAGUES.forEach(function (l) {
       var b = el('button', 'pill', l[1]);
       b.setAttribute('aria-pressed', String(standLeague === l[0]));
       b.onclick = function () { standLeague = l[0]; render(); };
       bar.appendChild(b);
     });
+    if (LGKEEP.length && ST_LEAGUES.length < 2) bar.style.display = 'none';
     document.getElementById('sport').style.display = 'none';
     document.getElementById('school').style.display = 'none';
     document.getElementById('updated').textContent = '';
@@ -653,8 +665,9 @@
     var order = ['spitfires', 'junior', 'lancers', 'saints'];
     var keys = Array.from(new Set(statsData.teams.map(function (t) { return t.team; })))
       .sort(function (a, b) { var x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y); });
+    if (STKEEP) keys = keys.filter(function (k) { return k === STKEEP; });
     if (keys.indexOf(statTeam) < 0) statTeam = keys[0];
-    var bar = document.getElementById('teams'); bar.innerHTML = ''; bar.style.display = '';
+    var bar = document.getElementById('teams'); bar.innerHTML = ''; bar.style.display = STKEEP ? 'none' : '';
     keys.forEach(function (k) {
       var b = el('button', 'pill', (data.teams[k] || {}).short || k);
       b.setAttribute('aria-pressed', String(statTeam === k));

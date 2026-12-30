@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, indexifembedded">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Hub | Powerplay Windsor</title>
+<script src="share.js?v=4"></script>
+<!--
+  The Local Hub, rebuilt like the National Hub (sports.html). Embed it on the Wix "Local Scores" page the same way as scores.html.
+  A tab for each section, and inside the first tab and every team tab the same bar as the National Hub:
+        News  |  Scores  |  Standings & Stats      (and a "Pick a team" drop-down on the team tabs with more than one team)
+    Local Hub  the whole local picture: News = the Sports Minute, the Powerplay Network videos, every story;
+               Scores = all local scores and Coming Up; Standings & Stats = every local league
+    Spitfires  High School  Saints  Lancers  Jr. Hockey   each: News (its strip and ad), Scores (its games), Standings & Stats, pick a team
+    Athletes  Spotlight  WAVL   as before
+  ?tab=network|spitfires|hs|saints|lancers|junior|athletes|spotlight|wavl   open on that tab
+  ?m=news|scores|standings   which part of the tab opens (default: News); ?team=... and the other old links work as before
+  Each widget sizes itself to fit (nothing scrolls inside the page, which traps the finger on iPhones).
+-->
+<style>
+  :root { --bg: #0b1a33; --line: #1e3a6e; --text: #f2f5fb; --muted: #9fb0cf; --accent: #e8b021; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  /* nothing on this page scrolls by itself: on iPhones a scrolling box inside the page traps the finger */
+  html, body { overflow: hidden; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }   /* iPhones don't enlarge the tab labels past the screen */
+  .top { display: flex; justify-content: center; padding: 22px 16px 6px; }
+  /* six sections: a squared-off grid, three across and two rows */
+  .switch { display: grid; grid-template-columns: repeat(6, 1fr); width: 100%; max-width: 900px; gap: 1px; background: rgba(255,255,255,.16);
+    border: 1px solid rgba(255,255,255,.16); border-radius: 3px; overflow: hidden; }
+  .switch button { border: 0; border-radius: 0; background: #0e2044; color: #cfd8ea; font: inherit; font-size: 13px; font-weight: 800; letter-spacing: .08em;
+    text-transform: uppercase; padding: 12px 6px; cursor: pointer; white-space: nowrap; }
+  .switch button { grid-column: span 1; padding-left: 4px; padding-right: 4px; }   /* computers: two rows of six */
+  .switch button:last-child { grid-column: span 2; }   /* eleven tabs: the last one fills the row (two rows of six; phones, three rows of four) */
+  .switch .tipcell { display: none; }   /* phones only */
+  .switch button:hover { color: #fff; background: #15305e; }
+  .switch button[aria-selected="true"] { background: #fff; color: #0b1a33; box-shadow: inset 0 -3px 0 #e8b021; }
+  .top { position: relative; align-items: center; gap: 10px; }
+  .sharebtn { position: absolute; right: 16px; top: 50%; transform: translateY(-20%); }
+  .pane { display: none; }
+  .pane.on { display: block; }
+  .pane iframe { display: block; width: 100%; border: 0; background: var(--bg); }
+  /* Dec. 26, 2026: one even column on wide screens: every section lines up on the same 1200px centre column */
+  .pane > iframe, #teambar, #minuteframe { max-width: 1200px; margin-left: auto !important; margin-right: auto !important; }
+  @media (min-width: 1281px) { .guide { max-width: 1120px; margin-left: auto !important; margin-right: auto !important; } }
+  @media (max-width: 560px) {
+    .top { padding: 16px 10px 4px; }
+    .switch { max-width: none; }
+    /* phones: four equal columns that never grow past the screen; a long name (High School) takes two lines */
+    .switch { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    /* phones (Dec. 2026): smaller tabs, five across in two rows; the tenth cell sends an event idea (replaces the guide bar) */
+    .switch { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .switch button { padding: 7px 2px; font-size: 9.5px; letter-spacing: .02em; white-space: normal; line-height: 1.1; min-width: 0; }
+    .switch button:last-of-type { grid-column: span 1; }
+    .switch .tipcell { display: flex; align-items: center; justify-content: center; text-align: center; padding: 7px 2px; background: #0e2044; color: #e8b021;
+      font-size: 9.5px; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; line-height: 1.1; text-decoration: none; }
+    .guide { display: none !important; }   /* its sponsor moved onto Scores, its email line into the tabs */
+    .sharebtn { display: none !important; }   /* phones: no Share button under the tabs (Dec. 2026) */
+    .top { flex-direction: column; } .sharebtn { position: static; transform: none; align-self: flex-end; }
+  }
+  .guide { margin: 18px 40px 0; }
+  @media (max-width: 700px) { .guide { margin: 14px 12px 0; } }
+  .subswitch { display: flex; justify-content: center; gap: 0; margin: 12px auto 0; width: max-content; max-width: calc(100% - 32px);
+    border: 1px solid rgba(255,255,255,.16); border-radius: 3px; overflow: hidden; }
+  .subswitch button { border: 0; border-radius: 0; background: transparent; color: #9fb0cf; font: inherit; font-size: 12px; font-weight: 800; letter-spacing: .08em;
+    text-transform: uppercase; padding: 8px 16px; cursor: pointer; }
+  .subswitch button + button { border-left: 1px solid rgba(255,255,255,.16); }
+  .subswitch button[aria-pressed="true"] { background: #e8b021; color: #0b1a33; }
+  /* ?minute=1 (a shared Sports Minute link): the player at the top; everything else blurs while it plays */
+  #minuteframe { margin: 12px 0 0; padding: 0 40px; }
+  @media (max-width: 700px) { #minuteframe { padding: 0 12px; } }
+  html.mplaying body > *:not(#minuteframe) { filter: blur(6px) brightness(.6); pointer-events: none; }
+  /* a shared link: the shared item comes first and stays sharp; the rest of the Local Hub blurs until a tap */
+  html.ppfocus #guide, html.ppfocus #top, html.ppfocus #teambar:not(.focal), html.ppfocus .pane > :not(.focal) { filter: blur(6px) brightness(.55); cursor: pointer; }
+  html.ppfocus #guide *, html.ppfocus #top *, html.ppfocus #teambar:not(.focal), html.ppfocus .pane > :not(.focal) { pointer-events: none; }
+  #guide, #top, #teambar, .pane > * { transition: filter .3s; }
+  body > * { transition: filter .3s; }
+  /* the National Hub's bar: News | Scores | Standings & Stats, and a team drop-down */
+  .lgbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; box-sizing: border-box; width: calc(100% - 80px); max-width: 1120px; margin: 14px auto 12px; }   /* lines up with the widgets' own 40px edges */
+  .lgbar button { font: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #cfd8ea; background: #13264d; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 8px 15px; cursor: pointer; }
+  .lgbar button[aria-pressed="true"] { background: #fff; color: #0b1a33; border-color: #fff; }
+  .lgsel { margin-left: auto; min-width: 200px; font: inherit; font-size: 14px; font-weight: 700; color: #f2f5fb; background: #13264d; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 8px 10px; }
+  @media (max-width: 700px) { .lgbar { width: calc(100% - 24px); margin: 12px auto 10px; } .lgsel { margin-left: 0; flex: 1 1 100%; } }
+</style>
+</head>
+<body>
+  <iframe id="minuteframe" title="Powerplay Sports Minute" scrolling="no" style="display:none;width:100%;height:0;border:0;background:transparent"></iframe>
+<script>
+(function () {
+  if (!/[?&]minute=1\b/.test(location.search)) return;
+  var f = document.getElementById('minuteframe');
+  f.src = 'minute.html?v=' + Math.floor(Date.now() / 6e5); f.style.display = 'block';
+  window.addEventListener('message', function (e) {
+    var d = e.data || {};
+    if (e.source !== f.contentWindow) return;
+    if (typeof d.ppMinuteH === 'number') f.style.height = d.ppMinuteH + 'px';
+    if (d.ppMinute) document.documentElement.classList.toggle('mplaying', d.ppMinute === 'play');
+  });
+})();
+</script>
+  <iframe id="contestframe" title="Win Spitfires tickets" scrolling="no" style="display:none;width:100%;height:0;border:0;background:transparent"></iframe>
+<script>
+/* the ticket bar in the site header (?contest=spitfires, passed on as contest=1): the contest opens right at the top */
+(function () {
+  if (!/[?&]contest=1\b/.test(location.search)) return;
+  var f = document.getElementById('contestframe');
+  f.src = 'contest-strip.html?v=' + Math.floor(Date.now() / 6e5); f.style.display = 'block';
+  // same site, so it can be measured: the frame is exactly as tall as the contest box
+  function size() {
+    var h = window.innerWidth < 700 ? 340 : 200;
+    try { var st = f.contentDocument.querySelector('.strip'); if (st) h = Math.ceil(st.getBoundingClientRect().bottom + 8); } catch (e) {}
+    f.style.height = h + 'px';
+  }
+  size(); f.addEventListener('load', function () { size(); setTimeout(size, 800); setTimeout(size, 2500); }); window.addEventListener('resize', size);
+})();
+</script>
+  <iframe id="teambar" title="Local Teams" scrolling="no" style="display:none;width:100%;height:58px;border:0;background:#10244a"></iframe>
+  <div class="top" id="top">
+    <div class="switch" role="tablist" aria-label="Section">
+      <button type="button" role="tab" data-tab="scores">Local Hub</button>
+      <button type="button" role="tab" data-tab="spitfires">Spitfires</button>
+      <button type="button" role="tab" data-tab="hs">High School</button>
+      <button type="button" role="tab" data-tab="saints">Saints</button>
+      <button type="button" role="tab" data-tab="lancers">Lancers</button>
+      <button type="button" role="tab" data-tab="junior">Jr. Hockey</button>
+      <button type="button" role="tab" data-tab="athletes">Athletes</button>
+      <button type="button" role="tab" data-tab="spotlight">Spotlight</button>
+      <button type="button" role="tab" data-tab="wavl">WAVL</button>
+      <a class="tipcell" href="mailto:powerplaysportsvideo@gmail.com?subject=Event%20%2F%20story%20idea%20for%20Powerplay%20Windsor" target="_blank" rel="noopener">Send an event</a>
+    </div>
+  </div>
+  <div class="guide" id="guide"></div>
+  <div id="panes"></div>
+<script>
+(function () {
+  var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
+  var V = '?v=' + Math.floor(Date.now() / 600e3);   // a fresh copy of each widget every 10 minutes, so a publish shows up quickly
+  var phone = window.innerWidth < 700;
+  var GUIDE_EL = document.getElementById('guide');   // kept here: the first tab moves it under its bar
+  // each part: the widgets in it and their heights (desktop, phone)
+  var HUB = encodeURIComponent('https://www.powerplaywindsor.com/scores-standings');
+  // Dec. 26, 2026: a strip ad (strip-ad.html, data/ads.json "strips") under Coming Up and on top of each team section's strip
+  var PARTS = {
+    // the Local Hub's first tab and the five team tabs are built by buildHub() (News | Scores | Standings & Stats), see HUB below
+    scores: 'hub', spitfires: 'hub', hs: 'hub', saints: 'hub', lancers: 'hub', junior: 'hub',
+    // Stories (no button since Dec. 2026; shared story and quick-post links still open here): two strips stacked, Powerplay's (with its top story) and team news, then every Powerplay story
+    stories:   [['home.html', 1000, 1350, '&view=hub'], ['local-news.html', 470, 570, '&other=none&lock=1'], ['news.html', 900, 1300, '&every=1']],
+    // WAVL (Windsor Adult Volleyball League): its gym schedule and tier standings
+    wavl:      [['local-games_3_3.html', 1100, 1500, '&team=wavl&other=none']],   // local-games.html goes up under this name
+    // High school standings (no tab of its own): ?tab=standings&hs=ghockey opens that sport (a link in a story)
+    standings: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=hs&other=none']],
+    // All scores (no tab of its own): where a tap on the scores ticker goes
+    allscores: [['scores-all.html', 1500, 2200, '']],
+    // Shout Outs (no tab of its own): a shared strip link opens it here
+    shout:     [['home.html', 430, 430, '&view=strip&strip=shout']],
+    // Community Snaps (no tab of its own): a shared strip link opens it here
+    photos:    [['home.html', 900, 1200, '&view=strip&strip=photos&grid=1']],   // See All: every set, filling the page
+    // menu links (Dec. 2026): one section of the Local Hub on its own
+    upcoming:  [['upcoming.html', 900, 1100, '']],                    // Coming Up
+    videos:    [['network.html', 1300, 1520, '&only=local']],         // Powerplay Network (the video channel)
+    every:     [['news.html', 900, 1300, '&every=1']],                // Every Story
+    spotlight: [['spotlight.html', 1250, 1180, '']],
+    athletes:  [['athletes.html', 1100, 1400, '&all=1']],   // every athlete profile on one page (the homepage strip's See All lands here)
+  };
+  // a shared video link (powerplaywindsor.com/scores-standings?tab=network&v=...) opens the Network with it playing
+  var PLAY = (new URLSearchParams(location.search).get('play') || '').replace(/[^\w-]/g, '');
+  var GO = (new URLSearchParams(location.search).get('go') || '').toLowerCase();   // menu links: ?tab=network&go=videos|stories|coming|scores puts that section at the top
+  var GOFILE = { videos: 'network.html', network: 'network.html', stories: 'news.html', every: 'news.html', coming: 'upcoming.html', upcoming: 'upcoming.html', scores: 'scores-all.html' }[GO] || '';
+  var DAYQ = (new URLSearchParams(location.search).get('day') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // ?day=calendar: Coming Up opens on the Community Calendar
+  // a shared team story (powerplaywindsor.com/scores-standings?tab=stories&s=...) opens Stories > Team news with it on top
+  var STORY = (new URLSearchParams(location.search).get('story') || '').replace(/[^0-9a-f]/g, '');
+  var PROFILE = (new URLSearchParams(location.search).get('profile') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // a shared athlete profile
+  var TEAM = (new URLSearchParams(location.search).get('team') || '').replace(/[^a-z]/g, '');   // the shared story's team
+  var POST = (new URLSearchParams(location.search).get('post') || '').replace(/[^0-9a-f]/g, '');   // a shared quick post (photo + a few words)
+  var HSQ = (new URLSearchParams(location.search).get('hs') || '').replace(/[^a-z]/g, '');   // the high school sport for Standings
+  var FIND = (new URLSearchParams(location.search).get('find') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');   // a team's own link (Find a team)
+  // the Find a team bar across the top: Spitfires, Lancers, Saints, junior hockey, high school; a team opens right under it
+  // the sports guide (today's games, latest scores, Coming Up, the Pro Hub line) leads the Local Hub.
+  // A team's own link (?find=essex-73s) opens that team in the Local Teams bar instead, above it
+  var LEAGUE = (new URLSearchParams(location.search).get('league') || '').toLowerCase().replace(/[^a-z]/g, '');   // a league's list (from the blog strip)
+  if (FIND || /^(lancers|saints|junior|hs)$/.test(LEAGUE)) { var tbf = document.getElementById('teambar'); tbf.style.display = 'block';
+    tbf.src = REPO + 'teams.html' + V + '&view=bar&in=sports&title=Local%20Teams' + (FIND ? '&find=' + FIND : '&league=' + LEAGUE); }
+  // a shared link to one thing (a quick post, a story, a video, an athlete, a team): it goes first, right at the top,
+  // with the sports guide and the section switch moved underneath and the rest blurred until the visitor taps
+  var CONTEST = /[?&]contest=1\b/.test(location.search);
+  var DEEP = CONTEST ? 'contest' : POST ? 'home.html' : STORY ? 'local-news.html' : PLAY ? 'play' : PROFILE ? 'athletes.html' : FIND ? 'find' : '';
+  var H = document.documentElement;
+  function unfocus() {
+    if (!H.classList.contains('ppfocus')) return;
+    H.classList.remove('ppfocus');
+    [].forEach.call(document.querySelectorAll('iframe'), function (f) { try { f.contentWindow.postMessage({ pp: 'unfocus' }, '*'); } catch (e) {} });
+  }
+  if (DEEP) {
+    H.classList.add('ppfocus');
+    if (DEEP === 'contest') document.getElementById('contestframe').classList.add('focal');
+    else if (DEEP === 'find') document.getElementById('teambar').classList.add('focal');
+    else { var pn = document.getElementById('panes'); pn.parentNode.insertBefore(pn, document.getElementById('guide')); pn.parentNode.insertBefore(document.getElementById('top'), document.getElementById('guide')); }
+    document.addEventListener('click', function (e) { if (H.classList.contains('ppfocus')) { e.preventDefault(); e.stopPropagation(); unfocus(); } }, true);
+    window.addEventListener('message', function (e) { if (e.data && e.data.pp === 'unfocus') unfocus(); });
+    setTimeout(unfocus, 120000);   // never leaves the page blurred for good
+  }
+  // phones: every tab's name fits its box (a long word like SPOTLIGHT shrinks a little instead of being cut off)
+  function fitTabs() {
+    [].forEach.call(document.querySelectorAll('.switch > button, .switch > .tipcell'), function (b) {
+      b.style.fontSize = ''; b.style.letterSpacing = '';
+      if (window.innerWidth > 560) return;
+      var fs = parseFloat(getComputedStyle(b).fontSize), n = 0;
+      while ((b.scrollWidth > b.clientWidth + 0.5) && fs > 6 && n++ < 40) { fs -= 0.25; b.style.fontSize = fs + 'px'; b.style.letterSpacing = '0'; }
+    });
+  }
+  fitTabs(); window.addEventListener('resize', fitTabs); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTabs);
+  var gs = document.createElement('script'); gs.src = REPO + 'guide.js?v=' + Math.floor(Date.now() / 6e5);
+  gs.onload = function () { if (window.PPGuide) PPGuide.render(GUIDE_EL, { target: '_top', pro: false, ticker: false, cols: false,
+    kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab
+  document.body.appendChild(gs);
+
+  // ---- the National Hub's way of working, for the Local Hub: each of these tabs has News | Scores | Standings & Stats (and a team drop-down)
+  // each part: the widgets in it and their heights (desktop, phone); a team tab's  team  is its scoreboard key,  stand  its standings leagues, only  its group in the team list
+  var HUB = {
+    scores:    { news:   [['minute.html', 150, 210, '&edge=1'], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],
+                 scores: [['scores-all.html', 1500, 2200, ''], ['upcoming.html', 900, 1100, ''], ['strip-ad.html', 110, 100, '&slot=hub']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&other=none&bare=ss']] },
+    spitfires: { news:   [['strip-ad.html', 110, 100, '&slot=spitfires'], ['home.html', 430, 430, '&view=strip&strip=spitfires']],
+                 scores: [['teams.html', 1300, 1700, '&find=spitfires&solo=1']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=ohl&lg=ohl&st=spitfires&other=none&bare=ss']] },
+    hs:        { only: 'hs',
+                 news:   [['strip-ad.html', 110, 100, '&slot=hs'], ['home.html', 430, 430, '&view=strip&strip=hs']],
+                 scores: [['local-games_3_3.html', 1100, 1500, '&team=highschool&other=none&bare=scores']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=hs&lg=hs&st=highschool&other=none&bare=ss']] },
+    saints:    { only: 'saints',
+                 news:   [['strip-ad.html', 110, 100, '&slot=saints'], ['home.html', 430, 430, '&view=strip&strip=saints']],
+                 scores: [['local-games_3_3.html', 1100, 1500, '&team=saints&other=none&bare=scores']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=saints&lg=saints&st=saints&other=none&bare=ss']] },
+    lancers:   { only: 'lancers',
+                 news:   [['strip-ad.html', 110, 100, '&slot=lancers'], ['home.html', 430, 430, '&view=strip&strip=lancers'], ['home.html', 430, 430, '&view=strip&strip=lounge']],
+                 scores: [['local-games_3_3.html', 1100, 1500, '&team=lancers&other=none&bare=scores']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=lancers&lg=lancers&st=lancers&other=none&bare=ss']] },
+    junior:    { only: 'junior',
+                 news:   [['strip-ad.html', 110, 100, '&slot=junior'], ['home.html', 430, 430, '&view=strip&strip=junior']],
+                 scores: [['local-games_3_3.html', 1100, 1500, '&team=junior&other=none&bare=scores']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=ojhl&lg=ojhl,gohl,pjhl&st=junior&other=none&bare=ss']] }
+  };
+  var QP = new URLSearchParams(location.search);
+  var curMode = {}, TEAMFRAMES = [];
+  // which part opens first: ?m=news|scores|standings, or what an old link asked for (a shared calendar, a menu link to scores, ALL SCORES)
+  function startMode(tab) {
+    var m = ({ news: 'news', scores: 'scores', standings: 'tables', tables: 'tables' })[(QP.get('m') || '').toLowerCase()];
+    if (m) return m;
+    if (tab !== 'scores') return 'news';
+    if (PLAY) return 'news';
+    if (DAYQ === 'calendar' || ALLSC) return 'scores';
+    if (GO) return /^(coming|upcoming|scores)$/.test(GO) ? 'scores' : 'news';
+    return 'news';
+  }
+  function buildHub(tab) {
+    var cfg = HUB[tab], pane = document.createElement('div'); pane.className = 'pane'; pane.id = 'pane-' + tab;
+    var bar = document.createElement('div'); bar.className = 'lgbar'; pane.appendChild(bar);
+    var btn = {}, frames = {}, sel = null, teamF = null;
+    if (tab === 'scores') pane.appendChild(GUIDE_EL);   // like the National Hub's All tab: the bar, then the guide
+    [['news', 'News'], ['scores', 'Scores'], ['tables', 'Standings & Stats']].forEach(function (n) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = n[1]; b.onclick = function () { setMode(n[0]); };
+      btn[n[0]] = b; bar.appendChild(b);
+    });
+    function mk(w, m) {
+      var f = document.createElement('iframe');
+      var src = REPO + w[0] + V + w[3] + ((tab === 'scores') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' && w[0] !== 'scores-all.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + '&in=sports';
+      var isFocal = DEEP && (DEEP === w[0] || (DEEP === 'play' && w[0] === 'network.html'));
+      if (isFocal) { f.classList.add('focal'); src += '&focus=1'; }
+      f.src = src; f.title = w[0].replace(/[_.].*$/, ''); f.scrolling = 'no';
+      f.style.height = (phone ? w[2] : w[1]) + 'px';
+      f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; f.loading = 'eager';
+      pane.appendChild(f); return f;
+    }
+    function open(m) {   // build a part the first time it is opened
+      if (frames[m]) return;
+      var parts = cfg[m].slice();
+      if (tab === 'scores' && PLAY) parts.sort(function (a, b) { return (b[0] === 'network.html') - (a[0] === 'network.html'); });   // a shared video: the player first
+      if (tab === 'scores' && DAYQ === 'calendar') parts.sort(function (a, b) { return (b[0] === 'upcoming.html') - (a[0] === 'upcoming.html'); });   // a shared calendar: Coming Up first
+      if (tab === 'scores' && GOFILE && !PLAY) parts.sort(function (a, b) { return (b[0] === GOFILE) - (a[0] === GOFILE); });   // a menu link: that section first
+      frames[m] = parts.map(function (w) { return mk(w, m); });
+    }
+    function setMode(m) {
+      curMode[tab] = m;
+      if (m !== 'team') open(m);
+      ['news', 'scores', 'tables'].forEach(function (k) {
+        (frames[k] || []).forEach(function (f) { f.style.display = k === m ? '' : 'none'; });
+        btn[k].setAttribute('aria-pressed', String(k === m));
+      });
+      if (teamF) teamF.style.display = m === 'team' ? '' : 'none';
+      if (sel && m !== 'team') sel.value = '';
+      syncGuide();
+    }
+    if (cfg.only) {
+      sel = document.createElement('select'); sel.className = 'lgsel'; sel.setAttribute('aria-label', 'Pick a team');
+      sel.appendChild(new Option('Pick a team\u2026', '')); bar.appendChild(sel);
+      // the team list comes from the team widget (hidden until a team is picked, then it shows that team's page)
+      teamF = document.createElement('iframe'); teamF.title = 'teams'; teamF.scrolling = 'no'; teamF.style.display = 'none'; teamF.style.height = (phone ? 1300 : 1100) + 'px';
+      teamF.src = REPO + 'teams.html' + V + '&only=' + cfg.only + '&solo=1&menu=1&in=sports'; teamF.loading = 'eager'; pane.appendChild(teamF);
+      TEAMFRAMES.push({ f: teamF, sel: sel, mode: setMode, tab: tab });
+      sel.onchange = function () {
+        if (!sel.value) { setMode('news'); return; }
+        try { teamF.contentWindow.postMessage({ pp: 'pickteam', id: sel.value }, '*'); } catch (e) {}
+        setMode('team');
+      };
+    }
+    setMode(startMode(tab));
+    return pane;
+  }
+  // the team widget's list fills the drop-down (high school: a group for each sport)
+  window.addEventListener('message', function (e) {
+    if (!e.data || e.data.pp !== 'teams' || !e.data.list) return;
+    TEAMFRAMES.forEach(function (x) {
+      if (x.f.contentWindow !== e.source) return;
+      var keep = x.sel.value; while (x.sel.options.length > 1) x.sel.remove(1);
+      var grp = null, gname = null;
+      e.data.list.forEach(function (t) {
+        if (t.g !== gname) { gname = t.g; grp = t.g ? document.createElement('optgroup') : null; if (grp) { grp.label = t.g; x.sel.appendChild(grp); } }
+        (grp || x.sel).appendChild(new Option(t.name, t.i));
+      });
+      x.sel.value = keep;
+    });
+  });
+  function syncGuide() { GUIDE_EL.style.display = current === 'scores' && curMode.scores !== 'tables' ? '' : 'none'; }   // the sports guide leads the first tab's News and Scores
+  var built = {}, box = document.getElementById('panes');
+  function show(tab) {
+    if (tab === 'allscores') ALLSC = true;
+    if (tab === 'network' || tab === 'allscores') tab = 'scores';   // ALL SCORES and old Network links land on the Network tab (scores on top)   // the Network now lives in the first tab (old ?tab=network links land there)
+    if (!PARTS[tab]) tab = 'scores';
+    if (PARTS[tab] === 'hub' && !built[tab]) { built[tab] = buildHub(tab); box.appendChild(built[tab]); }
+    if (!built[tab]) {
+      var pane = document.createElement('div'); pane.className = 'pane'; pane.id = 'pane-' + tab;
+      var parts = PARTS[tab].slice();
+      if (tab === 'scores' && PLAY) parts.sort(function (a, b) { return (b[0] === 'network.html') - (a[0] === 'network.html'); });   // a shared video: the player first
+      if (tab === 'scores' && DAYQ === 'calendar') parts.sort(function (a, b) { return (b[0] === 'upcoming.html') - (a[0] === 'upcoming.html'); });   // a shared calendar: Coming Up first
+      if (tab === 'scores' && GOFILE && !PLAY) parts.sort(function (a, b) { return (b[0] === GOFILE) - (a[0] === GOFILE); });   // a menu link: that section first
+      if (tab === 'stories' && STORY) parts.sort(function (a, b) { return (b[0] === 'local-news.html') - (a[0] === 'local-news.html'); });   // a shared team story: team news first
+      parts.forEach(function (w) {
+        var f = document.createElement('iframe');
+        f.src = REPO + w[0] + V + w[3] + ((tab === 'scores' || tab === 'spotlight') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' && w[0] !== 'scores-all.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (tab === 'athletes' && PROFILE ? '&p=' + PROFILE : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + (tab === 'stories' && STORY && w[0] === 'local-news.html' ? '&story=' + STORY + (TEAM ? '&tab=' + TEAM : '') : '') + (tab === 'stories' && POST && w[0] === 'home.html' ? '&post=' + POST : '') + (tab === 'standings' && HSQ ? '&hs=' + HSQ : '') + '&in=sports'; f.title = w[0].replace(/[_.].*$/, '');
+        var isFocal = DEEP && (DEEP === w[0] || (DEEP === 'play' && (w[0] === 'network.html' || w[0] === 'spotlight.html')));
+        if (isFocal) { f.classList.add('focal'); f.src += '&focus=1'; }
+        f.scrolling = 'no';
+        f.style.height = (phone ? w[2] : w[1]) + 'px';
+        f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true;
+        f.loading = 'eager';
+        pane.appendChild(f);
+      });
+      // a section with two parts (Stories: Powerplay's own stories / team news) shows one at a time
+      var subs = PARTS[tab].filter(function (w) { return w[4]; });
+      if (subs.length > 1) {
+        var frames = pane.querySelectorAll('iframe'), bar = document.createElement('div'); bar.className = 'subswitch';
+        var group = [], g = -1;
+        PARTS[tab].forEach(function (w) { if (w[4]) g++; group.push(Math.max(g, 0)); });
+        var pick = function (n) {
+          [].forEach.call(frames, function (f, i) { f.style.display = group[i] === n ? '' : 'none'; });
+          [].forEach.call(bar.children, function (b, i) { b.setAttribute('aria-pressed', String(i === n)); });
+        };
+        subs.forEach(function (w, n) {
+          var b = document.createElement('button'); b.type = 'button'; b.textContent = w[4];
+          b.onclick = function () { pick(n); }; bar.appendChild(b);
+        });
+        pane.insertBefore(bar, pane.firstChild); pick(tab === 'stories' && STORY ? 1 : 0);
+      }
+      box.appendChild(pane); built[tab] = pane;
+    }
+    Object.keys(built).forEach(function (k) { built[k].classList.toggle('on', k === tab); });
+    current = tab; syncGuide();   // the sports guide leads the first tab (News and Scores)
+    [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === tab)); });
+    try { history.replaceState(null, '', '?tab=' + (tab === 'scores' ? 'network' : tab) + ((tab === 'scores' || tab === 'spotlight') && PLAY ? '&play=' + PLAY : '') + (tab === 'athletes' && PROFILE ? '&profile=' + PROFILE : '') + (tab === 'stories' && STORY ? '&story=' + STORY : '') + (tab === 'stories' && POST ? '&post=' + POST : '')); } catch (e) {}
+  }
+  // each widget reports its height; its frame matches it exactly, so nothing scrolls inside the page
+  window.addEventListener('message', function (e) {
+    if (!e.data || e.data.pp !== 'height' || !(e.data.h > 30 || e.data.minute)) return;   // the Sports Minute player folds away (0) when there isn't one
+    [].forEach.call(document.querySelectorAll('.pane iframe, #teambar'), function (f) {
+      if (f.contentWindow === e.source) f.style.height = Math.min(e.data.h, 9000) + 'px';
+    });
+  });
+  // share button: shares whichever section is showing (its own link opens the page on that section)
+  var NAMES = { scores: 'the Local Hub', upcoming: 'Coming Up: local games', stories: 'What\u2019s New', spotlight: 'The Local Sports Spotlight', athletes: 'Athlete Profiles', network: 'the Powerplay Network',
+    spitfires: 'the Windsor Spitfires', hs: 'High School Huddle', saints: 'Saints Nation', lancers: 'Lancers Lounge', junior: 'Junior Hockey',
+    allscores: 'All Local Scores', standings: 'High School Standings', wavl: 'WAVL Volleyball', shout: 'Shout Outs', photos: 'Community Snaps' };
+  // the picture on the phone's share card for a section (more can be added the same way)
+  var PICS = { allscores: 'https://bbellacicco.github.io/powerplay-feed/logos/allscores-share.jpg', wavl: 'https://bbellacicco.github.io/powerplay-feed/logos/wavl-share.jpg' };
+  var current = 'scores', ALLSC = false;
+  if (window.PPShare) {
+    // a section without a name above still shares (as the Local Hub) instead of the button doing nothing
+    var sb = PPShare.button(function () { var n = NAMES[current] || 'the Local Hub'; return { title: n.replace(/^the /, 'The '), url: PPShare.link(current), image: PICS[current], text: 'Check out ' + n + ' on Powerplay Windsor' }; });
+    sb.classList.add('sharebtn'); document.getElementById('top').appendChild(sb);
+  }
+  [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.onclick = function () { show(b.getAttribute('data-tab')); }; });
+
+  // which switch to open: ?tab= when opened directly, or the hand-off from a "See all" link elsewhere (good for 2 minutes)
+  var start = new URLSearchParams(location.search).get('tab');
+  try { var h = JSON.parse(localStorage.getItem('pp-tab') || 'null'); localStorage.removeItem('pp-tab'); if (!start && h && Date.now() - h.t < 120000) start = h.tab; } catch (e) {}
+  show(PLAY ? (start === 'spotlight' ? 'spotlight' : 'network') : PROFILE ? 'athletes' : STORY ? 'stories' : (start || 'scores'));   // opens on Scores (the first switch)
+})();
+</script>
+
+</body>
+</html>

@@ -312,6 +312,7 @@
   var BAR = qs.get('view') === 'bar';                 // the slim bar at the top of the Local Hub
   var ONLY = (qs.get('only') || '').toLowerCase();     // ?only=hs|saints|lancers|junior: just that group's teams (its Local Hub section)
   var SOLO = qs.get('solo') === '1';                   // ?find=<team>&solo=1: that team's page on its own (the Spitfires section)
+  var MENU = qs.get('menu') === '1';                   // ?menu=1 (the new Local Hub): tell the hub this group's team list for its 'Pick a team' drop-down, and open a team when it asks
   if (ONLY) document.documentElement.classList.add('onlymode');
   if (SOLO) document.documentElement.classList.add('solomode');
   if (BAR) { document.documentElement.classList.add('barmode'); document.getElementById('dir').hidden = true; }
@@ -428,7 +429,23 @@
     var wl = (qs.get('league') || '').toLowerCase();   // ?league=lancers|saints|junior|hs: that league's list opens in the bar
     if (BAR && !want && !build.done && /^(lancers|saints|junior|hs)$/.test(wl)) { barPick = wl; drawDrop(); markBar(); }
     build.done = true;
+    if (MENU) { try { parent.postMessage({ pp: 'teams', list: menuList() }, '*'); } catch (e) {} }
   }
+
+  // the new Local Hub's 'Pick a team' drop-down: this group's teams (high school: every sport's page, then its schools)
+  function menuList() {
+    var out = [];
+    if (ONLY === 'hs') {
+      var sports = []; T.forEach(function (t) { if (t.sec === 'hs' && sports.indexOf(t.sport) < 0) sports.push(t.sport); }); sports.sort();
+      sports.forEach(function (sp) {
+        var all = BYID['hs-' + slug(sp)]; if (all) out.push({ i: all.id, name: sp + ' \u00b7 all schools', g: sp });
+        T.filter(function (t) { return t.sec === 'hs' && t.sport === sp; }).sort(function (a, b) { return a.school.localeCompare(b.school); })
+          .forEach(function (t) { out.push({ i: t.id, name: sp + ' \u00b7 ' + t.school, g: sp }); });
+      });
+    } else T.filter(function (t) { return t.sec === ONLY; }).forEach(function (t) { out.push({ i: t.id, name: t.name }); });
+    return out;
+  }
+  window.addEventListener('message', function (e) { if (MENU && e.data && e.data.pp === 'pickteam' && BYID[e.data.id]) openTeam(BYID[e.data.id], true); });
 
   // what's next for a team, in a few words
   // a high school sport's page has no side of its own: 'Kennedy 3, Walkerville 1' / 'Kennedy at Walkerville'
