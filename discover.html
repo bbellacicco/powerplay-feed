@@ -512,7 +512,8 @@ document.addEventListener('load', function (e) {
       var c = String(cats || '').split(/\s*,\s*/).filter(function (x) { return x && !/^(all posts|featured|powerplay today|uncategori[sz]ed)$/i.test(x); });
       return c.length > 0 && c.every(function (x) { return /charit|cheque|check presentation|fundrais|impact stor|volunteer/i.test(x); });
     }
-    var stories = (news && news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); }).sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+    // Lancers Lounge posts (student): their own strip only, never Around Windsor-Essex (Buddy, Dec. 30, 2026)
+    var stories = (news && news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats) && !s.student; }).sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
     // the story the fan is reading right now (Dec. 27, 2026): never shown back to them in these boxes or headlines.
     // Known from ?read=<post address> (set by the blog post page), or from the story they just tapped on the site
     if (READ) stories = stories.filter(function (s) { return postSlug(s.url) !== READ; });
