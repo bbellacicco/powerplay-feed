@@ -279,8 +279,8 @@
   @media (max-width: 700px) { .minute { margin: 18px 16px 6px; padding: 12px 14px 12px 12px; gap: 13px; } .minute h2 { font-size: 26px; } .minute .mplay { width: 68px; height: 68px; } .minute .mplay img { width: 48px; height: 48px; }
     .minute .mplay .mbadge { width: 27px; height: 27px; } .minute .mplay .mbadge svg { width: 13px; height: 13px; } .minute .msub { font-size: 11.5px; } }
   #rows > #row-spitfires { margin-top: 14px; }   /* Dec. 28, 2026: the ticker sits right under the Powerplay Weekly bar */
-  iframe.calticker { display: block; width: calc(100% - 80px); height: 44px; border: 0; margin: 0 40px 14px; border-radius: 6px; overflow: hidden; }
-  @media (max-width: 700px) { #rows > #row-spitfires { margin-top: 12px; } iframe.calticker { width: calc(100% - 32px); margin: 0 16px 12px; height: 32px; } }
+  iframe.calticker { display: block; width: calc(100% - 80px); height: 44px; border: 0; margin: 0 40px 28px; border-radius: 6px; overflow: hidden; }
+  @media (max-width: 700px) { #rows > #row-spitfires { margin-top: 12px; } iframe.calticker { width: calc(100% - 32px); margin: 0 16px 22px; height: 32px; } }
   .followband { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin: 6px 40px 22px; padding: 18px 22px;
     border-radius: 12px; background: linear-gradient(100deg, #132b57, #0f2247); border: 1px solid rgba(255,255,255,.1); }
   .followband h2 { margin: 0; font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif; font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
@@ -1397,7 +1397,7 @@ document.addEventListener('load', function (e) {
   function snapsName(sh) { return /^community snaps/i.test((sh && sh.title) || '') ? 'Community Snaps' : 'Game Day Snaps'; }
   function playShow(sh, at) {   // at: the element to open over (the top-story box); otherwise over the Game Day Snaps row
     var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('pic'); fr.classList.add('gal');
-    var f = document.createElement('iframe'); f.src = REPO + 'gallery.html?show=' + encodeURIComponent(sh.key); f.allow = 'fullscreen'; f.allowFullscreen = true; f.title = sh.title; fr.appendChild(f);
+    var f = document.createElement('iframe'); f.src = REPO + 'gallery.html?show=' + encodeURIComponent(sh.key) + '&in=home'; f.allow = 'fullscreen'; f.allowFullscreen = true; f.title = sh.title; fr.appendChild(f);
     document.getElementById('vtitle').textContent = sh.title;
     var ext = document.getElementById('vext'); ext.href = sh.url; ext.textContent = 'Open full page ↗'; ext.style.display = '';
     document.getElementById('vshare').style.display = 'none'; document.getElementById('vdesc').hidden = true; document.getElementById('vspon').hidden = true;

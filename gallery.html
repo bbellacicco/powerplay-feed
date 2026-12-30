@@ -255,7 +255,7 @@
   // Full screen: the real thing where the browser has it; on iPhones (and if it's refused) the photo fills the window right here
   function bigView() {
     var w = $('wrap');
-    if (w.classList.contains('fs')) { w.classList.remove('fs'); $('gx').hidden = !alone; PPZoomReset(); return; }
+    if (w.classList.contains('fs')) { w.classList.remove('fs'); $('gx').hidden = !alone && !onSite; PPZoomReset(); return; }
     if (document.fullscreenElement) { document.exitFullscreen(); return; }
     var fake = function () { w.classList.add('fs'); $('gx').hidden = false; };
     if (w.requestFullscreen && !/iPhone|iPod/i.test(navigator.userAgent)) w.requestFullscreen().catch(fake); else fake();
@@ -267,9 +267,13 @@
   // the close button: leaves full screen; on its own page, goes back to where the visitor came from (or Powerplay's homepage)
   var alone = window.top === window.self;
   if (alone) { $('gx').hidden = false; document.body.classList.add('alone'); }
+  // Dec. 30, 2026: on a page of the site (Game Day Snaps page, a shared link) there was no way out: the X takes the visitor to the homepage
+  var inHome = /[?&]in=home\b/.test(location.search), onSite = !alone && !inHome;
+  if (onSite) $('gx').hidden = false;
   $('gx').onclick = function () {
     if ($('wrap').classList.contains('fs')) { bigView(); return; }
     if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    if (onSite) { var a = document.createElement('a'); a.href = 'https://www.powerplaywindsor.com/'; a.target = '_top'; document.body.appendChild(a); a.click(); return; }
     if (window.opener) { try { window.close(); } catch (e) {} }
     if (history.length > 1) history.back();
     else location.href = 'https://www.powerplaywindsor.com/';
