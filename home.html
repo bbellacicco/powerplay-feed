@@ -302,8 +302,11 @@
   /* while there are only a few winners: the announcement sits beside the card (Dec. 30, 2026) */
   .awann { padding: 0; border: 0; background: none; cursor: pointer; flex: none; border-radius: 8px; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
   .awann img { display: block; height: 210px; width: auto; }
-  #row-aotw .ath { aspect-ratio: 4 / 5; }
-  @media (max-width: 700px) { #row-aotw .athcell { width: 100px; } #row-aotw .ath { width: 100px; } .awann img { height: 125px; } }
+  /* while the announcement graphic sits beside the card (fewer than three winners) the card is small to match it;
+     after that the winner cards are exactly the Athlete profiles size (168 x 224, 140 wide on phones) (Dec. 30, 2026) */
+  #row-aotw.ann .ath { aspect-ratio: 4 / 5; }
+  #row-aotw:not(.ann) .ath img { object-position: center; }
+  @media (max-width: 700px) { #row-aotw.ann .athcell { width: 100px; } #row-aotw.ann .ath { width: 100px; } .awann img { height: 125px; } }
   #row-athletes .row { display: grid; grid-template-rows: auto; grid-auto-flow: column; grid-auto-columns: 168px; }   /* Dec. 22, 2026: one row */
   .rarrow { position: absolute; top: 0; bottom: 6px; width: 40px; border: 0; background: linear-gradient(90deg, rgba(11,26,51,.9), rgba(11,26,51,0)); color: #fff; font-size: 30px; cursor: pointer; opacity: 0; transition: opacity .2s; z-index: 2; }
   .rarrow.r { right: 0; background: linear-gradient(270deg, rgba(11,26,51,.9), rgba(11,26,51,0)); }
@@ -829,7 +832,7 @@ document.addEventListener('load', function (e) {
           };
           var cell = el('div', 'athcell'); cell.appendChild(bt); row.appendChild(cell);
         });
-        if (ws.length < 3 && ws[0].teaser) {   // the announcement (its Facebook graphic) stays beside the card until a few winners fill the strip
+        if (ws.length < 3 && ws[0].teaser) { sec.classList.add('ann');   // the announcement (its Facebook graphic) stays beside the card until a few winners fill the strip
           var an = el('button', 'awann'); an.type = 'button'; an.setAttribute('aria-label', 'Read why ' + ws[0].name + ' is the Athlete of the Week');
           var ti = new Image(); ti.src = REPO + ws[0].teaser; ti.alt = ''; an.appendChild(ti);
           an.onclick = row.querySelector('.ath').onclick;
