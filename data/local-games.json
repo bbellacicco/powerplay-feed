@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:32:33-05:00",
+ "updated": "2026-12-30T15:51:43-05:00",
  "today": "2026-12-30",
  "range": [
   "2026-12-27",
@@ -120,12 +120,14 @@
    "home_away": "A",
    "opponent": "Laval Tournament",
    "location": "Québec City, QC",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "Score not posted yet",
-   "links": {}
+   "status": "final",
+   "our_score": 69,
+   "opp_score": 73,
+   "result": "L",
+   "note": "",
+   "links": {
+    "boxscore": "https://golancers.ca/schedule.aspx?schedule=229"
+   }
   },
   {
    "id": "lancers-6131",
@@ -2360,6 +2362,19 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "Lightning suspending Kucherov after interaction with head coach Cooper",
+   "summary": "The Lightning are suspending Nikita Kucherov after an apparently heated interaction with head coach Jon Cooper in Tuesday’s shootout loss to the Nashville Predators, Sportsnet’s Elliotte Friedman reported Wednesday.",
+   "published": "2026-12-30T15:47-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-1-10.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/lightning-suspending-kucherov-after-interaction-with-head-coach-cooper/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "First impressions: For a night, Maple Leafs looked like what we expected this year",
    "summary": "Under interim coach Gerard Gallant, the Maple Leafs showed an effort against the Ducks that we haven’t seen from them in a while. So, what are we to make of it all? Justin Bourne has some thoughts.",
    "published": "2026-12-30T13:52-05:00",
@@ -2384,19 +2399,6 @@
    "sn_team_count": 5,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/bold-nba-predictions-all-in-moves-falter-and-flourish-new-draft-format-flops/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Q and A: Canucks GM Ryan Johnson looking beyond losses to measure progress",
-   "summary": "With just eight wins at the midway point, the first full season of the Canucks’ rebuild has been more challenging than anyone imagined. Vancouver GM Ryan Johnson spoke with Iain MacIntyre about how the team got to this p",
-   "published": "2026-12-29T19:13-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/Ryan-Johnson.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/q-and-a-canucks-gm-ryan-johnson-looking-beyond-losses-to-measure-progress/",
    "source": "Sportsnet"
   },
   {
@@ -2517,16 +2519,29 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nba",
-   "headline": "Warriors looking to extend Curry’s last dance with Davis-Green swap",
-   "summary": "Sports rarely allow for proper last dances, but the Warriors are seeking one for Stephen Curry all the same. Michael Grange breaks down Golden State’s blockbuster trade for Anthony Davis in exchange for Draymond Green.",
-   "published": "2026-12-29T18:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Anthony-Davis-Wizards.jpg",
+   "league": "nhl",
+   "headline": "Q and A: Canucks GM Ryan Johnson looking beyond losses to measure progress",
+   "summary": "With just eight wins at the midway point, the first full season of the Canucks’ rebuild has been more challenging than anyone imagined. Vancouver GM Ryan Johnson spoke with Iain MacIntyre about how the team got to this p",
+   "published": "2026-12-29T19:13-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/06/Ryan-Johnson.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/warriors-looking-to-extend-currys-last-dance-with-davis-green-swap/",
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/q-and-a-canucks-gm-ryan-johnson-looking-beyond-losses-to-measure-progress/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Islanders’ Sorokin to return vs. Capitals following three-game absence",
+   "summary": "Looking to inch one step closer to passing the ice-cold New Jersey Devils in the Metropolitan Division, the New York Islanders are set to regain their No. 1 option in net.",
+   "published": "2026-12-30T15:35-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-3-13.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/islanders-sorokin-to-return-vs-capitals-following-three-game-absence/",
    "source": "Sportsnet"
   },
   {
@@ -2675,6 +2690,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Warriors looking to extend Curry’s last dance with Davis-Green swap",
+   "summary": "Sports rarely allow for proper last dances, but the Warriors are seeking one for Stephen Curry all the same. Michael Grange breaks down Golden State’s blockbuster trade for Anthony Davis in exchange for Draymond Green.",
+   "published": "2026-12-29T18:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Anthony-Davis-Wizards.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/warriors-looking-to-extend-currys-last-dance-with-davis-green-swap/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Santos goalkeeper Diogenes Vinicius found dead after boating accident",
    "summary": "Santos goalkeeper Diógenes Vinicius is missing following a boating accident that killed three other people, the Brazilian club said in a statement.",
@@ -2742,21 +2770,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Top Red Wings prospect Michael Hage exits Spengler Cup game with injury",
-   "summary": "",
-   "published": "2026-12-29T18:06-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/09/Michael-Hage-Michigan.jpg",
-   "video": false,
-   "teams": [
-    "Detroit Red Wings"
-   ],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/top-red-wings-prospect-michael-hage-exits-spengler-cup-game-with-injury/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Raptors’ Immanuel Quickley, Nate Bittle questionable vs. Wizards",
    "summary": "The Toronto Raptors’ injury list continues to grow.",
@@ -2782,19 +2795,6 @@
    "sn_team_count": 2,
    "sport": "",
    "url": "https://www.sportsnet.ca/nhl/article/sharks-dellandrea-gets-match-penalty-for-hit-to-head-of-flames-castagna/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Canadiens’ Guhle returns to practice as Xhekaj, Engstrom recalled from AHL",
-   "summary": "Forward Florian Xhekaj and defenceman Adam Engstrom have been recalled from the AHL’s Laval Rocket, the Canadiens announced Tuesday.",
-   "published": "2026-12-29T10:21-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Florian-Xhekaj.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/canadiens-guhle-returns-to-practice-as-xhekaj-engstrom-recalled-from-ahl/",
    "source": "Sportsnet"
   },
   {
@@ -3934,7 +3934,7 @@
       "l": 7,
       "otl": 3,
       "pts": 55,
-      "gf": 178,
+      "gf": 180,
       "ga": 122,
       "strk": "W5"
      },
@@ -3983,7 +3983,7 @@
       "otl": 5,
       "pts": 43,
       "gf": 131,
-      "ga": 103,
+      "ga": 105,
       "strk": "W1"
      },
      {
