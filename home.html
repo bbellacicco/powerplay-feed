@@ -1190,20 +1190,21 @@ document.addEventListener('load', function (e) {
     }
     // Dec. 30, 2026 (computers): the big box's write-up sits under its picture, so the Headlines column holds six:
     // three local (newest first from the last two days) and three national
-    if (window.innerWidth > 700) {
+    {   // phones: two and two (Dec. 30, 2026)
+      var HN = window.innerWidth > 700 ? 3 : 2;
       var isLoc = function (o) { return o.local || o.hl; };
       var L = out.filter(isLoc), N = out.filter(function (o) { return !isLoc(o); });
       stories.filter(function (s) { return !s.archive && !isVid(s) && !/sports minute/i.test(s.headline) && !isUsed(used, s.url, s.headline) &&
         !out.some(function (o) { return o.url === s.url; }) && Date.now() - new Date(s.published).getTime() < 2 * 86400e3; })
-        .slice(0, Math.max(0, 3 - L.length)).forEach(function (s) {
+        .slice(0, Math.max(0, HN - L.length)).forEach(function (s) {
           var lt = s.team === 'powerplay' ? [storyCat(s, 'Local'), 'Powerplay', '#e8b021'] : (LOCAL_TAG[s.team] || ['Local', s.club || '', '#e8b021']);
           L.push({ url: s.url, headline: s.headline, tag: lt[0] + (lt[1] ? ' \u00b7 ' + lt[1] : ''), col: lt[2], local: true, logo: headLogo(s.team, s.club), abbr: lt[1] || lt[0], published: s.published, story: s.post ? s : null });
         });
-      for (var k2 = 0; N.length < 3 && k2 < bigPool.length; k2++) {
+      for (var k2 = 0; N.length < HN && k2 < bigPool.length; k2++) {
         var x2 = bigPool[(turn + k2) % bigPool.length];
         if (!out.concat(N).some(function (o) { return o.url === x2.url; })) N.push(proItem(x2, fanTeam(x2)));
       }
-      out = L.slice(0, 3).concat(N.slice(0, 3));
+      out = L.slice(0, HN).concat(N.slice(0, HN));
     }
     return out;
   }
