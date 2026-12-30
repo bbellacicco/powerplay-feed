@@ -523,16 +523,16 @@
   .vplayer:has(#vframe.brief) .cap { flex-wrap: wrap; }   /* a brief's headline is its whole picture: show all of it */
   .vplayer:has(#vframe.brief) .cap .t { flex: 1 1 100%; white-space: normal; overflow: visible; font-size: 17px; line-height: 1.25; }   /* a brief has no picture to close over: its Close button is enough */   /* a brief has no picture: the headline and its words only */
   /* Dec. 30, 2026: the team bar (Local Hub teams) under the search: one tap to a team's page */
-  .tbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; padding: 14px 40px 4px; }
-  .tbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 12px 6px 10px; text-decoration: none; color: #f2f5fb; background: #0f2148; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; box-shadow: inset 0 -3px 0 var(--c, #e8b021); transition: background .15s, border-color .15s; }
+  .tbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; padding: 12px 40px 2px; }
+  .tbar a { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 10px; padding: 7px 8px 6px; text-decoration: none; color: #f2f5fb; background: #0f2148; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; box-shadow: inset 0 -3px 0 var(--c, #e8b021); transition: background .15s, border-color .15s; }
   .tbar a:hover { background: #14295a; border-color: rgba(255,255,255,.35); }
-  .tbar .tl { display: flex; align-items: center; justify-content: center; height: 40px; }
-  .tbar .tl img { height: 40px; width: 40px; object-fit: contain; }
-  .tbar .tl.cl img { height: 32px; width: 32px; margin-left: -9px; background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; border: 2px solid #0f2148; }
+  .tbar .tl { display: flex; align-items: center; justify-content: center; height: 28px; flex: none; }
+  .tbar .tl img { height: 28px; width: 28px; object-fit: contain; }
+  .tbar .tl.cl img { height: 24px; width: 24px; margin-left: -8px; background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; border: 2px solid #0f2148; }
   .tbar .tl.cl img:first-child { margin-left: 0; }
-  .tbar b { font-size: 14px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+  .tbar b { font-size: 13.5px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
   html.stripview .tbar, html.hubview .tbar, html.insports .tbar { display: none; }
-  @media (max-width: 700px) { .tbar { gap: 5px; padding: 10px 12px 2px; } .tbar a { padding: 9px 2px 8px; gap: 6px; border-radius: 8px; } .tbar .tl, .tbar .tl img { height: 30px; } .tbar .tl img { width: 30px; } .tbar .tl.cl img { height: 22px; width: 22px; margin-left: -7px; padding: 2px; } .tbar b { font-size: 11px; letter-spacing: 0; } }
+  @media (max-width: 700px) { .tbar { gap: 4px; padding: 8px 10px 0; } .tbar a { flex-direction: column; padding: 6px 2px 5px; gap: 3px; border-radius: 8px; } .tbar .tl, .tbar .tl img { height: 22px; } .tbar .tl img { width: 22px; } .tbar .tl.cl img { height: 17px; width: 17px; margin-left: -5px; padding: 1px; } .tbar b { font-size: 10.5px; letter-spacing: 0; } }
 </style>
 <script>try{if(window.top!==window.self)document.documentElement.className+=' inwix';}catch(e){document.documentElement.className+=' inwix';}
 /* Powerplay Weekly signup bar: SUBBAR_ON = true shows it on the homepage; ?subbar=1 previews it while it's off */
@@ -749,8 +749,12 @@ document.addEventListener('load', function (e) {
     lancers: 'Windsor Lancers: everything the Lancers post', lounge: 'Lancers Lounge: stories and videos by UWindsor students', saints: 'Saints Nation: everything St. Clair Saints', hs: 'High School Huddle: Windsor-Essex high school sports', junior: 'Junior Hockey: the Spitfires and our junior teams',
     shout: 'Shout Outs: Windsor-Essex people who deserve one', pro: 'National scores', prohead: 'National headlines', athletes: 'Athlete profiles', photos: 'Community Snaps: Windsor-Essex sports and community in pictures' };
   var rowEl = {};
+  // Dec. 30, 2026: on the landing page the Lancers strip also carries the Saints and junior hockey (their own strips are hidden); a strip view (?view=strip) is unchanged
+  var MERGED = !/[?&]view=(strip|hub)\b/.test(location.search) && !/[?&]in=sports\b/.test(location.search);
   ROWS.forEach(function (r) {
     var sec = el('section'); sec.id = 'row-' + r.key;
+    if (MERGED && (r.key === 'saints' || r.key === 'junior')) sec.style.display = 'none';
+    if (MERGED && r.key === 'lancers') r = Object.assign({}, r, { title: 'Lancers, Saints & Jr. Hockey', gold: 'Jr. Hockey', by2: ['The D\u2019Amore Group', 'logos/damore-group.png'] });
     if (r.key === 'spitfires') {   // Dec. 28, 2026: the Community Calendar ticker sits on top of the Windsor Spitfires strip
       var tk = el('iframe', 'calticker'); tk.src = REPO + 'cal-ticker.html'; tk.title = 'Community Calendar'; tk.setAttribute('scrolling', 'no'); tk.loading = 'lazy'; sec.appendChild(tk);
     }
@@ -765,6 +769,7 @@ document.addEventListener('load', function (e) {
     if (r.by) {
       var by = el('span', 'by'), chip = el('span', 'chip' + (r.by[2] === 'dark' ? ' dark' : '')); /* 'dark': a logo made for a dark background (white lettering) */ var im = new Image(); im.src = r.by[1]; im.alt = r.by[0]; im.onerror = function () { chip.remove(); };
       chip.appendChild(im); by.appendChild(document.createTextNode(r.byLabel || 'Presented by ')); by.appendChild(chip); by.appendChild(el('b', null, r.by[0]));
+      if (r.by2) { var chip2 = el('span', 'chip'), im2 = new Image(); im2.src = r.by2[1]; im2.alt = r.by2[0]; im2.onerror = function () { chip2.remove(); }; chip2.appendChild(im2); by.appendChild(document.createTextNode(' \u00b7 ')); by.appendChild(chip2); by.appendChild(el('b', null, r.by2[0])); }
       left.appendChild(by);
     } else if (r.key !== 'follow') {   // Dec. 26, 2026: a strip with no sponsor yet says so, and asks
       var ob = el('a', 'by openby'); ob.href = 'mailto:powerplaysportsvideo@gmail.com?subject=' + encodeURIComponent('Sponsoring ' + r.title + ' on Powerplay Windsor'); ob.target = '_top';
@@ -1246,9 +1251,7 @@ document.addEventListener('load', function (e) {
         hb.appendChild(a);
       });
       side.appendChild(hb);
-      // Dec. 23, 2026: a little score strip under Headlines: one local score, one national score, and a sub line: all local scores / all national scores
-      var ms = document.createElement('iframe'); ms.className = 'miniscores'; ms.title = 'Scores'; ms.scrolling = 'no'; ms.loading = 'lazy';
-      ms.src = 'https://bbellacicco.github.io/powerplay-feed/scores-static.html?mini=1&v=' + Math.floor(Date.now() / 6e5); side.appendChild(ms);
+      // Dec. 30, 2026: no score strip under Headlines (every score is on the Scores page and the scores bar at the top)
     }
     box.appendChild(side);
   }
@@ -1842,6 +1845,7 @@ document.addEventListener('load', function (e) {
       // Dec. 27, 2026 rule: never the same post in two strips. Its own team's strip wins; otherwise the first strip it fits, in page order
       var keyOf = function (x) { return isVid(x) || x.video ? vidId(x.url) : x.url; }, claimed = {}, lists = {};
       spItems.forEach(function (x) { claimed[keyOf(x)] = 'spitfires'; });
+      var mergedObjs = [];
       [['lancers', 'Lancers', THEME.lancers, 'Lancers stories are on the way.'],
        ['lounge', 'Lancers', THEME.lancers, 'Student stories and videos are on the way.'],
        ['shout', 'Shout Out', /(?!)/, 'Shout-outs are on the way.'],
@@ -1887,11 +1891,17 @@ document.addEventListener('load', function (e) {
           c.onclick = function (e) { e.preventDefault(); playShow(sh, c.closest('section')); };
           return { t: new Date(sh.posted || sh.date + 'T12:00:00').getTime(), node: c };
         });
-        var cards = list.map(function (x) {
+        var objs = list.map(function (x) {
           var v = isVid(x) || x.video;
           return { t: new Date(x.published).getTime(), node: storyCard(x, v ? { play: true, tag: 'Video', sub: (x.student ? x.club : (x.source || 'Video')) + ' \u00b7 ' + ago(x.published), tile: x.team === 'spitfires' ? 'Spitfires' : 'Powerplay' }
             : { tag: t[0] === 'shout' ? 'Shout Out' : x.team === 'powerplay' ? 'Powerplay' : x.team === 'junior' ? (x.club || t[1]).replace(/^(Windsor|St\. Clair)\s+/, '') : (TEAM[x.team] || t[1]), sub: (x.team === 'powerplay' ? 'Powerplay Windsor' : x.team === 'junior' ? (x.club || TEAM.junior) : (TEAM[x.team] || t[1]) + (x.sport ? ' \u00b7 ' + x.sport : '')) + ' \u00b7 ' + ago(x.published), tile: t[1] }) };
-        }).concat(snapsT).sort(function (a, b) { return b.t - a.t; }).map(function (x) { return x.node; });
+        }).concat(snapsT).sort(function (a, b) { return b.t - a.t; });
+        var cards = objs.map(function (x) { return x.node; });
+        if (MERGED && /^(lancers|saints|junior)$/.test(t[0])) {   // Dec. 30, 2026: the landing page shows Lancers, Saints and Junior hockey as one strip, newest first
+          mergedObjs = mergedObjs.concat(objs);
+          if (t[0] === 'junior') fill('lancers', mergedObjs.sort(function (a, b) { return b.t - a.t; }).slice(0, 30).map(function (x) { return x.node; }), 'Lancers, Saints and junior hockey stories are on the way.');
+          return;
+        }
         fill(t[0], cards, t[3]);   // no score cards here: scores have their own rows and the sports guide
         if (t[0] === 'shout') { var rs = document.getElementById('row-shout'); if (rs) rs.style.display = cards.length ? '' : 'none'; }   // hidden until the first shout-out
       });
