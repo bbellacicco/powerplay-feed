@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:53:17-05:00",
+ "updated": "2026-12-30T01:02:24-05:00",
  "today": "2026-12-30",
  "range": [
   "2026-12-27",
@@ -1313,21 +1313,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-29T22:00:00-05:00",
-   "status": "live",
-   "home": "Vegas Vanguards",
-   "away": "New York Sirens",
-   "home_abbr": "VGS",
-   "away_abbr": "NY",
-   "our_score": 2,
-   "opp_score": 4,
-   "location": "T-Mobile Arena | Las Vegas",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/400"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-29T19:00:00-05:00",
    "status": "final",
    "home": "Montréal Victoire",
@@ -1340,6 +1325,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/399"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-29T22:00:00-05:00",
+   "status": "final",
+   "home": "Vegas Vanguards",
+   "away": "New York Sirens",
+   "home_abbr": "VGS",
+   "away_abbr": "NY",
+   "our_score": 2,
+   "opp_score": 4,
+   "location": "T-Mobile Arena | Las Vegas",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/400"
   },
   {
    "league": "pwhl",
@@ -4580,14 +4580,14 @@
      {
       "name": "New York Sirens",
       "abbr": "NY",
-      "gp": 5,
+      "gp": 6,
       "w": 2,
-      "l": 3,
+      "l": 4,
       "otl": 0,
       "pts": 6,
       "gf": 12,
       "ga": 15,
-      "strk": "2L"
+      "strk": "3L"
      }
     ]
    },
@@ -4631,6 +4631,18 @@
       "strk": "1W"
      },
      {
+      "name": "Vegas Vanguards",
+      "abbr": "VGS",
+      "gp": 6,
+      "w": 4,
+      "l": 2,
+      "otl": 0,
+      "pts": 10,
+      "gf": 14,
+      "ga": 14,
+      "strk": "2W"
+     },
+     {
       "name": "San Jose Sea Lions",
       "abbr": "SJ",
       "gp": 7,
@@ -4641,18 +4653,6 @@
       "gf": 14,
       "ga": 22,
       "strk": "2W"
-     },
-     {
-      "name": "Vegas Vanguards",
-      "abbr": "VGS",
-      "gp": 5,
-      "w": 3,
-      "l": 2,
-      "otl": 0,
-      "pts": 7,
-      "gf": 14,
-      "ga": 14,
-      "strk": "1W"
      },
      {
       "name": "Vancouver Goldeneyes",
