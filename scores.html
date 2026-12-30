@@ -7,16 +7,16 @@
 <title>Local Hub | Powerplay Windsor</title>
 <script src="share.js?v=4"></script>
 <!--
-  The Local Hub (Wix page "Local Scores", address /scores-standings), with a switch at the top:
-    Scores     the Local Scoreboard (games, standings)
-    Coming Up  every local game on one day (today, or a day picked)
-    Stories    every Powerplay blog story (top stories, team rows, search back to 2019), plus team news
-    Spotlight  The Local Sports Spotlight
-    Athletes   Athlete Profiles
-    Network    the Powerplay Network videos
-  ?tab=stories|scores|upcoming|network|spotlight|athletes   open on that switch (default: stories)
+  The Local Hub, rebuilt like the National Hub (sports.html). Embed it on the Wix "Local Scores" page the same way as scores.html.
+  A tab for each section, and inside the first tab and every team tab the same bar as the National Hub:
+        News  |  Scores  |  Standings & Stats      (and a "Pick a team" drop-down on the team tabs with more than one team)
+    Local Hub  the whole local picture: News = the Sports Minute, the Powerplay Network videos, every story;
+               Scores = all local scores and Coming Up; Standings & Stats = every local league
+    Spitfires  High School  Saints  Lancers  Jr. Hockey   each: News (its strip and ad), Scores (its games), Standings & Stats, pick a team
+    Athletes  Spotlight  WAVL   as before
+  ?tab=network|spitfires|hs|saints|lancers|junior|athletes|spotlight|wavl   open on that tab
+  ?m=news|scores|standings   which part of the tab opens (default: News); ?team=... and the other old links work as before
   Each widget sizes itself to fit (nothing scrolls inside the page, which traps the finger on iPhones).
-  Embed on the Wix "Local Scores" page, full width: about 1,900px tall on desktop, 2,150px on mobile.
 -->
 <style>
   :root { --bg: #0b1a33; --line: #1e3a6e; --text: #f2f5fb; --muted: #9fb0cf; --accent: #e8b021; }
@@ -76,6 +76,14 @@
   html.ppfocus #guide *, html.ppfocus #top *, html.ppfocus #teambar:not(.focal), html.ppfocus .pane > :not(.focal) { pointer-events: none; }
   #guide, #top, #teambar, .pane > * { transition: filter .3s; }
   body > * { transition: filter .3s; }
+  /* the National Hub's bar: News | Scores | Standings & Stats, and a team drop-down */
+  .lgbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; box-sizing: border-box; width: calc(100% - 80px); max-width: 1120px; margin: 14px auto 12px; }   /* lines up with the widgets' own 40px edges */
+  .lgbar button { font: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #cfd8ea; background: #13264d; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 8px 15px; cursor: pointer; }
+  .lgbar button[aria-pressed="true"] { background: #fff; color: #0b1a33; border-color: #fff; }
+  .lgsel { margin-left: auto; min-width: 200px; font: inherit; font-size: 14px; font-weight: 700; color: #f2f5fb; background: #13264d; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 8px 10px; }
+  .lgbox { box-sizing: border-box; width: calc(100% - 80px); max-width: 1120px; margin: 0 auto 16px; }
+  @media (max-width: 700px) { .lgbox { width: calc(100% - 24px); } }
+  @media (max-width: 700px) { .lgbar { width: calc(100% - 24px); margin: 12px auto 10px; } .lgsel { margin-left: 0; flex: 1 1 100%; } }
 </style>
 </head>
 <body>
@@ -131,22 +139,15 @@
   var REPO = 'https://bbellacicco.github.io/powerplay-feed/';
   var V = '?v=' + Math.floor(Date.now() / 600e3);   // a fresh copy of each widget every 10 minutes, so a publish shows up quickly
   var phone = window.innerWidth < 700;
+  var GUIDE_EL = document.getElementById('guide');   // kept here: the first tab moves it under its bar
   // each part: the widgets in it and their heights (desktop, phone)
   var HUB = encodeURIComponent('https://www.powerplaywindsor.com/scores-standings');
   // Dec. 26, 2026: a strip ad (strip-ad.html, data/ads.json "strips") under Coming Up and on top of each team section's strip
   var PARTS = {
-    // Network (the first tab, was "All"; Dec. 2026): the score bar and guide header, Coming Up, then the video channel and Every story
-    scores:    [['scores-all.html', 1500, 2200, ''], ['upcoming.html', 900, 1100, ''], ['strip-ad.html', 110, 100, '&slot=hub'], ['minute.html', 150, 210, '&edge=1'], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],   // all scores first (ALL SCORES lands here)   // All: the score bar and guide header, then Coming Up (any of the next seven days, events on top)   // Scores: the sports guide (today's games, latest scores, coming up) right under the tabs; each team's page has its own scores, standings and stats
-    // a part with no name of its own goes with the named part above it (Powerplay stories = What's Going On + Every story)
+    // the Local Hub's first tab and the five team tabs are built by buildHub() (News | Scores | Standings & Stats), see HUB below
+    scores: 'hub', spitfires: 'hub', hs: 'hub', saints: 'hub', lancers: 'hub', junior: 'hub',
     // Stories (no button since Dec. 2026; shared story and quick-post links still open here): two strips stacked, Powerplay's (with its top story) and team news, then every Powerplay story
     stories:   [['home.html', 1000, 1350, '&view=hub'], ['local-news.html', 470, 570, '&other=none&lock=1'], ['news.html', 900, 1300, '&every=1']],
-    // each team section: its teams up top (tap one for its page: schedule, standings, stats, news), the group's
-    // results and games coming up under them, then the homepage strip
-    spitfires: [['teams.html', 1300, 1700, '&find=spitfires&solo=1'], ['strip-ad.html', 110, 100, '&slot=spitfires'], ['home.html', 430, 430, '&view=strip&strip=spitfires']],
-    hs:        [['teams.html', 900, 1300, '&only=hs'], ['strip-ad.html', 110, 100, '&slot=hs'], ['home.html', 430, 430, '&view=strip&strip=hs']],
-    saints:    [['teams.html', 900, 1300, '&only=saints'], ['strip-ad.html', 110, 100, '&slot=saints'], ['home.html', 430, 430, '&view=strip&strip=saints']],
-    lancers:   [['teams.html', 900, 1300, '&only=lancers'], ['strip-ad.html', 110, 100, '&slot=lancers'], ['home.html', 430, 430, '&view=strip&strip=lancers'], ['home.html', 430, 430, '&view=strip&strip=lounge']],
-    junior:    [['teams.html', 900, 1300, '&only=junior'], ['strip-ad.html', 110, 100, '&slot=junior'], ['home.html', 430, 430, '&view=strip&strip=junior']],
     // WAVL (Windsor Adult Volleyball League): its gym schedule and tier standings
     wavl:      [['local-games_3_3.html', 1100, 1500, '&team=wavl&other=none']],   // local-games.html goes up under this name
     // High school standings (no tab of its own): ?tab=standings&hs=ghockey opens that sport (a link in a story)
@@ -211,14 +212,137 @@
     });
   }
   fitTabs(); window.addEventListener('resize', fitTabs); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTabs);
+  var GUIDE_Q = []; function whenGuide(fn) { if (window.PPGuide) fn(); else GUIDE_Q.push(fn); }   // the League layouts need guide.js, which loads after the page
   var gs = document.createElement('script'); gs.src = REPO + 'guide.js?v=' + Math.floor(Date.now() / 6e5);
-  gs.onload = function () { if (window.PPGuide) PPGuide.render(document.getElementById('guide'), { target: '_top', pro: false, ticker: false, cols: false,
-    kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab
+  gs.onload = function () { if (window.PPGuide) PPGuide.render(GUIDE_EL, { target: '_top', pro: false, ticker: false, cols: false,
+    kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); GUIDE_Q.splice(0).forEach(function (fn) { fn(); }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab
   document.body.appendChild(gs);
+
+  // ---- the National Hub's way of working, for the Local Hub: each of these tabs has News | Scores | Standings & Stats (and a team drop-down)
+  // each part: the widgets in it and their heights (desktop, phone); a team tab's  team  is its scoreboard key,  stand  its standings leagues, only  its group in the team list
+  var HUB = {
+    scores:    { group: 'all',
+                 news:   [['minute.html', 150, 210, '&edge=1']],
+                 scores: [['upcoming.html', 900, 1100, ''], ['strip-ad.html', 110, 100, '&slot=hub']],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&other=none&bare=ss']] },
+    spitfires: { group: 'spitfires',
+                 news:   [['strip-ad.html', 110, 100, '&slot=spitfires']],
+                 scores: [],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=ohl&lg=ohl&st=spitfires&other=none&bare=ss']] },
+    hs:        { only: 'hs',
+                 group: 'highschool',
+                 news:   [['strip-ad.html', 110, 100, '&slot=hs']],
+                 scores: [],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=hs&lg=hs&st=highschool&other=none&bare=ss']] },
+    saints:    { only: 'saints',
+                 group: 'saints',
+                 news:   [['strip-ad.html', 110, 100, '&slot=saints']],
+                 scores: [],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=saints&lg=saints&st=saints&other=none&bare=ss']] },
+    lancers:   { only: 'lancers',
+                 group: 'lancers',
+                 news:   [['strip-ad.html', 110, 100, '&slot=lancers']],
+                 scores: [],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=lancers&lg=lancers&st=lancers&other=none&bare=ss']] },
+    junior:    { only: 'junior',
+                 group: 'junior',
+                 news:   [['strip-ad.html', 110, 100, '&slot=junior']],
+                 scores: [],
+                 tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=ojhl&lg=ojhl,gohl,pjhl&st=junior&other=none&bare=ss']] }
+  };
+  var QP = new URLSearchParams(location.search);
+  var curMode = {}, TEAMFRAMES = [];
+  // which part opens first: ?m=news|scores|standings, or what an old link asked for (a shared calendar, a menu link to scores, ALL SCORES)
+  function startMode(tab) {
+    var m = ({ news: 'news', scores: 'scores', standings: 'tables', tables: 'tables' })[(QP.get('m') || '').toLowerCase()];
+    if (m) return m;
+    if (tab !== 'scores') return 'news';
+    if (PLAY) return 'news';
+    if (DAYQ === 'calendar' || ALLSC) return 'scores';
+    if (GO) return /^(coming|upcoming|scores)$/.test(GO) ? 'scores' : 'news';
+    return 'news';
+  }
+  function buildHub(tab) {
+    var cfg = HUB[tab], pane = document.createElement('div'); pane.className = 'pane'; pane.id = 'pane-' + tab;
+    var bar = document.createElement('div'); bar.className = 'lgbar'; pane.appendChild(bar);
+    var btn = {}, frames = {}, sel = null, teamF = null;
+    if (tab === 'scores') pane.appendChild(GUIDE_EL);   // like the National Hub's All tab: the bar, then the guide
+    [['news', 'News'], ['scores', 'Scores'], ['tables', 'Standings & Stats']].forEach(function (n) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = n[1]; b.onclick = function () { setMode(n[0]); };
+      btn[n[0]] = b; bar.appendChild(b);
+    });
+    // the National Hub's layout (scores bar, big story and headlines, top stories, videos; or every game day by day), drawn right in the page
+    var lbox = document.createElement('div'); lbox.className = 'lgbox';
+    pane.appendChild(lbox);
+    whenGuide(function () { PPGuide.render(lbox, { mode: 'local', group: cfg.group, target: '_top' }); });
+    function mk(w, m) {
+      var f = document.createElement('iframe');
+      var src = REPO + w[0] + V + w[3] + ((tab === 'scores') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' && w[0] !== 'scores-all.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + '&in=sports';
+      var isFocal = DEEP && (DEEP === w[0] || (DEEP === 'play' && w[0] === 'network.html'));
+      if (isFocal) { f.classList.add('focal'); src += '&focus=1'; }
+      f.src = src; f.title = w[0].replace(/[_.].*$/, ''); f.scrolling = 'no';
+      f.style.height = (phone ? w[2] : w[1]) + 'px';
+      f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; f.loading = 'eager';
+      if (m === 'news') pane.insertBefore(f, lbox); else pane.appendChild(f);   // News: the ad / Sports Minute above the layout; Scores: Coming Up below it
+      return f;
+    }
+    function open(m) {   // build a part the first time it is opened
+      if (frames[m]) return;
+      var parts = cfg[m].slice();
+      if (tab === 'scores' && PLAY) parts.sort(function (a, b) { return (b[0] === 'network.html') - (a[0] === 'network.html'); });   // a shared video: the player first
+      if (tab === 'scores' && DAYQ === 'calendar') parts.sort(function (a, b) { return (b[0] === 'upcoming.html') - (a[0] === 'upcoming.html'); });   // a shared calendar: Coming Up first
+      if (tab === 'scores' && GOFILE && !PLAY) parts.sort(function (a, b) { return (b[0] === GOFILE) - (a[0] === GOFILE); });   // a menu link: that section first
+      frames[m] = parts.map(function (w) { return mk(w, m); });
+    }
+    function setMode(m) {
+      curMode[tab] = m;
+      if (m !== 'team') open(m);
+      ['news', 'scores', 'tables'].forEach(function (k) {
+        (frames[k] || []).forEach(function (f) { f.style.display = k === m ? '' : 'none'; });
+        btn[k].setAttribute('aria-pressed', String(k === m));
+      });
+      lbox.style.display = m === 'news' || m === 'scores' ? '' : 'none'; lbox.classList.toggle('showscores', m === 'scores');
+      if (teamF) teamF.style.display = m === 'team' ? '' : 'none';
+      if (sel && m !== 'team') sel.value = '';
+      syncGuide();
+    }
+    if (cfg.only) {
+      sel = document.createElement('select'); sel.className = 'lgsel'; sel.setAttribute('aria-label', 'Pick a team');
+      sel.appendChild(new Option('Pick a team\u2026', '')); bar.appendChild(sel);
+      // the team list comes from the team widget (hidden until a team is picked, then it shows that team's page)
+      teamF = document.createElement('iframe'); teamF.title = 'teams'; teamF.scrolling = 'no'; teamF.style.display = 'none'; teamF.style.height = (phone ? 1300 : 1100) + 'px';
+      teamF.src = REPO + 'teams.html' + V + '&only=' + cfg.only + '&solo=1&menu=1&in=sports'; teamF.loading = 'eager'; pane.appendChild(teamF);
+      TEAMFRAMES.push({ f: teamF, sel: sel, mode: setMode, tab: tab });
+      sel.onchange = function () {
+        if (!sel.value) { setMode('news'); return; }
+        try { teamF.contentWindow.postMessage({ pp: 'pickteam', id: sel.value }, '*'); } catch (e) {}
+        setMode('team');
+      };
+    }
+    setMode(startMode(tab));
+    return pane;
+  }
+  // the team widget's list fills the drop-down (high school: a group for each sport)
+  window.addEventListener('message', function (e) {
+    if (!e.data || e.data.pp !== 'teams' || !e.data.list) return;
+    TEAMFRAMES.forEach(function (x) {
+      if (x.f.contentWindow !== e.source) return;
+      var keep = x.sel.value; while (x.sel.options.length > 1) x.sel.remove(1);
+      var grp = null, gname = null;
+      e.data.list.forEach(function (t) {
+        if (t.g !== gname) { gname = t.g; grp = t.g ? document.createElement('optgroup') : null; if (grp) { grp.label = t.g; x.sel.appendChild(grp); } }
+        (grp || x.sel).appendChild(new Option(t.name, t.i));
+      });
+      x.sel.value = keep;
+    });
+  });
+  function syncGuide() { GUIDE_EL.style.display = current === 'scores' && curMode.scores !== 'tables' ? '' : 'none'; }   // the sports guide leads the first tab's News and Scores
   var built = {}, box = document.getElementById('panes');
   function show(tab) {
+    if (tab === 'allscores') ALLSC = true;
     if (tab === 'network' || tab === 'allscores') tab = 'scores';   // ALL SCORES and old Network links land on the Network tab (scores on top)   // the Network now lives in the first tab (old ?tab=network links land there)
     if (!PARTS[tab]) tab = 'scores';
+    if (PARTS[tab] === 'hub' && !built[tab]) { built[tab] = buildHub(tab); box.appendChild(built[tab]); }
     if (!built[tab]) {
       var pane = document.createElement('div'); pane.className = 'pane'; pane.id = 'pane-' + tab;
       var parts = PARTS[tab].slice();
@@ -256,8 +380,7 @@
       box.appendChild(pane); built[tab] = pane;
     }
     Object.keys(built).forEach(function (k) { built[k].classList.toggle('on', k === tab); });
-    document.getElementById('guide').style.display = tab === 'scores' ? '' : 'none';   // the sports guide is the Scores section
-    current = tab;
+    current = tab; syncGuide();   // the sports guide leads the first tab (News and Scores)
     [].forEach.call(document.querySelectorAll('.switch button'), function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === tab)); });
     try { history.replaceState(null, '', '?tab=' + (tab === 'scores' ? 'network' : tab) + ((tab === 'scores' || tab === 'spotlight') && PLAY ? '&play=' + PLAY : '') + (tab === 'athletes' && PROFILE ? '&profile=' + PROFILE : '') + (tab === 'stories' && STORY ? '&story=' + STORY : '') + (tab === 'stories' && POST ? '&post=' + POST : '')); } catch (e) {}
   }
@@ -274,7 +397,7 @@
     allscores: 'All Local Scores', standings: 'High School Standings', wavl: 'WAVL Volleyball', shout: 'Shout Outs', photos: 'Community Snaps' };
   // the picture on the phone's share card for a section (more can be added the same way)
   var PICS = { allscores: 'https://bbellacicco.github.io/powerplay-feed/logos/allscores-share.jpg', wavl: 'https://bbellacicco.github.io/powerplay-feed/logos/wavl-share.jpg' };
-  var current = 'scores';
+  var current = 'scores', ALLSC = false;
   if (window.PPShare) {
     // a section without a name above still shares (as the Local Hub) instead of the button doing nothing
     var sb = PPShare.button(function () { var n = NAMES[current] || 'the Local Hub'; return { title: n.replace(/^the /, 'The '), url: PPShare.link(current), image: PICS[current], text: 'Check out ' + n + ' on Powerplay Windsor' }; });
