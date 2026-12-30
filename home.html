@@ -838,16 +838,20 @@ document.addEventListener('load', function (e) {
         ws.forEach(function (w) {
           var bt = el('button', 'ath'); bt.type = 'button'; bt.setAttribute('aria-label', 'Athlete of the Week: ' + w.name);
           var im = new Image(); im.src = REPO + w.card; im.alt = ''; im.loading = 'lazy'; bt.appendChild(im);
+          // tap: the card opens full screen, like the Athlete profiles (Dec. 30, 2026)
           bt.onclick = function () {
-            var st = (window.__ppStories || []).filter(function (x) { return x.post === w.post; })[0];
-            if (st) playPost(st, bt); else window.open(REPO + w.card, '_blank');
+            profs = ws.map(function (x) { return { img: x.card, key: 'aotw-' + x.post,
+              sh: { title: x.name + ', Athlete of the Week', url: 'https://www.powerplaywindsor.com/scores-standings?tab=stories&post=' + x.post,
+                    text: x.name + ' is Powerplay\u2019s Athlete of the Week | Powerplay Windsor', image: REPO + (x.teaser || x.card) } }; });
+            enlarge(ws.indexOf(w), bt);
           };
+          bt.__post = function () { var st = (window.__ppStories || []).filter(function (x) { return x.post === w.post; })[0]; if (st) playPost(st, bt); else window.open(REPO + w.card, '_blank'); };
           var cell = el('div', 'athcell'); cell.appendChild(bt); row.appendChild(cell);
         });
         if (ws.length < 3 && ws[0].teaser) { sec.classList.add('ann');   // the announcement (its Facebook graphic) stays beside the card until a few winners fill the strip
           var an = el('button', 'awann'); an.type = 'button'; an.setAttribute('aria-label', 'Read why ' + ws[0].name + ' is the Athlete of the Week');
           var ti = new Image(); ti.src = REPO + ws[0].teaser; ti.alt = ''; an.appendChild(ti);
-          an.onclick = row.querySelector('.ath').onclick;
+          an.onclick = function () { row.querySelector('.ath').__post(); };   // the big graphic: the full write-up
           row.insertBefore(an, row.children[1] || null);
         }
       }).catch(function () {});
@@ -1452,6 +1456,7 @@ document.addEventListener('load', function (e) {
     return String(p.img).split('/').pop().replace(/\.[^.]*$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'profile';
   }
   function pshare(p) {
+    if (p.sh) return p.sh;   // an Athlete of the Week card shares its own post (Dec. 30, 2026)
     return { title: 'Athlete Profile', url: 'https://www.powerplaywindsor.com/scores-standings?tab=athletes&p=' + encodeURIComponent(pkey(p)),
              text: 'Get to know this Windsor-Essex athlete | Powerplay Windsor', image: p.share ? REPO + p.share : plarge(p.img) };
   }
@@ -1947,11 +1952,11 @@ document.addEventListener('load', function (e) {
         return storyCard(s, { tag: L || 'Pro', tile: L || 'Pro', league: L, sub: [L, s.source, ago(s.published)].filter(Boolean).join(' · ') });
       }), 'National headlines are on the way.');
       // athlete profiles
-      profs = (pf.profiles || []).filter(function (p) { return p && p.img; });
+      profs = (pf.profiles || []).filter(function (p) { return p && p.img; }); window.__profAll = profs;
       fill('athletes', profs.slice(0, 30).map(function (p, i) {
         var b = el('button', 'ath'); b.type = 'button'; b.setAttribute('aria-label', 'View athlete profile ' + (i + 1));
         var im = new Image(); im.src = pthumb(p.img); im.alt = ''; im.loading = 'lazy'; im.onerror = function () { if (im.src !== pfull(p.img)) im.src = pfull(p.img); };
-        b.appendChild(im); b.onclick = function () { enlarge(i, b); };
+        b.appendChild(im); b.onclick = function () { profs = window.__profAll || profs; enlarge(i, b); };
         // no Share on the cards: it's in the full view (Dec. 23, 2026)
         var cell = el('div', 'athcell'); cell.appendChild(b);
         return cell;
