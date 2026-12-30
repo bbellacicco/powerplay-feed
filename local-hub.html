@@ -81,6 +81,8 @@
   .lgbar button { font: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #cfd8ea; background: #13264d; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 8px 15px; cursor: pointer; }
   .lgbar button[aria-pressed="true"] { background: #fff; color: #0b1a33; border-color: #fff; }
   .lgsel { margin-left: auto; min-width: 200px; font: inherit; font-size: 14px; font-weight: 700; color: #f2f5fb; background: #13264d; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 8px 10px; }
+  .lgbox { box-sizing: border-box; width: calc(100% - 80px); max-width: 1120px; margin: 0 auto 16px; }
+  @media (max-width: 700px) { .lgbox { width: calc(100% - 24px); } }
   @media (max-width: 700px) { .lgbar { width: calc(100% - 24px); margin: 12px auto 10px; } .lgsel { margin-left: 0; flex: 1 1 100%; } }
 </style>
 </head>
@@ -210,35 +212,42 @@
     });
   }
   fitTabs(); window.addEventListener('resize', fitTabs); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTabs);
+  var GUIDE_Q = []; function whenGuide(fn) { if (window.PPGuide) fn(); else GUIDE_Q.push(fn); }   // the League layouts need guide.js, which loads after the page
   var gs = document.createElement('script'); gs.src = REPO + 'guide.js?v=' + Math.floor(Date.now() / 6e5);
   gs.onload = function () { if (window.PPGuide) PPGuide.render(GUIDE_EL, { target: '_top', pro: false, ticker: false, cols: false,
-    kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab
+    kicker: false, fresh: false, title: 'Windsor-Essex Sports', sub: 'Every local game, score and community event, all in one place.' }); GUIDE_Q.splice(0).forEach(function (fn) { fn(); }); };   // Dec. 2026: no score strip, no kicker or "updated" line; the scores are in the Network tab
   document.body.appendChild(gs);
 
   // ---- the National Hub's way of working, for the Local Hub: each of these tabs has News | Scores | Standings & Stats (and a team drop-down)
   // each part: the widgets in it and their heights (desktop, phone); a team tab's  team  is its scoreboard key,  stand  its standings leagues, only  its group in the team list
   var HUB = {
-    scores:    { news:   [['minute.html', 150, 210, '&edge=1'], ['network.html', 1300, 1520, '&only=local'], ['news.html', 900, 1300, '&every=1']],
-                 scores: [['scores-all.html', 1500, 2200, ''], ['upcoming.html', 900, 1100, ''], ['strip-ad.html', 110, 100, '&slot=hub']],
+    scores:    { group: 'all',
+                 news:   [['minute.html', 150, 210, '&edge=1']],
+                 scores: [['upcoming.html', 900, 1100, ''], ['strip-ad.html', 110, 100, '&slot=hub']],
                  tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&other=none&bare=ss']] },
-    spitfires: { news:   [['strip-ad.html', 110, 100, '&slot=spitfires'], ['home.html', 430, 430, '&view=strip&strip=spitfires']],
-                 scores: [['teams.html', 1300, 1700, '&find=spitfires&solo=1']],
+    spitfires: { group: 'spitfires',
+                 news:   [['strip-ad.html', 110, 100, '&slot=spitfires']],
+                 scores: [],
                  tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=ohl&lg=ohl&st=spitfires&other=none&bare=ss']] },
     hs:        { only: 'hs',
-                 news:   [['strip-ad.html', 110, 100, '&slot=hs'], ['home.html', 430, 430, '&view=strip&strip=hs']],
-                 scores: [['local-games_3_3.html', 1100, 1500, '&team=highschool&other=none&bare=scores']],
+                 group: 'highschool',
+                 news:   [['strip-ad.html', 110, 100, '&slot=hs']],
+                 scores: [],
                  tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=hs&lg=hs&st=highschool&other=none&bare=ss']] },
     saints:    { only: 'saints',
-                 news:   [['strip-ad.html', 110, 100, '&slot=saints'], ['home.html', 430, 430, '&view=strip&strip=saints']],
-                 scores: [['local-games_3_3.html', 1100, 1500, '&team=saints&other=none&bare=scores']],
+                 group: 'saints',
+                 news:   [['strip-ad.html', 110, 100, '&slot=saints']],
+                 scores: [],
                  tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=saints&lg=saints&st=saints&other=none&bare=ss']] },
     lancers:   { only: 'lancers',
-                 news:   [['strip-ad.html', 110, 100, '&slot=lancers'], ['home.html', 430, 430, '&view=strip&strip=lancers'], ['home.html', 430, 430, '&view=strip&strip=lounge']],
-                 scores: [['local-games_3_3.html', 1100, 1500, '&team=lancers&other=none&bare=scores']],
+                 group: 'lancers',
+                 news:   [['strip-ad.html', 110, 100, '&slot=lancers']],
+                 scores: [],
                  tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=lancers&lg=lancers&st=lancers&other=none&bare=ss']] },
     junior:    { only: 'junior',
-                 news:   [['strip-ad.html', 110, 100, '&slot=junior'], ['home.html', 430, 430, '&view=strip&strip=junior']],
-                 scores: [['local-games_3_3.html', 1100, 1500, '&team=junior&other=none&bare=scores']],
+                 group: 'junior',
+                 news:   [['strip-ad.html', 110, 100, '&slot=junior']],
+                 scores: [],
                  tables: [['local-games_3_3.html', 1100, 1500, '&view=standings&stand=ojhl&lg=ojhl,gohl,pjhl&st=junior&other=none&bare=ss']] }
   };
   var QP = new URLSearchParams(location.search);
@@ -262,6 +271,10 @@
       var b = document.createElement('button'); b.type = 'button'; b.textContent = n[1]; b.onclick = function () { setMode(n[0]); };
       btn[n[0]] = b; bar.appendChild(b);
     });
+    // the National Hub's layout (scores bar, big story and headlines, top stories, videos; or every game day by day), drawn right in the page
+    var lbox = document.createElement('div'); lbox.className = 'lgbox';
+    pane.appendChild(lbox);
+    whenGuide(function () { PPGuide.render(lbox, { mode: 'local', group: cfg.group, target: '_top' }); });
     function mk(w, m) {
       var f = document.createElement('iframe');
       var src = REPO + w[0] + V + w[3] + ((tab === 'scores') && PLAY && w[0] !== 'upcoming.html' && w[0] !== 'news.html' && w[0] !== 'scores-all.html' ? '&play=' + encodeURIComponent(PLAY) : '') + (w[0] === 'upcoming.html' && DAYQ ? '&day=' + DAYQ : '') + '&in=sports';
@@ -270,7 +283,8 @@
       f.src = src; f.title = w[0].replace(/[_.].*$/, ''); f.scrolling = 'no';
       f.style.height = (phone ? w[2] : w[1]) + 'px';
       f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; f.loading = 'eager';
-      pane.appendChild(f); return f;
+      if (m === 'news') pane.insertBefore(f, lbox); else pane.appendChild(f);   // News: the ad / Sports Minute above the layout; Scores: Coming Up below it
+      return f;
     }
     function open(m) {   // build a part the first time it is opened
       if (frames[m]) return;
@@ -287,6 +301,7 @@
         (frames[k] || []).forEach(function (f) { f.style.display = k === m ? '' : 'none'; });
         btn[k].setAttribute('aria-pressed', String(k === m));
       });
+      lbox.style.display = m === 'news' || m === 'scores' ? '' : 'none'; lbox.classList.toggle('showscores', m === 'scores');
       if (teamF) teamF.style.display = m === 'team' ? '' : 'none';
       if (sel && m !== 'team') sel.value = '';
       syncGuide();

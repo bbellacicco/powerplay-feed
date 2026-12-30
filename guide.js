@@ -982,16 +982,23 @@
   }
   // Videos: the newest from the leagues, teams and networks; they play right here, above the strip
   var VID_LG = { nhl: /^(NHL|Red Wings|Maple Leafs)$/, nfl: /^(NFL|Lions)$/, nba: /^(NBA|Pistons|Raptors)$/, mlb: /^(MLB|Tigers|Blue Jays)$/, cfl: /^CFL$/, pwhl: /^PWHL$/ };
-  function proVideoStrip(o) {
-    if (o.league && !VID_LG[o.league]) return null;
-    var vids = proVids.filter(function (v) { return v && v.u && /[?&]v=([\w-]{11})/.test(v.u) && (!o.league || VID_LG[o.league].test(v.ch || '')); }).slice(0, 20);
+  // a video's own player address: YouTube or Vimeo ('' when it can't play here)
+  function vidEmbed(v) {
+    var y = String(v.u || '').match(/[?&]v=([\w-]{11})/); if (y) return 'https://www.youtube-nocookie.com/embed/' + y[1] + '?autoplay=1&rel=0';
+    var m = String(v.u || '').match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/(\w+))?/); if (m) return 'https://player.vimeo.com/video/' + m[1] + '?autoplay=1' + (m[2] ? '&h=' + m[2] : '');
+    return '';
+  }
+  function proVideoStrip(o, pool) {   // pool: the Local Hub's own videos (the National Hub's come from the pro list)
+    if (!pool && o.league && !VID_LG[o.league]) return null;
+    var vids = pool ? pool.filter(function (v) { return v && vidEmbed(v); }).slice(0, 20)
+      : proVids.filter(function (v) { return v && v.u && /[?&]v=([\w-]{11})/.test(v.u) && (!o.league || VID_LG[o.league].test(v.ch || '')); }).slice(0, 20);
     if (!vids.length) return null;
     var player = el('div', 'pt-player'); player.hidden = true;
     function play(v) {
-      var id = v.u.match(/[?&]v=([\w-]{11})/)[1]; o._vid = v;
+      o._vid = v;
       player.innerHTML = '';
       var fr = el('div', 'pt-pfr'), f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0'; f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; f.title = v.t;
+      f.src = vidEmbed(v); f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; f.title = v.t;
       fr.appendChild(f); player.appendChild(fr);
       var cap = el('div', 'pt-pcap'); cap.appendChild(el('b', null, v.t));
       var x = el('button', 'pt-px', '✕ Close'); x.type = 'button'; x.onclick = function () { o._vid = null; player.innerHTML = ''; player.hidden = true; };
@@ -1003,7 +1010,7 @@
       var b = el('button', 'pt-sc2 pt-vc'); b.type = 'button';
       var pic = ptPic(v.i); pic.appendChild(el('span', 'pt-play')); b.appendChild(pic);
       b.appendChild(el('div', 'pt-ct', v.t));
-      b.appendChild(el('div', 'pt-cm', [v.ch, newsAgo(v.p)].filter(Boolean).join(' · ')));
+      b.appendChild(el('div', 'pt-cm', [v.ch || v.s, newsAgo(v.p)].filter(Boolean).join(' · ')));
       b.onclick = function () { play(v); };
       return b;
     }));
@@ -1022,9 +1029,101 @@
     '.pt-grid .pt-st{order:-1;display:flex;justify-content:flex-start;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}' +
     '.pt-grid .pt-st .pt-lgn{margin-left:auto}.pt-grid .pt-s2{max-width:none}' +
     '.pt-grid .pt-r{grid-template-columns:20px minmax(0,1fr) 30px}}';
+
+  // ---------- the Local Hub's league pages (Dec. 2026): the National Hub's layout for one local group (or all of them) ----------
+  // { mode: 'local', group: 'spitfires' | 'lancers' | 'saints' | 'junior' | 'highschool' | 'all' }: the scores bar, the big story and headlines,
+  // top stories and videos (News), then every game day by day (Scores).
+  var locNews = [], locVids = [];
+  var LOCT = { saints: { test: function (x) { x = String(x); if (/st\.?\s*anne|wecssaa|ofsaa|swossa/i.test(x) && !/st\.?\s*clair college/i.test(x)) return false; return /st\.?\s*clair/i.test(x) || (/\bsaints\b/i.test(x) && !/high school|secondary/i.test(x)); } },
+    junior: /spitfires|\bspits\b|\bohl\b|\b(ojhl|gohl|pjhl)\b|junior hockey|junior b|junior c|lakeshore canadiens|leamington flyers|lasalle vipers|\bvipers\b|essex 73|73's|amherstburg admirals|\badmirals\b|wheatley sharks|tecumseh eco|belle river canadiens/i,
+    highschool: /high school|wecssaa|ofsaa|secondary|holy names|villanova|st\.? joseph|assumption|brennan|kennedy|massey|walkerville|riverside|herman|forster|tecumseh vista|belle river|essex dist|kingsville|leamington dist|cardinal carter|st\.? anne|l'essor|sandwich|harrow|general amherst|north star|ste\.? cecile|lajeunesse|catholic central|erie migration|red raiders/i };
+  // which group a story or video belongs to: a team site's own stories, a blog category, then the words in it
+  function locGroup(x) {
+    if (/^(spitfires|lancers|saints|junior)$/.test(x.team || '')) return x.team;
+    var cats = String(x.cats || ''), generic = /^\s*(powerplay today|featured|all posts|community calendar)\s*$/i.test(cats);
+    function by(t) {
+      if (/spitfires/i.test(t)) return 'spitfires';
+      if (/lancer|uwindsor|university of windsor/i.test(t)) return 'lancers';
+      if (LOCT.saints.test(t)) return 'saints';
+      if (/junior hockey|ojhl|gohl|pjhl/i.test(t)) return 'junior';
+      if (LOCT.highschool.test(t)) return 'highschool';
+      return '';
+    }
+    var g = cats && !generic ? by(cats) : '';
+    if (g) return g;
+    var t = (x.headline || '') + ' ' + (x.summary || '');
+    if (/spitfires|\bspits\b|\bohl\b/i.test(t)) return 'spitfires';
+    if (/lancer|uwindsor|university of windsor/i.test(t)) return /high school|secondary/i.test(t) ? 'highschool' : 'lancers';
+    if (LOCT.saints.test(t)) return 'saints';
+    if (LOCT.junior.test(t) && !/football|basketball|volleyball|soccer|baseball|softball|rugby|wrestling|cross country|track and field|high school|secondary|wecssaa|red raiders/i.test(t.replace(/hockey|ojhl|gohl|pjhl/ig, ''))) return 'junior';
+    if (LOCT.highschool.test(t)) return 'highschool';
+    return '';
+  }
+  function locTag(x) { return x._g ? [lgName(x._g), lgColor(x._g)] : ['Powerplay', '#e8b021']; }
+  function locPool(o) {
+    var seen = {};
+    return locNews.filter(function (x) { if (!x || !x.headline || !x.url || seen[x.url] || (o.group !== 'all' && x._g !== o.group)) return false; seen[x.url] = 1; return true; })
+      .sort(function (a, b) { return a.published < b.published ? 1 : -1; });
+  }
+  function locLink(a, x, o) { var inner = /^https:\/\/www\.powerplaywindsor\.com/.test(x.url); a.href = x.url; a.target = inner ? o.target : '_blank'; if (!inner) a.rel = 'noopener'; }
+  function locTop(o) {
+    var items = locPool(o); if (!items.length) return null;
+    var lead = items.filter(function (x) { return x.image; })[0] || items[0];
+    var rest = items.filter(function (x) { return x !== lead; }).slice(0, 6);
+    var box = el('div', 'pt-top'), a = el('a', 'pt-lead'); locLink(a, lead, o);
+    if (lead.image) { var im = new Image(); im.src = lead.image; im.alt = ''; im.referrerPolicy = 'no-referrer'; im.onerror = function () { im.remove(); }; a.appendChild(im); }
+    var cap = el('div', 'pt-cap'), tg = locTag(lead), t = el('span', 'pt-tag', tg[0]); t.style.setProperty('--c', tg[1]); cap.appendChild(t);
+    cap.appendChild(el('div', 'pt-hl', lead.headline));
+    cap.appendChild(el('div', 'pt-meta', [newsAgo(lead.published), lead.club].filter(Boolean).join(' \u00b7 ')));
+    a.appendChild(cap); box.appendChild(a);
+    var side = el('div', 'pt-heads'); side.appendChild(el('div', 'pt-hh', 'Headlines'));
+    var ul = el('ul');
+    rest.forEach(function (x) {
+      var li = el('li'), l = el('a'); locLink(l, x, o);
+      l.appendChild(el('span', 'pt-ht', x.headline));
+      l.appendChild(el('span', 'pt-hm', [o.group === 'all' ? locTag(x)[0] : '', newsAgo(x.published)].filter(Boolean).join(' \u00b7 ')));
+      li.appendChild(l); ul.appendChild(li);
+    });
+    side.appendChild(ul); box.appendChild(side);
+    return box;
+  }
+  function locStoryStrip(o, box) {
+    var used = {}; [].forEach.call(box.querySelectorAll('.pt-top a'), function (a) { used[a.href] = 1; });
+    var items = locPool(o).filter(function (x) { return x.image && !used[x.url]; }).slice(0, 16);
+    if (!items.length) return null;
+    return ptStrip('Top stories', items.map(function (x) {
+      var a = el('a', 'pt-sc2'); locLink(a, x, o);
+      var pic = ptPic(x.image), tg = locTag(x), t = el('span', 'pt-tag', tg[0]); t.style.setProperty('--c', tg[1]); pic.appendChild(t); a.appendChild(pic);
+      a.appendChild(el('div', 'pt-ct', x.headline));
+      a.appendChild(el('div', 'pt-cm', [x.club, newsAgo(x.published)].filter(Boolean).join(' \u00b7 ')));
+      return a;
+    }));
+  }
+  function locVideos(o) { return locVids.filter(function (v) { return o.group === 'all' || v._g === o.group; }); }
+  function locLoad(o) {
+    return Promise.all([load(), getJSON('local-news.json'), getJSON('network.json')]).then(function (r) {
+      var d = r[0], all = o.group === 'all', lo = dayKey(new Date(Date.now() - (all ? 2 : 7) * 864e5)), hi = dayKey(new Date(Date.now() + (all ? 4 : 10) * 864e5));   // a team tab keeps a longer run of days
+      locNews = ((r[1] && r[1].stories) || []).filter(function (x) { return x && x.headline; }); locNews.forEach(function (x) { x._g = locGroup(x); });
+      locVids = ((r[2] && r[2].local) || []).filter(function (v) { return v && v.t; }); locVids.forEach(function (v) { v._g = locGroup({ headline: v.t, summary: v.d }); });
+      var games = localTickerGames(d).filter(function (g) { var k = dayKey(new Date(g.start)); return k >= lo && k <= hi && (o.group === 'all' || g.lg === o.group); })
+        .sort(function (a, b) { return a.start < b.start ? -1 : 1; });
+      pro_live = games.some(function (g) { return g.state === 'in'; });
+      return { pro: games, updated: d.updated };
+    });
+  }
   function draw(box, d, o) {
-    if (o.mode === 'pro' && o._vid && box.querySelector('.pt-player iframe')) return;   // a video is playing: the refresh waits
+    if ((o.mode === 'pro' || o.mode === 'local') && o._vid && box.querySelector('.pt-player iframe')) return;   // a video is playing: the refresh waits
     box.innerHTML = '';
+    if (o.mode === 'local') {   // a Local Hub tab: the National Hub's layout (scores bar, big story and headlines, top stories, videos), then the scores day by day
+      box.appendChild(proTicker(d, o.target, o.group === 'all' ? o : Object.assign(o, { league: o.group })));
+      var lnews = el('div', 'pt-news'); box.appendChild(lnews);
+      var ltp = locTop(o); if (ltp) lnews.appendChild(ltp);
+      var lss = locStoryStrip(o, lnews); if (lss) lnews.appendChild(lss);
+      var lvs = o.videos === false ? null : proVideoStrip(o, locVideos(o)); if (lvs) lnews.appendChild(lvs);
+      if (!ltp && !lss && !lvs) lnews.appendChild(el('div', 'pt-none', 'Stories are on the way.'));
+      box.appendChild(proScores(d, o.target, o));
+      return;
+    }
     if (o.mode !== 'pro' && o.ticker) box.appendChild(proTicker({ pro: localTickerGames(d) }, o.target, o));   // the Local Hub: score bar, then the guide
     if (o.mode === 'pro') {
       box.appendChild(proTicker(d, o.target, o));
@@ -1089,7 +1188,7 @@
     var o = opts || {}; o.target = o.target || '_top';
     if (!document.getElementById('ppg-css')) { var s = document.createElement('style'); s.id = 'ppg-css'; s.textContent = CSS + PRO_CSS; document.head.appendChild(s); }
     var last = null;
-    function go() { (o.mode === 'pro' ? proLoad(o.league) : load()).then(function (d) { last = d; redraw = function () { draw(box, d, o); if (o.onDraw) o.onDraw(); }; redraw(); }); }
+    function go() { (o.mode === 'pro' ? proLoad(o.league) : o.mode === 'local' ? locLoad(o) : load()).then(function (d) { last = d; redraw = function () { draw(box, d, o); if (o.onDraw) o.onDraw(); }; redraw(); }); }
     var lastRun = 0;
     function tick() { if (Date.now() - lastRun >= (box_live || pro_live ? 60000 : 5 * 60000)) { lastRun = Date.now(); go(); } }
     tick();
