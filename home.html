@@ -533,6 +533,11 @@
   .tbar b { font-size: 13.5px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
   html.stripview .tbar, html.hubview .tbar, html.insports .tbar { display: none; }
   @media (max-width: 700px) { .tbar { gap: 4px; padding: 8px 10px 0; } .tbar a { flex-direction: column; padding: 6px 2px 5px; gap: 3px; border-radius: 8px; } .tbar .tl, .tbar .tl img { height: 22px; } .tbar .tl img { width: 22px; } .tbar .tl.cl img { height: 17px; width: 17px; margin-left: -5px; padding: 1px; } .tbar b { font-size: 10.5px; letter-spacing: 0; } }
+  /* Dec. 30, 2026: the nominate tag at the end of an Athlete of the Week write-up */
+  .awtag { margin: 18px 0 2px; padding: 14px 16px; border-radius: 8px; border: 1px solid rgba(232,176,33,.45); background: rgba(232,176,33,.08); line-height: 1.45; }
+  .awtag b { color: #e8b021; }
+  .awtag .awtag-go { display: inline-block; margin: 10px 0 0; padding: 8px 14px; border-radius: 999px; background: #e8b021; color: #0b1a33 !important; font-weight: 800; font-size: 13.5px; text-decoration: none !important; }
+  .awtag .awtag-go { display: block; width: max-content; max-width: 100%; }
 </style>
 <script>try{if(window.top!==window.self)document.documentElement.className+=' inwix';}catch(e){document.documentElement.className+=' inwix';}
 /* Powerplay Weekly signup bar: SUBBAR_ON = true shows it on the homepage; ?subbar=1 previews it while it's off */
@@ -1276,6 +1281,18 @@ document.addEventListener('load', function (e) {
   // the video's own write-up under the player (full text from data/video-text.json, loaded the first time)
   var vtext = null, vtextP = null, vcur = null;
   function vkey(u) { var m = String(u || '').match(/(?:[?&]v=|youtu\.be\/|\/shorts\/)([\w-]{11})/); if (m) return m[1]; m = String(u || '').match(/vimeo\.com\/(?:video\/)?(\d+)/); return m ? 'vimeo:' + m[1] : ''; }
+  // Athlete of the Week posts: the headline says so, or the post is one of the winners' (data/aotw.json)
+  var awIds = null; getJSON('aotw.json').then(function (j) { awIds = {}; ((j && j.winners) || []).forEach(function (w) { if (w.post) awIds[w.post] = 1; }); });
+  function isAotw(s) { return !!s && (/athlete of the week/i.test(s.headline || '') || !!(awIds && s.post && awIds[s.post])); }
+  var AWN_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), AWN_AND = /Android/i.test(navigator.userAgent);
+  function awNominateHref() {   // a ready-to-fill nomination email: Gmail's compose window on computers, the Gmail app on phones
+    var to = 'powerplaysportsvideo@gmail.com', su = 'Athlete of the Week nomination',
+        body = 'Athlete of the Week nomination\n\nName:\n\nSchool:\n\nSport:\n\nWhy this athlete is being nominated:\n\n\n(A photo of the athlete helps. Nominations close Sunday at 9 p.m.)\n',
+        q = 'to=' + to + '&subject=' + encodeURIComponent(su) + '&body=' + encodeURIComponent(body);
+    return AWN_IOS ? 'googlegmail://co?' + q
+      : AWN_AND ? 'intent://co?' + q + '#Intent;scheme=googlegmail;package=com.google.android.gm;S.browser_fallback_url=' + encodeURIComponent('mailto:' + to + '?subject=' + encodeURIComponent(su) + '&body=' + encodeURIComponent(body)) + ';end'
+      : 'https://mail.google.com/mail/?view=cm&to=' + to + '&su=' + encodeURIComponent(su) + '&body=' + encodeURIComponent(body);
+  }
   function vDesc(s) {
     vSponsor(s);
     if (!vtext) {
@@ -1290,6 +1307,12 @@ document.addEventListener('load', function (e) {
       if (i % 2) { var a = el('a', null, part); a.href = part.replace(/[).,]+$/, ''); a.target = '_blank'; a.rel = 'noopener'; txt.appendChild(a); }
       else txt.appendChild(document.createTextNode(part));
     });
+    if (isAotw(s)) {   // Dec. 30, 2026: every Athlete of the Week write-up ends with an invitation to nominate, and the link to do it
+      var tg = el('div', 'awtag'); tg.appendChild(el('b', null, 'Know an athlete who deserves this?'));
+      tg.appendChild(document.createTextNode(' Nominations for Athlete of the Week are open to every Windsor-Essex high school athlete. Tell us who, and why.'));
+      var ng = el('a', 'awtag-go', 'Nominate an athlete \u203a'); ng.href = awNominateHref(); ng.target = (AWN_IOS || AWN_AND) ? '_top' : '_blank'; ng.rel = 'noopener';
+      tg.appendChild(ng); txt.appendChild(tg);
+    }
     box.hidden = false; more.textContent = 'Show more';
     if (s.post) { box.classList.remove('clip'); more.style.display = 'none'; return; }   // a quick post or brief: the whole write-up, no Show more
     box.classList.add('clip');
