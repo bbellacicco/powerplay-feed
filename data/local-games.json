@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:47:23-05:00",
+ "updated": "2026-12-29T23:02:27-05:00",
  "today": "2026-12-29",
  "range": [
   "2026-12-26",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "club_news": {
    "ok": true,
@@ -136,12 +136,14 @@
    "home_away": "A",
    "opponent": "Saskatchewan Huskies",
    "location": "Saskatoon, SK",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress · Saskatchewan Tournament",
-   "links": {}
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 2,
+   "result": "W",
+   "note": "Saskatchewan Tournament",
+   "links": {
+    "boxscore": "https://golancers.ca/schedule.aspx?schedule=224"
+   }
   },
   {
    "id": "spitfires-ohl29345",
@@ -1327,7 +1329,7 @@
    "our_score": 1,
    "opp_score": 0,
    "location": "T-Mobile Arena | Las Vegas",
-   "note": "00:00 1st",
+   "note": "17:49 2nd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/400"
   },
@@ -2370,6 +2372,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "Gilgeous-Alexander scores 40 in return from injury as Thunder beat Bucks",
+   "summary": "",
+   "published": "2026-12-29T22:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/SGA.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/gilgeous-alexander-scores-40-in-return-from-injury-as-thunder-beat-bucks/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "World juniors roundup: U.S. remains unbeaten with OT win over Finland",
    "summary": "",
@@ -2406,19 +2421,6 @@
    "sn_team_count": 2,
    "sport": "",
    "url": "https://www.sportsnet.ca/nhl/article/sharks-dellandrea-gets-match-penalty-for-hit-to-head-of-flames-castagna/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Oilers place forward Max Jones on waivers",
-   "summary": "An Edmonton Oilers winger is up for grabs.",
-   "published": "2026-12-29T14:16-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/max.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-place-forward-max-jones-on-waivers/",
    "source": "Sportsnet"
   },
   {
@@ -2501,6 +2503,19 @@
    "sn_team_count": 7,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/one-wish-for-every-canadian-club-in-2027/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
+   "headline": "Oilers place forward Max Jones on waivers",
+   "summary": "An Edmonton Oilers winger is up for grabs.",
+   "published": "2026-12-29T14:16-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/04/max.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-place-forward-max-jones-on-waivers/",
    "source": "Sportsnet"
   },
   {
