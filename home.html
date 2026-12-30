@@ -1800,7 +1800,8 @@ document.addEventListener('load', function (e) {
       (net.local || []).forEach(function (v) { if (!haveV3[vidId(v.u)]) allV.push({ headline: v.t, url: v.u, image: v.i, published: v.p.length === 10 ? v.p + 'T00:00:00' : v.p, source: v.s, video: true, team: 'powerplay' }); });
       // the OHL's Spitfires game highlights (from its YouTube channel) go in Junior Hockey
       (net.pro || []).forEach(function (v) { if (v.sp && v.u && !haveV3[vidId(v.u)]) { haveV3[vidId(v.u)] = 1; allV.push({ headline: 'Highlights: ' + v.t.replace(/^OHL Highlights:\s*/i, '').replace(/\s+@\s+/, ' at ').replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?,?\s+\d{4}\s*$/i, ''), url: v.u, image: v.i, published: v.p, source: 'OHL', video: true, team: 'spitfires' }); } });
-      var pool = stories.filter(function (s) { return !isVid(s) && !s.hl; }).concat(allV);   // Headlines-tab posts (hl): Headlines only, no strips (Dec. 28, 2026)
+      var awPid = awW && awW.post;   // Dec. 30, 2026: the Athlete of the Week post also goes in its team's strip (e.g. High School Huddle)
+      var pool = stories.filter(function (s) { return !isVid(s) && (!s.hl || s.post === awPid); }).concat(allV);   // Headlines-tab posts (hl): Headlines only, no strips (Dec. 28, 2026)
       // Windsor Spitfires: everything about them, newest first: the club's news, game stories and OHL highlights,
       // plus Powerplay's own Spitfires stories, videos and Game Day Snaps
       var seenS = {};
