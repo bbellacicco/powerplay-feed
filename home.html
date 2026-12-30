@@ -522,6 +522,17 @@
   .vplayer:has(#vframe.brief) .vx { display: none; }
   .vplayer:has(#vframe.brief) .cap { flex-wrap: wrap; }   /* a brief's headline is its whole picture: show all of it */
   .vplayer:has(#vframe.brief) .cap .t { flex: 1 1 100%; white-space: normal; overflow: visible; font-size: 17px; line-height: 1.25; }   /* a brief has no picture to close over: its Close button is enough */   /* a brief has no picture: the headline and its words only */
+  /* Dec. 30, 2026: the team bar (Local Hub teams) under the search: one tap to a team's page */
+  .tbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; padding: 14px 40px 4px; }
+  .tbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 12px 6px 10px; text-decoration: none; color: #f2f5fb; background: #0f2148; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; box-shadow: inset 0 -3px 0 var(--c, #e8b021); transition: background .15s, border-color .15s; }
+  .tbar a:hover { background: #14295a; border-color: rgba(255,255,255,.35); }
+  .tbar .tl { display: flex; align-items: center; justify-content: center; height: 40px; }
+  .tbar .tl img { height: 40px; width: 40px; object-fit: contain; }
+  .tbar .tl.cl img { height: 32px; width: 32px; margin-left: -9px; background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; border: 2px solid #0f2148; }
+  .tbar .tl.cl img:first-child { margin-left: 0; }
+  .tbar b { font-size: 14px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+  html.stripview .tbar, html.hubview .tbar, html.insports .tbar { display: none; }
+  @media (max-width: 700px) { .tbar { gap: 5px; padding: 10px 12px 2px; } .tbar a { padding: 9px 2px 8px; gap: 6px; border-radius: 8px; } .tbar .tl, .tbar .tl img { height: 30px; } .tbar .tl img { width: 30px; } .tbar .tl.cl img { height: 22px; width: 22px; margin-left: -7px; padding: 2px; } .tbar b { font-size: 11px; letter-spacing: 0; } }
 </style>
 <script>try{if(window.top!==window.self)document.documentElement.className+=' inwix';}catch(e){document.documentElement.className+=' inwix';}
 /* Powerplay Weekly signup bar: SUBBAR_ON = true shows it on the homepage; ?subbar=1 previews it while it's off */
@@ -563,6 +574,17 @@ document.addEventListener('load', function (e) {
     <button class="sclose" type="button" id="sclose" aria-label="Close search">&#10005;</button>
   </form>
   <button class="sicon" type="button" id="sopen" aria-label="Search Powerplay Windsor"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+  <nav class="tbar" id="tbar" aria-label="Local teams">
+    <a href="https://www.powerplaywindsor.com/scores-standings?tab=spitfires" target="_top" data-tab="spitfires" style="--c:#d4202a"><span class="tl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/spitfires-logo.png" alt="" onerror="this.remove()"></span><b>Spitfires</b></a>
+    <a href="https://www.powerplaywindsor.com/scores-standings?tab=hs" target="_top" data-tab="hs" style="--c:#8b5cf6"><span class="tl cl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/hs/kci.png" alt="" onerror="this.remove()"><img src="https://bbellacicco.github.io/powerplay-feed/logos/hs/wci.png" alt="" onerror="this.remove()"><img src="https://bbellacicco.github.io/powerplay-feed/logos/hs/acchs.png" alt="" onerror="this.remove()"></span><b>High School</b></a>
+    <a href="https://www.powerplaywindsor.com/scores-standings?tab=saints" target="_top" data-tab="saints" style="--c:#1f9d55"><span class="tl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/saints-logo.png" alt="" onerror="this.remove()"></span><b>Saints</b></a>
+    <a href="https://www.powerplaywindsor.com/scores-standings?tab=lancers" target="_top" data-tab="lancers" style="--c:#3b8ee8"><span class="tl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/lancers-logo.png" alt="" onerror="this.remove()"></span><b>Lancers</b></a>
+    <a href="https://www.powerplaywindsor.com/scores-standings?tab=junior" target="_top" data-tab="junior" style="--c:#0891b2"><span class="tl cl"><img src="https://bbellacicco.github.io/powerplay-feed/logos/junior/essex-73s.png" alt="" onerror="this.remove()"><img src="https://bbellacicco.github.io/powerplay-feed/logos/jr-lasalle-vipers.png" alt="" onerror="this.remove()"><img src="https://bbellacicco.github.io/powerplay-feed/logos/jr-leamington-flyers.png" alt="" onerror="this.remove()"></span><b>Jr. Hockey</b></a>
+  </nav>
+<script>
+// the team bar remembers the tab like the strips' titles do, so the Local Hub opens on it
+[].forEach.call(document.querySelectorAll('#tbar a'), function (a) { a.addEventListener('click', function () { try { localStorage.setItem('pp-tab', JSON.stringify({ tab: a.getAttribute('data-tab'), t: Date.now() })); } catch (e) {} }); });
+</script>
   <!-- Dec. 22, 2026: the Local Teams logo strip is off the homepage (clutter); the menu now opens every section -->
 
   <div class="hubtitle"><h1>What&rsquo;s <span>Going On</span></h1><div class="n">The newest stories, videos and Game Day Snaps</div></div>
