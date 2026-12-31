@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T23:47:23-05:00",
- "today": "2026-12-30",
+ "updated": "2026-12-31T00:07:52-05:00",
+ "today": "2026-12-31",
  "range": [
-  "2026-12-27",
-  "2027-01-02"
+  "2026-12-28",
+  "2027-01-03"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 10
+   "count": 11
   },
   "cfl_standings": {
    "ok": true,
@@ -274,9 +274,7 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960978?configuration=45"
    },
    "club": "Amherstburg Admirals"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "lancers-6447",
    "team": "lancers",
@@ -311,7 +309,9 @@
     "gamecentre": "https://www.gohl.ca/stats/game-center/15824"
    },
    "club": "Chatham Maroons"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "junior-gs2960994",
    "team": "junior",
@@ -908,6 +908,82 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961050?configuration=45"
    },
    "club": "Wheatley Sharks"
+  },
+  {
+   "id": "junior-gs2961051",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-14T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Wheatley Sharks",
+   "location": "Harrow",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961051?configuration=45"
+   },
+   "club": "Amherstburg Admirals"
+  },
+  {
+   "id": "spitfires-ohl29405",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2027-01-14T19:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "London Knights",
+   "location": "WFCU Centre, Windsor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://wfcucentre.evenue.net/event/S27/G20",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29405/"
+   }
+  },
+  {
+   "id": "junior-ojhl16854",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2027-01-14T19:10:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "King Rebellion",
+   "location": "Nature Fresh Farms Recreation Centre, Leamington, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16854"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
+   "id": "junior-gs2961059",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-14T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Walpole Island Wild",
+   "location": "Walpole Island Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961059?configuration=45"
+   },
+   "club": "Lakeshore Canadiens"
   }
  ],
  "last": [
@@ -1252,36 +1328,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-27T16:00:00-05:00",
-   "status": "final",
-   "home": "San Jose Sea Lions",
-   "away": "New York Sirens",
-   "home_abbr": "SJ",
-   "away_abbr": "NY",
-   "our_score": 1,
-   "opp_score": 3,
-   "location": "SAP Center | San Jose",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/396"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-27T19:00:00-05:00",
-   "status": "final",
-   "home": "Seattle Torrent",
-   "away": "Minnesota Frost",
-   "home_abbr": "SEA",
-   "away_abbr": "MIN",
-   "our_score": 4,
-   "opp_score": 2,
-   "location": "Climate Pledge Arena | Seattle",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/397"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-28T19:00:00-05:00",
    "status": "final",
    "home": "Detroit Clutch",
@@ -1336,7 +1382,7 @@
    "our_score": 1,
    "opp_score": 2,
    "location": "SAP Center | San Jose",
-   "note": "00:00 2nd",
+   "note": "09:45 3rd",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/401"
   },
@@ -1399,9 +1445,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/405"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2027-01-03T14:00:00-05:00",
@@ -1446,7 +1490,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/408"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2027-01-05T19:00:00-05:00",
@@ -1641,6 +1687,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/421"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-14T22:00:00-05:00",
+   "status": "upcoming",
+   "home": "Seattle Torrent",
+   "away": "Hamilton Havoc",
+   "home_abbr": "SEA",
+   "away_abbr": "HAM",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Climate Pledge Arena | Seattle",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/422"
   }
  ],
  "pro_news": [
@@ -2418,6 +2479,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Kings’ Artemi Panarin hits 1,000-point milestone with assist vs. Maple Leafs",
+   "summary": "",
+   "published": "2026-12-30T23:55-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-2026-12-30T234934.324.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/kings-artemi-panarin-hits-1000-point-milestone-with-assist-vs-maple-leafs/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "World juniors roundup: Oilers prospect Berzkalns leads Latvia to quarterfinals",
    "summary": "Latvia has avoided the relegation game at the world junior championship thanks in large part to an Edmonton Oilers draft pick.",
@@ -2469,19 +2543,6 @@
    "sn_team_count": 2,
    "sport": "Basketball",
    "url": "https://www.sportsnet.ca/nba/article/pritchard-george-tatum-lead-celtics-to-13th-straight-win/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Report: Giants have discussed Aaron Rodgers as option at quarterback",
-   "summary": "The veteran quarterback, who was released by the Pittsburgh Steelers in November, was discussed as an option under centre for the New York Giants, according to a report from Charlotte Carroll and Ian O’Connor of The Athl",
-   "published": "2026-12-30T15:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Pittsburgh-Steelers-quarterback-Aaron-Rodgers.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-giants-have-discussed-aaron-rodgers-as-option-at-quarterback/",
    "source": "Sportsnet"
   },
   {
@@ -2565,32 +2626,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Islanders’ Pulock, Hutton, Eklund exit vs. Capitals with upper-body injuries",
-   "summary": "",
-   "published": "2026-12-30T17:37-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-73.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/islanders-pulock-hutton-eklund-exit-vs-capitals-with-upper-body-injuries/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Devils place Anton Silaev on injured reserve, recall Ethan Edwards",
-   "summary": "",
-   "published": "2026-12-30T17:18-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Anton-Silaev.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/devil-place-anton-silaev-on-injured-reserve-recall-ethan-edwards/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "USA Hockey supports Protect College Sports Act",
    "summary": "",
@@ -2617,6 +2652,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nba",
+   "headline": "NBA roundup: Booker balls out in win over 76ers",
+   "summary": "Colin Gillespie and Devin Booker made 3-pointers in the final minute to lift Phoenix past Philadelphia, with LeBron James sitting out for the 76ers on his 42nd birthday.",
+   "published": "2026-12-31T00:03-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177479026.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/nba-roundup-booker-balls-out-in-win-over-76ers/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "nfl",
    "headline": "Canada’s Chuba Hubbard not included on Pro Bowl roster",
    "summary": "",
@@ -2640,6 +2688,19 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/packers-zaire-franklin-fined-17911-for-tackle-of-bears-kyle-monangai/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Report: Giants have discussed Aaron Rodgers as option at quarterback",
+   "summary": "The veteran quarterback, who was released by the Pittsburgh Steelers in November, was discussed as an option under centre for the New York Giants, according to a report from Charlotte Carroll and Ian O’Connor of The Athl",
+   "published": "2026-12-30T15:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Pittsburgh-Steelers-quarterback-Aaron-Rodgers.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-giants-have-discussed-aaron-rodgers-as-option-at-quarterback/",
    "source": "Sportsnet"
   },
   {
