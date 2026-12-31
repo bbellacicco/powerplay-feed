@@ -79,6 +79,9 @@
   .big p { margin: 0; color: #d4dcee; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .fside { display: grid; grid-template-rows: 1fr 1fr; gap: 16px; }
   .small .ov { padding: 14px 16px; }
+  .spi { position: absolute; z-index: 4; left: 10px; top: 10px; width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 19px; line-height: 1; background: rgba(11,26,51,.82); border: 1px solid rgba(232,176,33,.75); box-shadow: 0 2px 8px rgba(0,0,0,.35); font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; pointer-events: none; }
+  .small .spi { width: 28px; height: 28px; font-size: 15px; left: 8px; top: 8px; }
+  @media (max-width: 700px) { .spi { width: 30px; height: 30px; font-size: 16px; left: 8px; top: 8px; } }
   .small h3 { margin: 0; font-size: 16px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   /* top headlines box (beside the big story) */
   .heads { background: #0e2044; border: 1px solid #1e3a6e; border-radius: 10px; padding: 10px 14px 4px; display: flex; flex-direction: column; min-height: 0; }
@@ -1081,6 +1084,22 @@ document.addEventListener('load', function (e) {
   var CAT_SKIP = /^(powerplay today|all posts|uncategori[sz]ed|news|blog)$/i;
   var GUESS = [[/lancer|uwindsor|university of windsor/i, 'OUA'], [{ test: function (x) { x = String(x); return /st\.?\s*clair/i.test(x) || (/\bsaints\b/i.test(x) && !/st\.?\s*anne|wecssaa|ofsaa|swossa|high school|secondary/i.test(x)); } }, 'OCAA'], [/spitfire|\bohl\b/i, 'OHL'],
     [/\bofsaa\b|wecssaa|high school|secondary school/i, 'High School'], [/\b(ojhl|gohl|pjhl)\b|junior [abc]\b/i, 'Junior Hockey'], [/photo dump/i, 'Photo Dump']];
+  // Dec. 31, 2026 (Buddy): a small ball or puck in front of the top boxes' headlines, so readers can scan by sport
+  var SPORT_ICONS = [[/\bcurl(ing|ers?)\b/i, '\ud83e\udd4c'], [/hockey|spitfires|\bspits\b|\bohl\b|\bnhl\b|\bgohl\b|\bojhl\b|\bpwhl\b|goalie|power play/i, '\ud83c\udfd2'],
+    [/basketball|\bhoops?\b|\bnba\b|\bwnba\b/i, '\ud83c\udfc0'], [/volleyball/i, '\ud83c\udfd0'], [/flag football|football|\bnfl\b|\bcfl\b|\bcjfl\b|touchdown/i, '\ud83c\udfc8'],
+    [/soccer|\bfc\b|\btfc\b/i, '\u26bd'], [/softball/i, '\ud83e\udd4e'], [/baseball|\bmlb\b/i, '\u26be'], [/rugby/i, '\ud83c\udfc9'], [/lacrosse/i, '\ud83e\udd4d'],
+    [/tennis|pickleball/i, '\ud83c\udfbe'], [/golf/i, '\u26f3'], [/wrestl/i, '\ud83e\udd3c'], [/boxing|\bmma\b|\brizin\b|\bufc\b/i, '\ud83e\udd4a'],
+    [/swim/i, '\ud83c\udfca'], [/track and field|track & field|\bsprint|cross[- ]country|\b\d+ ?m\b|marathon/i, '\ud83c\udfc3'], [/badminton/i, '\ud83c\udff8']];
+  function sportIcon(s) {
+    if (!s) return '';
+    var t = [s.sport, s.isSp || s.team === 'spitfires' ? 'hockey' : '', s.headline, s.summary, s.cats].filter(Boolean).join(' ');
+    for (var i = 0; i < SPORT_ICONS.length; i++) if (SPORT_ICONS[i][0].test(t)) return SPORT_ICONS[i][1];
+    return '';
+  }
+  function cornerIcon(box, s) {   // in the far top-left corner of the picture
+    var ic = sportIcon(s), pic = box.querySelector('.fimg') || box; if (!ic) return;
+    var sp = el('span', 'spi', ic); sp.setAttribute('aria-hidden', 'true'); pic.appendChild(sp);
+  }
   function storyCat(s, fallback) {
     var cats = String(s.cats || '').split(/\s*,\s*/).filter(function (c) { return c && !CAT_SKIP.test(c); });
     for (var i = 0; i < cats.length; i++) {
@@ -1240,7 +1259,7 @@ document.addEventListener('load', function (e) {
       var va = el('a', cls + ' vid'); va.href = v.url; va.target = '_blank'; va.rel = 'noopener';
       featImg(va, v, w, h);
       (va.querySelector('.fimg') || va).appendChild(el('span', 'play'));
-      var vo = el('div', 'ov'); vo.appendChild(el('div', 'kick', v.kick || 'Video')); vo.appendChild(el(cls === 'big' ? 'h2' : 'h3', null, v.headline)); va.appendChild(vo);
+      var vo = el('div', 'ov'); vo.appendChild(el('div', 'kick', v.kick || 'Video')); vo.appendChild(el(cls === 'big' ? 'h2' : 'h3', null, v.headline)); cornerIcon(va, v); va.appendChild(vo);
       va.onclick = function (e) {
         if (!vidEmbed(v.url)) return;   // not YouTube / Vimeo: open it in a new tab
         e.preventDefault();
@@ -1257,7 +1276,7 @@ document.addEventListener('load', function (e) {
       if (f.snaps) big.onclick = function (e) { e.preventDefault(); playShow(f.snaps, featEl); };   // the slideshow plays right here
       if (f.post) big.onclick = function (e) { e.preventDefault(); playPost(f, featEl); };          // a quick post opens right here
       var ov = el('div', 'ov'); ov.appendChild(el('div', 'kick', f.kick || (/nhl\.com/.test(f.url) ? 'NHL' : f.team && f.team !== 'powerplay' ? (TEAM[f.team] || 'Latest') : storyCat(f, 'Latest'))));
-      ov.appendChild(el('h2', null, f.headline));
+      ov.appendChild(el('h2', null, f.headline)); cornerIcon(big, f);
       if (f.summary && f.summary !== f.headline) ov.appendChild(el('p', null, f.summary));
       big.appendChild(ov);
     }
@@ -1294,7 +1313,7 @@ document.addEventListener('load', function (e) {
       var a = el('a', 'small'); a.href = s.url; a.target = '_top'; featImg(a, s, 560, 320);
       if (s.snaps) a.onclick = function (e) { e.preventDefault(); playShow(s.snaps, featEl); };
       if (s.post) a.onclick = function (e) { e.preventDefault(); playPost(s, featEl); };
-      var o = el('div', 'ov'); o.appendChild(el('div', 'kick', s.kick || storyCat(s, 'Recent'))); o.appendChild(el('h3', null, s.headline)); a.appendChild(o);
+      var o = el('div', 'ov'); o.appendChild(el('div', 'kick', s.kick || storyCat(s, 'Recent'))); o.appendChild(el('h3', null, s.headline)); a.appendChild(o); cornerIcon(a, s);
       var sb3 = feedShare(s); if (sb3) lowShare(a, sb3);
       side.appendChild(a);
     });
