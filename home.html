@@ -1422,7 +1422,7 @@ document.addEventListener('load', function (e) {
       var vf = document.createElement('iframe'); requestAnimationFrame(function () { vf.src = emb; }); vf.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture'; vf.allowFullscreen = true; vf.title = s.headline; fr.appendChild(vf);
     } else if (s.image && !s.brief) {   // a brief's Local Headline picture is for its card and for sharing; it opens as words
       fr.classList.add('pic');
-      var im = new Image(); im.src = s.image; im.alt = s.headline; fr.appendChild(im);
+      var im = new Image(); im.src = s.image; im.alt = s.headline; im.style.maxHeight = Math.max(240, visH() - 220) + 'px'; im.style.objectFit = 'contain'; fr.appendChild(im);   // the whole picture fits on screen
     } else fr.classList.add('brief');   // a brief (phone sheet row with no picture): just the headline and the words
     document.getElementById('vtitle').textContent = s.headline;
     document.getElementById('vext').style.display = 'none';
@@ -1445,6 +1445,19 @@ document.addEventListener('load', function (e) {
   // every video, slideshow and quick post opens at the top of the page, with the rest of the page blurred behind it
   // the player opens right where it was tapped (over that strip), so the visitor stays where they were on the page;
   // with nothing to anchor to (a shared link), at the top
+  // Dec. 31, 2026 (Buddy): what part of the page is on the fan's screen right now (Wix shows this page in a tall frame,
+  // so the page itself can't scroll; the browser tells us which slice is visible). Pop-ups open in that slice, sized to fit it.
+  var VIS = null;
+  (function () {
+    var pg = document.getElementById('page'); if (!pg || !window.IntersectionObserver) return;
+    var th = []; for (var i = 0; i <= 200; i++) th.push(i / 200);
+    new IntersectionObserver(function (es) {
+      var e = es[es.length - 1], r = e.intersectionRect, b = e.boundingClientRect;
+      if (r && r.height > 40) VIS = { top: r.top - b.top, h: r.height };
+    }, { threshold: th }).observe(pg);
+  })();
+  function visTop() { return VIS ? VIS.top : (window.scrollY || 0); }
+  function visH() { return VIS ? VIS.h : window.innerHeight; }
   function placeTop(at) {
     var top = 10;
     try {
@@ -1452,6 +1465,10 @@ document.addEventListener('load', function (e) {
         var base = (vp.offsetParent || document.body).getBoundingClientRect().top;
         top = Math.max(10, Math.round(at.getBoundingClientRect().top - base));
       }
+      // keep it on the fan's screen: if the spot tapped would put the player's top off screen, start it at the top of what they see
+      var pgTop = document.getElementById('page').getBoundingClientRect().top - (vp.offsetParent || document.body).getBoundingClientRect().top;
+      var vt = visTop() + pgTop + 8, vb = vt + visH() - 16;
+      if (top < vt || top + Math.min(vp.offsetHeight || 0, visH() - 16) > vb) top = Math.max(10, Math.round(vt));
     } catch (e) {}
     vp.style.top = top + 'px';
     document.documentElement.classList.add('vpopen');
@@ -1543,9 +1560,13 @@ document.addEventListener('load', function (e) {
   // no full screen here: open the profile over the page, near where the fan tapped (never a github.io page)
   function toProfile(n) {
     pshow(n); fsv.classList.add('on', 'pop'); document.documentElement.classList.add('popen');
-    var docH = document.getElementById('page').offsetHeight, h = fsv.offsetHeight || 800;
-    fsv.style.top = Math.max(8, Math.min(popY - 60, docH - h - 8)) + 'px';
-    fsimg.onload = function () { var hh = fsv.offsetHeight; fsv.style.top = Math.max(8, Math.min(popY - 60, document.getElementById('page').offsetHeight - hh - 8)) + 'px'; };
+    // Dec. 31, 2026 (Buddy): it opens with its Share / Close bar at the top of the fan's screen, full width;
+    // a tall profile reads down from there (never opening half off the bottom of the screen)
+    var fit = function () {
+      var docH = document.getElementById('page').offsetHeight, hh = fsv.offsetHeight || 600;
+      fsv.style.top = Math.max(8, Math.min(visTop() + 8, docH - hh - 8)) + 'px';
+    };
+    fit(); fsimg.onload = fit;
   }
   function popClose() { fsv.classList.remove('on', 'pop'); document.documentElement.classList.remove('popen'); }
   document.addEventListener('click', function (e) { if (fsv.classList.contains('pop') && !fsv.contains(e.target) && !(e.target.closest && e.target.closest('.ath'))) popClose(); });
