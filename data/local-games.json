@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:17:02-05:00",
+ "updated": "2026-12-31T15:37:30-05:00",
  "today": "2026-12-31",
  "range": [
   "2026-12-28",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 37
+   "count": 38
   },
   "club_news": {
    "ok": true,
@@ -193,10 +193,10 @@
    "opponent": "Saginaw Spirit",
    "location": "WFCU Centre, Windsor",
    "status": "live",
-   "our_score": 3,
+   "our_score": 5,
    "opp_score": 3,
    "result": null,
-   "note": "12:38 2nd",
+   "note": "00:00 2nd",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29355/"
    }
@@ -2526,6 +2526,21 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Maple Leafs, GM John Chayka send letter to season-ticket holders",
+   "summary": "",
+   "published": "2026-12-31T15:32-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/john-chayka.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-gm-john-chayka-send-letter-to-season-ticket-holders/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "mlb",
    "headline": "Max Scherzer weighs in on labour negotiations, future in MLB",
    "summary": "",
@@ -2606,19 +2621,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "pwhl",
-   "headline": "Victoire’s Marie-Philip Poulin appointed to Order of Canada",
-   "summary": "",
-   "published": "2026-12-31T10:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/mpp-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/pwhl/article/victoires-marie-philip-poulin-appointed-to-order-of-canada/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "other",
    "headline": "Canada set for Czechia clash on New Year’s Eve at world juniors",
    "summary": "Misha Donskov walked into Canada’s locker room.",
@@ -2642,6 +2644,19 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/pwhl/article/bold-pwhl-predictions-for-2027-rookie-race-shocker-spooner-stages-a-comeback/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "pwhl",
+   "headline": "Victoire’s Marie-Philip Poulin appointed to Order of Canada",
+   "summary": "",
+   "published": "2026-12-31T10:40-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/mpp-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/pwhl/article/victoires-marie-philip-poulin-appointed-to-order-of-canada/",
    "source": "Sportsnet"
   },
   {
@@ -3770,7 +3785,7 @@
       "l": 12,
       "otl": 3,
       "pts": 47,
-      "gf": 151,
+      "gf": 153,
       "ga": 122,
       "strk": "L1"
      },
@@ -3807,7 +3822,7 @@
       "otl": 5,
       "pts": 35,
       "gf": 96,
-      "ga": 120,
+      "ga": 122,
       "strk": "W2"
      },
      {
@@ -3840,6 +3855,18 @@
       "strk": "W5"
      },
      {
+      "name": "North Bay Battalion",
+      "abbr": "NB",
+      "gp": 34,
+      "w": 17,
+      "l": 14,
+      "otl": 3,
+      "pts": 37,
+      "gf": 124,
+      "ga": 119,
+      "strk": "W1"
+     },
+     {
       "name": "Niagara IceDogs",
       "abbr": "NIAG",
       "gp": 34,
@@ -3849,18 +3876,6 @@
       "pts": 37,
       "gf": 113,
       "ga": 137,
-      "strk": "L1"
-     },
-     {
-      "name": "North Bay Battalion",
-      "abbr": "NB",
-      "gp": 33,
-      "w": 16,
-      "l": 14,
-      "otl": 3,
-      "pts": 35,
-      "gf": 123,
-      "ga": 119,
       "strk": "L1"
      },
      {
@@ -3878,14 +3893,14 @@
      {
       "name": "Brampton Steelheads",
       "abbr": "BRAM",
-      "gp": 36,
+      "gp": 37,
       "w": 9,
-      "l": 23,
+      "l": 24,
       "otl": 4,
       "pts": 22,
       "gf": 95,
-      "ga": 148,
-      "strk": "L2"
+      "ga": 149,
+      "strk": "L3"
      }
     ]
    },
@@ -3965,7 +3980,7 @@
       "l": 10,
       "otl": 3,
       "pts": 49,
-      "gf": 136,
+      "gf": 138,
       "ga": 103,
       "strk": "W8"
      },
@@ -4002,7 +4017,7 @@
       "otl": 5,
       "pts": 33,
       "gf": 129,
-      "ga": 141,
+      "ga": 143,
       "strk": "L2"
      },
      {
