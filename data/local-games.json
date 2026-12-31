@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:32:13-05:00",
+ "updated": "2026-12-30T21:47:11-05:00",
  "today": "2026-12-30",
  "range": [
   "2026-12-27",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 36
   },
   "club_news": {
    "ok": true,
@@ -156,11 +156,11 @@
    "home_away": "A",
    "opponent": "Saginaw Spirit",
    "location": "Dow Event Center, Saginaw",
-   "status": "live",
+   "status": "final",
    "our_score": 5,
    "opp_score": 2,
-   "result": null,
-   "note": "End of Game",
+   "result": "W",
+   "note": "",
    "links": {
     "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29345/"
    }
@@ -2497,6 +2497,19 @@
   },
   {
    "league": "nhl",
+   "headline": "Flames prospect Wyttenbach’s parallels to Gaudreau go beyond the ice",
+   "summary": "There are several parallels between Johnny Gaudreau and Ethan Wyttenbach. Undersized wingers with high technical ability, late Flames selections, and a knack for tearing up whatever level they’re at. But their similariti",
+   "published": "2026-12-30T13:40-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/wytt.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/flames-prospect-wyttenbachs-parallels-to-gaudreau-go-beyond-the-ice/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Q and A: Canucks GM Ryan Johnson looking beyond losses to measure progress",
    "summary": "With just eight wins at the midway point, the first full season of the Canucks’ rebuild has been more challenging than anyone imagined. Vancouver GM Ryan Johnson spoke with Iain MacIntyre about how the team got to this p",
    "published": "2026-12-29T19:13-05:00",
@@ -2519,19 +2532,6 @@
    "sn_team_count": 0,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/world-juniors/article/canada-set-for-czechia-clash-on-new-years-eve-at-world-juniors/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Flames prospect Wyttenbach’s parallels to Gaudreau go beyond the ice",
-   "summary": "There are several parallels between Johnny Gaudreau and Ethan Wyttenbach. Undersized wingers with high technical ability, late Flames selections, and a knack for tearing up whatever level they’re at. But their similariti",
-   "published": "2026-12-30T13:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/wytt.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/world-juniors/article/flames-prospect-wyttenbachs-parallels-to-gaudreau-go-beyond-the-ice/",
    "source": "Sportsnet"
   },
   {
@@ -2820,6 +2820,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/young-cornerstones-shine-as-flames-set-obscure-nhl-record/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nba",
+   "headline": "Warriors looking to extend Curry’s last dance with Davis-Green swap",
+   "summary": "Sports rarely allow for proper last dances, but the Warriors are seeking one for Stephen Curry all the same. Michael Grange breaks down Golden State’s blockbuster trade for Anthony Davis in exchange for Draymond Green.",
+   "published": "2026-12-29T18:29-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Anthony-Davis-Wizards.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/warriors-looking-to-extend-currys-last-dance-with-davis-green-swap/",
    "source": "Sportsnet"
   },
   {
@@ -3731,14 +3744,14 @@
      {
       "name": "Sudbury Wolves",
       "abbr": "SBY",
-      "gp": 34,
-      "w": 21,
+      "gp": 35,
+      "w": 22,
       "l": 10,
       "otl": 3,
-      "pts": 45,
+      "pts": 47,
       "gf": 135,
       "ga": 99,
-      "strk": "W4"
+      "strk": "W5"
      },
      {
       "name": "Niagara IceDogs",
@@ -3779,14 +3792,14 @@
      {
       "name": "Brampton Steelheads",
       "abbr": "BRAM",
-      "gp": 35,
+      "gp": 36,
       "w": 9,
-      "l": 22,
+      "l": 23,
       "otl": 4,
       "pts": 22,
       "gf": 94,
       "ga": 146,
-      "strk": "L1"
+      "strk": "L2"
      }
     ]
    },
@@ -3861,50 +3874,50 @@
      {
       "name": "Windsor Spitfires",
       "abbr": "WSR",
-      "gp": 35,
-      "w": 22,
+      "gp": 36,
+      "w": 23,
       "l": 10,
       "otl": 3,
-      "pts": 47,
+      "pts": 49,
       "gf": 133,
       "ga": 100,
-      "strk": "W7"
-     },
-     {
-      "name": "Soo Greyhounds",
-      "abbr": "SOO",
-      "gp": 36,
-      "w": 20,
-      "l": 14,
-      "otl": 2,
-      "pts": 42,
-      "gf": 125,
-      "ga": 129,
-      "strk": "W3"
+      "strk": "W8"
      },
      {
       "name": "Flint Firebirds",
       "abbr": "FLNT",
-      "gp": 34,
-      "w": 20,
+      "gp": 35,
+      "w": 21,
       "l": 12,
       "otl": 2,
-      "pts": 42,
+      "pts": 44,
       "gf": 136,
       "ga": 108,
-      "strk": "W1"
+      "strk": "W2"
+     },
+     {
+      "name": "Soo Greyhounds",
+      "abbr": "SOO",
+      "gp": 37,
+      "w": 20,
+      "l": 15,
+      "otl": 2,
+      "pts": 42,
+      "gf": 125,
+      "ga": 129,
+      "strk": "L1"
      },
      {
       "name": "Saginaw Spirit",
       "abbr": "SAG",
-      "gp": 35,
+      "gp": 36,
       "w": 14,
-      "l": 16,
+      "l": 17,
       "otl": 5,
       "pts": 33,
       "gf": 126,
       "ga": 138,
-      "strk": "L1"
+      "strk": "L2"
      },
      {
       "name": "Sarnia Sting",
