@@ -1436,7 +1436,7 @@ document.addEventListener('load', function (e) {
   function playShow(sh, at) {   // at: the element to open over (the top-story box); otherwise over the Game Day Snaps row
     var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('pic'); fr.classList.add('gal');
     var f = document.createElement('iframe'); f.src = REPO + 'gallery.html?show=' + encodeURIComponent(sh.key) + '&in=home'; f.allow = 'fullscreen'; f.allowFullscreen = true; f.title = sh.title; fr.appendChild(f);
-    document.getElementById('vtitle').textContent = sh.title;
+    document.getElementById('vtitle').textContent = innerWidth > 700 ? sh.title : '';   // phones: the slideshow shows its own title; the bar keeps just its buttons (no cut-off 'Com...')
     var ext = document.getElementById('vext'); ext.href = sh.url; ext.textContent = 'Open full page ↗'; ext.style.display = '';
     document.getElementById('vshare').style.display = 'none'; document.getElementById('vdesc').hidden = true; document.getElementById('vspon').hidden = true;
     vp.classList.add('on');

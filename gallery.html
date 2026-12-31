@@ -278,7 +278,7 @@
   var alone = window.top === window.self;
   if (alone) { $('gx').hidden = false; document.body.classList.add('alone'); }
   // Dec. 30, 2026: on a page of the site (Game Day Snaps page, a shared link) there was no way out: the X takes the visitor to the homepage
-  var inHome = /[?&]in=home\b/.test(location.search), onSite = !alone && !inHome;
+  var inHome = /[?&]in=home\b/.test(location.search) || /\/home\.html/.test(document.referrer || ''), onSite = !alone && !inHome;
   if (onSite) $('gx').hidden = false;
   $('gx').onclick = function () {
     if ($('wrap').classList.contains('fs')) { bigView(); return; }
