@@ -756,6 +756,23 @@ document.addEventListener('load', function (e) {
   }
   // Athlete of the Week goes up at 1 p.m. on its Wednesday (Windsor time): before then it stays off the site
   function awAtOf(w) { var mo = +w.date.slice(5, 7); return new Date(w.date + 'T13:00:00' + (mo >= 4 && mo <= 10 ? '-04:00' : '-05:00')).getTime(); }
+  // Dec. 31, 2026 (Buddy): a Spitfires highlight video carries the game's score ("Spitfires beat Saginaw 5-2"),
+  // matched to the final in the scoreboard by opponent and date (the game is on or up to three days before the video)
+  function spScore(v, lg) {
+    try {
+      var t = String(v.t || ''), vp = new Date(v.p).getTime();
+      var g = (lg && lg.games || []).filter(function (g) {
+        if (g.team !== 'spitfires' || g.status !== 'final' || g.our_score == null || g.opp_score == null || !g.opponent) return false;
+        var city = g.opponent.replace(/\s+(Spirit|Knights|Rangers|Greyhounds|Firebirds|Storm|Otters|Sting|Wolves|Colts|Generals|Bulldogs|Steelheads|IceDogs|Frontenacs|Petes|67's|Battalion|Attack|Spitfires|Wolf Pack)$/i, '');
+        var d = vp - new Date(g.start).getTime();
+        return t.toLowerCase().indexOf(city.toLowerCase()) >= 0 && d > -6 * 3600e3 && d < 3 * 86400e3;
+      }).sort(function (a, b) { return new Date(b.start) - new Date(a.start); })[0];
+      if (!g) return '';
+      var city2 = g.opponent.replace(/\s+\S+$/, '') || g.opponent, hi = Math.max(g.our_score, g.opp_score), lo = Math.min(g.our_score, g.opp_score);
+      var extra = /OT|SO/i.test(g.note || '') ? ' (' + (g.note.match(/SO/i) ? 'SO' : 'OT') + ')' : '';
+      return (g.our_score > g.opp_score ? 'Spitfires beat ' + city2 + ' ' : city2 + ' beats Spitfires ') + hi + '-' + lo + extra;
+    } catch (e) { return ''; }
+  }
   function isVid(s) { return s.source === 'YouTube' || s.source === 'Vimeo'; }
   function openUrl(u) { if (u.indexOf(SITE) === 0) { try { top.location.href = u; } catch (e) { location.href = u; } } else window.open(u, '_blank', 'noopener'); }
 
@@ -1771,7 +1788,7 @@ document.addEventListener('load', function (e) {
       var haveVid = {}; ppVids.forEach(function (v) { haveVid[vidId(v.url)] = 1; });
       (net.local || []).forEach(function (v) { if (v.u && v.t && !haveVid[vidId(v.u)]) ppVids.push({ headline: v.t, url: v.u, image: v.i, published: v.p.length === 10 ? v.p + 'T00:00:00' : v.p }); });
       // the Spitfires' game highlights from the OHL's YouTube channel take the box when they're newer than Powerplay's latest video
-      (net.pro || []).forEach(function (v) { if (v.sp && v.u && v.i) ppVids.push({ isSp: true, headline: v.t.replace(/^OHL Highlights:\s*/i, '').replace(/\s+@\s+/, ' at ').replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?,?\s+\d{4}\s*$/i, ''), url: v.u, image: v.i, published: v.p, kick: 'Spitfires highlights' }); });
+      (net.pro || []).forEach(function (v) { if (v.sp && v.u && v.i) ppVids.push({ isSp: true, headline: spScore(v, lg) || v.t.replace(/^OHL Highlights:\s*/i, '').replace(/\s+@\s+/, ' at ').replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?,?\s+\d{4}\s*$/i, ''), url: v.u, image: v.i, published: v.p, kick: 'Spitfires highlights' }); });
       // one timeline for the top boxes: stories (and Game Day Snaps) and videos (yours, plus the Spitfires' OHL
       // highlights), newest first: the newest takes the big box, the second newest the box beside it
       var byNew = function (a, b) { return new Date(b.published) - new Date(a.published); };
@@ -1896,7 +1913,7 @@ document.addEventListener('load', function (e) {
       allV.forEach(function (v) { haveV3[vidId(v.url)] = 1; });
       (net.local || []).forEach(function (v) { if (!haveV3[vidId(v.u)]) allV.push({ headline: v.t, url: v.u, image: v.i, published: v.p.length === 10 ? v.p + 'T00:00:00' : v.p, source: v.s, video: true, team: 'powerplay' }); });
       // the OHL's Spitfires game highlights (from its YouTube channel) go in Junior Hockey
-      (net.pro || []).forEach(function (v) { if (v.sp && v.u && !haveV3[vidId(v.u)]) { haveV3[vidId(v.u)] = 1; allV.push({ headline: 'Highlights: ' + v.t.replace(/^OHL Highlights:\s*/i, '').replace(/\s+@\s+/, ' at ').replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?,?\s+\d{4}\s*$/i, ''), url: v.u, image: v.i, published: v.p, source: 'OHL', video: true, team: 'spitfires' }); } });
+      (net.pro || []).forEach(function (v) { if (v.sp && v.u && !haveV3[vidId(v.u)]) { haveV3[vidId(v.u)] = 1; allV.push({ headline: spScore(v, lg) ? 'Highlights: ' + spScore(v, lg) : 'Highlights: ' + v.t.replace(/^OHL Highlights:\s*/i, '').replace(/\s+@\s+/, ' at ').replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?,?\s+\d{4}\s*$/i, ''), url: v.u, image: v.i, published: v.p, source: 'OHL', video: true, team: 'spitfires' }); } });
       var awPid = awW && awW.post;   // Dec. 30, 2026: the Athlete of the Week post also goes in its team's strip (e.g. High School Huddle)
       var pool = stories.filter(function (s) { return !isVid(s) && (!s.hl || s.post === awPid); }).concat(allV);   // Headlines-tab posts (hl): Headlines only, no strips (Dec. 28, 2026)
       // Windsor Spitfires: everything about them, newest first: the club's news, game stories and OHL highlights,
