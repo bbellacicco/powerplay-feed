@@ -856,7 +856,7 @@
     var rest = items.filter(function (x) { return x !== lead && !MINOR.test(x.headline) && (o.league || x.league !== 'pwhl'); }).slice(0, 6);
     var box = el('div', 'pt-top');
     var a = el('a', 'pt-lead'); a.href = lead.url; a.target = '_blank'; a.rel = 'noopener';
-    if (lead.image) { var im = new Image(); im.src = lead.image; im.alt = ''; im.referrerPolicy = 'no-referrer'; im.onerror = function () { im.remove(); }; a.appendChild(im); }
+    leadPic(a, lead.image);
     var cap = el('div', 'pt-cap');
     if (lead.league && PRO_NAME[lead.league]) { var t = el('span', 'pt-tag', PRO_NAME[lead.league]); t.style.setProperty('--c', PRO_COLOR[lead.league]); cap.appendChild(t); }
     cap.appendChild(el('div', 'pt-hl', lead.headline));
@@ -900,10 +900,10 @@
     '.pt-lgn{font-size:10px;font-weight:800;letter-spacing:.08em;color:#6f82a8}' +
     '.pt-none{color:#9fb0cf;padding:14px 4px}' +
     '.pt-top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px;margin:0 0 16px}' +
-    '.pt-lead{position:relative;display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:#13264d;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.1)}' +
-    '.pt-lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}' +
-    '.pt-lead:hover img{transform:scale(1.03)}' +
-    '.pt-cap{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 18px;background:linear-gradient(to top,rgba(5,12,28,.96),rgba(5,12,28,.7) 55%,transparent)}' +
+    '.pt-lead{position:relative;display:flex;flex-direction:column;border-radius:8px;overflow:hidden;background:#13264d;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.1)}' +
+    '.pt-pic{position:relative;aspect-ratio:16/9;overflow:hidden;background:#081428}.pt-pic img{position:absolute;inset:0;width:100%;height:100%;transition:transform .3s}.pt-pbg{object-fit:cover;filter:blur(16px) brightness(.55);transform:scale(1.15)}.pt-pmain{object-fit:contain}' +
+    '.pt-lead:hover .pt-pmain{transform:scale(1.03)}' +
+    '.pt-cap{position:relative;padding:12px 18px 16px}' +
     '.pt-tag{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.1em;background:var(--c,#e8b021);color:#fff;border-radius:3px;padding:3px 7px;margin-bottom:8px}' +
     '.pt-hl{font-size:26px;font-weight:800;line-height:1.18;letter-spacing:-.01em}' +
     '.pt-meta{margin-top:6px;font-size:12.5px;color:#b8c4dc}' +
@@ -944,7 +944,7 @@
     '.pt-pfr{position:relative;aspect-ratio:16/9;max-height:70vh;margin:0 auto}.pt-pfr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
     '.pt-pcap{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:10px 12px;background:#0f2148;font-size:14px}' +
     '.pt-px{flex:none;font:inherit;font-size:12.5px;font-weight:800;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 12px;cursor:pointer}' +
-    '@media (max-width:760px){.pt-sc2{width:220px}.pt-top{grid-template-columns:minmax(0,1fr)}.pt-hl{font-size:20px}.pt-cap{padding:50px 14px 14px}.pt-arr{display:none}.pt-card{min-width:156px;padding:8px 10px}.pt-r{font-size:14px;grid-template-columns:20px 38px 24px}.pt-lg{width:20px;height:20px}}';
+    '@media (max-width:760px){.pt-sc2{width:220px}.pt-top{grid-template-columns:minmax(0,1fr)}.pt-hl{font-size:20px}.pt-cap{padding:10px 14px 14px}.pt-arr{display:none}.pt-card{min-width:156px;padding:8px 10px}.pt-r{font-size:14px;grid-template-columns:20px 38px 24px}.pt-lg{width:20px;height:20px}}';
 
   // a sideways strip with arrows (computers) or a swipe (phones)
   function ptStrip(title, cards) {
@@ -1066,12 +1066,21 @@
       .sort(function (a, b) { return a.published < b.published ? 1 : -1; });
   }
   function locLink(a, x, o) { var inner = /^https:\/\/www\.powerplaywindsor\.com/.test(x.url); a.href = x.url; a.target = inner ? o.target : '_blank'; if (!inner) a.rel = 'noopener'; }
+  // Dec. 30, 2026 (Buddy): the big story shows its whole 16x9 picture (a soft blur of it fills any gap), headline underneath
+  function leadPic(a, src) {
+    var pic = el('div', 'pt-pic'); a.appendChild(pic);
+    if (!src) return;
+    var bg = new Image(); bg.className = 'pt-pbg'; bg.alt = ''; bg.referrerPolicy = 'no-referrer'; bg.src = src;
+    var im = new Image(); im.className = 'pt-pmain'; im.alt = ''; im.referrerPolicy = 'no-referrer'; im.src = src;
+    im.onerror = function () { bg.remove(); im.remove(); };
+    pic.appendChild(bg); pic.appendChild(im);
+  }
   function locTop(o) {
     var items = locPool(o); if (!items.length) return null;
     var lead = items.filter(function (x) { return x.image; })[0] || items[0];
     var rest = items.filter(function (x) { return x !== lead; }).slice(0, 6);
     var box = el('div', 'pt-top'), a = el('a', 'pt-lead'); locLink(a, lead, o);
-    if (lead.image) { var im = new Image(); im.src = lead.image; im.alt = ''; im.referrerPolicy = 'no-referrer'; im.onerror = function () { im.remove(); }; a.appendChild(im); }
+    leadPic(a, lead.image);
     var cap = el('div', 'pt-cap'), tg = locTag(lead), t = el('span', 'pt-tag', tg[0]); t.style.setProperty('--c', tg[1]); cap.appendChild(t);
     cap.appendChild(el('div', 'pt-hl', lead.headline));
     cap.appendChild(el('div', 'pt-meta', [newsAgo(lead.published), lead.club].filter(Boolean).join(' \u00b7 ')));
