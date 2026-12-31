@@ -1349,7 +1349,7 @@ document.addEventListener('load', function (e) {
   var vp = document.getElementById('vplayer');
   function playRow(s, cardEl, at) {
     var src = vidEmbed(s.url); if (!src) return openUrl(s.url);
-    var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic');
+    document.getElementById('vx').style.display = ''; var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic');
     // the player is shown (full size) BEFORE the video loads: a video that starts in a hidden box measures
     // itself as tiny and picks the lowest quality (240p)
     vp.classList.add('on');
@@ -1414,7 +1414,7 @@ document.addEventListener('load', function (e) {
   // Game Day Snaps slideshows play in the same pop-up, below the strip heading
   // a quick post from the phone sheet (photo + a few words): opens right here, over the box it was tapped in
   function playPost(s, at) {
-    var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic'); fr.classList.remove('brief'); fr.classList.remove('tall');
+    document.getElementById('vx').style.display = ''; var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic'); fr.classList.remove('brief'); fr.classList.remove('tall');
     var emb = s.video && vidEmbed(s.video);
     if (emb) {
       if (vidTall(s.video)) fr.classList.add('tall');   // a video quick post (the phone sheet's Video column): the video plays, with your copy under it
@@ -1435,6 +1435,7 @@ document.addEventListener('load', function (e) {
   function snapsName(sh) { return /^community snaps/i.test((sh && sh.title) || '') ? 'Community Snaps' : 'Game Day Snaps'; }
   function playShow(sh, at) {   // at: the element to open over (the top-story box); otherwise over the Game Day Snaps row
     var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('pic'); fr.classList.add('gal');
+    document.getElementById('vx').style.display = 'none';   // Dec. 31, 2026: the slideshow has its own X (for a photo opened on its own) and Close is below; the player's round X sat on top of it and closed the whole set
     var f = document.createElement('iframe'); f.src = REPO + 'gallery.html?show=' + encodeURIComponent(sh.key) + '&in=home'; f.allow = 'fullscreen'; f.allowFullscreen = true; f.title = sh.title; fr.appendChild(f);
     document.getElementById('vtitle').textContent = innerWidth > 700 ? sh.title : '';   // phones: the slideshow shows its own title; the bar keeps just its buttons (no cut-off 'Com...')
     var ext = document.getElementById('vext'); ext.href = sh.url; ext.textContent = 'Open full page ↗'; ext.style.display = '';
