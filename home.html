@@ -1805,6 +1805,9 @@ document.addEventListener('load', function (e) {
       var allFeat = featItems.slice(), drop = null;   // newest first, before any scheduled story is moved up
       if (sched) {
         var pick = stories.filter(function (s) { return key(s.url) === key(sched.url) && s.image; })[0];
+        // Dec. 31, 2026: featured.txt can put a slideshow (Game Day / Community Snaps) in the big box too, by its link
+        if (!pick) pick = featItems.filter(function (s) { return s.snaps && key(s.url) === key(sched.url); })[0];
+        if (pick && pick.snaps) var schedSnaps = pick;
         // a story from another site (featured.txt line with its own headline and picture, e.g. a Lions recap)
         if (!pick && sched.headline && sched.image) pick = { headline: sched.headline, url: sched.url, image: sched.image, summary: sched.summary || '',
           published: sched.from, team: 'pro', kick: sched.kick || 'Pro', isVideo: !!vidEmbed(sched.url), outside: true };
@@ -1845,12 +1848,13 @@ document.addEventListener('load', function (e) {
       var spBumped = ppVids.filter(function (v) { return v.isSp && v.image && boxBlocked(v); }).sort(byNew)[0] || null;
       var topVids = ppVids.filter(function (v) { return v.image && !boxBlocked(v); }).sort(byNew).slice(0, 2).map(wide);
       featItems = featItems.filter(function (s) { return !boxBlocked(s); });
-      var schedTop = sched && featItems[0] && key(featItems[0].url) === key(sched.url) && (hold || !featItems.slice(1).some(function (s) { return new Date(s.published) > new Date(featItems[0].published); })) ? featItems[0] : null;
+      var schedTop = sched && featItems[0] && key(featItems[0].url) === key(sched.url) && (hold || !featItems.slice(1).some(function (s) { return new Date(s.published) > new Date(sched.from); })) ? featItems[0] : null;   // Dec. 31: newer than the time you scheduled it for (an older story or slideshow can be scheduled back up)
       var top = featItems.filter(function (s) { return s !== schedTop; }).concat(topVids).sort(byNew);
       if (schedTop && (hold || !topVids.some(function (v) { return new Date(v.published) > new Date(sched.from); }))) top.unshift(schedTop);   // a scheduled story keeps the big box until something newer is posted (or, with "until", until that time)
       else if (schedTop) top.splice(1, 0, schedTop);
       // "box: second" in captions.txt: that set sits in the box beside the big box, never the big box itself
       if (top.length > 1 && top[0].box2) { var b2 = top.shift(); top.splice(1, 0, b2); }
+      if (awLead && schedTop && top[0] === schedTop && new Date(sched.from).getTime() > awAt) awLead = null;   // something you scheduled after 1 p.m. Wednesday takes the box
       if (awLead) top = [awLead].concat(top.filter(function (x) { return x.post !== awLead.post; }));   // Athlete of the Week: Wednesdays 1 p.m., 24 hours
       top = top.slice(0, 3);
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
