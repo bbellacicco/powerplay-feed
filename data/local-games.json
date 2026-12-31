@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:17:24-05:00",
+ "updated": "2026-12-30T22:32:40-05:00",
  "today": "2026-12-30",
  "range": [
   "2026-12-27",
@@ -103,7 +103,7 @@
   },
   "sportsnet": {
    "ok": true,
-   "count": 35
+   "count": 36
   },
   "club_news": {
    "ok": true,
@@ -174,12 +174,14 @@
    "home_away": "N",
    "opponent": "Calgary Dinos",
    "location": "Saskatoon, SK",
-   "status": "upcoming",
-   "our_score": null,
-   "opp_score": null,
-   "result": null,
-   "note": "In progress · Saskatchewan Tournament",
-   "links": {}
+   "status": "final",
+   "our_score": 2,
+   "opp_score": 3,
+   "result": "L",
+   "note": "Saskatchewan Tournament",
+   "links": {
+    "boxscore": "https://golancers.ca/schedule.aspx?schedule=224"
+   }
   },
   {
    "id": "spitfires-ohl29355",
@@ -1332,9 +1334,9 @@
    "home_abbr": "SJ",
    "away_abbr": "BOS",
    "our_score": 1,
-   "opp_score": 0,
+   "opp_score": 1,
    "location": "SAP Center | San Jose",
-   "note": "14:15 1st",
+   "note": "09:15 1st",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/401"
   },
@@ -2416,16 +2418,29 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nhl",
-   "headline": "Oilers recall Josh Brown from AHL, place Shakir Mukhamadullin on IR",
-   "summary": "The Edmonton Oilers are calling up a defenceman to replace an injured one.",
-   "published": "2026-12-30T11:08-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Shakir-Mukhamadullin.jpg",
+   "league": "nfl",
+   "headline": "NFL announces Pro Bowl selections, 49ers lead with 10 players honoured",
+   "summary": "",
+   "published": "2026-12-30T22:18-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/brock-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-announces-pro-bowl-selections-49ers-lead-with-10-players-honoured/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Canada’s Chuba Hubbard not included on Pro Bowl roster",
+   "summary": "",
+   "published": "2026-12-30T22:28-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/hubbard.jpg",
    "video": false,
    "teams": [],
    "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-josh-brown-from-ahl-place-shakir-mukhamadullin-on-ir/",
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/canadas-chuba-hubbard-not-included-on-pro-bowl-roster/",
    "source": "Sportsnet"
   },
   {
@@ -2468,16 +2483,18 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "USA Hockey supports Protect College Sports Act",
+   "league": "nba",
+   "headline": "RJ Barrett scores season-high 35 points as Raptors beat Wizards",
    "summary": "",
-   "published": "2026-12-30T17:41-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2021/11/usa-hockey-jersey.jpg",
+   "published": "2026-12-30T22:22-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-76.jpg",
    "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/juniors/article/usa-hockey-supports-protect-college-sports-act/",
+   "teams": [
+    "Toronto Raptors"
+   ],
+   "sn_team_count": 2,
+   "sport": "Basketball",
+   "url": "https://www.sportsnet.ca/nba/article/rj-barrett-scores-season-high-35-points-as-raptors-beat-wizards/",
    "source": "Sportsnet"
   },
   {
@@ -2543,6 +2560,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/devil-place-anton-silaev-on-injured-reserve-recall-ethan-edwards/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "USA Hockey supports Protect College Sports Act",
+   "summary": "",
+   "published": "2026-12-30T17:41-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2021/11/usa-hockey-jersey.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/juniors/article/usa-hockey-supports-protect-college-sports-act/",
    "source": "Sportsnet"
   },
   {
@@ -2805,19 +2835,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/young-cornerstones-shine-as-flames-set-obscure-nhl-record/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nba",
-   "headline": "Warriors looking to extend Curry’s last dance with Davis-Green swap",
-   "summary": "Sports rarely allow for proper last dances, but the Warriors are seeking one for Stephen Curry all the same. Michael Grange breaks down Golden State’s blockbuster trade for Anthony Davis in exchange for Draymond Green.",
-   "published": "2026-12-29T18:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Anthony-Davis-Wizards.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Basketball",
-   "url": "https://www.sportsnet.ca/nba/article/warriors-looking-to-extend-currys-last-dance-with-davis-green-swap/",
    "source": "Sportsnet"
   },
   {
@@ -4532,7 +4549,7 @@
       "otl": 1,
       "pts": 12,
       "gf": 14,
-      "ga": 16,
+      "ga": 17,
       "strk": "2L"
      },
      {
@@ -4656,7 +4673,7 @@
       "l": 3,
       "otl": 2,
       "pts": 8,
-      "gf": 14,
+      "gf": 15,
       "ga": 23,
       "strk": "2W"
      },
