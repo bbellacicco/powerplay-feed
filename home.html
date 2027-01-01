@@ -1214,7 +1214,7 @@ document.addEventListener('load', function (e) {
     var turn = Math.floor(Date.now() / (30 * 60000));
     var oursPool = [];   // no our-teams slot: our teams are featured only in the Pro Sports Guide
     var pin = PIN_HEADS[0];
-    if (pin) { out.push(proItem({ url: pin.url, headline: pin.headline, league: pin.league || 'nfl' }, pin.team || '')); got++; }
+    if (pin) PIN_HEADS.slice(0, 3).forEach(function (p) { out.push(proItem({ url: p.url, headline: p.headline, league: p.league || 'nfl' }, p.team || '')); got++; });   // Jan. 1, 2027: every pinned national headline (up to three) goes in ahead of the rotating ones
     else if (oursPool.length) { var ours = oursPool[turn % oursPool.length]; out.push(proItem(ours, fanTeam(ours))); got++; }
     var bigPool = pro.filter(function (x) {
       return /^(nhl|nfl|mlb|nba)$/.test(x.league) && new Date(x.published).getTime() > Date.now() - 24 * 3600e3 && !(oursPool.length && oursPool.indexOf(x) >= 0);
