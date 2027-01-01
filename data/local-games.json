@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:32:31-05:00",
+ "updated": "2026-12-31T22:47:34-05:00",
  "today": "2026-12-31",
  "range": [
   "2026-12-28",
@@ -1387,21 +1387,6 @@
   },
   {
    "league": "pwhl",
-   "start": "2026-12-31T20:00:00-05:00",
-   "status": "live",
-   "home": "Minnesota Frost",
-   "away": "Hamilton Havoc",
-   "home_abbr": "MIN",
-   "away_abbr": "HAM",
-   "our_score": 1,
-   "opp_score": 2,
-   "location": "Grand Casino Arena | St. Paul",
-   "note": "Unofficial Final",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/403"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-31T17:00:00-05:00",
    "status": "final",
    "home": "Seattle Torrent",
@@ -1414,6 +1399,21 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/402"
+  },
+  {
+   "league": "pwhl",
+   "start": "2026-12-31T20:00:00-05:00",
+   "status": "final",
+   "home": "Minnesota Frost",
+   "away": "Hamilton Havoc",
+   "home_abbr": "MIN",
+   "away_abbr": "HAM",
+   "our_score": 1,
+   "opp_score": 2,
+   "location": "Grand Casino Arena | St. Paul",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/403"
   },
   {
    "league": "pwhl",
@@ -4718,14 +4718,14 @@
      {
       "name": "Hamilton Havoc",
       "abbr": "HAM",
-      "gp": 6,
+      "gp": 7,
       "w": 2,
-      "l": 2,
+      "l": 3,
       "otl": 2,
       "pts": 7,
       "gf": 13,
       "ga": 22,
-      "strk": "1W"
+      "strk": "1L"
      },
      {
       "name": "New York Sirens",
@@ -4759,14 +4759,14 @@
      {
       "name": "Minnesota Frost",
       "abbr": "MIN",
-      "gp": 6,
-      "w": 4,
+      "gp": 7,
+      "w": 5,
       "l": 2,
       "otl": 0,
-      "pts": 12,
+      "pts": 15,
       "gf": 18,
       "ga": 14,
-      "strk": "3W"
+      "strk": "4W"
      },
      {
       "name": "Detroit Clutch",
