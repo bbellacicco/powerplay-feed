@@ -1860,7 +1860,10 @@ document.addEventListener('load', function (e) {
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
       var usedTop = {}; top.slice(0, 2).forEach(function (s) { markUsed(usedTop, s.url, s.headline); });   // videos too
       PIN_HEADS = ((r[8] && r[8].heads) || []).filter(function (h) { return h.url && h.headline && new Date(h.until).getTime() > Date.now() && !isUsed(usedTop, h.url, h.headline); });
-      var heads = pickHeads(stories, lg, usedTop, drop);
+      // featured.json "noheads" (Dec. 31, 2026): stories Buddy pulled out of Headlines (they stay in the strips), until that time
+      var noHeads = ((r[8] && r[8].noheads) || []).filter(function (n) { return n.url && (!n.until || new Date(n.until).getTime() > Date.now()); });
+      var headOk = function (s) { return !noHeads.some(function (n) { return String(n.url).toLowerCase() === String(s.url || '').toLowerCase(); }); };   // the whole link: quick posts share one page and differ only by ?post=
+      var heads = pickHeads(stories.filter(headOk), lg, usedTop, drop);
       // a slideshow marked "box: no" goes straight to the top of Headlines for its first two days
       var noBox = ((r[7] && r[7].slideshows) || []).filter(function (sh) { return sh.nobox && sh.posted && Date.now() - new Date(sh.posted).getTime() < 48 * 3600e3; })[0];
       if (noBox && heads.length) {
