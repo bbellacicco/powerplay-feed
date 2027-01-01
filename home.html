@@ -1759,7 +1759,10 @@ document.addEventListener('load', function (e) {
   // ---------- load everything ----------
   var OUR_PRO = /(red wings|maple leafs|leafs|canadiens|lions|bills|tigers|blue jays|jays|pistons|raptors|argonauts|argos|tiger-cats|ticats|sceptres|spitfires)/i;
   function load() {
-    Promise.all([getJSON('local-news.json'), getJSON('local-games.json'), getJSON('highschool.json'), getJSON('saints.json'), getJSON('network.json'), getJSON('profiles.json'), getJSON('team-logos.json'), getJSON('slideshows.json'), getJSON('featured.json'), getJSON('sports-minute.json').catch(function () { return null; }), getJSON('aotw.json').catch(function () { return null; })]).then(function (r) {
+    Promise.all([getJSON('local-news.json'), getJSON('local-games.json'), getJSON('highschool.json'), getJSON('saints.json'), getJSON('network.json'), getJSON('profiles.json'), getJSON('team-logos.json'), getJSON('slideshows.json'), getJSON('featured.json'), getJSON('sports-minute.json').catch(function () { return null; }), getJSON('aotw.json').catch(function () { return null; }), getJSON('featured-claude.json')]).then(function (r) {
+      // Jan. 1, 2027: featured-claude.json holds the big-box and Headlines changes Buddy asks Claude for in chat. Buddy's
+      // computer rewrites featured.json from featured.txt, so those live in their own file and are added in here
+      if (r[11]) { r[8] = r[8] || {}; ['featured', 'nobox', 'heads', 'noheads'].forEach(function (k) { if (r[11][k]) r[8][k] = (r[8][k] || []).concat(r[11][k]); }); }
       if (r[6] && r[6].logos) TEAM_LOGOS = r[6].logos;
       var news = r[0] || {}, lg = r[1] || {}, hs = r[2], sc = r[3], net = r[4] || {}, pf = r[5] || {};
       var stories = (news.stories || []).filter(function (s) { return s.url && s.headline && !charityOnly(s.cats); })
@@ -1801,7 +1804,7 @@ document.addEventListener('load', function (e) {
         .sort(function (a, b) { return new Date(b.from) - new Date(a.from); })[0];
       // featured.txt "<time> until <time> | ...": the story keeps the big box until then, even when something newer is posted
       var hold = !!(sched && sched.until && new Date(sched.until).getTime() > Date.now());
-      var key = function (u) { var y = String(u || '').match(/(?:[?&]v=|youtu\.be\/|\/shorts\/)([\w-]{11})/); return y ? 'yt:' + y[1] : String(u || '').toLowerCase().replace(/[?#].*$/, '').replace(/\/$/, ''); };   // YouTube links: the video's id
+      var key = function (u) { var y = String(u || '').match(/(?:[?&]v=|youtu\.be\/|\/shorts\/)([\w-]{11})/); var qp = String(u || '').match(/[?&]post=(\w+)/); if (qp) return 'post:' + qp[1]; return y ? 'yt:' + y[1] : String(u || '').toLowerCase().replace(/[?#].*$/, '').replace(/\/$/, ''); };   // YouTube links: the video's id; quick posts and briefs (Jan. 1, 2027): their ?post= id, since they all share one page
       var allFeat = featItems.slice(), drop = null;   // newest first, before any scheduled story is moved up
       if (sched) {
         var pick = stories.filter(function (s) { return key(s.url) === key(sched.url) && s.image; })[0];
@@ -1860,7 +1863,7 @@ document.addEventListener('load', function (e) {
       var topVid = top.filter(function (s) { return s.isVideo; })[0] || null;
       var usedTop = {}; top.slice(0, 2).forEach(function (s) { markUsed(usedTop, s.url, s.headline); });   // videos too
       PIN_HEADS = ((r[8] && r[8].heads) || []).filter(function (h) { return h.url && h.headline && new Date(h.until).getTime() > Date.now() && !isUsed(usedTop, h.url, h.headline); });
-      // featured.json "noheads" (Dec. 31, 2026): stories Buddy pulled out of Headlines (they stay in the strips), until that time
+      // featured-claude.json "noheads" (Dec. 31, 2026): stories Buddy pulled out of Headlines (they stay in the strips), until that time
       var noHeads = ((r[8] && r[8].noheads) || []).filter(function (n) { return n.url && (!n.until || new Date(n.until).getTime() > Date.now()); });
       var headOk = function (s) { return !noHeads.some(function (n) { return String(n.url).toLowerCase() === String(s.url || '').toLowerCase(); }); };   // the whole link: quick posts share one page and differ only by ?post=
       var heads = pickHeads(stories.filter(headOk), lg, usedTop, drop);
