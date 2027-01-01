@@ -1811,6 +1811,8 @@ document.addEventListener('load', function (e) {
         // Dec. 31, 2026: featured.txt can put a slideshow (Game Day / Community Snaps) in the big box too, by its link
         if (!pick) pick = featItems.filter(function (s) { return s.snaps && key(s.url) === key(sched.url); })[0];
         if (pick && pick.snaps) var schedSnaps = pick;
+        // Jan. 1, 2027: a picture given with the scheduled story (featured-claude.json "image") shows in the big box in place of its own
+        if (pick && sched.image && !pick.snaps) pick = Object.assign({}, pick, { image: sched.image });
         // a story from another site (featured.txt line with its own headline and picture, e.g. a Lions recap)
         if (!pick && sched.headline && sched.image) pick = { headline: sched.headline, url: sched.url, image: sched.image, summary: sched.summary || '',
           published: sched.from, team: 'pro', kick: sched.kick || 'Pro', isVideo: !!vidEmbed(sched.url), outside: true };
