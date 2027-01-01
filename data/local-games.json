@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T23:47:19-05:00",
- "today": "2026-12-31",
+ "updated": "2027-01-01T00:26:16-05:00",
+ "today": "2027-01-01",
  "range": [
-  "2026-12-28",
-  "2027-01-03"
+  "2026-12-29",
+  "2027-01-04"
  ],
  "teams": {
   "spitfires": {
@@ -91,7 +91,7 @@
   },
   "pwhl": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "cfl_standings": {
    "ok": true,
@@ -111,24 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "lancers-6372",
-   "team": "lancers",
-   "sport": "Women's Basketball",
-   "start": "2026-12-28T00:00:00-05:00",
-   "time_tbd": true,
-   "home_away": "A",
-   "opponent": "Laval Tournament",
-   "location": "Québec City, QC",
-   "status": "final",
-   "our_score": 69,
-   "opp_score": 73,
-   "result": "L",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/schedule.aspx?schedule=229"
-   }
-  },
   {
    "id": "lancers-6131",
    "team": "lancers",
@@ -983,9 +965,233 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961059?configuration=45"
    },
    "club": "Lakeshore Canadiens"
+  },
+  {
+   "id": "lancers-6212",
+   "team": "lancers",
+   "sport": "Women's Basketball",
+   "start": "2027-01-15T18:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Ottawa Gee-Gees",
+   "location": "Ottawa, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6254",
+   "team": "lancers",
+   "sport": "Women's Volleyball",
+   "start": "2027-01-15T18:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Trent Excalibur",
+   "location": "Toldo Lancer Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=174",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6354",
+   "team": "lancers",
+   "sport": "Men's Hockey",
+   "start": "2027-01-15T18:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Brock Badgers",
+   "location": "St. Catharines, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "spitfires-ohl29414",
+   "team": "spitfires",
+   "sport": "Hockey",
+   "start": "2027-01-15T19:05:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Sarnia Sting",
+   "location": "Progressive Auto Sales Arena, Sarnia",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://tickets.sarniasting.com/",
+    "gamecentre": "https://chl.ca/ohl-spitfires/gamecentre/29414/"
+   }
+  },
+  {
+   "id": "lancers-6299",
+   "team": "lancers",
+   "sport": "Women's Hockey",
+   "start": "2027-01-15T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Waterloo Warriors",
+   "location": "Adie Knox Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=172",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6274",
+   "team": "lancers",
+   "sport": "Men's Volleyball",
+   "start": "2027-01-15T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Trent Excalibur",
+   "location": "Toldo Lancer Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=174",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "junior-ojhl16860",
+   "team": "junior",
+   "sport": "OJHL (Jr. A)",
+   "start": "2027-01-15T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Oakville Blades",
+   "location": "Sixteen Mile, Oakville, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.ojhl.ca/stats/game-center/16860"
+   },
+   "club": "Leamington Flyers"
+  },
+  {
+   "id": "junior-gojhl15862",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-15T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "St. Thomas Stars",
+   "location": "Joe Thornton C.C., St. Thomas, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15862"
+   },
+   "club": "LaSalle Vipers"
+  },
+  {
+   "id": "junior-gojhl15863",
+   "team": "junior",
+   "sport": "GOHL (Jr. B)",
+   "start": "2027-01-15T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Stratford Warriors",
+   "location": "William Allman Memorial Arena, Stratford, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://www.gohl.ca/stats/game-center/15863"
+   },
+   "club": "Chatham Maroons"
+  },
+  {
+   "id": "junior-gs2961072",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-15T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Dresden Kings",
+   "location": "Lambton-Kent Memorial Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961072?configuration=45"
+   },
+   "club": "Amherstburg Admirals"
+  },
+  {
+   "id": "lancers-6234",
+   "team": "lancers",
+   "sport": "Men's Basketball",
+   "start": "2027-01-15T20:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Ottawa Gee-Gees",
+   "location": "Ottawa, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
   }
  ],
  "last": [
+  {
+   "id": "lancers-6372",
+   "team": "lancers",
+   "sport": "Women's Basketball",
+   "start": "2026-12-28T00:00:00-05:00",
+   "time_tbd": true,
+   "home_away": "A",
+   "opponent": "Laval Tournament",
+   "location": "Québec City, QC",
+   "status": "final",
+   "our_score": 69,
+   "opp_score": 73,
+   "result": "L",
+   "note": "",
+   "links": {
+    "boxscore": "https://golancers.ca/schedule.aspx?schedule=229"
+   }
+  },
   {
    "id": "junior-ojhl16811",
    "team": "junior",
@@ -1157,25 +1363,6 @@
    }
   },
   {
-   "id": "lancers-6209",
-   "team": "lancers",
-   "sport": "Women's Basketball",
-   "start": "2026-11-28T18:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Western Mustangs",
-   "location": "Toldo Lancer Centre",
-   "status": "final",
-   "our_score": 78,
-   "opp_score": 81,
-   "result": "L",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6209",
-    "recap": "https://golancers.ca/news/2026/11/29/womens-basketball-lancers-edged-by-visiting-mustangs.aspx"
-   }
-  },
-  {
    "id": "lancers-6351",
    "team": "lancers",
    "sport": "Men's Hockey",
@@ -1325,21 +1512,6 @@
   }
  ],
  "pro_games": [
-  {
-   "league": "pwhl",
-   "start": "2026-12-28T19:00:00-05:00",
-   "status": "final",
-   "home": "Detroit Clutch",
-   "away": "Toronto Sceptres",
-   "home_abbr": "DET",
-   "away_abbr": "TOR",
-   "our_score": 3,
-   "opp_score": 4,
-   "location": "Little Caesars Arena | Detroit",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/398"
-  },
   {
    "league": "pwhl",
    "start": "2026-12-29T19:00:00-05:00",
@@ -2464,15 +2636,15 @@
   },
   {
    "league": "nhl",
-   "headline": "Backlund’s three points lead Flames past Jets on New Year’s Eve",
-   "summary": "",
-   "published": "2026-12-31T22:49-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177532500.jpg",
+   "headline": "Flames beat Jets in fitting send-off for Saddledome’s New Year’s Eve tradition",
+   "summary": "If only every night could be New Year’s Eve down at the Dome.",
+   "published": "2026-12-31T23:47-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177532587.jpg",
    "video": false,
    "teams": [],
-   "sn_team_count": 2,
+   "sn_team_count": 1,
    "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/backlunds-three-points-lead-flames-past-jets-on-new-years-eve/",
+   "url": "https://www.sportsnet.ca/nhl/article/flames-beat-jets-in-fitting-send-off-for-saddledomes-new-years-eve-tradition/",
    "source": "Sportsnet"
   },
   {
@@ -2486,6 +2658,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-lightning-head-into-new-year-finally-on-divergent-paths/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "Bengals clinch AFC North title with overtime victory over Ravens",
+   "summary": "",
+   "published": "2026-12-31T23:57-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177532428.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 2,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/bengals-clinch-afc-north-title-with-overtime-victory-over-ravens/",
    "source": "Sportsnet"
   },
   {
@@ -2531,6 +2716,19 @@
   },
   {
    "league": "other",
+   "headline": "World juniors roundup: U.S. beats Sweden as quarterfinal matchups are set",
+   "summary": "",
+   "published": "2026-12-31T23:48-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/sweden-us.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/world-juniors/article/world-juniors-roundup-u-s-beats-sweden-as-quarterfinal-matchups-are-set/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
    "headline": "Schultz nets most points by 16-year-old Canadian at WJC since Gretzky",
    "summary": "",
    "published": "2026-12-31T21:41-05:00",
@@ -2569,19 +2767,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "nfl",
-   "headline": "Report: 49ers’ Christian McCaffrey expected to miss Eagles game with kidney issue",
-   "summary": "",
-   "published": "2026-12-31T18:31-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/San-Francisco-49ers-running-back-Christian-McCaffrey.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-49ers-christian-mccaffrey-expected-to-miss-eagles-game-with-kidney-issue/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nba",
    "headline": "Report: Porzingis nearing Wizards buyout, Green won’t report with trade finalized",
    "summary": "",
@@ -2609,7 +2794,7 @@
   },
   {
    "league": "nhl",
-   "headline": "NHL Roundup: Protas, Strome score twice each as Capitals rout Blue Jackets",
+   "headline": "NHL roundup: Protas, Strome score twice each as Capitals rout Blue Jackets",
    "summary": "Aliaksei Protas and Dylan Strome both had two goals and an assist, Alex Ovechkin added a goal and an assist, and the Washington Capitals beat the Columbus Blue Jackets 8-3 on Thursday.",
    "published": "2026-12-31T18:21-05:00",
    "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Capitals-1.jpg",
@@ -2927,6 +3112,19 @@
   },
   {
    "league": "nfl",
+   "headline": "Report: 49ers’ Christian McCaffrey expected to miss Eagles game with kidney issue",
+   "summary": "",
+   "published": "2026-12-31T18:31-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/San-Francisco-49ers-running-back-Christian-McCaffrey.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 1,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/report-49ers-christian-mccaffrey-expected-to-miss-eagles-game-with-kidney-issue/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
    "headline": "Falcons release former first-round DE James Pearce Jr.",
    "summary": "The Falcons have released the young defensive end, announcing the news on Thursday.",
    "published": "2026-12-31T13:04-05:00",
@@ -2936,32 +3134,6 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/falcons-release-former-first-round-de-james-pearce-jr/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "Report: Giants explored reunion with QB Daniel Jones",
-   "summary": "According to a report Thursday from ESPN’s Ian Rapoport, the Giants explored a reunion with former New York first-rounder Daniel Jones this week but were spurned, as the quarterback opted to stay in Atlanta.",
-   "published": "2026-12-31T08:29-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/DJ.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/report-giants-explored-reunion-with-qb-daniel-jones/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "pwhl",
-   "headline": "Victoire’s Marie-Philip Poulin appointed to Order of Canada",
-   "summary": "",
-   "published": "2026-12-31T10:40-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/05/mpp-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/pwhl/article/victoires-marie-philip-poulin-appointed-to-order-of-canada/",
    "source": "Sportsnet"
   },
   {
@@ -3685,64 +3857,64 @@
    "group": "West Division",
    "teams": [
     {
-     "abbr": "EDM",
-     "name": "Edmonton Elks",
-     "gp": 18,
-     "w": 13,
-     "l": 5,
-     "t": 0,
-     "pts": 26,
-     "pf": 541,
-     "pa": 437,
-     "flags": "y"
-    },
-    {
      "abbr": "BC",
      "name": "BC Lions",
-     "gp": 18,
-     "w": 10,
-     "l": 8,
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 20,
-     "pf": 516,
-     "pa": 484,
-     "flags": "x"
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
+     "flags": ""
     },
     {
-     "abbr": "SSK",
-     "name": "Saskatchewan Roughriders",
-     "gp": 18,
-     "w": 10,
-     "l": 8,
+     "abbr": "EDM",
+     "name": "Edmonton Elks",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 20,
-     "pf": 486,
-     "pa": 473,
-     "flags": "x"
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
+     "flags": ""
     },
     {
      "abbr": "CGY",
      "name": "Calgary Stampeders",
-     "gp": 18,
-     "w": 9,
-     "l": 9,
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 18,
-     "pf": 632,
-     "pa": 587,
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
+     "flags": ""
+    },
+    {
+     "abbr": "SSK",
+     "name": "Saskatchewan Roughriders",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
      "flags": ""
     },
     {
      "abbr": "WPG",
      "name": "Winnipeg Blue Bombers",
-     "gp": 18,
-     "w": 9,
-     "l": 9,
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 18,
-     "pf": 477,
-     "pa": 492,
-     "flags": "c"
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
+     "flags": ""
     }
    ]
   },
@@ -3750,51 +3922,51 @@
    "group": "East Division",
    "teams": [
     {
-     "abbr": "MTL",
-     "name": "Montreal Alouettes",
-     "gp": 18,
-     "w": 14,
-     "l": 4,
+     "abbr": "HAM",
+     "name": "Hamilton Tiger-Cats",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 28,
-     "pf": 624,
-     "pa": 476,
-     "flags": "y"
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
+     "flags": ""
     },
     {
      "abbr": "TOR",
      "name": "Toronto Argonauts",
-     "gp": 18,
-     "w": 9,
-     "l": 9,
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 18,
-     "pf": 517,
-     "pa": 528,
-     "flags": "x"
-    },
-    {
-     "abbr": "HAM",
-     "name": "Hamilton Tiger-Cats",
-     "gp": 18,
-     "w": 6,
-     "l": 12,
-     "t": 0,
-     "pts": 12,
-     "pf": 443,
-     "pa": 523,
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
      "flags": ""
     },
     {
      "abbr": "OTT",
      "name": "Ottawa Redblacks",
-     "gp": 18,
-     "w": 1,
-     "l": 17,
+     "gp": 0,
+     "w": 0,
+     "l": 0,
      "t": 0,
-     "pts": 2,
-     "pf": 437,
-     "pa": 673,
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
+     "flags": ""
+    },
+    {
+     "abbr": "MTL",
+     "name": "Montreal Alouettes",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "pf": 0,
+     "pa": 0,
      "flags": ""
     }
    ]
