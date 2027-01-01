@@ -1473,6 +1473,18 @@ document.addEventListener('load', function (e) {
     } catch (e) {}
     vp.style.top = top + 'px';
     document.documentElement.classList.add('vpopen');
+    // Jan. 1, 2027: never run past the bottom of the page (Wix cuts the page off there, so the write-up was cut off);
+    // checked again as the picture and write-up fill in
+    var clamp = function () {
+      try {
+        var pg = document.getElementById('page'), base = (vp.offsetParent || document.body).getBoundingClientRect().top;
+        var bottom = pg.getBoundingClientRect().bottom - base, h = vp.offsetHeight;
+        var t = parseFloat(vp.style.top) || 0;
+        if (t + h > bottom - 10) vp.style.top = Math.max(10, Math.round(bottom - h - 10)) + 'px';
+      } catch (e) {}
+    };
+    clamp(); requestAnimationFrame(clamp); setTimeout(clamp, 400); setTimeout(clamp, 1500);
+    vp.querySelectorAll('img').forEach(function (im) { if (!im.complete) im.addEventListener('load', clamp, { once: true }); });
     try { vp.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { vp.scrollIntoView(false); }   // only moves if part of it is off screen
   }
   function closePlayer() { try { if (/[?&]in=sports\b/.test(location.search)) parent.postMessage({ pp: 'unfocus' }, '*'); } catch (e) {} vp.classList.remove('on'); document.documentElement.classList.remove('vpopen'); var fr = document.getElementById('vframe'); fr.innerHTML = ''; fr.classList.remove('gal'); fr.classList.remove('pic'); }
