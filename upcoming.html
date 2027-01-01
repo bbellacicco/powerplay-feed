@@ -181,6 +181,7 @@
       var mo = MONTHS[m[1].toLowerCase()], d = +m[2], today = dayKey(new Date()), yr = m[3] ? +m[3] : +today.slice(0, 4);
       var k = yr + '-' + ('0' + mo).slice(-2) + '-' + ('0' + d).slice(-2);
       if (!m[3] && noon(k).getTime() < noon(today).getTime() - 60 * 864e5) k = (yr + 1) + k.slice(4);   // "Jan. 10" typed in December: next year
+      if (!m[3] && noon(k).getTime() > noon(today).getTime() + 180 * 864e5) k = (yr - 1) + k.slice(4);   // "December 27-29" read in January: last month's, it's over (Jan. 1, 2027)
       return k;
     }
     return '';
@@ -205,7 +206,8 @@
       var today = dayKey(new Date());
       ccEvents = rows.map(function (r) {
         var date = ccDate(col(r, 'date')), ev = col(r, 'event');
-        return { date: date, when: col(r, 'time'), headline: ev, sport: col(r, 'sport'), where: col(r, 'location'), details: col(r, 'details'),
+        var rg = col(r, 'date').match(/[a-z]\.?\s+\d{1,2}(?:st|nd|rd|th)?\s*(?:-|–|to)\s*(\d{1,2})/i), end = date && rg && +rg[1] > +date.slice(8, 10) ? date.slice(0, 8) + ('0' + rg[1]).slice(-2) : '';   // "December 27-29": on until the 29th
+        return { date: date, end: end, when: col(r, 'time'), headline: ev, sport: col(r, 'sport'), where: col(r, 'location'), details: col(r, 'details'),
                  url: /^https?:/.test(col(r, 'link')) ? col(r, 'link') : '', image: /^https?:/.test(col(r, 'picture')) ? pic(col(r, 'picture')) : '', sheet: true };
       }).filter(function (e) { return e.date && e.headline && !evOver(e, today); })
         .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });

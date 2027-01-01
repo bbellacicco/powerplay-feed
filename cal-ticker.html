@@ -73,6 +73,8 @@
     else if ((m = v.match(/([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:\s*(?:-|–|to)\s*(\d{1,2})(?:st|nd|rd|th)?)?(?:,?\s+(\d{4}))?/i)) && MON[m[1].toLowerCase()]) {
       mo = MON[m[1].toLowerCase()]; d = +m[2]; d2 = m[3] ? +m[3] : 0; yr = m[4] ? +m[4] : y;
       if (!m[4] && (yr + '-' + pad(mo) + '-' + pad(d2 || d)) < t0 && mo < +t0.slice(5, 7) - 1) yr++;   // "Feb. 4" typed in December: next year
+      // Jan. 1, 2027: "December 27-29" with no year, read in January, is last month's (it's over), not next December's
+      if (!m[4] && (new Date(yr + '-' + pad(mo) + '-' + pad(d) + 'T12:00:00') - new Date(t0 + 'T12:00:00')) > 180 * 864e5) yr--;
     } else return null;
     var start = yr + '-' + pad(mo) + '-' + pad(d), end = d2 && d2 > d ? yr + '-' + pad(mo) + '-' + pad(d2) : start;
     return { start: start, end: end, label: AB[mo] + ' ' + d + (end !== start ? '-' + d2 : '') };
@@ -112,6 +114,12 @@
     if (w > 0 && !matchMedia('(prefers-reduced-motion: reduce)').matches) { x -= dt * 0.045; if (-x >= w) x += w; track.style.transform = 'translateX(' + x + 'px)'; }
     raf = requestAnimationFrame(step);
   }
+  // "8:00 PM" on an event's last day: it drops off the ticker 4 hours after that (no time: at midnight)
+  function overAt(tm) {
+    var m = String(tm || '').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i); if (!m) return false;
+    var h = +m[1] % 12 + (/p/i.test(m[3]) ? 12 : 0), now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Toronto' }));
+    return now.getHours() * 60 + now.getMinutes() >= h * 60 + (+m[2] || 0) + 240;
+  }
   function ampm(s) { return String(s || '').replace(/^0/, '').replace(/:00\b/, '').replace(/\s*AM\b/i, ' a.m.').replace(/\s*PM\b/i, ' p.m.'); }
   function load() {
     var t0 = today();
@@ -127,6 +135,7 @@
         rows.forEach(function (r) {
           var w2 = when(col(r, 'date')), ev = col(r, 'event');
           if (!w2 || !ev || w2.end < t0) return;
+          if (w2.end === t0 && overAt(col(r, 'time'))) return;   // its last day: gone 4 hours after it starts (Jan. 1, 2027)
           list.push({ start: w2.start, label: w2.label, time: ampm(col(r, 'time')), event: ev, where: col(r, 'location'), sport: col(r, 'sport') });
         });
       }
