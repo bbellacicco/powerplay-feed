@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T23:47:41-05:00",
- "today": "2027-01-01",
+ "updated": "2027-01-02T00:12:09-05:00",
+ "today": "2027-01-02",
  "range": [
-  "2026-12-29",
-  "2027-01-04"
+  "2026-12-30",
+  "2027-01-05"
  ],
  "teams": {
   "spitfires": {
@@ -111,24 +111,6 @@
   }
  },
  "games": [
-  {
-   "id": "lancers-6131",
-   "team": "lancers",
-   "sport": "Men's Hockey",
-   "start": "2026-12-29T20:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "A",
-   "opponent": "Saskatchewan Huskies",
-   "location": "Saskatoon, SK",
-   "status": "final",
-   "our_score": 4,
-   "opp_score": 2,
-   "result": "W",
-   "note": "Saskatchewan Tournament",
-   "links": {
-    "boxscore": "https://golancers.ca/schedule.aspx?schedule=224"
-   }
-  },
   {
    "id": "spitfires-ohl29345",
    "team": "spitfires",
@@ -330,9 +312,7 @@
    },
    "away": "St. Joseph's",
    "home": "Erie Migration"
-  }
- ],
- "ahead": [
+  },
   {
    "id": "junior-gs2960994",
    "team": "junior",
@@ -351,7 +331,9 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960994?configuration=45"
    },
    "club": "Essex 73's"
-  },
+  }
+ ],
+ "ahead": [
   {
    "id": "junior-gojhl15828",
    "team": "junior",
@@ -1211,9 +1193,173 @@
    "links": {
     "watch": "https://oua.tv/?school=Windsor"
    }
+  },
+  {
+   "id": "lancers-6506",
+   "team": "lancers",
+   "sport": "Track and Field",
+   "start": "2027-01-16T00:00:00-05:00",
+   "time_tbd": true,
+   "home_away": "A",
+   "opponent": "EMU Bob Parks Memorial",
+   "location": "Ypsilanti, MI",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {}
+  },
+  {
+   "id": "lancers-6255",
+   "team": "lancers",
+   "sport": "Women's Volleyball",
+   "start": "2027-01-16T13:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Trent Excalibur",
+   "location": "Toldo Lancer Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=174",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6275",
+   "team": "lancers",
+   "sport": "Men's Volleyball",
+   "start": "2027-01-16T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Trent Excalibur",
+   "location": "Toldo Lancer Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=174",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6300",
+   "team": "lancers",
+   "sport": "Women's Hockey",
+   "start": "2027-01-16T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Laurier Golden Hawks",
+   "location": "Adie Knox Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "tickets": "https://golancers.universitytickets.com/w/default.aspx?cid=172",
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6213",
+   "team": "lancers",
+   "sport": "Women's Basketball",
+   "start": "2027-01-16T18:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Carleton Ravens",
+   "location": "Ottawa, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "junior-gs2961235",
+   "team": "junior",
+   "sport": "PJHL (Jr. C)",
+   "start": "2027-01-16T19:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "H",
+   "opponent": "Walpole Island Wild",
+   "location": "Lanspeary Park",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961235?configuration=45"
+   },
+   "club": "Lakeshore Canadiens"
+  },
+  {
+   "id": "lancers-6355",
+   "team": "lancers",
+   "sport": "Men's Hockey",
+   "start": "2027-01-16T19:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Guelph Gryphons",
+   "location": "Guelph, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
+  },
+  {
+   "id": "lancers-6235",
+   "team": "lancers",
+   "sport": "Men's Basketball",
+   "start": "2027-01-16T20:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Carleton Ravens",
+   "location": "Ottawa, ON",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "watch": "https://oua.tv/?school=Windsor"
+   }
   }
  ],
  "last": [
+  {
+   "id": "lancers-6131",
+   "team": "lancers",
+   "sport": "Men's Hockey",
+   "start": "2026-12-29T20:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "A",
+   "opponent": "Saskatchewan Huskies",
+   "location": "Saskatoon, SK",
+   "status": "final",
+   "our_score": 4,
+   "opp_score": 2,
+   "result": "W",
+   "note": "Saskatchewan Tournament",
+   "links": {
+    "boxscore": "https://golancers.ca/schedule.aspx?schedule=224"
+   }
+  },
   {
    "id": "lancers-6372",
    "team": "lancers",
@@ -1403,25 +1549,6 @@
    }
   },
   {
-   "id": "lancers-6351",
-   "team": "lancers",
-   "sport": "Men's Hockey",
-   "start": "2026-11-28T16:00:00-05:00",
-   "time_tbd": false,
-   "home_away": "H",
-   "opponent": "Laurier Golden Hawks",
-   "location": "Adie Knox Arena",
-   "status": "final",
-   "our_score": 1,
-   "opp_score": 5,
-   "result": "L",
-   "note": "",
-   "links": {
-    "boxscore": "https://golancers.ca/boxscore.aspx?id=6351",
-    "recap": "https://golancers.ca/news/2026/11/28/mens-hockey-mens-hockey-closes-out-2026-with-loss-to-laurier.aspx"
-   }
-  },
-  {
    "id": "lancers-6271",
    "team": "lancers",
    "sport": "Men's Volleyball",
@@ -1554,36 +1681,6 @@
  "pro_games": [
   {
    "league": "pwhl",
-   "start": "2026-12-29T19:00:00-05:00",
-   "status": "final",
-   "home": "Montréal Victoire",
-   "away": "Hamilton Havoc",
-   "home_abbr": "MTL",
-   "away_abbr": "HAM",
-   "our_score": 3,
-   "opp_score": 1,
-   "location": "Place Bell | Laval",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/399"
-  },
-  {
-   "league": "pwhl",
-   "start": "2026-12-29T22:00:00-05:00",
-   "status": "final",
-   "home": "Vegas Vanguards",
-   "away": "New York Sirens",
-   "home_abbr": "VGS",
-   "away_abbr": "NY",
-   "our_score": 2,
-   "opp_score": 4,
-   "location": "T-Mobile Arena | Las Vegas",
-   "note": "",
-   "time_tbd": false,
-   "link": "https://www.thepwhl.com/en/stats/game-center/400"
-  },
-  {
-   "league": "pwhl",
    "start": "2026-12-30T22:00:00-05:00",
    "status": "final",
    "home": "San Jose Sea Lions",
@@ -1701,9 +1798,7 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/408"
-  }
- ],
- "pro_ahead": [
+  },
   {
    "league": "pwhl",
    "start": "2027-01-05T19:00:00-05:00",
@@ -1733,7 +1828,9 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/410"
-  },
+  }
+ ],
+ "pro_ahead": [
   {
    "league": "pwhl",
    "start": "2027-01-06T19:00:00-05:00",
@@ -1913,6 +2010,66 @@
    "note": "",
    "time_tbd": false,
    "link": "https://www.thepwhl.com/en/stats/game-center/422"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-16T12:00:00-05:00",
+   "status": "upcoming",
+   "home": "New York Sirens",
+   "away": "Minnesota Frost",
+   "home_abbr": "NY",
+   "away_abbr": "MIN",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Prudential Center | Newark",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/423"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-16T15:00:00-05:00",
+   "status": "upcoming",
+   "home": "Vancouver Goldeneyes",
+   "away": "Hamilton Havoc",
+   "home_abbr": "VAN",
+   "away_abbr": "HAM",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Pacific Coliseum | Vancouver",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/424"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-16T15:00:00-05:00",
+   "status": "upcoming",
+   "home": "Vegas Vanguards",
+   "away": "Seattle Torrent",
+   "home_abbr": "VGS",
+   "away_abbr": "SEA",
+   "our_score": null,
+   "opp_score": null,
+   "location": "Bridgestone Arena | Nashville",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/425"
+  },
+  {
+   "league": "pwhl",
+   "start": "2027-01-16T19:00:00-05:00",
+   "status": "upcoming",
+   "home": "San Jose Sea Lions",
+   "away": "Montréal Victoire",
+   "home_abbr": "SJ",
+   "away_abbr": "MTL",
+   "our_score": null,
+   "opp_score": null,
+   "location": "SAP Center | San Jose",
+   "note": "",
+   "time_tbd": false,
+   "link": "https://www.thepwhl.com/en/stats/game-center/426"
   }
  ],
  "pro_news": [
