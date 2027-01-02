@@ -791,6 +791,8 @@
     var sec = el('div', 'pt-scores');
     var today = dayKey(new Date()), days = {};
     d.pro.forEach(function (g) { var k = dayKey(new Date(g.start)); (days[k] = days[k] || []).push(g); });
+    var yk = dayKey(new Date(Date.now() - 864e5));
+    if (!days[yk] && (o.mode === 'local' || o.all)) days[yk] = [];   // Jan. 2, 2027 (Buddy): the local boards always have a Yesterday button, even after a night off
     var keys = Object.keys(days).sort();
     if (!keys.length) { sec.appendChild(el('div', 'pt-none', 'No games on the schedule right now.')); return sec; }
     // one day at a time: day buttons across the top (yesterday, today, the days ahead), opening on today
@@ -810,6 +812,7 @@
       var name = k === today ? 'Today' : k === dayKey(new Date(Date.now() - 864e5)) ? 'Yesterday' : k === dayKey(new Date(Date.now() + 864e5)) ? 'Tomorrow' : wd(k);
       var h = el('div', 'pt-dh'); h.appendChild(el('b', null, name)); h.appendChild(el('span', null, cpDate(k) + ' \u00b7 ' + days[k].length + (days[k].length === 1 ? ' game' : ' games')));
       sec.appendChild(h);
+      if (!days[k].length) { sec.appendChild(el('div', 'pt-none', k === yk ? 'No local games were played yesterday.' : 'No games this day.')); return; }
       var order = function (a, b) { return (a.state === 'in' ? 0 : 1) - (b.state === 'in' ? 0 : 1) || (a.start < b.start ? -1 : 1); };
       if (o.league) {
         var grid = el('div', 'pt-grid');
