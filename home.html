@@ -1469,7 +1469,11 @@ document.addEventListener('load', function (e) {
       // keep it on the fan's screen: if the spot tapped would put the player's top off screen, start it at the top of what they see
       var pgTop = document.getElementById('page').getBoundingClientRect().top - (vp.offsetParent || document.body).getBoundingClientRect().top;
       var vt = visTop() + pgTop + 8, vb = vt + visH() - 16;
-      if (top < vt || top + Math.min(vp.offsetHeight || 0, visH() - 16) > vb) top = Math.max(10, Math.round(vt));
+      // Jan. 1, 2027: trust the "what's on screen" reading only if the thing just tapped is inside it (iPhones can report an old
+      // reading, which sent the player off screen and left only the blurred page); otherwise open it right where the tap was
+      var fresh = VIS && top >= vt - 40 && top <= vb + 40;
+      if (fresh && (top < vt || top + Math.min(vp.offsetHeight || 0, visH() - 16) > vb)) top = Math.max(10, Math.round(vt));
+      else if (!fresh && at) top = Math.max(10, top - 20);
     } catch (e) {}
     vp.style.top = top + 'px';
     document.documentElement.classList.add('vpopen');
@@ -1577,7 +1581,8 @@ document.addEventListener('load', function (e) {
     // a tall profile reads down from there (never opening half off the bottom of the screen)
     var fit = function () {
       var docH = document.getElementById('page').offsetHeight, hh = fsv.offsetHeight || 600;
-      fsv.style.top = Math.max(8, Math.min(visTop() + 8, docH - hh - 8)) + 'px';
+      var want = VIS && popY >= VIS.top - 40 && popY <= VIS.top + VIS.h + 40 ? visTop() + 8 : popY - 60;   // same check as the player: an old reading falls back to the tap
+      fsv.style.top = Math.max(8, Math.min(want, docH - hh - 8)) + 'px';
     };
     fit(); fsimg.onload = fit;
   }
