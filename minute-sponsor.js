@@ -3,7 +3,6 @@
    "presented by" line and the social post, so change it here and everything follows. */
 window.PP_MINUTE_SPONSORS = [
   { from: '2026-01-01', name: 'St. Clair College Alumni', logo: 'logos/st-clair-alumni.png' },
-  { from: '2027-01-01', name: 'Unifor Local 444',         logo: 'logos/unifor-444.png' },
   { from: '2027-02-01', name: 'Unifor Local 2458',        logo: 'logos/unifor-2458.png' },
   { from: '2027-03-01', name: "The D'Amore Group",        logo: 'logos/damore-group.png' },
   { from: '2027-04-01', name: 'Rosati Group',             logo: 'logos/rosati-group.png' }
