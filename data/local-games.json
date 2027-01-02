@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:47:06-05:00",
+ "updated": "2027-01-01T19:05:57-05:00",
  "today": "2027-01-01",
  "range": [
   "2026-12-29",
@@ -50,8 +50,8 @@
    "count": 9
   },
   "highschool": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 221
   },
   "sheet": {
    "ok": true,
@@ -290,9 +290,889 @@
     "gamecentre": "https://www.gohl.ca/stats/game-center/15824"
    },
    "club": "Chatham Maroons"
+  },
+  {
+   "id": "highschool-2027-01-04-0",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-04T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "WFCU - BOWL",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-04-1",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-04T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Kingsville Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Erie Migration"
   }
  ],
  "ahead": [
+  {
+   "id": "highschool-2027-01-05-2",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-05T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-05-3",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-05T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Atlas Tube Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-05-4",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-05T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier Two - Non-Contact",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-05-5",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-05T15:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Kingsville Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-05-6",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-05-7",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-05-8",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-05-9",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-05-10",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Riverside",
+   "location": "Riverside",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Riverside"
+  },
+  {
+   "id": "highschool-2027-01-05-11",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-05-12",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-05-13",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-05-14",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Walkerville",
+   "location": "Walkerville",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Walkerville"
+  },
+  {
+   "id": "highschool-2027-01-05-15",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-05-16",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-05-17",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-05-18",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-05-19",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-05-20",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-05-21",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-05-22",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-05-23",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-05-24",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lamothe-Cadillac",
+   "location": "Lamothe Cadillac",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Ste. Cecile",
+   "home": "Lamothe-Cadillac"
+  },
+  {
+   "id": "highschool-2027-01-05-25",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "UMEI",
+   "location": "UMEI",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Westview Freedom Academy",
+   "home": "UMEI"
+  },
+  {
+   "id": "highschool-2027-01-05-26",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-05-27",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-05-28",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-05-29",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-05-30",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Riverside",
+   "location": "Riverside",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Riverside"
+  },
+  {
+   "id": "highschool-2027-01-05-31",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-05-32",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-05-33",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Walkerville",
+   "location": "Walkerville",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Walkerville"
+  },
+  {
+   "id": "highschool-2027-01-05-34",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-05-35",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-05T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-05-36",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-05-37",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-05-38",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-05-39",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-05-40",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-05-41",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-05-42",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-05-43",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-05T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · After vball Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Maranatha",
+   "home": "Cardinal Carter"
+  },
   {
    "id": "junior-gs2960994",
    "team": "junior",
@@ -311,6 +1191,126 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960994?configuration=45"
    },
    "club": "Essex 73's"
+  },
+  {
+   "id": "highschool-2027-01-06-44",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-06T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-06-45",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-06T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "Atlas Tube Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-06-46",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-06T14:45:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-06-47",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-06T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "Libro Credit Union Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-06-48",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-06T15:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-06-49",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-06T17:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "L'Essor"
   },
   {
    "id": "junior-gojhl15828",
@@ -349,6 +1349,926 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2960998?configuration=45"
    },
    "club": "Wheatley Sharks"
+  },
+  {
+   "id": "highschool-2027-01-07-50",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-07T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "Atlas Tube Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-07-51",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-07T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-07-52",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-07T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "Libro Credit Union Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-07-53",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-07T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "Tecumseh Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-07-54",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-07T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-07-55",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-07T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "South Windsor Arena (Capri)",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-07-56",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T15:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Westview Freedom Academy",
+   "location": "Westview Freedom Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lamothe-Cadillac",
+   "home": "Westview Freedom Academy"
+  },
+  {
+   "id": "highschool-2027-01-07-57",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lamothe-Cadillac",
+   "location": "Lamothe Cadillac",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Westview Freedom Academy",
+   "home": "Lamothe-Cadillac"
+  },
+  {
+   "id": "highschool-2027-01-07-58",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Windsor Islamic",
+   "location": "Windsor Islamic",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "UMEI",
+   "home": "Windsor Islamic"
+  },
+  {
+   "id": "highschool-2027-01-07-59",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-07-60",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-07-61",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-07-62",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-07-63",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-07-64",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-07-65",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-07-66",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-07-67",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-07-68",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-07-69",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-07-70",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2027-01-07-71",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Massey",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-07-72",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-07-73",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-07-74",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Maranatha",
+   "location": "Maranatha",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Maranatha"
+  },
+  {
+   "id": "highschool-2027-01-07-75",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-07-76",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Catholic Central",
+   "location": "Catholic Central",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Catholic Central"
+  },
+  {
+   "id": "highschool-2027-01-07-77",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-07-78",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Villanova",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-07-79",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-07-80",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-07-81",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-07-82",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-07-83",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-07-84",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-07-85",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-07-86",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-07-87",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-07T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-07-88",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-07-89",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Villanova",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-07-90",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Catholic Central",
+   "location": "Catholic Central",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Catholic Central"
+  },
+  {
+   "id": "highschool-2027-01-07-91",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-07-92",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-07-93",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2027-01-07-94",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Massey",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-07-95",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-07T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Windsor Islamic",
+   "location": "Windsor Islamic",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3 · Location Change",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "UMEI",
+   "home": "Windsor Islamic"
   },
   {
    "id": "spitfires-ohl29376",
@@ -834,6 +2754,1286 @@
    "club": "Amherstburg Admirals"
   },
   {
+   "id": "highschool-2027-01-11-96",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-11T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-11-97",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-11T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-11-98",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-11T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "Tecumseh Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-11-99",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-11T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "Libro Credit Union Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-11-100",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-11T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Nature Fresh Farms Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-11-101",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-11T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier Two - Non-Contact",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-11-102",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-11T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Sun Parlour Curling Club",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor Boys",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-11-103",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-11T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration Girls",
+   "location": "Sun Parlour Curling Club",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor Girls",
+   "home": "Erie Migration Girls"
+  },
+  {
+   "id": "highschool-2027-01-11-104",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-11T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration Boys",
+   "location": "Sun Parlour Curling Club",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Erie Migration Boys"
+  },
+  {
+   "id": "highschool-2027-01-11-105",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-11T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-11-106",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-11T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Note date",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-12-107",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-12T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Kingsville Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-12-108",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-12T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Central Park Athetics",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-12-109",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-12T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "Libro Credit Union Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-12-110",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-12T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-12-111",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-12T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "Atlas Tube Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-12-112",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-12T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Nature Fresh Farms Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier Two - Non-Contact",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-12-113",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-12T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor Boys",
+   "location": "Beach Grove Curling Club",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova Boys",
+   "home": "L'Essor Boys"
+  },
+  {
+   "id": "highschool-2027-01-12-114",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-12T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor Girls",
+   "location": "Beach Grove Curling Club",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova Girls",
+   "home": "L'Essor Girls"
+  },
+  {
+   "id": "highschool-2027-01-12-115",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-12T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "Beach Grove Curling Club",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-12-116",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lamothe-Cadillac",
+   "location": "Lamothe Cadillac",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "UMEI",
+   "home": "Lamothe-Cadillac"
+  },
+  {
+   "id": "highschool-2027-01-12-117",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-12-118",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-12-119",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Villanova",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-12-120",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-12-121",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-12-122",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-12-123",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-12-124",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Massey",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-12-125",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2027-01-12-126",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-12-127",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Walkerville",
+   "location": "Walkerville",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Walkerville"
+  },
+  {
+   "id": "highschool-2027-01-12-128",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-12-129",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-12-130",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-12-131",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-12-132",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-12-133",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-12-134",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-12-135",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-12-136",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Riverside",
+   "location": "Riverside",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Riverside"
+  },
+  {
+   "id": "highschool-2027-01-12-137",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "UMEI",
+   "location": "UMEI",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lamothe-Cadillac",
+   "home": "UMEI"
+  },
+  {
+   "id": "highschool-2027-01-12-138",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Windsor Islamic",
+   "location": "Windsor Islamic",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3 · Location Change",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Ste. Cecile",
+   "home": "Windsor Islamic"
+  },
+  {
+   "id": "highschool-2027-01-12-139",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-12-140",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "L'Essor",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-12-141",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Anne",
+   "location": "St. Anne",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "St. Anne"
+  },
+  {
+   "id": "highschool-2027-01-12-142",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Villanova",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-12-143",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-12-144",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-12-145",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-12-146",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-12-147",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Massey",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-12-148",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-12T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2027-01-12-149",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Ste. Cecile",
+   "location": "Ste. Cecile",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3 · After Vball",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Windsor Islamic",
+   "home": "Ste. Cecile"
+  },
+  {
+   "id": "highschool-2027-01-12-150",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-12-151",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-12-152",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Riverside",
+   "location": "Riverside",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Riverside"
+  },
+  {
+   "id": "highschool-2027-01-12-153",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-12-154",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-12-155",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-12-156",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Maranatha",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-12-157",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Walkerville",
+   "location": "Walkerville",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · After vball",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Walkerville"
+  },
+  {
+   "id": "highschool-2027-01-12-158",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-12-159",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-12T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Kennedy",
+   "home": "Massey"
+  },
+  {
    "id": "junior-gs2961047",
    "team": "junior",
    "sport": "PJHL (Jr. C)",
@@ -851,6 +4051,266 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961047?configuration=45"
    },
    "club": "Essex 73's"
+  },
+  {
+   "id": "highschool-2027-01-13-160",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-13T14:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-13-161",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-13T14:45:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-13-162",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-13T14:45:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier Two - Non-Contact",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-13-163",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-13T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Atlas Tube Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-13-164",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-13T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration Boys",
+   "location": "South Windsor Arena (Capri)",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Villanova Boys",
+   "home": "Erie Migration Boys"
+  },
+  {
+   "id": "highschool-2027-01-13-165",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-13T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova Girls",
+   "location": "South Windsor Arena (Capri)",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration Girls",
+   "home": "Villanova Girls"
+  },
+  {
+   "id": "highschool-2027-01-13-166",
+   "team": "highschool",
+   "sport": "Varsity Co-Ed Curling",
+   "start": "2027-01-13T15:15:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "South Windsor Arena (Capri)",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Leamington",
+   "home": "Essex"
+  },
+  {
+   "id": "highschool-2027-01-13-167",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-13T15:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "WFCU - AM800",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-13-168",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-13T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1 · Change date/location",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-13-169",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-13T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Catholic Central",
+   "location": "Catholic Central",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Catholic Central"
+  },
+  {
+   "id": "highschool-2027-01-13-170",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-13T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1 · Change date/location",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-13-171",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-13T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Catholic Central",
+   "location": "Catholic Central",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Catholic Central"
+  },
+  {
+   "id": "highschool-2027-01-13-172",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-13T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Essex",
+   "location": "Essex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Maranatha",
+   "home": "Essex"
   },
   {
    "id": "junior-gojhl15854",
@@ -889,6 +4349,966 @@
     "gamecentre": "https://gamesheetstats.com/seasons/15133/games/2961050?configuration=45"
    },
    "club": "Wheatley Sharks"
+  },
+  {
+   "id": "highschool-2027-01-14-173",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-14T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Nature Fresh Farms Recreation Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Lajeunesse",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-14-174",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-14T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "Libro Credit Union Centre",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-14-175",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-14T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "L'Essor",
+   "location": "Tecumseh Arena",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "L'Essor"
+  },
+  {
+   "id": "highschool-2027-01-14-176",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-14T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-14-177",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-14T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "South Windsor Arena (Capri)",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-14-178",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-14T15:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Vollmer Culture and Recreation Complex",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "AAA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-14-179",
+   "team": "highschool",
+   "sport": "Varsity Boys Hockey",
+   "start": "2027-01-14T15:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "WFCU - AM800",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier One",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-14-180",
+   "team": "highschool",
+   "sport": "Varsity Girls Hockey",
+   "start": "2027-01-14T15:40:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "WFCU - Grenon",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "A/AA",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-14-181",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "UMEI",
+   "location": "UMEI",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Ste. Cecile",
+   "home": "UMEI"
+  },
+  {
+   "id": "highschool-2027-01-14-182",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-14-183",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Villanova",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-14-184",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-14-185",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-14-186",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-14-187",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-14-188",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2 · Sr Only",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Cardinal Carter",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-14-189",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-14-190",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2027-01-14-191",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-14-192",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-14-193",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Massey"
+  },
+  {
+   "id": "highschool-2027-01-14-194",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-14-195",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Walkerville",
+   "location": "Walkerville",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Tecumseh Vista Academy",
+   "home": "Walkerville"
+  },
+  {
+   "id": "highschool-2027-01-14-196",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Catholic Central",
+   "location": "Catholic Central",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Catholic Central"
+  },
+  {
+   "id": "highschool-2027-01-14-197",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-14-198",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-14-199",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-14-200",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-14-201",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Ste. Cecile",
+   "location": "Ste. Cecile",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "UMEI",
+   "home": "Ste. Cecile"
+  },
+  {
+   "id": "highschool-2027-01-14-202",
+   "team": "highschool",
+   "sport": "Senior Girls Volleyball",
+   "start": "2027-01-14T16:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Windsor Islamic",
+   "location": "Windsor Islamic",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Group 3 · Location Change",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Westview Freedom Academy",
+   "home": "Windsor Islamic"
+  },
+  {
+   "id": "highschool-2027-01-14-203",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T17:00:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Westview Freedom Academy",
+   "location": "Westview Freedom Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 3 · After vball",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Windsor Islamic",
+   "home": "Westview Freedom Academy"
+  },
+  {
+   "id": "highschool-2027-01-14-204",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Sandwich",
+   "location": "Sandwich",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Sandwich"
+  },
+  {
+   "id": "highschool-2027-01-14-205",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Villanova",
+   "location": "Villanova",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Villanova"
+  },
+  {
+   "id": "highschool-2027-01-14-206",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Belle River",
+   "location": "Belle River",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Holy Names",
+   "home": "Belle River"
+  },
+  {
+   "id": "highschool-2027-01-14-207",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Lajeunesse",
+   "location": "Lajeunesse",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Riverside",
+   "home": "Lajeunesse"
+  },
+  {
+   "id": "highschool-2027-01-14-208",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "St. Joseph's",
+   "location": "St. Joseph's",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Erie Migration",
+   "home": "St. Joseph's"
+  },
+  {
+   "id": "highschool-2027-01-14-209",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Tecumseh Vista Academy",
+   "location": "Tecumseh Vista Academy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "North Star",
+   "home": "Tecumseh Vista Academy"
+  },
+  {
+   "id": "highschool-2027-01-14-210",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Leamington",
+   "location": "Leamington",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Catholic Central",
+   "home": "Leamington"
+  },
+  {
+   "id": "highschool-2027-01-14-211",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Assumption",
+   "location": "Assumption School",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Essex",
+   "home": "Assumption"
+  },
+  {
+   "id": "highschool-2027-01-14-212",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Kennedy",
+   "location": "Kennedy",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Herman",
+   "home": "Kennedy"
+  },
+  {
+   "id": "highschool-2027-01-14-213",
+   "team": "highschool",
+   "sport": "Junior Girls Volleyball",
+   "start": "2027-01-14T17:20:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Brennan",
+   "location": "Brennan",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Walkerville",
+   "home": "Brennan"
+  },
+  {
+   "id": "highschool-2027-01-14-214",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Herman",
+   "location": "Herman",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Assumption",
+   "home": "Herman"
+  },
+  {
+   "id": "highschool-2027-01-14-215",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Holy Names",
+   "location": "Holy Names",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Anne",
+   "home": "Holy Names"
+  },
+  {
+   "id": "highschool-2027-01-14-216",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Catholic Central",
+   "location": "Catholic Central",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "L'Essor",
+   "home": "Catholic Central"
+  },
+  {
+   "id": "highschool-2027-01-14-217",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Erie Migration",
+   "location": "Erie Migration",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Brennan",
+   "home": "Erie Migration"
+  },
+  {
+   "id": "highschool-2027-01-14-218",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Cardinal Carter",
+   "location": "Cardinal Carter",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Sandwich",
+   "home": "Cardinal Carter"
+  },
+  {
+   "id": "highschool-2027-01-14-219",
+   "team": "highschool",
+   "sport": "Senior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "North Star",
+   "location": "North Star",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 2",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "Belle River",
+   "home": "North Star"
+  },
+  {
+   "id": "highschool-2027-01-14-220",
+   "team": "highschool",
+   "sport": "Junior Boys Basketball",
+   "start": "2027-01-14T17:30:00-05:00",
+   "time_tbd": false,
+   "home_away": "N",
+   "opponent": "Massey",
+   "location": "Massey",
+   "status": "upcoming",
+   "our_score": null,
+   "opp_score": null,
+   "result": null,
+   "note": "Tier 1",
+   "links": {
+    "standings": "https://wecssaa.com/viewScores.php"
+   },
+   "away": "St. Joseph's",
+   "home": "Massey"
   },
   {
    "id": "junior-gs2961051",
@@ -2608,6 +7028,21 @@
  "more_news": [
   {
    "league": "nhl",
+   "headline": "Why Gerard Gallant is mixing all the Maple Leafs lines",
+   "summary": "New Maple Leafs head coach Gerard Gallant has finally had a practice to implement line changes. Luke Fox breaks it all down.",
+   "published": "2027-01-01T18:53-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/gallant-1.jpg",
+   "video": false,
+   "teams": [
+    "Toronto Maple Leafs"
+   ],
+   "sn_team_count": 1,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/why-gerard-gallant-is-mixing-all-the-maple-leafs-lines/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nhl",
    "headline": "Canucks newcomers savour priceless NHL opportunity amid difficult season",
    "summary": "The drum beat of opportunity hammers on in Vancouver as injuries and a rebuild provide players with a chance to prove themselves in the NHL. As 2026 ends, Iain MacIntyre asks some Canucks newcomers to reflect on that pri",
    "published": "2026-12-31T19:43-05:00",
@@ -2617,6 +7052,19 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canucks-newcomers-savour-priceless-nhl-opportunity-amid-difficult-season/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Rose Bowl postponed for first time in history by weather",
+   "summary": "The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday because of the powerful rainstorm raging across Southern California.",
+   "published": "2027-01-01T14:15-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2015/07/rose_bowl.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/football/article/rose-bowl-postponed-for-first-time-in-history-by-weather/",
    "source": "Sportsnet"
   },
   {
@@ -2635,19 +7083,6 @@
    "source": "Sportsnet"
   },
   {
-   "league": "other",
-   "headline": "Rose Bowl postponed for first time in history by weather",
-   "summary": "The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday because of the powerful rainstorm raging across Southern California.",
-   "published": "2027-01-01T14:15-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2015/07/rose_bowl.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/football/article/rose-bowl-postponed-for-first-time-in-history-by-weather/",
-   "source": "Sportsnet"
-  },
-  {
    "league": "nhl",
    "headline": "Canadiens need health, better power play to make Stanley Cup wish come true",
    "summary": "2026 was a formative year for the Canadiens, who emerged from their rebuild in a big way. They’ll need a couple of other things to go right if they want to open the window in 2027, Eric Engels writes.",
@@ -2658,19 +7093,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/canadiens-need-health-better-power-play-to-make-stanley-cup-wish-come-true/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nfl",
-   "headline": "NFL Week 17 Pick ‘Em: Bears host Lions for NFC North title",
-   "summary": "It’s the penultimate week of the NFL season and half the playoff spots are up for grabs. Zac Phillips sifts through all the storylines in the latest NFL Pick ‘Em as teams scramble for a last-minute ticket to the dance.",
-   "published": "2026-12-31T12:26-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177343120-1.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 0,
-   "sport": "Football",
-   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-17-pick-em-bears-host-lions-for-nfc-north-title/",
    "source": "Sportsnet"
   },
   {
@@ -2699,6 +7121,19 @@
    "sn_team_count": 1,
    "sport": "Football",
    "url": "https://www.sportsnet.ca/nfl/article/lions-jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "other",
+   "headline": "Canada moves Schultz to top power-play unit ahead of quarterfinals",
+   "summary": "Maddox Schultz was in the back seat of a car watching Canada. The 12-year-old and a friend were glued to the screen in early January 2023 as the country’s quarterfinal matchup at the world junior hockey championship agai",
+   "published": "2027-01-01T18:42-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/schultz-2.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "",
+   "url": "https://www.sportsnet.ca/world-juniors/article/canada-moves-schultz-to-top-power-play-unit-ahead-of-quarterfinals/",
    "source": "Sportsnet"
   },
   {
@@ -2740,19 +7175,6 @@
    "sn_team_count": 1,
    "sport": "Hockey",
    "url": "https://www.sportsnet.ca/nhl/article/flames-to-put-adam-klapka-on-injured-reserve/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Connor McDavid headlines NHL’s three stars of December",
-   "summary": "December marked another month of excellence for the greatest in the game.",
-   "published": "2027-01-01T14:23-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2027/01/Untitled-Design-2027-01-01T141737.247.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 3,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-headlines-nhls-three-stars-of-december/",
    "source": "Sportsnet"
   },
   {
@@ -2864,6 +7286,19 @@
    "source": "Sportsnet"
   },
   {
+   "league": "nhl",
+   "headline": "Connor McDavid headlines NHL’s three stars of December",
+   "summary": "December marked another month of excellence for the greatest in the game.",
+   "published": "2027-01-01T14:23-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2027/01/Untitled-Design-2027-01-01T141737.247.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 3,
+   "sport": "Hockey",
+   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-headlines-nhls-three-stars-of-december/",
+   "source": "Sportsnet"
+  },
+  {
    "league": "other",
    "headline": "Alexis Sanchez, CF Montreal mutually agree to terminate contract",
    "summary": "Alexis Sanchez has left CF Montreal and will become a free agent, per a report from soccer insider Fabrizio Romano on Thursday.",
@@ -2874,6 +7309,19 @@
    "sn_team_count": 0,
    "sport": "Soccer",
    "url": "https://www.sportsnet.ca/mls/article/report-alexis-sanchez-leaves-cf-montreal-with-immediate-effect/",
+   "source": "Sportsnet"
+  },
+  {
+   "league": "nfl",
+   "headline": "NFL Week 17 Pick ‘Em: Bears host Lions for NFC North title",
+   "summary": "It’s the penultimate week of the NFL season and half the playoff spots are up for grabs. Zac Phillips sifts through all the storylines in the latest NFL Pick ‘Em as teams scramble for a last-minute ticket to the dance.",
+   "published": "2026-12-31T12:26-05:00",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177343120-1.jpg",
+   "video": false,
+   "teams": [],
+   "sn_team_count": 0,
+   "sport": "Football",
+   "url": "https://www.sportsnet.ca/nfl/article/nfl-week-17-pick-em-bears-host-lions-for-nfc-north-title/",
    "source": "Sportsnet"
   },
   {
@@ -3112,32 +7560,6 @@
    "sn_team_count": 0,
    "sport": "Tennis",
    "url": "https://www.sportsnet.ca/tennis/article/bold-tennis-predictions-which-canadian-will-reach-first-grand-slam-final/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Canadiens, Lightning begin new year on divergent paths",
-   "summary": "Up until now, the Canadiens and Lightning have charted parallel courses to being neck and neck in the standings. But this felt like a game that sent both teams down different prongs of a fork in the road.",
-   "published": "2026-12-31T19:14-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/canadiens-3.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 1,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/canadiens-lightning-head-into-new-year-finally-on-divergent-paths/",
-   "source": "Sportsnet"
-  },
-  {
-   "league": "nhl",
-   "headline": "Sights and sounds from 2027 Winter Classic in Salt Lake City",
-   "summary": "Hosting the NHL Winter Classic is simply the latest step in building a thriving hockey community in Utah.",
-   "published": "2026-12-31T17:11-05:00",
-   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Utah-Mammoth-defenseman-Nate-Schmidt.jpg",
-   "video": false,
-   "teams": [],
-   "sn_team_count": 2,
-   "sport": "Hockey",
-   "url": "https://www.sportsnet.ca/nhl/article/sights-and-sounds-from-2027-winter-classic-in-salt-lake-city/",
    "source": "Sportsnet"
   },
   {
