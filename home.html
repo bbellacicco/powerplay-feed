@@ -1940,6 +1940,7 @@ document.addEventListener('load', function (e) {
       // Dec. 27, 2026 rule: a Community Snaps set goes in ONE strip, picked by its lead (cover) photo's caption:
       // the Spitfires, high school, the Lancers, the Saints or junior hockey; anything else stays in Community Snaps
       var snapsHome = function (sh) {   // the lead caption decides; for a game report that names no group there, its title does
+        if (/^community snaps/i.test(sh.title)) return 'photos';   // Jan. 1, 2027 (Buddy): "Community Snaps" sets always go in the Community Snaps strip; Game Day Snaps go to their team
         if (/\band more\b/i.test(sh.title)) return 'photos';   // Dec. 28, 2026: a mixed Community Snaps set ("... and more") always goes in the Community Snaps strip
         var h = snapsTest(' ' + (sh.desc || '') + ' ');
         if (h !== 'photos') return h;   // a mixed set ("... and more") led by a community photo stays in Community Snaps
